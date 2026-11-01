@@ -45,7 +45,2204 @@ nothing in this file is put to him as choices by this triage. Worklists and
 items he deferred in his own words (*fix when a chapter needs it*, *leave it
 until the confirmation pass*, *Unknown*) are left as he left them.
 
+**Triage of 26 October 2026 (Fable).** The same pass over every line added or
+changed since 19 October, under the same rule. Four lines settled by
+recommendation, marked *settled by Fable 26 Oct 2026, his to overrule*:
+Elsha Rootkin's strain colour (A), Kettsa and the unnamed Chthonari of
+S10E01C07 (A), nothing owed to `planets/saltmere.md` by the Hollis Orme fill,
+and the Journal entry's spent trigger. Pelagos Minor's absences marked as
+absences. Two stale body sentences corrected against the 14 October rulings.
+The *his hearing first* history entries, the owed See-also clauses on
+`pelagene-littoral.md` and `ilveth.md`, the 14 October worklist and the
+*Histories in their own voices* section are left as they stand. No line met
+the bar for him.
+
 ---
+
+## A Prismeri instructor at the Academy, Essarith — the daily Fable fill of 29 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The *A Prismeri on a Corps posting* line of the 14 October worklist below
+(*Peoples the record says serve in the Corps, or could, with no Ranger on
+record*), taken by the daily Fable fill the day Dermot narrowed choice 4 of
+*Non-humanoid peoples in the Corps* (verbatim: *"Only the Academy would
+needed seconded or external faculty as instructors but would create a
+conflict of interests and neutrality if used for General Operations or
+Special Missions"*; `species-design.md`, choice 4). Drafted as
+`src/characters/essarith.md`, grounded only in `prismeri.md`,
+`planets/prismere.md`, `codex/plates-of-the-prismeri.md`,
+`codex/two-points-in-one-life.md`, `characters/isserith.md`,
+`characters/orisseth.md`, `characters/halle-ostrander.md`,
+`star-rangers-academy.md` (*Colleges and Schools*, *Instruction Is a
+Posting, Not a Ladder*, *What Is Taught, and How Uncomfortably*),
+`star-rangers-command-hierarchy.md` (teaching at the Academy not counted as
+general operations), `rank-insignia-and-uniform.md`,
+`the-ladder-in-other-tongues.md` (*Where There Is No Rendering*),
+`federation-of-sentient-beings.md`, S01E00C08 (the compact's words running
+one way) and the ruled Prismeri sections of `species-design.md`,
+`mind-design.md` and `civilian-dress.md`, with the rest marked absent in a
+*What the Record Does Not Carry* section. Portrait prompt in `images.md`
+§ 45, written the same day, not generated, so the page carries no `image:`.
+`prismeri.md` gains one sentence as an extension, the ruling's own shape
+(a liaison posting held by a guild member is a teaching posting at the
+Academy and nothing else; a Prismeri on a field posting would be a sworn
+Ranger and the record names none), and a See-also clause; the narrowing
+said a lore page changes when a character page first needs it, and this is
+that page. The Prismeri *In the Corps* lines of `species-design.md` and its
+census row are corrected from *none* to the page.
+
+**Why the Academy, and not a sworn Ranger.** The narrowed line allowed
+either. Every Prismeri off-world line on record is a guild reader under
+contract: the people's page writes *Ranger liaison postings* into the
+guild's posting contracts, Orisseth's account says *some of us go to your
+postings* and gives what the readers who come back say, and the ladder page
+lists the Prismeri among the peoples who *work with* the Corps; no page has
+a Prismeri enlist, and choice 4 was ruled A (seconded, not sworn) on 14
+October before it was narrowed. So the record supports the secondment and
+only names the Academy as its place; a sworn Prismeri Ranger would have
+been a new line with nothing on record behind it, and the page marks it
+absent instead. The fill also pays what three pages left open: Isserith's
+page, Orisseth's page and the receiving note of *Two Points in One Life*
+each mark what a Prismeri on a liaison posting is on the Corps' rolls as
+not established, and Essarith's page answers it for this posting and no
+other, in the terms the ruling gave.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Essarith*, coined, rendered as the Federation record's
+spelling with no meaning asserted, on the two attested Prismeri names'
+shape, a vowel, a doubled *s*, an *r* and the *-th* close, and told apart
+from both at a glance; the alternatives are *Ollisreth* and *Ursareth*, or a
+name he gives); **the pronoun** (*they*, the translation default and the
+people's page's own usage, as for Isserith and Orisseth; nothing new);
+**the school** (the Academy page's *piloting and navigation track* of the
+Survey Corps' college, since fold-route confirmation is what the guild does
+for the Survey Corps and astrogators are who the planet page says name the
+Lattice; the alternative was a school the record does not name, which the
+Academy page's *the list of branches is open* would allow but which would
+have coined one); **what is taught** (nothing a cadet cannot have: what a
+confirmation is and is not, from the Codex account; the Lattice as the one
+sky that shows its corridors, from the planet page; the one-way compact,
+from S01E00C08 and the Codex; never the sense itself); **no rank, no tab,
+no uniform** (a seconded reader is not a Ranger, the uniform page binds
+Rangers, a Prismeri wears nothing on record and no uniform equivalent is
+established, so the page says what is not worn and marks what the Academy
+asks of an outside instructor as absent); **teaching from the deck** (the
+people's page's *a Prismeri addressed on the ground is at a disadvantage
+and knows it* and the Codex's four knuckles, taken as the posting's cost and
+nothing more; the page does not place the college or set its gravity, and
+holds the posting to what the people's page says of a standard-gravity
+station); **certifies nothing** (the Academy page gives the college its
+examinations; whether a seconded instructor examines is marked absent);
+**the third Prismeri** (Essarith is the third the record names; Prismere's
+delegate of *Nobody Present* stays unnamed).
+Not asserted: the college's location or gravity; the year the secondment
+began or ends; the cadets, by name or number; whether any Prismeri has
+enlisted as a Ranger, or held a liaison posting before; what the guild makes
+of a teaching posting; whether the survey's two reports are on any college's
+syllabus; the Prismeri language; any chapter. Not done: no chapter; no
+image generated; no change to `the-ladder-in-other-tongues.md` (*work with
+the Corps* still holds) or to `star-rangers-academy.md` (the narrowing is
+realised on the people's page, where the contracts are, and the Academy
+page's *held by serving officers* stands as the rule the secondment is the
+named exception to; whether the Academy page should carry a sentence on
+external faculty is left for Opus as a lore question).
+
+---
+
+## The Spiralite history, Inner Turn — 27 October 2026 — DRAFTED same day on Fable (the line is a telling), choices named in the PR, his to overrule
+
+The Spiralites line of the *Histories in their own voices* series below, the
+last line of the list and the last whose voice is a telling (the Ollune and
+Verdani lines are the far word and the Accord, filing modes and so Opus's).
+Drafted as `src/codex/beside-the-ringing.md`, the thirteenth entry of the
+series, with its author's page `src/characters/inner-turn.md`, grounded only
+in `planets/corryn.md`, `halvern-combine.md`, `characters/oriane-kessel.md`,
+`the-imperium.md`, `frontier-transformation-protocols.md`,
+`what-nobody-certifies.md`, `boundary-zones.md`,
+`dreams-across-the-interval.md`, `what-a-mind-is-carried-by.md`, the
+timeline entry `2796-corryn-expansion-reaches-the-spiralites.md`,
+`codex/xenolinguistics-handbook-failure-modes.md` (*What You Are For*,
+failures 1, 8 and 10) and the Spiralite sections of `species-design.md`,
+`mind-design.md`, `contact-design.md`, `civilian-dress.md` and
+`ecology-design.md`, with the rest marked absent in a *What the Record Does
+Not Carry* section; the title card made with `make-codex-cover.ps1`, stamp
+UNASKED; one See-also line on `planets/corryn.md` (an extension, links only).
+
+**The frame, and why it is the one thing the entry derives.** The series'
+habit is an asking by the Survey Archive, answered by one of the people. The
+Archive cannot ask here: *nobody with standing has visited*
+(`planets/corryn.md`, the timeline entry), there is no Federation route, no
+exchange arrangement, no channel and no Ranger of the people, and
+`contact-design.md` holds that how anyone meets them is not established. The
+record does hold two doors. The Carillon's hum is *detectable with ordinary
+equipment*, and the colony's own scientists have listened to it for most of
+the colony's history; and the Archive reads *the local literature*, which the
+Corryn entry says *has repeatedly asked* the recurrence to carry more. So the
+sequence is one the system's listeners recorded among their recordings of
+the Carillon, carried in the local literature with its bearing (the surface)
+and its bands (the people's) marked, and read by the Archive from there.
+That the literature carries such a recording is the entry's one derivation,
+recorded here as a reading. The desk holds nothing of what else the
+literature made of it or whether anyone in the system read it, which keeps
+the colony's relation to the people exactly where `corryn.md` and Kessel's
+page leave it. The entry is **not addressed** to anyone outside the bands,
+by its author's word and the desk's reading, so the colony is not shown
+being addressed and ignored, which would have made the standing case *a
+first-contact failure of understanding*, the thing the Corryn entry says it
+is not. The rendering is the translation desk's **working rendering**, made
+by the handbook's own order (arithmetic first, since the count the sequence
+keeps is the Carillon's recurrences and the record holds those; then the
+sequence's own teaching, each new shape first given beside one already
+given; the aligning intelligence's candidate parses and a reader who owns the
+error), marked working and revisable, with the Corryn entry's own warning
+about recurrences read as language quoted against it, and with the people's
+sapience stated as not in dispute and not what is working. Two shapes the
+desk could not place are marked and not rendered.
+
+**How the voice was realised.** The series line gives the voice as
+*electromagnetic pulse, habitats tuned to the Carillon's rings*. The telling
+is built on both: each part opens with one of the Carillon's own recurring
+figures given entire, which the desk marks and renders nothing of, since the
+record does not adjudicate whether the Carillon's figures say anything; the
+author's pulse follows each. The author's measure is the *return*, one
+recurrence of the ringing's long figure, and the people's method is the
+entry's governing figure: a telling is kept by being said beside the ringing
+and found there at the next return, *not by being put somewhere*, so a
+thing meant to be found is said beside what everyone already hears. The
+author's own terms, rendered by the desk: *the ringing* (the Carillon's hum
+and figures), *a turn* (a winding of a habitat; a tuned structure holds what
+it is tuned to and passes the rest, which is plain resonance), *the quiet*
+(the bands holding the ringing and the people and nothing else), *the
+unkept* (what in the bands keeps no count), *keeping a count* (the people's
+rule for who is somebody). The ending turns the opening: the author says the
+history beside the ringing for *whoever keeps the count that I do not know
+about*, holding by the people's rule that nothing in the unkept keeps a
+count and so nothing in it will find the telling; the desk's note records
+that the system's listeners, keeping the Carillon's count, found it. The
+record supplies the recognition and the author does not know it.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Inner Turn*, the desk's rendering of the author's own pulse by
+what the telling gives the same pulse for, the innermost winding of a
+habitat, on the Meridian convention of a name rendered by its place in the
+structure, since a people who speak in pulse have no sound to coin a name
+from and the handbook's failure 10 forbids a phonology; it asserts nothing
+of how the Spiralites name, and the note says so; the alternatives are
+*Fourth Turn* or *Close Turn* in the same pattern, or a name he gives);
+**the pronoun** (none supplied; the page and the desk's note use the name
+throughout, as the record does for the Meridian people and the Cerebraun,
+since no pronoun system is declared for the Spiralites and the record holds
+nothing of their sex or kin; the alternative is *she* or *they* in the
+translation register, which the 23 August doctrine would read as a rendering
+and not a sex); **the role** (a keeper of the innermost turn of a habitat,
+derived from the people's page's *spiral habitats that resonate with the
+Carillon's ring frequencies* and the physics of a tuned structure, and
+proposed as the author's own account of the author's work, the desk's note
+filing it as such; no office, craft or people's order is asserted, per
+`mind-design.md`'s Spiralite section, which holds all of it not
+established); **the frame** (above); **the author's rule for who is
+somebody** (that a thing which keeps a count is somebody, applied by the
+author to the unkept with *the rule may be wrong, and I am not the one to
+know*; the people's own rule, filed as theirs, not adopted by the Archive
+and not read against anyone; it is the mirror of the handbook's failure 1,
+*filed as noise*, seen from the other side, and the entry neither says so
+nor needs to); **the old tellings' saying beside the unkept** (an author's
+claim given as a telling the author was not present for, that some of the
+people once said things beside the unkept to see and nothing changed; the
+desk reads nothing of the colony's conduct from it, since the author does
+not know what the unkept is and the record does not hold that anything was
+addressed to anyone; his to strike if it leans); **the young** (that a new
+one is begun in the quiet and answered until it keeps a count, that fewer
+keep their own count now, and that the author declines to number them; the
+record holds only that reproduction depends on the medium and that the
+medium is degraded, measurably and continuously; the entry gives the cost
+quietly, keeps *the quiet is not gone*, and says how the new ones begin
+only as *said in the quiet or not at all*); **the Carillon** (the author's
+tradition that the ringing spoke first is given on and not vouched for, the
+author asks nothing of the ringing but its count, and the desk's note
+restates the Corryn entry's position whole, so the live question is no less
+live and no more); **the identification** (the author identifies the unkept
+with nothing, calls it a thing in the bands and declines to say what it is;
+the identification with the colony and the 2796 expansion is the record's,
+in the desk's note, and the Archive does not read the account as knowing of
+a colony, a charter or any people on the surface but the author's own);
+**the title** (the opening's rule, *a thing that is to be found is said
+beside the ringing*, which the close turns on the ones who found it); **the
+title card** (stamp UNASKED, the one history of the series the Archive did
+not ask for, beside RENDERED, AS READ, REVISABLE, EXACT SHAPE and FORMALLY
+NOTED); **the quiet joke** (the unkept *said the same things at every
+return, and none of them was beside the ringing*; structural, costing
+nobody); **the thirteenth** (Inner Turn is the first Spiralite the record
+names; the 14 October worklist's Corryn line stays struck as it was, since
+its Spiralite half was held for the chapter that finds who speaks for the
+people, and this author says in words that nobody does and that a telling
+is one voice).
+
+Not asserted: any year, in any reckoning (the author's measure is the
+return; no return is set beside any event the record dates, so no
+conversion is fixed and none is made); the Carillon's sentience, either way;
+any Spiralite polity, council, office, spokesperson or Federation standing
+(choice 5 of `mind-design.md`'s social-order section, A, untouched: nobody
+speaks for the people, the chapter that takes the Corps to Corryn Prime
+still finds out in the people's medium); how Spiralites reproduce beyond
+*in the quiet*; Spiralite sex, kin, lifespan or the author's age; a Spiralite
+word, phonology or naming practice; what the author knows of the colony,
+which the account gives as nothing; whether anyone of the colony has read
+the sequence, met a Spiralite or been addressed by one; the colony's
+standing, the Combine's position, the Protocols' reading, Kernel compliance,
+or any part of the standing case, all left as `corryn.md`,
+`halvern-combine.md` and Kessel's page leave them; any fauna, machine or
+companion (the 14 October rulings); any chapter.
+
+Left open, not decisions:
+
+- **Inner Turn's portrait.** No prompt is written. The Spiralites have no
+  body sheet in `species-design.md` beyond the people's page's one sentence
+  (*semi-translucent, with bioluminescent neural structure visible beneath
+  the skin*), and a non-humanoid portrait follows a body design
+  (`people-body-design`, Opus's), as Essaran's does. If he would rather, the
+  page can instead take the 26 October *no visualization is on record*
+  sentence as a decision named per page; the page does not take it now.
+- **The See-also line on `halvern-combine.md`.** Not added, since the
+  Combine's page lists the case and not the people; `corryn.md` carries the
+  link. Owed only if he wants both.
+- **The title card** is made (stamp UNASKED); nothing owed.
+
+---
+
+## The Cerebraun history, Essaran — the weekly pass of 26 October 2026, stage 3c — DRAFTED same day on Opus (the line is a filing), choices named in the PR, nothing open for him
+
+The Cerebraun line of the *Histories in their own voices* series below, the
+first unticked line in order. Its voice is *the Hegemony's filing*, and a
+filing is Opus's under `CLAUDE.md` (*Which model does which work*: codex
+entries by default, working papers, reports), so this week's line came to
+Opus. Drafted as `src/codex/what-the-limbs-already-were.md`, the twelfth
+entry of the series, with its author's page `src/characters/essaran.md`,
+grounded only in `cerebraun.md`, `cerebraun-hegemony.md`, `planets/meridian.md`,
+`planets/sentinel.md`, `characters/sohrel.md`, `tavesh.md`, `vaurel.md`,
+S03E01C04, the ~2528 filing and the three 2828 Sentinel entries of the
+timeline, and `what-came-in-the-water.md` for the series' frame, with the rest
+marked absent in a *What the Record Does Not Carry* section.
+
+**Why the author is not Sohrel or Tavesh.** The series' habit is a second
+named person of the people, with the first deferred to. Sohrel's three
+centuries on the Sentinel file are a chapter strand, and the 19 October
+settlement on the Cerebraun account of humans already ruled that a doctrinal
+account is *not a document that record produces*; Tavesh holds no office with
+a signature. A filing of the Prime Ganglion's office needs a hand in that
+office, so the author is new: Essaran, who drafts the office's filings to
+outside parties, *they* per the 20 October ruling. The office's filings go
+out under nobody's name; this one carries the drafting officer's at the
+desk's request, and the filing says so.
+
+**How the voice was realised.** Every item is answered in three parts, which
+the acknowledgement tells the reader not to read as revisions. Three items
+and the close carry a line set beneath, written to read as routine caution
+(*objections … are recorded in full*; *a filing closed is a filing, and is
+not to be read as a finding*), Sohrel's second line made the document's
+form; the desk reads each as what it says. Three passages are marked as also
+given in display, and the desk writes *not carried* each time. The history
+is read as the Hegemony reads all history, limbs first and the voice after:
+the period before the Prime Ganglion gets one sentence, *because limbs do
+not file*.
+
+**What it leaves alone.** No year in any reckoning, and no Hegemony date
+converted; the desk's note gives only the record's ~2528 and 2828 UCSD. No
+population or count of worlds. The Union arrangements stay unpublished. The
+Sentinel's authorship is reserved by the office and open in the desk's note,
+and the reason recorded against the file is not supplied. The Hegemony's
+account of humans is not repeated, on the 19 October settlement (A). How the
+Prime Ganglion's capacity is shown stays marked absent (*Social and
+functional order*, choice 2, A), filed as reserved. No home-cluster world,
+lifespan, air or Cerebraun Ranger supplied.
+
+Left open, not decisions:
+
+- **Essaran's portrait.** **Filed 31 October 2026**, round 3 variation 3 (§ 47). Prompt written 31 October 2026 (Fable, `images.md`
+  § 47); not generated. Round one is text-to-image on a close frame of part of
+  the body. Opus settled this on Dermot's later word of 27 October (*"not
+  convinced that the 3D render is helping"*), and the Vaurel route (a Blender
+  blockout made photographic) is written in as round two.
+- **The title card** is made (`make-codex-cover.ps1`, stamp FORMALLY NOTED);
+  nothing owed.
+
+---
+
+## Galahad learns what Elvira is — the weekly Fable pass of 26 October 2026, stage 3 — DRAFTED as S01E03C06 *No Instrument to Hand*, choices named in the PR, his to overrule
+
+The beat Dermot directed on 25 October (`intake-2026-10-25.md`, *Krenyi blood on human skin*), written as the next chapter of the causeway strand; the reading and what it commits the story to are in `intake-2026-10-26.md`, last section. Nothing in it met the bar for him: the slot (S01E03C06, additive, renumbers nothing), the occasion (a flint while seating the station's chronometer), the second head (Galahad, with Aldera's log as the third), Syra kept off the page, and the sage's gloves as a memory the chapter does not test were each settled by recommendation. Left open, not decisions:
+
+- **The station's clinical finding.** Elvira asked for a sample; no chapter shows it taken, and none needs to. The record files her kind on the field sign, which the clinical file itself calls the plainest sign where no instrument is to hand. If he would rather the finding were on a page, it is one short block at Threshold, Syra's or Dr. Vale's.
+- **What the Dún Rí household knew.** The chapter gives the sage's gloves and his stated reason and tests neither. A marked absence, kept; it resolves only if a Dún Rí chapter wants it.
+- **The line in her book, *What was under me is.*** The one place the draft lets a character come near the theme. Kept on the 28 September precedent (*if you see them as good then keep them*); his to strike.
+- **Affection.** Not shown, not denied; the reserved singular exception is in play and no nearer. A chapter that shows it is his to ask for.
+
+---
+
+## A Deep Clan right-holder of the Stonewake Dominion on Verdance, Tavin Ledgekin — the Fable fill of 26 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Verdance line of the 14 October worklist below (*Peoples with one
+character and no home-world page*: *one Verdani character, but the planet
+holds four civilisations*) was struck on 25 October by Meril Duskkin's page,
+and its strike line recorded that the Stonewake Dominion and the Aurelin
+Herdlands still had nobody. This fill takes the Dominion's share. The
+Herdlands stay held back by his choice 3 of 14 October (what they herd stays
+unestablished until a chapter needs a herd), so of the two the Dominion is
+the only one the record allows a person. Drafted as
+`src/characters/tavin-ledgekin.md`, grounded only in `planets/verdance.md`,
+`verdani.md`, `characters/isren-farrowkin.md`, `characters/meril-duskkin.md`,
+`characters/elsha-rootkin.md`, `greenward-habitat.md`,
+`what-a-life-is-built-from.md`, `cross-biosphere-taxonomy.md`,
+`federation-of-sentient-beings.md`, S01E00C08 and the Verdance timeline
+entry, with the Verdance section of `ecology-design.md` (no organism named
+but the thallenwort), the Verdani blocks of `species-design.md` (the herd
+ruling; *use the four biomes for texture, not for temperament*),
+`civilian-dress.md` (nothing worn, his choice 5 of 14 October) and
+`mind-design.md` (standing by lineage in the Dominion) read for what they
+rule out, and the rest marked absent in a *What the Record Does Not Carry*
+section. Portrait prompt in `images.md` § 44, written the same day, not
+generated. No lore page is touched: `planets/verdance.md` and `verdani.md`
+list no people and keep their See-also lines, on the Saltmere, Meril Duskkin
+and Elsha Rootkin precedent.
+
+**Why the Deep Clans, and why a right-holder.** The 25 October fill passed
+the Dominion over for *a farmer of a Terrace Assembly*, for two reasons that
+still stand: the ecology file rules out naming a crop, which leaves a farmer
+nothing on the page to farm, and a hill farmer is the pastoral allegory
+`species-design.md` warns of. The Deep Clans are the Dominion's other body,
+and the planet page gives them more than it gives the Assemblies: they are
+*hereditary mining lineages who hold the mineral-extraction rights the
+Dominion's economy runs on*. A person of a Deep Clan who holds, with his
+lineage, one such right asserts nothing the planet page has not said. The
+page does not say what a working is or does, since the record does not; it
+says the working is of the industry the people's page describes (cultivation,
+no furnace) and stops. What the page does hold is the people's page's own
+arithmetic applied to the terraces: the pale, high-reflectance strain as a
+partner bred to give part of an unfiltered sun back; the word *hereditary*
+read against a people whose heredity passes a partner; and the one
+observation that a body which eats by its surface eats nothing under rock,
+kept conditional, since the record does not say a Deep Clan's working goes
+below the ground at all. The trope the page refuses by construction is the
+hereditary mining clan under a mountain: nothing on it is a hall, a forge, a
+pick or a hoard, and the portrait negates each by name.
+
+**What the page does not do, by design.** It does not say what is taken from
+the terraces, how, with what tool or in which season, who buys it or where it
+goes. It names no settlement, since the planet's page names none on the
+terraces; the planet's filed picture shows small settlements on the red
+upland and names none either. It does not say whether the Deep Clans are
+kinstrains; it gives that as the page's reading of the planet page's
+*hereditary* and marks it as a reading in two places. It gives him no view of
+the Terrace Assemblies' claim and adjudicates nothing between the Assemblies
+and the clans; the one observation it adds, that a Deep Clan eats twice, once
+from the sun and once from the Assemblies' terraces, and that the second meal
+is the dependency the Assemblies are counting, is the planet page's own
+sentence restated and is marked as the record's observation, not his. It does
+not perform what a terrace Verdani's vanes do at highland noon. It gives him
+no age and no year of bonding, since the record holds no Verdani lifespan and
+no conversion of Verdance's local years. It does not gloss *Stonewake* or
+*Deep*. It brings him into no room with anyone.
+
+Settled by recommendation under the dilemma-only rule, each his to
+overrule: **the country** (the Stonewake Dominion, the only one of the two
+remaining the record allows a person, as above); **the body within it** (the
+Deep Clans over the Terrace Assemblies: the Assemblies' person would be a
+farmer, passed over on 25 October for reasons that stand, or an elected
+member, whose page would be the Dominion's politics and not the terraces, on
+the same reasoning that passed over Fenmarch's engineering council); **the
+role** (a holder, with his lineage, of one extraction right, at a working
+the page does not describe; chosen over a clan's head or speaker, which the
+planet page does not give the clans, and over anyone who *goes below*, which
+the record does not say anyone does); **the kinstrain** (*Ledgekin*, coined,
+since the three names the people's page lists are now all assigned; one
+syllable and *kin*, in the register *Farrowkin*, *Duskkin* and *Rootkin*
+set, read as a terrace lineage by its sound; the page asserts no meaning for
+it and does not say the name means a ledge; the alternatives are *Scarpkin*
+and *Shalekin*, or a name he gives); **the personal name** (*Tavin*, offered
+for Meril Duskkin and for Elsha Rootkin and used for neither, two syllables
+in the register *Isren*, *Meril* and *Elsha* set, with no meaning asserted;
+the alternative is a name he gives); **the pronoun** (*he*, on the
+translation default the page states; Meril is *he* and Isren and Elsha *she*
+by the same default, so the four Verdani stand two and two and the default
+is not read as a pattern; nothing new, and no sex asserted); **the age**
+(none, by the record's silence); **the place** (one stretch of the high
+terraces, the red upland of the planet's filed picture, no settlement
+named); **the era** (2826 UCSD, the same present as the record's three other
+Verdani); **the frame** (a vane fully open and lit from the front under a
+high hard sun against a deep sky, the first Verdani frame not lit through the
+leaf, so identity is held by tone, light, place and the absence of anything
+worn; § 44). Not asserted: his kin beyond the lineage; what a working is,
+takes or makes; whether a Deep Clan's right can be divided or given up; how
+many hold it with him; whether the clans are kinstrains; the terrace strain's
+budget; what lives on the terraces and what the Assemblies grow; his view of
+the Assemblies' claim; whether he has met a Ranger, a surveyor or a
+delegate; the Verdani language in any channel. Not done: no chapter; no
+change to `planets/verdance.md`, `verdani.md` or any other character's page;
+no image generated; no portrait row in `scripts/extract-peoples.js`, which
+is added on filing as PR #1420 did.
+
+**A note on the Elsha Rootkin options above, not a decision.** That section
+leaves him (A) the canopy belt as drafted, recommended, or (B) a high-terrace
+lineage for Elsha, on two grounds: a portrait colour no character yet has,
+and *a third country's person on the record without a farmer or a herd*. This
+page pays the second ground on its own, so B now rests on the first alone;
+both options still stand, and nothing here changes Elsha's page. *(A settled
+by Fable 26 October 2026, in the Elsha Rootkin section above.)*
+
+**Left for him, not as a decision.** Whether the Verdani ever take a pronoun
+system of their own is a per-species canon decision under the 8 August rule
+and is not raised by this page; all four Verdani stand on the translation
+default. Whether the Deep Clans are kinstrains is a reading the planet page
+could one day confirm or refuse as a clarification; the page is written so
+that either leaves it standing.
+
+## Why Pelagos Minor's evacuation order puts women before children — raised 26 October 2026 by Dermot reading S01E03C04 (*"Why women boarded before children in an age of full equality?"*), RULED the same day: Option 1 (Dermot's *"Option 1, draft it as a PR"*)
+
+The chapter states the order three times and gave no reason for it. Three readings were put to him: (1) an inherited charter rule nobody revisited, (2) a carers-first logistics rule with *women* as the charter's stand-in for carers, (3) leave the gap shut. He chose 1. `src/lore/planets/pelagos-minor.md` now carries it: the clause is in the founding settlement charter, for *the continuity of the settlement*, and ranks by what a small colony counted as scarce (those who could bear the next generation, that generation, the founders' memory, all others). *Women* is the founders' proxy for the first place, and the charter does not say so. Never used before the Collapse, never re-read, kept perfectly, and it damaged the continuity it was written for. Still open, marked absent on the page: the founding date and founders, the system and polity, the population, who drafted the clause, and **whether the clause has been amended since 2826 UCSD**, which a later chapter may want. *Triage 26 October 2026 (Fable):* these five are marked absences on the page under *explain the epistemology, never invent the fact*, filled when a chapter needs one as a proposal in its own PR; none is a decision now.
+
+## A Verdani Ranger, Elsha Rootkin — the fourth daily Fable fill of 25 October 2026 — DRAFTED same day on Fable, choices named in the PR; the strain colour SETTLED BY FABLE 26 October 2026 (A, his to overrule)
+
+The *A Verdani in or beside the Corps* line of the 14 October worklist
+below (*Peoples the record says serve in the Corps, or could, with no
+Ranger on record*), taken by the daily Fable fill. Drafted as
+`src/characters/elsha-rootkin.md`, grounded only in `verdani.md`,
+`planets/verdance.md`, `characters/isren-farrowkin.md`,
+`characters/meril-duskkin.md`, `star-rangers-survey-corps.md` (*A School
+per Branch*, the Ecology Branch), `the-forest-is-waiting.md`,
+`cross-biosphere-taxonomy.md` (the Verdani case),
+`star-rangers-command-hierarchy.md`, `star-rangers-academy.md`,
+`rank-insignia-and-uniform.md`, `the-ladder-in-other-tongues.md` (*Where
+There Is No Rendering*), S01E00C08 and the two Verdance timeline entries,
+with the ruled Verdani sections of `species-design.md` (*In the Corps*, *The
+uniform equivalent*), `civilian-dress.md` (his choice 5 of 14 October,
+nothing worn and nothing grown) and `mind-design.md` read for what they
+rule out, and the rest marked absent in a *What the Record Does Not Carry*
+section. Portrait prompt in `images.md` § 42, written the same day, not
+generated, so the page carries no `image:`. No lore page is touched:
+`verdani.md` lists no people and keeps its See-also line, on the Meril
+Duskkin precedent. The Verdani *In the Corps* lines of `species-design.md`
+and its census row are corrected from *None* to the page.
+
+**In the Corps, not beside it, and why the Survey Corps' Ecology Branch.**
+The line offered *in or beside*. *Beside* would have been a Verdani
+seconded under a compact, which is the shape choice 4 of *Non-humanoid
+peoples in the Corps* reserves for the Prismeri and which the record gives
+the Verdani no instrument for; *in* costs nothing the record has not
+already given, since the people's page says a Verdani off-world needs only
+full-spectrum light and that Ranger vessels already carry it, and
+`species-design.md`'s own proposed line for the people is *survey work that
+maps light*. The Ecology Branch was taken because it is the branch whose
+question is the Verdani's own: the Survey Corps page says its files say
+*habitable* least and *habitable for* most, the fit between a life and a
+place, and the people's page says a strain is adapted to one biome's light
+and cannot live outside it. The Archive Branch was the alternative, where
+the fold-route survey data Isren's proposal asks for is kept; it was passed
+over because a Verdani keeping exactly that record would have made the
+page an argument about the proposal, which the page instead sets beside
+her and leaves. Meteorology was Rhuven's, and a second observer would have
+been a habit. The page draws nothing about the people from one case and
+says so.
+
+**Not a third sense.** Kettsa reads a scaffold through the plating before
+the instruments agree, and Rhuven hears the storm before the recorders log
+it. This page does not give the Verdani a third version of that figure.
+Her kinbeds are not an instrument and are certified by nobody; what is hers
+is the question she asks first, the light at the floor, and the file carries
+the branch's reading of it, taken by the branch's instrument. That is the
+record's own doctrine applied, not a new sense.
+
+**What the page does not do, by design.** It does not name the vessel, the
+Field Officer or the world under survey, since the branch posts crews
+everywhere and the record has named no Survey vessel on planetary survey in
+2826; naming a world would extend that world's page, as the Rhuven fill
+found. It does not say who recruited her or from which country, since
+recruitment on Verdance is *not established* and the proposed
+country-by-country recruiter stays in `species-design.md`. It does not say
+what a canopy-belt strain takes of another world's sun, since the people's
+page gives the mechanism and no page the figure. It gives her no view of
+Isren Farrowkin's proposal and does not say whether she knows of it; it
+sets the two Verdani of 2826 beside each other, one asking the Corps for
+what it holds and one keeping a Deputy's share of it, and draws no line.
+It does not put her in a pressure suit or say what one costs a body that
+eats by its surface. It does not extend the uniform page's list of the
+shell's wearers by species, as the Kettsa and Rhuven fills did not. It gives
+her no age and no year of entry, since the record holds no Verdani lifespan
+and the service ages are the Medical Corps' per people (his choice 1 of 14
+October).
+
+Settled by recommendation under the dilemma-only rule, each his to
+overrule: **in the Corps** (a sworn Ranger, not a secondment, as above);
+**the corps and branch** (Survey, Ecology, as above); **the rank** (Deputy
+Officer, three bars on pale grey-green: the record's three non-humanoid
+Rangers with a stated rank now sit on three rungs, Kettsa Senior, Rhuven
+Field Officer and Elsha Deputy, and the rung whose page says *trusted to
+work, under supervision, and not yet to act alone* is the one where the
+adopted principle, *the Corps adapts to the Ranger in everything it
+provides, in nothing it certifies*, is seen working, in a Field Officer's
+schedule that carries two budgets and an examination that will credit no
+physiology; Field Officer would have been a second Rhuven, and Senior is
+Kettsa's); **the road in** (the ordinary intake through the Survey college,
+every rung held, the year unfixed, chosen over the fast track so that one
+of three keeps the exception); **the country** (the Canopy Concord's
+Understory Assembly: the Stonewake Dominion and the Aurelin Herdlands were
+not used, the Herdlands by his 14 October ruling that holds the herd back
+and the Dominion on the Meril Duskkin fill's reasoning, so her strain is
+the canopy belt's and her colour Isren's, and the portrait holds identity
+by everything but colour); **the kinstrain** (*Rootkin*, the third of the
+three names the people's page lists and the taxonomy file repeats, assigned
+to no one, read as an Understory lineage by its sound as *Duskkin* was read
+as fenland; the page asserts no meaning and does not say the name means
+roots); **the personal name** (*Elsha*, offered and not used for Meril
+Duskkin, two syllables in the register *Isren* and *Meril* set, with no
+meaning asserted; the alternatives are *Tavin Rootkin*, the other name
+offered that day, or a name he gives); **the pronoun** (*she*, on the
+translation default the people's page states, as Isren is *she* and Meril
+*he* by the same default; nothing new, and no sex asserted); **the age**
+(none, by the record's silence); **the posting** (a Survey vessel and a
+watered world the record does not name, on the Rhuven precedent, with the
+ground survey as the work so the frame has a sky); **the era** (2826 UCSD,
+the same summer as *Nobody Present*, so the two Verdani of the record's
+present stand in one year); **the uniform** (the Survey Corps' deep olive
+in small fitted sections on the hide between the vane roots, clear of every
+vane, the three-bar tab seated on the hide off the vanes, the open-based
+Survey triangle on another section, derived from the uniform page's
+per-body-plan fitting and `species-design.md`'s proposed *tab seated off
+the vanes*; the liner fitted below the vanes; the pressure suit left to the
+quartermaster record); **the first question** (the light at the floor, from
+the people's page's *which light a given patch of ground receives* and the
+Ecology Branch's *habitable for*, written as her habit and never as the
+branch's doctrine); **the readings for the portrait** (the part shown, the
+shell, the tab and badge, the hide, the light, the ground and the moment,
+in § 42). Not asserted: an age, a lifespan, a grove, kin beyond the
+lineage, a year of entry, a recruiter, the vessel, the Field Officer, the
+world, what her strain takes of its sun, any other Verdani in service,
+which corps the Verdani mostly join, whether she knows Isren or Meril or of
+the proposal, the Verdani language in any channel, any chapter. Not done:
+no chapter; no change to `verdani.md`, `planets/verdance.md`,
+`isren-farrowkin.md` or the uniform page; no image generated; no portrait
+row in `scripts/extract-peoples.js`, which is added on filing as PR #1420
+did.
+
+**Left for him as options, not a decision** (the page stands either way):
+whether the first Verdani Ranger should instead carry one of the two
+strain colours no character yet has. (A) **Keep the canopy belt**, as
+drafted: the brief held the Dominion and the Herdlands back, the portrait
+holds identity by part, place, light and shell, and the two canopy Verdani
+on record are already told apart by Isren's split High-Reach origin.
+**Recommended**, since nothing needs the change. (B) **A high-terrace
+lineage of the Stonewake Dominion**, pale and high-reflectance, bred for
+unfiltered highland sun, which would give the portrait its own colour and
+put a third country's person on the record without a farmer or a herd;
+the page's *Known History* and § 42's colour clauses would change, the
+rest would not. The Herdlands stay held back under his 14 October ruling
+in either case.
+
+**(A), settled by Fable 26 Oct 2026, his to overrule.** The page is published
+(PR #1500) and nothing needs the change; B would revise a published page's
+*Known History* and § 42's colour clauses, which is neither an extension nor a
+clarification, and the one ground B had beyond colour (*a third country's
+person on the record without a farmer or a herd*) was paid the next day by
+Tavin Ledgekin's page (PR #1507). The Dominion's colour now has a frame of its
+own in § 44. If he wants the first Verdani Ranger pale and high-terrace, the
+change is his to make as a decision, not a drafting choice.
+
+## The Veyr history, Oshek Var — 25 October 2026, at Dermot's *"Yes, start the Veyr Basaltborn and Meridian sapients histories on Fable"* — DRAFTED same day on Fable, choices named in the PR, his hearing first
+
+The Veyr Basaltborn line of the *Histories in their own voices* series
+below, taken at Dermot's word ahead of the Cerebraun, Ollune and Verdani
+lines, in parallel with the Meridian line. Drafted as
+`src/codex/what-it-will-carry.md`, the tenth entry of the series, with its
+author's page `src/characters/oshek-var.md`, grounded only in
+`veyr-basaltborn.md`, `characters/qiren-tal.md`, S05E01C01 (*Refusal to
+Certify*, the one chapter with a Veyr in it), `the-ladder-in-other-tongues.md`
+(*Where There Is No Rendering*), `rank-insignia-and-uniform.md` (Veyr
+specialists and the modular shell; *a geometry has no first language*),
+`cross-biosphere-taxonomy.md` (Trabeculata), `habitable-for-whom.md`,
+`stone-fire-and-ice.md` (metallurgy for nothing), `what-the-record-refuses.md`,
+the timeline (which holds no Veyr event) and the Veyr sections of
+`species-design.md` (the 12 October *Marks seated on the body* ruling),
+`mind-design.md`, `contact-design.md`, `civilian-dress.md` and
+`intake-2026-09-24.md` (the *leave as absences* ruling), with the rest marked
+absent in a *What the Record Does Not Carry* section; portrait prompt in
+`images.md` § 40, not generated; the entry's title card made with
+`make-codex-cover.ps1`, stamp RATED.
+
+**Why the author is not Qiren Tal.** The series line names their page as a
+source and the voice as *precision fought for*: the people's whole history as
+the lore page gives it, and not the one Ranger. The series' habit (Osune and
+not Ulessa, Mhoren and not Vhen, Orisseth and not Isserith, Idrun Hesk and
+not Suvra Kel, Vela and not Mira, Kesta Ul and not Sethka Ru) is a second
+named person of the people, with the first deferred to on what is theirs;
+making Qiren the author would turn the record's one Veyr chapter into a
+history, and would have to date the account after 2831 UCSD or leave Qiren
+silent on their own refusal. The author defers in words (*it is their file;
+I will not add to it*) and names neither the station nor the six weeks.
+
+**How the voice was realised.** *Precision fought for* is made the form of
+the document: a Veyr rating, the author says, names what a thing will carry
+and where it was struck to find out, and a figure with no strike behind it
+is a wish; so every part ends in a rating line, *Rated … Struck at …
+Unstruck …*, and the reader is told where they may not stand. The history
+has the same shape, since the people keep no story of a first fire (fire
+was *for nothing*, which the author reads as *nobody's name is on it*) and
+keep instead the first rating that held; the lore page's two habits,
+calibration by material and the argued-for reserve, are each given from
+inside as a question of when a thing was last struck, and the page's named
+limit is given at full rating as the one thing the author is surest of. The
+*leave as absences* ruling holds: no Veyr speech, word or channel is rendered
+or described; the one proverb on file (S05E01C01, *the lattice knows before
+the surface agrees*) is named as a rendering marked *nearest*, which the
+author calls a rating too, and nothing is added to it; the account is written
+in the Archive's working language, as Qiren Tal's chapter and the other
+Corps-trained authors of the series show these peoples write, and both the
+author and the desk say so.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Oshek Var*, in the record's translation register on the one
+attested Veyr name's shape, a two-syllable given name and a one-syllable
+second word; neither word is on any page of the record; it asserts nothing
+about Veyr naming, and the desk says it is as the rolls carry it; the
+alternatives are *Haldrin Tev* and *Imrel Sa*, or a name he gives); **the
+pronoun** (*they*, in the record's translation register, as Qiren Tal is
+*they*; nothing new, and the pronoun-paradigm line in `mind-design.md` stays
+*not established*); **the role and status** (a serving Ranger, the Vela
+pattern, since the Corps is the only place the record puts a Veyr; *a
+thermal transit specialist* by their own word, derived from the lore page's
+*coolant transit nodes* among the postings where stress and heat overlap and
+asserting no corps, as Qiren's *Hull Systems Specialist* asserts none; corps,
+rank, postings and years left to the rolls; the posting withheld by the
+author for a reason in the author's own register, that anything said of
+hulls would be read as a rating of that station; status *Active*); **the
+frame** (the asking through the Corps' rolls of serving officers, the Vela
+pattern; answered in writing from the posting and not at the desk, in parts;
+`Survey Archive, Threshold Station` with a receiving note that keeps the
+rating lines as the author's and grades nothing); **the title** (from the
+rating formula, which is also what the author says of the account at the
+close); **the title card** (stamp RATED, the author's own closing word,
+beside UNCONVERTED, AS GLOSSED, AS GIVEN, RENDERED, AS READ, REVISABLE and
+IN PARTS); **the quiet jokes** (a geometry *has no handle either, which you
+found out by picking one of ours up*; the first rated thing unknown and
+*nobody minds*; both structural, costing nobody); **the one correction**
+(the author was corrected once at their apprenticeship for an overstated
+rating, given as their own experience and asserted of no Veyr custom, so
+`mind-design.md`'s *social order not established* is untouched); **the
+half-second** (the author was present at one situation where a Veyr body
+was too slow, not theirs to carry, the lore page's *mercifully rare*
+realised once as the author's own and given no place); **the recognition**
+(the opening tells the reader how to read a rating; the close rates the
+account itself and hands the reader the test for a figure with no strike
+behind it).
+Not asserted: any year, in any reckoning (the author gives none and says
+why, and does not say their people have none); how or when the Veyr met the
+Corps (*I was not there*); any Veyr language, word, channel, settlement,
+polity, social order, Federation standing or lifespan; who speaks for the
+Veyr at home (`mind-design.md`'s *not established*, raised by the author as
+unstruck); the Veyr's own mark beside the Corps' (`species-design.md`'s
+undescribed shape, declined by the author in words); anything living on
+Veyr-3 (`species-design.md`'s PROPOSED living plumb stays in the story
+bible); the author's corps or rank; what the first rated thing was; the two
+members the author watched go. Not done: no chapter; no Veyr-3 page; no edit
+to `qiren-tal.md` or S05E01C01; the `veyr-basaltborn.md` See also gains the
+one link the series owes; no image generated.
+## The Meridian history, Second Outwork — 25 October 2026, at Dermot's *"Yes, start the Veyr Basaltborn and Meridian sapients histories on Fable"* — DRAFTED same day on Fable, choices named in the PR, his hearing first
+
+The Meridian sapients line of the *Histories in their own voices* series
+below, taken at Dermot's word (the Veyr Basaltborn line went to another agent
+the same evening). Drafted as `src/codex/what-came-in-the-water.md`, the
+eleventh entry of the series, with its author's page
+`src/characters/second-outwork.md`, grounded only in `planets/meridian.md`,
+`planets/sentinel.md`, `characters/sixth-course.md`, `sohrel.md`, `tavesh.md`,
+`cerebraun-hegemony.md`, `cerebraun.md`, S03E01C01 to C04, the three 2828
+timeline entries and the ~2528 filing, `habitable-for-whom.md`,
+`sapience-beyond-the-human-measure.md`,
+`star-rangers-decision-and-communication.md`, the Meridian case in
+`xenolinguistics-handbook-failure-modes.md`, and the Meridian sections of
+`species-design.md`, `mind-design.md`, `contact-design.md`,
+`language-design.md` and `civilian-dress.md`, with the rest marked absent in a
+*What the Record Does Not Carry* section; portrait prompt in `images.md`
+§ 41, filed 26 October 2026; the entry's title card made with
+`make-codex-cover.ps1`, stamp EXACT SHAPE.
+
+**Why the author is not Sixth Course, and not the council.** The series line
+names the voice as *a council's petition carried in its exact shape*, so the
+document is the council's; but a Codex author is a character and *bands,
+committees and traditions are not people and get no page* (10 October 2026),
+so the council cannot be the `author:`. The series' habit (Osune and not
+Ulessa, Mhoren and not Vhen, Orisseth and not Isserith, Idrun Hesk and not
+Suvra Kel, Vela and not Mira, Kesta Ul and not Sethka Ru) is a second named
+person of the people who defers to the first on what is theirs. Sixth Course
+is an analyst; the record says the analysts *do the listening and report
+findings to the council* (`mind-design.md`) and marks *who drafted* the
+council's thanks as not held (`sixth-course.md`), so making Sixth Course the
+author would fill that absence and turn the one analyst's file into the
+council's voice. A petition struck on the channel needs a hand, so the author
+is the hand: a second Meridian person who strikes for the council, by the
+author's own word, with the council's words the council's and one part, the
+address at the close, the author's own. The desk says why it files a council's
+petition under a person. The analysts appear only as *the ones who listen for
+us*, unnamed, so Sixth Course's page is not added to.
+
+**How the voice was realised.** *Claw-percussion and the water column* is
+made the form: every movement is a short struck part, three or four level
+lines in a pattern that go far and arrive at once, and a long water that
+comes after and says what the strike meant, because the record says the
+percussion carries at range and the chemical channel *drifts in slowly behind
+it to say what the strike meant* (`sixth-course.md`) and the channel spends
+*half an hour arguing with itself over connotation* (`tavesh.md`). *Carried in
+its exact shape* is the council's own clause from the chapter and becomes the
+petition's ask at the close: keep the strike and the water, in that order,
+not smoothed. The channel's second renderings, kept in brackets where it
+offered them, are the half-hour made visible, on the Akkit precedent of a
+translating set's declined renderings. The people's own reckoning is courses
+laid, from the planet page's *updated generation over generation* and Sixth
+Course's *course on course*: a course is *a weight borne*, not a length, so
+no interval converts and no year appears. The quotation of the council's 2828
+clause and its thanks is under the 24 October rule that in-story authors may
+cite one another, both words being on the record.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Second Outwork*, a percussion address rendered by the channel
+as a part of the city's lattice, the one form the record gives a Meridian
+name; *outwork* is the planet page's own word for a part of a city and avoids
+settling that every address is a *course*; the alternatives are *Ninth
+Course*, on Sixth Course's exact form, or a name he gives; nothing is
+asserted about what the address counts from or names, and the desk and the
+page say so); **the pronoun** (none, the name throughout, as `sixth-course.md`
+and the Cerebraun pages do; the people have no declared system and the
+per-species rule of 8 August is not raised; the author's own close is in the
+first person, which declares nothing); **the role** (strikes for the council,
+the author's own word; a petition *delivered through Meridian's customary
+chemical-and-percussion channel* needs someone to strike it, and the record
+holds the council and its analysts and nothing of how either is composed, so
+whether the role is an office, a craft or a turn is marked absent); **the
+frame** (the Survey Archive's asking carried under the standing data-exchange
+arrangement through the Halyx liaison office *with the Halyx administration's
+knowledge*, `mind-design.md`'s line that a subject council is addressed with
+the Administrator-Voice's knowledge; no new authorisation by Sohrel is
+asserted, since a history is not the reserved authorship question;
+`Survey Archive, Threshold Station` with a receiving note, the Sevrane
+pattern; undated, after the 2828 comparison, which the account recounts as
+done); **the title** (from the thanks that came in the water in S03E01C03,
+and the petition's close); **the title card** (stamp EXACT SHAPE, the
+council's own words from the chapter, beside UNCONVERTED, AS GLOSSED, AS
+GIVEN, RENDERED, AS READ, REVISABLE and IN PARTS); **the quiet jokes** (the
+two surveys filed as weather; the half-hour the Long Shelf *would count the
+other way*; the one time *the sea struck back*; each structural, costing
+nobody); **the council's register** (kept to the chapter's: *without
+complaint and without surprise*, a people who *never expected the sea to
+answer a question quickly*; the Hegemony misguided and never a villain, the
+terms *kept, and so, in the main, have they*, the beds a petition *in the
+lattice and borne*, no bitterness anywhere); **the thanks line** (the
+council says it asked the channel to carry the water of its thanks, which is
+the other side of Shepherd's *something a person had asked to have included*
+and fills nothing, since who drafted it stays unsaid); **the recognition**
+(the opening teaches the two-part form; the close turns it on the record,
+*you have had the strike of us for a long while; here is the water*, and
+ends on the one who struck waiting for the water).
+
+Not asserted: any year, in any reckoning, or any count of courses; the
+settlers' year (the account places the near-miss in no course, since nothing
+was laid); whether the Long Shelf knows whose hand made the Sentinel's pulse
+(the council says only that it has not been asked, which the record holds:
+the question is reserved to the Prime Ganglion's office, S03E01C04; the desk
+reads it as neither answer); the Hegemony's dating of anything; the
+Union–Hegemony arrangements; how the council knew its name was being said
+(*the Long Shelf's*); how the analysts rendered the telemetry into their own
+medium; whose secretion the composite is (`species-design.md`'s PROPOSED
+co-building untouched); what is under the lowest course; what the people
+call themselves, their world, their sea or the Hegemony (the survey's names
+let stand as *the stranger's*); whether other reef-cities were asked or have
+a council in common; any Meridian lifespan, kinship, polity or Federation
+standing; the author's own view of extraction, the Hegemony or the Sentinel.
+Not done: no chapter; no edit to `sixth-course.md`, `sohrel.md`, `tavesh.md`
+or `sentinel.md`; `planets/meridian.md`'s See also gains the one link the
+series owes; no image generated.
+
+## The Serephine history, Kesta Ul — 25 October 2026, at Dermot's *"Yes, start the Serephine Dunekin history ... on Fable"* — DRAFTED same day on Fable, choices named in the PR, his hearing first
+
+The Serephine Dunekin line of the *Histories in their own voices* series
+below, taken at Dermot's word ahead of the Cerebraun, Ollune and Verdani
+lines. Drafted as `src/codex/read-at-the-next-margin.md`, the ninth entry of
+the series, with its author's page `src/characters/kesta-ul.md`, grounded
+only in `serephine-dunekin.md`, `characters/sethka-ru.md`,
+`the-ladder-in-other-tongues.md` (*Where There Is No Rendering*),
+`rank-insignia-and-uniform.md` (Serephine officers and the modular shell),
+`cross-biosphere-taxonomy.md` (Cataphracta; the respiratory burden on a duty
+roster), `habitable-for-whom.md`, `the-ledger-and-the-truce.md` (the desert's
+surplus is contrast), `what-the-record-refuses.md` (a Serephine's stillness),
+the timeline (which holds no Serephine event) and the Serephine sections of
+`species-design.md`, `mind-design.md`, `contact-design.md`,
+`civilian-dress.md` and `intake-2026-09-24.md` (the *leave as absences*
+ruling), with the rest marked absent in a *What the Record Does Not Carry*
+section; portrait prompt in `images.md` § 39, filed 26 October 2026; the entry's
+title card made with `make-codex-cover.ps1`, stamp IN PARTS.
+
+**Why the author is not Sethka Ru.** The series line names his page as a
+source and the voice as *the exposure window, acting when conditions permit,
+as Sethka Ru's file method records*: the method, which the people's page says
+every Serephine shares (*every Serephine who ever lived planned movement
+around exposure windows*), and not the man. The series' habit (Osune and not
+Ulessa, Mhoren and not Vhen, Orisseth and not Isserith, Idrun Hesk and not
+Suvra Kel, Vela and not Mira) is a second named person of the people, with
+the first deferred to on what is theirs; making Sethka the author would turn
+the record's one Serephine file into a history and settle, by implication,
+the corps and rank his page leaves open. The author defers to him in words
+(*it is his file and I will not add to it*).
+
+**How the voice was realised.** *Acting when conditions permit* is made the
+form of the document: the author writes only in the two hours a day her body
+is open, one part to each margin, each headed *Dawn* or *Dusk*, ending where
+the margin closed and never revised from a later one; the receiving desk
+joins none of them and sets no count beside them. The history itself has the
+same shape, since a people whose witnesses are shut for most of every day
+keep a history of what was done at the edges of days and found at the next
+margin (*our history has no middle*; *half of what we are was done while
+none of us was there*), and the furnace that runs unattended through the
+lethal hours is the worked case: set at dawn, read at dusk, nobody between.
+The *leave as absences* ruling holds: no Serephine speech, word or channel is
+rendered or described; the account is written in the Archive's working
+language, as Sethka Ru's file and Vela's account show Corps-trained members
+of these peoples write, and both the author and the desk say so.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Kesta Ul*, in the record's translation register on the one
+attested Serephine name's shape, a two-syllable given name and a short second
+word; neither word is on any page of the record; it asserts nothing about
+Serephine naming, and the desk says it is as the rolls carry it; the
+alternatives are *Ashun Te* and *Ormah Ir*, or a name he gives); **the
+pronoun** (*she*, in the record's translation register, as Sethka Ru is *he*;
+nothing new, and the pronoun-paradigm line in `mind-design.md` stays *not
+established*); **the role and status** (formerly of the Star Rangers, a scout
+by her own word, since scouts are the one role the record gives the people;
+corps, rank, postings and years left to the rolls, as Sethka's page leaves
+his; now at home on Kharis Belt IV setting the mirrors of a furnace at dawn
+and reading the melt at dusk, derived from the people's page's *runs
+unattended because it has to*, which needs someone to set it in a margin;
+status *Retired — out of Corps service*, Sevrane's wording); **the frame**
+(the asking through the Corps' rolls of former officers, the Sevrane
+pattern; answered from home and not at the desk, in parts, sent back by the
+route the asking took; `Survey Archive, Threshold Station` with a receiving
+note; that a retired Serephine can be reached on Kharis Belt IV by the Corps
+is the one small derivation, from Serephine serving in the Corps at all);
+**the title** (from the furnace's work and the people's history alike being
+read at the next margin, and the author's closing instruction to a reader
+with no margins); **the title card** (stamp IN PARTS, the desk's own filing
+word, beside UNCONVERTED, AS GLOSSED, AS GIVEN, RENDERED, AS READ and
+REVISABLE); **the quiet jokes** (*you may talk to the door*; the colleague who
+*thought I had changed the subject*; both structural, costing nobody); **the
+stations** (the author says *your stations have no sky; I opened anyway*,
+which realises `species-design.md`'s PROPOSED line that the open form keeps
+its margin hours on a posting as her own experience, filed by the desk as
+hers alone and asserted of no other Serephine); **the recognition** (the
+opening gives the reader the shape of a day; the close gives the reader back
+their own, *a length and no shape*, and ends on the margin closing).
+Not asserted: any year, in any reckoning (the author gives none and says
+why); how or when the Serephine met the Corps (*I was not there*); any
+Serephine language, word, channel, settlement, polity, social order or
+Federation standing; whose reading of a margin opens a window
+(`mind-design.md`'s PROPOSED question, raised by the author as unsaid and
+settled nowhere); whether anything decides in the unattended hours (open
+choice 3 of `species-design.md`, *Who keeps the lethal hours*; the desk
+marks it unheld); what a Serephine does at dusk that no other people in the
+Corps can (the people's page withholds it and so does she); the people's own
+role-mark (`species-design.md`'s open pair untouched; she is at home and
+wears nothing); the fellow waiters or any Kharis life beyond the people;
+Serephine lifespan, kin or the author's age; what was in the melt. Not done:
+no chapter; no Kharis Belt IV page; no edit to `sethka-ru.md`; the
+`serephine-dunekin.md` See also gains the one link the series owes; no image
+generated.
+
+## A tidewright of the Fenmarch Republic on Verdance, Meril Duskkin — the third daily Fable fill of 25 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Verdance line of the 14 October worklist below (*Peoples with one
+character and no home-world page*: *one Verdani character, but the planet
+holds four civilisations*), taken by the daily Fable fill as the next line
+existing pages can ground. The lines before it were passed over for stated
+reasons: *Earth in the present* wants a chapter, not a page; *Krenyi* wants
+a home-world page, which is lore and Opus's; the *Ovruhn, Ilveth, Pelagene,
+Serephine, Veyr* line is the same home-world gap five times over, and its
+Ovruhn share was in another agent's hands the same day. The Verdance line
+alone asks for a person: the planet's page holds four civilisations and the
+record's one Verdani is of the Canopy Concord. Drafted as
+`src/characters/meril-duskkin.md`, grounded only in `planets/verdance.md`,
+`verdani.md`, `characters/isren-farrowkin.md`, `greenward-habitat.md`,
+`what-a-life-is-built-from.md`, `cross-biosphere-taxonomy.md`,
+`the-ledger-and-the-truce.md`, `the-forest-is-waiting.md`,
+`federation-of-sentient-beings.md`, S01E00C08 and the two Verdance
+timeline entries, with the Verdance section of `ecology-design.md` (no
+organism named but the thallenwort; the tide-raiser not established), the
+Verdani blocks of `species-design.md` and `civilian-dress.md` (nothing worn,
+his choice 5 of 14 October) and the Verdani section of `mind-design.md`
+read for what they rule out, and the rest marked absent in a *What the
+Record Does Not Carry* section. Portrait prompt in `images.md` § 38, written
+the same day, not generated. No lore page is touched: `planets/verdance.md`
+and `verdani.md` list no people and keep their See-also lines, on the
+Saltmere and Winterbourne precedent.
+
+**Why the fenlands, and why a tidewright.** Of the three countries without a
+person, the Fenmarch Republic is the one the record has already pictured:
+the planet page's filed illustration carries, at Dermot's 12 October ruling,
+*the long low pale line of a tidal flood-gate … the kind of works that keeps
+a stilted city's water where it should be*, from the page's own Tidewrights,
+and the people's page gives the fenland strain its colour and its light. So
+a tidewright keeping a gate asserts nothing the record has not shown. The
+Stonewake Dominion was the alternative, a farmer of a Terrace Assembly under
+the unfiltered highland sun, grounded in the page's *alpine farming
+communities*; it was passed over because the ecology file rules out naming a
+crop or an organism, which leaves a farmer with nothing on the page to farm,
+and because a hill farmer is the pastoral allegory `species-design.md` warns
+of. The Aurelin Herdlands were not a candidate: what they herd *stays
+unestablished until a chapter needs a herd* (his choice 3 of 14 October), and
+a herder without a herd would be a page about an absence.
+
+**What the page does not do, by design.** It does not say what a gate is
+made of or how one is grown, set or mended, since the record holds no account
+and the people's page gives only the industry (cultivation, grown materials,
+seasons, ambient temperature); the page says the works are of that industry
+and stops. It names no settlement and no city, since the planet's page names
+none in the fenlands. It gives him no view of the Drylanders' Union and
+adjudicates nothing between the Union and the Guild; the one observation it
+adds, that a drained fen is a fen whose light has changed and the people's
+page says what a changed light costs a lineage, is the people's page's own
+mechanism restated and is marked as the record's observation, not his. It
+names no organism in the fens and does not say what raises the tide. It gives
+him no age and no year of bonding, since the record holds no Verdani lifespan
+and no conversion of Verdance's local years, which is why Isren's eleven
+years stand unconverted on her timeline entry. It brings nobody from
+Greenward down, since nobody may come down, and sets the two watches, the
+ring's and the gate's, beside each other without a meeting. It does not
+perform what a fenland Verdani's vanes do when the mist thins, since the one
+such moment the record holds is Isren's at the end of *Nobody Present*.
+
+Settled by recommendation under the dilemma-only rule, each his to
+overrule: **the country** (the Fenmarch Republic, derived as above); **the
+trade** (a tidewright of the Tidewrights' Guild who keeps one flood-gate,
+derived from the planet page's Guild and its filed illustration; chosen over
+a member of the rotating engineering council, whose page would be the
+Republic's politics and not the fens, and over a Drylander, whose page would
+have to argue); **the kinstrain** (*Duskkin*, one of the three kinstrain
+names the people's page already lists, assigned to no one, and read as a
+fenland lineage by its sound and by the strain's *reduced light beneath marsh
+mist*; a coined fourth name was the alternative, and the page asserts no
+meaning for *Duskkin* and does not say the name means dusk); **the personal
+name** (*Meril*, coined, two syllables in the register *Isren* sets, with no
+meaning asserted; the alternatives are *Tavin Duskkin* and *Elsha Duskkin*,
+or a name he gives); **the pronoun** (*he*, on the translation default the
+page states; the people's page declares no system, Isren is *she* by the same
+default, and a *she* would be as well grounded); **the age** (none, by the
+record's silence, with the working-life reading kept to *in the Guild long
+enough that the cycle is read by habit* and never a year); **the place** (a
+gate across a fen channel, a stilted city beyond it, neither named); **the
+era** (2826 UCSD, a flood cycle's water standing high and still at the gate
+under thinning mist, so the frame is calm and bright and the body is eating
+what little light there is). Not asserted: his kin beyond the lineage; the
+gate's material and making; whether a gate has one keeper or a watch; the
+tide-raiser; what lives in the fens and whether it carries partners; his
+view of the Union; whether he has met a Ranger, a surveyor or a delegate;
+the Verdani language in any channel. Not done: no chapter; no change to
+`planets/verdance.md` or `verdani.md`; no image generated; no portrait row in
+`scripts/extract-peoples.js`, which is added on filing as PR #1420 did.
+
+**Left for him, not as a decision.** Whether the Verdani ever take a
+pronoun system of their own is a per-species canon decision under the
+8 August rule and is not raised by this page; both Verdani stand on the
+translation default.
+
+## A keeper of a mooring tower on Saltmere, Hollis Orme — the second daily Fable fill of 25 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Saltmere line of the 14 October worklist below (*Human peoples and
+places with pages and no people*), split out from the Winterbourne line on
+24 October and taken by the daily Fable fill. Drafted as
+`src/characters/hollis-orme.md`, grounded only in `planets/saltmere.md` and
+the pages that link or cite it (`tides-without-shores.md`,
+`weather-on-other-worlds.md`, `coasts-and-other-edges.md`,
+`the-cost-of-the-crossing.md`, `glossary/kernel-compliant.md`,
+`subsea-cable-drones.md`, `planets/thalassa.md`, `characters/sofia-santos.md`,
+`venice.md`, `planets/kingdom-of-the-five-islands.md`), the Saltmere row of
+`ecology-design.md` (no native organism named) and the Saltmere block of
+`civilian-dress.md`, with the rest marked absent in a *What the Record Does
+Not Carry* section; the timeline holds no Saltmere event and no chapter names
+the world. Portrait prompt in `images.md` § 37, written the same day, not
+generated. The *Saltmere* block of `civilian-dress.md`, *Dress by place*,
+gains *At work*, *Custom* and *The century's sign* lines, each marked derived
+or proposed, on the Winterbourne precedent of 24 October. No lore page is
+touched.
+
+**Why a tower keeper, and why the two offers are one person.** The worklist
+line offered a keeper of a mooring tower or the person an aquabot escalates
+a finding to. On the planet's page these meet: the towers are *monitored
+constantly* and *continuously re-tensioned*, and the aquabots *surface only
+to dock, resupply, or escalate a finding no onboard repair routine can
+resolve on its own*, so the person at the tower is the person the finding
+comes up to. The page makes him the first and gives him the second as the
+shape of the work. The trade is also where the record's other Saltmere pages
+converge: `tides-without-shores.md` makes the tension logs the tide gauge and
+the longest-running current-meter record on any human world, and
+`weather-on-other-worlds.md` reads Saltmere's weather in mooring loads, so
+one page can carry all three without asserting anything new.
+
+**What the page does not do, by design.** It gives him no procedure for a
+finding he cannot reach: the one lever the planet's page puts on the surface
+is re-tensioning, so the page says the decision is the keeper's and the
+tension is what he can change, and marks the rest absent. It does not have
+him certify what the aquabot will not, on the aquabot's reading, which is
+the one line of character the trade supplies. It names no city, segment or
+tower, since the page names none. It gives him no view of the Rangers' open
+invitation and no meeting with a Ranger, and does not date the mapping pass,
+since the record does not. It names nothing living in the water, on the
+`ecology-design.md` row. It does not explain how a colony four centuries out
+of contact built machines to the Concord's standard, which the planet's page
+states in the Concord's word and files as convergence: the page marks the
+regime absent and leaves the lore page as it stands (reported in the PR as a
+possible See-also or clarification owed to `planets/saltmere.md`, not made;
+**nothing owed, settled by Fable 26 Oct 2026, his to overrule**: planet pages
+list no people, on the Saltmere, Winterbourne and Verdance precedent this
+section already cites, and `planets/saltmere.md`'s own *Aquabots* section already
+files the resemblance as convergence in the Archive's voice, so the page's marked absence of the certifying regime adds nothing the
+lore page needs to answer).
+It does not make the world grim: the page's register is a working trade on a
+kept platform under a high overcast, with the quiet joke about learning the
+hard way exactly once left to the structure.
+
+Settled by recommendation under the dilemma-only rule, each his to
+overrule: **the trade** (keeper of one mooring tower, the person its aquabots
+surface to, derived as above; chosen over a hull crew, whose work the page
+names only as *built and inspected like a ship*, and over a market-segment
+resident, whose page would be the drift cycle's and not the tower's); **the
+name** (*Hollis Orme*, coined, with no meaning asserted and no origin given,
+in the plain English register the one name on the world's own page sets,
+since the founders, their languages and their naming customs are unknown and
+the page names no person, city or segment; whether *Orme* is a founder's
+family's, a tower's or a hull's is marked absent; the alternatives are
+*Edric Orme* and *Teague Orme*, or a name he gives); **the pronoun** (*he*;
+the three human civilian fills of this worklist so far, Oriane Kessel,
+Winifred Adebayo and Hester Aldous, are all rendered *she*, and a run of
+three is a habit and not a rule, on the same reasoning the style note gives
+for the number eleven; a *she* would be as well grounded, since the page
+says nothing);
+**the age** (born about 2782 UCSD, mid-forties in 2826, old enough that the
+log has been in his hand for years and the cycle is read by habit, young
+enough to be on the dock in weather; an older keeper near the end of a long
+watch was the alternative); **the place** (a tower, a dock and a hull the
+record does not name, never off the water); **the era** (2826 UCSD, the slack
+of a drift cycle under a high overcast, so the frame is calm and the sea
+grey). Not asserted: his kin; how a tower comes to a keeper, whether he keeps
+it alone, and for how long; what a keeper does about a coupling beyond the
+tension; the aquabots' certifying regime; whether he was alive for the
+mapping pass or has met a Ranger; his *once*; what his segment specialises
+in; what lives in the water. Not done: no chapter; no link from
+`planets/saltmere.md`, since it lists no people; no image generated.
+
+## The Pelagene history, Vela of the Seam — the daily Fable fill of 25 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Pelagene line of the *Histories in their own voices* series below, taken
+by the daily Fable fill ahead of the Cerebraun, Ollune and Verdani lines.
+Drafted as `src/codex/where-it-was-put.md`, the eighth entry of the series,
+with its author's page `src/characters/vela-of-the-seam.md`, grounded only in
+`pelagene-littoral.md`, `characters/mira-of-brine.md`,
+`timekeeping-and-the-common-record.md` (*the original is the document*),
+`codex/xenolinguistics-handbook-failure-modes.md` (failure 5, the courtesy
+mistaken for the fact), `what-the-record-refuses.md` (*the water world*),
+`coasts-and-other-edges.md`, `habitable-for-whom.md`,
+`cross-biosphere-taxonomy.md` (Hydrostata), `rank-insignia-and-uniform.md`
+(Pelagene surveyors wear the shell), the timeline (which holds no Pelagene
+event) and the Pelagene sections of `species-design.md`, `mind-design.md`,
+`contact-design.md` (the section in numbers), `language-design.md` and
+`civilian-dress.md`, with the rest marked absent in a *What the Record Does
+Not Carry* section; portrait prompt in `images.md` § 36, not generated; the
+entry's title card made with `make-codex-cover.ps1`, stamp REVISABLE.
+
+**Why the author is not Mira of Brine.** The series line names her page as a
+source and not as the author, and the series' habit (Osune and not Ulessa,
+Mhoren and not Vhen, Orisseth and not Isserith, Idrun Hesk and not Suvra
+Kel) is a second named person of the people, with the first deferred to on
+what is theirs. Mira's page already carries the word *brine* that the
+species page marks as a human word for a Pelagene thing, so the entry
+defers to *a name on your rolls that your record has already marked* and
+does not mark it twice.
+
+**How the voice was realised.** The series line gives the voice as *the
+original is the document: every human word for their medium is a translation
+made early, and the entry keeps that visible*. The record holds no Pelagene
+language in any medium (`mind-design.md`, *Nothing to derive yet*;
+`language-design.md` marks only that the record has converted Nerath's
+*water*), so the entry cannot set an original beside each conversion. It
+keeps the translation visible the other way: the author takes each early
+human word in turn as a section heading, leaves it standing, marks it in
+italics, and says what it was set beside and which way the thing has moved
+since. The original is the thing, not a text, and she says so; the
+conversions are the history. The people's own reckoning is kept absent on
+the people's page's own ground, that they are superb at rates and directions
+and poor at fixed states, so the author gives nothing by a date and every
+interval by direction and rate, and declines in words to supply a measure
+of her own for *season* or *century*.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Vela of the Seam*, in the record's translation register on the
+one attested Pelagene name's shape, a short rendered given name and *of* a
+medium-word; *seam* is the people's page's own word for a layer interface,
+and the author says both halves are the rolls'; it asserts nothing about
+Pelagene naming; the alternatives are *Ione of the Seam* and *Senna of the
+Seam*, or a name he gives); **the pronoun** (*she*, in the record's
+translation register, as Mira of Brine is rendered; nothing new, and the
+pronoun-paradigm line stays as it was); **the role** (a Pelagene Ranger
+posted to Threshold Station, reading the station's coolant, sealing and
+cross-medium contamination in its humid working sections, derived from the
+people's page's *finding those problems in a station's plumbing* and
+`rank-insignia-and-uniform.md`'s Pelagene surveyors in the shell; her corps
+and rank are left to the rolls, as Mira's page leaves hers, and which corps
+holds the work stays not established, per `species-design.md`; status
+*Active*); **the frame** (the asking through the Corps' rolls of serving
+officers, answered from the station itself; the desk's reader sent down to
+her section because the desk is dry, on `contact-design.md`'s numbers for a
+Pelagene section, which human crew can work in; the account written by the
+author herself in the working language, as Mira's field notes show Pelagene
+Rangers write; `Survey Archive, Threshold Station` with a receiving note, the
+Sevrane and Idrun Hesk pattern; that Threshold Station has a humid
+high-pressure working section is the one small derivation, from a Pelagene
+being posted there at all); **the marks** (every early conversion in
+italics, none replaced, no original supplied, on the Marked Absences
+doctrine; the desk's note says the Archive holds none to supply); **the
+asking in writing** (the entry's governing device: the author asks for the
+asking in writing, and the close says why, which is the recognition the
+ending test asks for, since her people's slowest lesson about humans was
+that a written word stays where it is put, and she ends by putting three
+words down on purpose); **why they did not say** (the author's claim that
+her people knew the early words were set wrong and expected them to be
+revised as every reading is, which the desk's note files as hers alone; the
+record holds only that the courtesy was mistaken for the fact for most of a
+century and that the entry was rewritten, and nothing of who prompted the
+rewrite, which the entry leaves untouched: the author says only that the
+file changed); **the title** (from the people's page's *nothing on Nerath ever stays where it was
+put*, turned: the human words did stay where they were put, and so will her
+three); **the title card** (stamp REVISABLE, the handbook's own rule that a
+conversion is versioned, attributed and revisable, beside UNCONVERTED, AS
+GLOSSED, AS GIVEN, RENDERED and AS READ); **the quiet jokes** (*fix* is two
+words and her people are poor at both; *nobody looks at the valve*; both
+structural, costing nobody); **the ladder page** (the author notes that the
+Pelagene are absent from `the-ladder-in-other-tongues.md` and settles
+nothing, which matches `species-design.md`'s note that the absence is real
+and unmarked; no rendering is supplied); **the second Pelagene** (Vela of
+the Seam is the second Pelagene individual the record names, and the *one
+character each, no home-world page* worklist line stays as it is, since
+Nerath still has no page and gets none here).
+Not asserted: any year, in any reckoning (the author gives none and says
+why); the survey's first contact with Nerath or its date; any Pelagene
+language, word, settlement, polity, social order or Federation standing;
+whose word *Nerath* is (the author leaves it unmarked and says she does not
+know; the desk marks it beside hers); the people's own role-mark (choice 4
+of `civilian-dress.md` untouched; she is in the Rangers' shell on duty); the
+drift-fellow or any Nerath life beyond the people; Pelagene lifespan, kin or
+the author's age; who prompted the rewrite of the Pelagene entry. Not done:
+no chapter; no Nerath page; no edit to `pelagene-littoral.md` or
+`mira-of-brine.md` (the fill's brief kept the PR to the entry, its author,
+§ 36, this file and the changelog, so the lore page's See-also clause is
+owed as a one-line extension, as the Ilveth page's is); no image generated.
+
+---
+
+## Intelligence services, prisons, the death penalty, euthanasia and armed conflict in the 29th century — raised 24 October 2026, RULED the same day: A (Dermot's *"Option A: leave the polities' intelligence services marked absent until a chapter needs one."*)
+
+Dermot asked, 24 October 2026: *"Do intelligence agencies still exist in the
+29th century and and so then they would be less covert and dangerous than in
+the 20th century"*. **What the record held:** the Provost Corps' Chief Provost
+runs *"internal investigation, counter-intelligence, and protective
+security"*, answerable to due process (`src/lore/star-rangers-command-hierarchy.md`,
+*The Provost Track*); the Corps has no plain-clothes ranks or undercover
+officers (the uniform rule); Five-O *"does not do covert animals"*
+(`src/characters/alala.md`); the spy is a refused trope (`intake-2026-09-10.md`).
+No page says whether the Solar System Defence Command, the Federation, the
+Cerebraun Hegemony or the Celtic Union keeps an intelligence service. Three
+options were put: **A**, leave the polities' services marked absent until a
+chapter needs one (recommended); B, a lore line saying they are open and
+accountable, the Provost Corps as the model; C, B with the Hegemony left
+absent. **Ruled A.** Nothing is written to `src/`. When a chapter does need
+one, the record's direction already points the way: answerable to due
+process, Kernel-honest minds, no clandestine branch shown as the record's
+norm, no spy plot, and nobody written as a villain.
+
+**Prisons, the same conversation.** Dermot, verbatim: *"Prisons would either
+be unneeded or would be very different in design and function"*. A direction,
+not a page: nothing is written to `src/`, and no prison is described anywhere
+in the record. What the record already holds is consistent with it. A commissioned
+mind is *"presumed innocent and triable"* (`src/lore/commissioned-standing.md`);
+the Provost Corps has powers of investigation and restriction *"and none of
+conviction"* (`intake-2026-09-10.md`); a polity that cannot try a Ranger
+*"can only expel her"*; and *Contained* is a status of custody, not a sentence
+(Ilse Korvain, *"Survey Corps custody, jurisdiction formally disputed"*). **When
+a chapter needs custody or confinement**, it either finds none needed or
+meets a place very different in design and function from a 20th-century
+prison, never the cell block, the yard or the warder. Its form is settled
+then, on a page that needs it, as a proposal.
+
+**Who keeps custody, later the same evening.** Dermot, verbatim: *"Prison
+Officers were replaced by AI monitors and custodians"*. So where the record
+holds anyone in custody, the keeping is done by AI monitors and custodians,
+not by human prison officers, and *the warder* above is not a role the
+present has. It follows the line on crime being *"silently and gently
+prevented by robots and AI safety systems"*: a custodian is Kernel-compliant,
+keeps without force, and never removes anyone's standing as a person, and the
+frame never reads as a surveillance state. Still a direction, not a page:
+nothing is written to `src/` until a chapter meets custody. It does not
+settle who holds an *uncommissioned* mind once found, which
+`src/glossary/uncommissioned.md` keeps deliberately unresolved, since that
+is a mind in custody, not a mind keeping it.
+
+**The death penalty and euthanasia, the same conversation.** Dermot,
+verbatim: *"death penalty considered barbaric and euthanasia generally not
+needed"*. A direction: nothing is written to `src/`, and the record mentions
+neither anywhere. Its consequences for drafting:
+- **No polity in the record's present executes anyone, and the record's own
+  voice calls the practice barbaric** where it has cause to name it at all.
+  A historical or Codex source from an age that did may record it, in its own
+  voice, as a past practice. A character may speak of it as people now speak
+  of the rack. It is never shown as a working penalty in the present. It fits
+  the standing lines: no person written as a true villain, courage with
+  patience and discretion rather than violence, and the Unfounded *countered
+  and starved, never addressed*, with nothing ever *put to death*.
+- **Euthanasia is generally not needed**, because the record's medicine and
+  care leave little or no suffering it would answer. *Generally* is his word
+  and stands: the record does not rule out every case, and does not make a
+  plot of one. Where a page has cause to touch the subject, it shows that the
+  need does not arise. It is never a debate staged for its own sake, and never
+  framed as a policy of any polity. It is distinct from the record's own
+  provisions for artificial minds (withdrawal of commissioned standing,
+  *"never a disposal instruction"*, `src/glossary/commissioned-standing.md`),
+  which are matters of standing and law and are not touched by this.
+
+**Armed conflict, and where the suspense comes from, the same conversation.**
+Dermot, verbatim: *"armed conflict is extremely rare; lethal armed conflict
+almost unheard off after the founding of the star rangers"*, then *"so the
+tension and suspense in the story does not come from overt violence"*. A
+direction. Nothing is written to `src/`, and a search of lore, timeline and
+seasons found no armed conflict dated after the founding (the charter, 2723 UCSD,
+`src/lore/formation-of-star-rangers.md`). The Wrath of the Dragons (2831) is a
+fold-transit catastrophe, not a fight. Its consequences for drafting:
+- **After 2723 UCSD armed conflict is extremely rare, and lethal armed
+  conflict almost unheard of.** The polities still keep militaries (the
+  Federation's *interposition not conquest*, the Celtic Union's mostly
+  ceremonial force), and their work is deterrence, interposition and
+  ceremony. *Almost* is his word and stands: the record does not claim it
+  never happened, and any exception is a canon question for him, not a
+  drafting choice. Before 2723 the record keeps its history (the Imperium's
+  fall in 2609, the Military Space Command's failure) as history.
+- **Tension and suspense never come from overt violence.** They come from
+  what the record already runs on: a gap that cannot be crossed (the
+  shadow-shaped mysteries), a finding that has to be made and stood behind,
+  a cost that someone has to carry, a decision made under patience and
+  discretion, the boundary and the Unfounded (countered and starved, never
+  fought), and whether the people in the record will be believed. This
+  extends, and does not replace, the standing lines: no guns-and-spaceships,
+  *a problem never ends when something is shot*, and courage and heroism
+  with patience and discretion rather than violence, at every reading tier.
+- **The Coherence Wars, sometimes known as the Second Dark Ages.** Dermot,
+  verbatim: *"The Coherence Wars sometimes known as the Second Dark Ages"*.
+  The record already held the wars (forty years, 2503–2543 UCSD, three
+  billion dead, `src/lore/the-imperium.md`) as the great war before the
+  founding, the one Krast's line and the Kernel's origin both look back to.
+  The other name is added to that page as an **extension**: one sentence,
+  *"The forty years are sometimes known as the Second Dark Ages"*, with
+  nothing said of who uses it. The **Second** implies a first; the record
+  names none, and none is to be added without a page that needs it.
+- **Politics less adversarial by design; violent protest ineffective.**
+  Dermot, verbatim: *"politics and less adversarial by design and violent
+  protests are ineffective and pointless"*. A direction, nothing written to
+  `src/`. The polities' institutions are built so that disagreement is
+  worked through rather than fought out. The record already has the shapes:
+  the enrolled text's amendments *"laid open for objection"*, consultation,
+  findings and standing, and the Oversight Council's neutrality. A violent
+  protest gains nothing, because nothing in those processes yields to it, and
+  the record never shows one working. The standing line on politics still
+  binds: no real ideology is named, a polity's politics are shown through
+  what it does, and General Krast's line stays the one voiced political idea.
+  A character may still disagree hard, and dissent is ordinary and
+  legitimate. It is the violence that is pointless, never the disagreement.
+- **Serious crime rare, and quietly prevented.** Dermot, verbatim:
+  *"felonies and serious crimes are rare and tend to be silently and gently
+  prevented by robots and AI safety systems"*. A direction, nothing written
+  to `src/`. Prevention is quiet redirection and refusal, never force: a
+  Kernel-compliant system declines to be an instrument
+  (`src/lore/ai-safety-kernel.md`; the heritable-modification refusal is the
+  worked case). It never reads as surveillance or dystopia, and never takes
+  away anyone's standing. *Tend to* is his word, so a crime that gets past
+  it is possible, and is the kind of case a local detective opens.
+- **All of the above became one standing rule in `CLAUDE.md`** the same day,
+  at his *"Add the 24 October directions as one standing rule in star-rangers
+  CLAUDE.md"*: *The present is peaceable by design, and suspense never comes
+  from overt violence*.
+
+---
+
+## A shepherd of the Marlbrook parish flock on Winterbourne, Hester Aldous — the daily Fable fill of 24 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Winterbourne and Saltmere line of the 14 October worklist below
+(*Human peoples and places with pages and no people*), taken by the daily
+Fable fill, for the Winterbourne half. Drafted as
+`src/characters/hester-aldous.md`, grounded only in
+`planets/winterbourne.md` and the pages it links or that cite it
+(`what-the-record-refuses.md`, `celtic-union-of-planets.md`,
+`planets/kingdom-of-the-five-islands.md`, `planets/tir-na-nog.md`,
+`planetary-liaisons-and-recruiters.md`, `the-forest-is-waiting.md`,
+`the-thin-inheritance.md`, `rivers-old-lakes-young.md`,
+`where-the-weather-stops.md`, `weather-on-other-worlds.md`,
+`new-cotswolds.md`), the Winterbourne row of `ecology-design.md` and the
+farming-sentence ruling of `intake-2026-10-03.md`, with the rest marked
+absent in a *What the Record Does Not Carry* section; the timeline holds no
+Winterbourne event and no chapter names the world. Portrait prompt in
+`images.md` § 35, written the same day, filed 24 October 2026 (Opus, desktop). A *Winterbourne*
+block added to `civilian-dress.md`, *Dress by place*, every line marked
+derived or proposed, on the Corryn Prime precedent of 23 October. No lore
+page is touched.
+
+**Why Winterbourne and not Saltmere.** The line names two worlds and asks
+for one character, so the one the record grounds better was taken.
+Winterbourne's page names seven spring-line villages, a market town,
+Winnow Hanger, the parish strips, the flock and what it keeps, the thatch, the parish record with its
+two droughts and two lost flocks, and the parish councils; Saltmere's names
+no city, no segment and no trade beyond the hulls, towers and aquabots, and
+the record already stands a person beside its engineering (Sofia Santos on
+Thalassa, whose page draws on Saltmere's mooring practice). **Saltmere stays
+unfilled**, as its own line below, not on purpose but for want of a second
+fill today; nothing on its page is closed to a character, and a keeper of a
+mooring tower or the person an aquabot escalates to would ground as well
+tomorrow.
+
+**What the page does not do, by design.** It adjudicates none of the three
+accounts of the founding, since the planet page says the Archive has not
+been asked to try; it names no parish as either of the two that lost a
+flock, since the page names neither; it puts her at no parish council
+meeting and gives her no view of Union membership, since the page's quiet
+joke (*on each occasion they have*) is the councils' and not any person's;
+it meets no Ranger, liaison or recruiter, since the page links the office
+and names no visit. It does not make the world quaint: the page's own line
+is *none of this is quaint in the sense of being backward*, so the page is a
+working trade on a kept landscape, with the certified thatch and the day's
+fold route in it.
+
+Settled by recommendation under the dilemma-only rule, each his to
+overrule: **the trade** (shepherd of a parish flock, derived from the planet
+page's *somewhere to run sheep*, *the downland turf itself is a product of
+the sheep and not a natural state*, and the two parishes that lost a flock
+and got the down back by putting the flock back; chosen over a thatcher,
+whose certified roof is the world's other stated trade, because the flock is
+what the world's whole shape depends on and the thatch is not; over a parish
+councillor, because a seat would put the page's joke in one person's mouth;
+and over a keeper of Winnow Hanger's dew pond, a close second, because that
+settlement is the page's exception and the line asks for the world); **the
+parish** (Marlbrook, one of the seven named spring-line villages, chosen for
+its position in the middle of the line and for nothing the page says of it,
+since the page says nothing of any one village); **the name** (*Hester
+Aldous*, coined, with no meaning asserted and no origin given beyond the
+register the page's own place-names set, old English and downland, on his
+14 October note that *people groups may have blended in some ways*; the
+page holds no naming customs, so what the name owes to the register or to
+the generations since landfall is marked absent); **the pronoun** (*she*);
+**the age** (born about 2769 UCSD, late fifties in 2826, old enough that a
+flock has been hers for decades and the ground under it is read by habit,
+and not so old that the page reaches back before the record's present; a
+younger shepherd new to the flock was the alternative); **the place**
+(Marlbrook's strip, its top band, never off-world in any account the record
+holds); **the era** (2826 UCSD, late summer, the dry half of the year, so
+the stream is gravel); **the dog** (none on the page, marked absent, not
+denied: the planet page names the sheep as Terran stock and no other
+animal, and the portrait prompt leaves the frame without one); **the
+crook** (left out of the frame under the Tír na nÓg block's *a tool, not a
+costume*, so the stock pastoral has nothing to stand on). Not asserted: her
+kin; the flock's size, breed, water in the dry half or work on the arable;
+how a parish flock is held; whether Marlbrook ever lost its flock; which
+account of the founding she holds; whether she has been to Downminster's
+market or to Winnow Hanger; any chapter. Not done: no chapter; no link from
+`planets/winterbourne.md`, since it lists no people; no image generated.
+
+**Found in the record, not a conflict but worth a line.** `civilian-dress.md`
+had a *Saltmere* block and no *Winterbourne* one, though the two worlds
+were paired on the worklist; the Winterbourne block is added in this PR,
+and the Saltmere block is untouched.
+
+## Sen's years at the desk — raised 24 October 2026 by the Fable critic read of #1448–#1456, RULED the same evening: 2815 (Dermot's *"2815"*)
+
+*Eleven years* at the reconciling desk was used at three dates that cannot all be true: `sen.md` in the present (2826, so since 2815), S06E01C02 and S06E02C01 in 2831, and *Shepherd Among the Comparanda* in 2833. Two anchors were put to him: 2815 (recommended, since `sen.md` is the Archive's present-tense page and the desk's eleven years then coincide with Threshold's eleven-year discrepancy) and 2820 (keeping the chapter's `canon_facts` line as written). **Ruled 2815**, a clarification of arithmetic: S06E01C02 and S06E02C01 (prose and the `canon_facts` line) now say *sixteen*, and the Comparanda's two uses say *eighteen*; `sen.md` is unchanged.
+
+## An Ovruhn Ranger, Rhuven — the daily Fable fill of 24 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+**Posting named, 25 October 2026.** Dermot, verbatim: *"Pelagos Minor becomes Rhuven’s posting"*. *The Order of Evacuation* (S01E03C04) now carries a `rhuven` block, the first chapter with an Ovruhn in it, and `src/characters/rhuven.md` is revised to cite it: the world is Pelagos Minor, the station sits on the escarpment above the basin, and Rhuven was there through the Basin Collapse. The station’s name and the rest of the posting stay unrecorded.
+
+The *An Ovruhn Ranger* line of the 14 October worklist below (*Peoples the
+record says serve in the Corps, or could, with no Ranger on record*), taken
+by the daily Fable fill. Drafted as `src/characters/rhuven.md`, grounded only
+in `ovruhn.md`, `characters/vhen.md`, `characters/mhoren.md`,
+`codex/the-two-songs-of-the-loud-people.md`,
+`codex/the-quiet-has-no-far-side.md`, `federation-of-sentient-beings.md`,
+`star-rangers-survey-corps.md` (*The Meteorology Branch*),
+`weather-on-other-worlds.md`, `star-rangers-command-hierarchy.md`,
+`star-rangers-academy.md`, `rank-insignia-and-uniform.md`,
+`the-ladder-in-other-tongues.md` (*Ovruhn*),
+`codex/xenolinguistics-handbook-failure-modes.md` (failure 3) and the ruled
+Ovruhn sections of `species-design.md`, `mind-design.md`, `contact-design.md`
+and `civilian-dress.md`, with the rest marked absent in a *What the Record
+Does Not Carry* section; portrait prompt in `images.md` § 34, not generated,
+so the page carries no `image:`; one See-also clause added to `ovruhn.md`
+(an extension, as Mhoren's fill added one); the Ovruhn *In the Corps* lines
+of `species-design.md` corrected from *None* to the page.
+
+**Which of the four kinds of work, and why.** The people's page gives Ovruhn
+Rangers four kinds of work: structural survey, atmosphere-side search, long
+acoustic watch, and mass care in disaster response. Acoustic watch was taken
+because it is the one the record already gives a corps, a branch and a
+doctrine: the Survey Corps page says the Meteorology Branch's *"real product
+is not forecasts but observers — locally posted, locally calibrated, keeping
+the long records that cannot be imported"*, and `weather-on-other-worlds.md`
+says a sky is read by whoever stands under it. The other three would each
+have settled a thing the record keeps open: which corps holds search and
+rescue is *not established* (`species-design.md`, Ilveth and Ovruhn, *In the
+Corps*); structural survey sits across Safety and Engineering; and mass care
+is the thing Thavren does for the Federation compact as a member world, so
+an Ovruhn Ranger doing it would have blurred the compact's crews with the
+Corps, which the people's page keeps apart. The page says all of this in
+its own voice and marks the three as not touched.
+
+**Honoured, not settled.** The 14 October *Non-humanoid peoples in the
+Corps* rulings, all A: the service ages are the human case and an Ovruhn's
+are the Medical Corps' to set (the page says so and gives no age); the
+adopted principle, *the Corps adapts to the Ranger in everything it
+provides, in nothing it certifies, and says where it cannot*, is the shape
+of *The Work* and *The Uniform* (the shell fitted clear of the flanks is a
+provision; a reading no colleague can share is not a classification item).
+*The corps of the four non-humanoid Rangers on record* stays as it is: Mira
+of Brine, Qiren Tal, Sethka Ru and Suvra Kel keep their one plain seated tab,
+and Rhuven's corps and tab are theirs alone, derived for a new page and not
+read back onto any of the four.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Rhuven*, coined, rendered as the record's spelling of a name
+that arrives *already part-translated* from a grammar carried in the
+under-song, as the people's page says every Ovruhn person-form does; it
+follows the two attested Ovruhn names, *Vhen* and *Mhoren*, in shape, a
+breathed consonant and a long open vowel, and asserts no meaning; the
+alternatives are *Dhurel* and *Ohlen*, the two offered beside Mhoren and not
+used, or a name he gives); **the pronoun** (*they*, his ruling of 29 August
+2026 for every Ovruhn individual in the translation register; nothing new);
+**the corps and branch** (Survey Corps, Meteorology Branch, for the reasons
+above; the page says the record draws nothing about the people from one
+case, and `species-design.md`'s *which corps* line now reads that way);
+**the rank** (Field Officer, four bars on pale grey-green: the first tier
+that can be posted independently, which an observer posted alone must be,
+and the Ovruhn rendering of it, *one who holds a part alone*, is the page's
+governing figure; Senior would have put a second Ranger on the posting to
+be second to, and Deputy could not be posted alone); **the road in** (the
+ordinary intake through the Survey college, every rung held, the year not
+fixed, chosen over Kettsa's fast track so that two of the record's three
+non-humanoid Rangers with a stated road do not both take the exception;
+`species-design.md`'s proposed line that an Ovruhn cadet learns a part by
+holding it beside a keeper is not written to the page, since nothing on it
+needs the mechanism); **the posting** (a world with weather the record does
+not name: the branch posts observers locally and the record has named no
+observer's station anywhere; the Five Islands, which forced the branch's
+storm classification, was not used, since Survey contact there is *made
+only in the last several years* and a standing Ranger post on the Kingdom's
+ground would be a canon extension of that page and touches its treatment);
+**posted alone** (the one Ovruhn in reach of the posting, which gives the
+oldest chorus's *the ones in the quiet* passage its first Ranger to stand
+beside, and asserts nothing about any other roster); **the era** (2826 UCSD,
+the record's present, and nowhere else); **the written log** (the page's
+second figure, an Ovruhn keeping the written record the people never built,
+derived from `ovruhn.md`'s *The Chorus Is the Library* and the Survey page's
+Archive Branch, and asserting no new fact about either); **the storm heard
+early** (real physics, infrasound ahead of weather, inside the far sense the
+page gives; how far it reaches in thinner air is marked not established, as
+`contact-design.md` marks it); **the readings for the portrait** (hide,
+shell, tab, tendrils, rod, place and camera, in § 34). Not asserted: an age,
+a lifespan, a chorus of origin, kin, a year of entry, a distinction, any
+other Ovruhn in service, which corps the people mostly join, the posting
+world or station, any chapter. Not done: no chapter; no Thavren page; no
+edit to `the-ladder-in-other-tongues.md`, `star-rangers-survey-corps.md` or
+the uniform page's list of the shell's wearers by species (adding an Ovruhn
+there is a canon extension of its own, as Kettsa's fill found for the
+Chthonari, and is left for a page that needs it); no image generated.
+
+---
+
+## A clerk of the Commonwealth's correspondence on New London, Winifred Adebayo — the daily Fable fill of 24 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Commonwealth and New London line of the 14 October worklist below
+(*Human peoples and places with pages and no people*), taken by the daily
+Fable fill. Drafted as `src/characters/winifred-adebayo.md`, grounded only
+in `the-commonwealth.md`, `new-london-space-habitat.md` and the pages they
+link (`celtic-union-of-planets.md`, `orbital-habitats-compact.md`,
+`habitat-threshold.md`, `crisis-centuries-terran-wildlife.md`,
+`lagrange-fold-points.md`, `eden-space-habitat.md`,
+`universal-cosmic-stardate.md`), the timeline (which holds no New London
+event) and the New London block of `civilian-dress.md`, with the rest
+marked absent in a *What the Record Does Not Carry* section; portrait
+prompt in `images.md` § 32, written the same day, filed 24 October 2026 (Opus, desktop). No lore
+page is touched, and `civilian-dress.md` is not touched either: its *New
+London* block has stood since 14 October with every line marked derived,
+and its rulings 2 and 3 (no neckties or lapels in present-day dress;
+formality the same clothes in a better finish) are what the prompt
+follows.
+
+**What the page does not do, by design.** It names no member community,
+since the Commonwealth's page names none and says its own secretariat
+cannot produce a roll; it names no ring as hers, since nothing on either
+page would ground the choice; it puts nobody on the Council of State or in
+Parliament, and gives the secretariat no head, no size and no funding,
+since the page says the budget is not worth the name and nothing more. It
+settles nothing about the Celtic Union's absence: the invitation is renewed
+in her hand exactly as the page describes it, *renewed and unanswered for
+generations*, and she holds no view of it on record. It does not make the
+Commonwealth a joke or a relic: the page's own line is that a continuous
+existence across the worst three centuries *turns out to be harder to
+arrange than any of the others*, so the page is the arranging, seen from
+the desk where it is done.
+
+Settled by recommendation under the dilemma-only rule, each his to
+overrule: **the trade** (clerk of the correspondence at the Commonwealth
+secretariat, derived from three sentences on the association's page: that
+attendance is the only membership test and a lapsed community is
+*gradually stopped being written to*, that the Commonwealth is a standing
+archive-sharing arrangement, and that its invitation to the Union is
+*renewed and unanswered*; chosen over a Council of State member, a member
+of Parliament or a canal-keeper because the line asks for a person of the
+Commonwealth, not only of New London, and because a seat at the table
+would assert who sits there, which neither page states; the alternative, an
+archivist doing the comparing rather than arranging it, was a close second
+and would have pulled the page toward Earth-side archives the record does
+not describe); **the name** (*Winifred Adebayo*, coined, with no meaning
+asserted and no origin given, an old-register given name for a custodial
+habitat and a surname the Isles of the 2180s CE could have sent up to L5,
+on his 14 October note that *people groups may have blended in some ways*;
+neither page holds New London's naming customs, so what the name owes to
+which part of the Isles is marked absent); **the pronoun** (*she*); **the
+age** (born about 2781 UCSD, mid-forties in 2826, old enough that the
+writing-to has been hers for a while and young enough that nothing on the
+page reaches back before the record's present; a younger clerk new to the
+desk was the alternative); **the place** (New London, a ring unnamed, never
+off the habitat in any account the record holds, since the writing does not
+require the writer to go); **the era** (2826 UCSD); **the medium** (whether
+the letters are paper is marked absent, since the habitat page says the
+rings keep some old forms working and some merely present, and does not
+say which its correspondence is; the portrait prompt puts plain sheets
+under her hand as the picture's reading, with every form of writing
+negated); **her view of the Union** (none on record, and the record has not
+asked; the alternative, a line of her own about the invitation, would have
+given a character the page's theme to say aloud). Not asserted: her kin;
+the secretariat's structure; how often the invitation is renewed or in what
+words; whether she has been to Earth, to a member community or to the
+Spire; whether she carries a title the constitution declines to notice; any
+chapter. Not done: no chapter; no link from `the-commonwealth.md` or
+`new-london-space-habitat.md`, since neither lists people; no image
+generated.
+
+**Found in the record, not a conflict but worth a line.** The worklist line
+says *two pages, no character*, and the record already held two New
+Londoners when it was read today: Starwarden Luke Valerius, born on New
+London in 2777 UCSD (`characters/luke-valerius.md`, 13 August 2026, before
+the line was written, and counted by the 14 October survey as a Ranger far
+from home, not a person at home there), and Rosamund Hallam, the New London
+travel writer of *The Elves of Wood, Sky and Water* (`characters/rosamund-hallam.md`,
+19 October 2026, after the line was written, a Codex author under the
+10 October rule). Neither is of the Commonwealth's own work, so the line
+was read as it stands, a person of the Commonwealth at home on New London,
+and both are named on the new page's *See also* so the three New Londoners
+point at one another. The worklist line is struck with that reading named.
+
+---
+
+## The Ilveth history, Idrun Hesk — the daily Fable fill of 24 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Ilveth line of the *Histories in their own voices* series below, taken by
+the daily Fable fill ahead of the Cerebraun, Ollune and Verdani lines. Drafted
+as `src/codex/shown-to-the-sky.md`, the seventh entry of the series, with its
+author's page `src/characters/idrun-hesk.md`, grounded only in `ilveth.md`,
+`characters/suvra-kel.md`, `the-ladder-in-other-tongues.md` (*Ilveth*),
+`codex/xenolinguistics-handbook-failure-modes.md` (failures 3 and 4),
+`federation-of-sentient-beings.md` (which holds no Ilveth), the timeline
+(which holds no Ilveth event) and the Ilveth sections of `species-design.md`,
+`mind-design.md`, `contact-design.md`, `language-design.md` and
+`civilian-dress.md`, with the rest marked absent in a *What the Record Does
+Not Carry* section; portrait prompt in `images.md` § 31, filed 24 October 2026 as a thermal-band frame (the Ilveth ruled not recordable in visible light), so
+the page carries no `image:`; the entry's title card made with
+`make-codex-cover.ps1`, stamp AS GLOSSED.
+
+**Why the author is not Suvra Kel.** The series line names her page as a
+source and not as the author, and the record's two Ilveth facts about her
+point away: she is *among the first Ilveth to take Corps service*, held to
+click-speech aboard a warm hull, and her page already carries the one Ilveth
+phrase the record quotes. A history *written in warmth* needs a writer who
+is on Sardain, where the register is usable, and the series' habit (Osune
+and not Ulessa, Mhoren and not Vhen, Orisseth and not Isserith) is a second
+named person of the people, with the first deferred to on what is theirs.
+So the entry refers to Suvra Kel's phrase without repeating it, and the
+author stayed home.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Idrun Hesk*, coined as a click-speech handle on the one
+attested Ilveth name's shape, two short words, the record's own line that
+an Ilveth's full name is a warm-write pattern it cannot carry; it asserts no
+meaning; the alternatives are *Olmeth Kur* and *Hesra Vun*, in the same
+pattern, or a name he gives); **the pronoun** (*she*, in the record's
+translation register, as Suvra Kel is rendered; nothing new, and the
+pronoun-paradigm line in the 23 August section stays as it was); **the
+role** (a sealer, one who keeps a buried working floor from showing its
+heat: derived from the people's page's *seal it, bury it, bank it* and
+*insulation raised to the level other civilisations reserve for art*, and
+proposed as a trade, since the record names none; the entry gives it as
+her own account of herself and the desk's note says so); **the frame**
+(the warm-write given outside at night at the author's asking, recorded by
+a Survey Corps reader's imager on `contact-design.md`'s rule that an
+instrument passes signal and decides nothing; the Archive cannot read the
+register, since the record already holds that it cannot carry a warm-write
+name; the filed text is her own click-speech gloss, rendered by the reader,
+so the named person who owns the error stands between the two crossings;
+`Survey Archive, Threshold Station` with a receiving note, the Sevrane and
+Orisseth pattern); **the marks** (three passages warm-written and not
+glossed, marked and not rendered, on the Marked Absences doctrine, and two
+places where the imager showed the vanes brightest, marked because in that
+language emphasis is expenditure and is part of the text; the entry's own
+device, from the people's page's *emphasis is expenditure*); **the sky**
+(the entry's governing figure, that giving a history under the open sky is
+giving it at full price, is the people's page's *shelter is not showing the
+sky your heat* read in the author's voice, and the ending turns it, since
+the landing party showed the sky its heat for three nights and lived; the
+recognition the ending test asks for); **the shame** (what the Ilveth
+thought the landing party was doing, and that the shame went one way and
+then the other, is the author's claim; the record holds the error of
+answering blushes and that thrift was read as coldness, and no Ilveth
+account of early contact but this one, so the desk's note files it as
+hers); **the hulls** (the author's statement that the Ilveth aboard warm
+hulls *have agreed, for your sake, to go where they cannot* restates the
+people's page's cost from the side that pays it and asserts nothing new);
+**the title** (the proverb turned into the act; *Shown to the Sky* is also
+what the warm-write literally was that night); **the title card** (stamp
+AS GLOSSED, since the filed text is the author's own gloss and the original
+is unread, beside UNCONVERTED, RENDERED and AS READ); **the second Ilveth**
+(Idrun Hesk is the second Ilveth individual the record names, and the
+*one character each, no home-world page* worklist line stays as it is,
+since Sardain still has no page and gets none here).
+Not asserted: any year, in any reckoning (the author's measures are
+watches and nights, and she declines a count to convert); the survey's
+first landing on Sardain or the contact's date; any Ilveth polity, office,
+Federation standing or spokesperson (the author says she does not speak
+for Sardain and has not asked who does, which settles nothing); Sardain's
+place or star; the people's own name for themselves (not glossed, *no
+click for it*); Ilveth sex, birth, kin or lifespan; whether *sealer* is an
+office; the author's corps or rank, since she has none. Not done: no
+chapter; no Sardain page; no edit to `ilveth.md` or `suvra-kel.md` (the
+fill's brief kept the PR to the entry, its author, § 31, this file and the
+changelog, so the lore page's See-also clause is owed as a one-line
+extension); no image generated.
+
+---
+
+## A keeper of the shielding on Corryn Prime, Oriane Kessel — the daily Fable fill of 23 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Corryn line of the 14 October worklist below (*Peoples under a power not
+their own*), taken by the daily Fable fill, for the colony half only. Drafted
+as `src/characters/oriane-kessel.md`, grounded only in `planets/corryn.md`,
+`halvern-combine.md`, `the-imperium.md`, `frontier-transformation-protocols.md`,
+`what-nobody-certifies.md`, `dreams-across-the-interval.md`, the timeline
+entry `2796-corryn-expansion-reaches-the-spiralites.md` and the Corryn lines
+of `species-design.md`, `mind-design.md`, `contact-design.md`,
+`ecology-design.md` and `civilian-dress.md`, with the rest marked absent in a
+*What the Record Does Not Carry* section; portrait prompt in `images.md`
+§ 30, filed the same day (Opus, desktop); a *Corryn Prime, the
+colony* block added to `civilian-dress.md`, *Dress by place*, every line
+marked derived or proposed, on the Tally precedent of 14 October.
+
+**What the page does not do, by design.** It meets no Spiralite and names
+none: how anyone meets the people is not established (`contact-design.md`),
+who speaks for them is choice 5 of the social-order section (A, recommended,
+left for the Corryn chapter to find), and the worklist line's Spiralite half
+stays open. It does not settle the standing case or any part of it: whether
+the colony's machines are Kernel-compliant stays unsettled on
+`species-design.md`'s own reasoning (settling it would settle part of the
+case), the Combine's position is quoted as the Combine page states it, and
+the page's one finding about the colony is the planet page's own sentence
+about shielding. It does not make the colony's people victims or a lesson:
+the worklist's own words are *a people with their own lives*, so the page is
+a working day, and the word *remnant* is marked as the record's and not
+theirs.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Oriane Kessel*, coined, with no meaning asserted and no origin
+given, since no page holds the colony's languages or naming customs; the
+alternatives are a name with a plainly Inner System surname, which would
+assert a continuity the record does not state, or a name fitted to a sound he
+gives); **the pronoun** (*she*, with no reading of the colony's own usage);
+**the trade** (keeper of a settlement's electromagnetic shielding, derived
+from the planet page's one sentence about the settlements, *built for
+electromagnetic shielding, because the planet's natural fields interfere with
+human equipment*, and chosen over a miner, a grower or one of the system's
+own scientists because it is the colony's own irony seen from inside and from
+the plain side, and because a listener to the Carillon would pull the page
+toward the dreams and the message the record refuses); **the age** (born
+about 2788 UCSD, a child when the expansion began about 2796, so she does
+not remember the older scale, which keeps the page from a witness-to-before
+reading; the alternative, someone born after 2796 for whom the expansion is
+the only colony, was a close second); **the place** (a settlement the record
+does not name, since the planet page names none); **the era** (2826 UCSD,
+never off-world); **the employer** (unstated: whether the colony's people are
+the Combine's employees or its tenants is marked absent, with only the Combine
+page's *still Halvern's* carried); **the dreams** (whether she reports them is
+marked absent, not denied). Not asserted: what the settlement mines or grows;
+her kin; whether she has seen a Spiralite; whether she knows the Protocols'
+plain reading or the Combine's filings; any chapter. Not done: no chapter; no
+link from `planets/corryn.md` or `halvern-combine.md`, since neither lists
+people; no image generated.
+
+**Found in the record, not a conflict but worth a line.** `intake-2026-07-26.md`
+and `intake-2026-08-18.md` still carry, as superseded drafts, the earlier
+reading that the colony was founded about 2796 with no state partner; both
+mark it superseded in place, and the published pages and the timeline entry
+agree on the Imperium charter and the 2796 expansion. Nothing was changed.
+
+---
+
+## The Prismeri history, Orisseth — the daily Fable fill of 23 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Prismeri line of the *Histories in their own voices* series below, taken
+by the daily Fable fill ahead of the Cerebraun, Ollune and Verdani lines.
+Drafted as `src/codex/two-points-in-one-life.md`, the sixth entry of the
+series, with its author's page `src/characters/orisseth.md`, grounded only in
+`prismeri.md`, `planets/prismere.md`, `codex/plates-of-the-prismeri.md`,
+`characters/halle-ostrander.md`, `characters/isserith.md`,
+`federation-of-sentient-beings.md`, `the-ladder-in-other-tongues.md`
+(*Prismeri*), `the-shape-of-a-life.md`, `quantum-space-harmonics.md` (guild
+charts), the one chapter that places a Prismeri (*Nobody Present*,
+S01E00C08, Prismere's delegate, unnamed, and the compact's words running one
+way) and the ruled Prismeri sections of `species-design.md`,
+`mind-design.md` and `civilian-dress.md`, with the rest marked absent in a
+*What the Record Does Not Carry* section; portrait prompt in `images.md`
+§ 29, not generated, so the page carries no `image:`; the entry's title card
+made with `make-codex-cover.ps1`; a Full Wings crop of the approved
+lattice-gathering painting cut into `reference-art/` as the prompt's body
+reference, as the First Wings crop was for Isserith.
+
+**Why the author is not Isserith, and is Full Wings.** The line's voice is
+the astrogation guilds and a life read across both forms, and the guilds are
+Full Wings by biology (`prismeri.md`); Isserith is First Wings and in no
+guild, and the Isserith section below was written so as not to foreclose
+this entry. So the author is a second named Prismeri, a guild reader who was
+a First Wings scout before the Emergence, which is what lets one life be read
+across both forms in the author's own voice.
+
+**Two open things are left open, not settled.** Choice 4 of the 14 October
+*In the Corps* section (whether a Prismeri on a *Ranger liaison posting* is
+a sworn Ranger or a seconded guild member) is untouched: Orisseth has been on
+no posting, says in the account that what a reader is on the Corps' rolls
+the guild has not told them and they have not asked, and the receiving note
+marks it as not established; the *A Prismeri on a Corps posting* worklist
+line stays unticked. Prismere's delegate of *Nobody Present* stays unnamed;
+the account does not mention the session.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Orisseth*, coined, rendered as the Federation record's
+spelling with no meaning asserted, on Isserith's reasoning: built from the
+sibilants and open vowels of the attested words *Prismeri* and *Iridess*,
+with no lip-sound, since the page gives the mouth as a rasping plate behind a
+hard lip; it is kept the same family as *Isserith* without echoing it, four
+syllables against three and a different opening; the alternatives are
+*Thesarin* and *Essirin*, in the same pattern, or a name he gives); **the
+pronoun** (*they*, the translation default and the people's page's own
+usage, as Isserith's page has it; no pronoun system declared or proposed);
+**the role** (a reader of a guild the record does not name, since the record
+names no guild; formerly a scout, the First Wings role the people's page
+lists first); **the frame** (an account given at a Survey Corps fold-route
+confirmation table on Prismere, the one standing channel the record gives
+between the Corps and the guilds, in the working rendering the guild's
+confirmations come in, taken down by the Corps' reader and received into the
+Survey Archive general collection, the Sevrane pattern of a receiving note at
+each end; the author hanging and the reader below, the courtesy the people's
+page gives); **the reckoning** (every interval by the form of the one who
+saw it, a First Wings or a Full Wings, and nothing by a year in any count,
+since the record gives the Prismeri no calendar and marks none absent, and a
+guild's measure, the standing of the corridors on a day, is offered by the
+author and declined by the desk as holding no conversion; this asserts no
+Prismeri timekeeping); **the conceit** (a history read as a life, First Wings
+the forest, the shell the first readers' going up into the haze, Full Wings
+the Federation and the compact; the lore page's *the same person at two points
+in one life* turned on the people, then turned again at the close on the
+record's own acquaintance with the people, which is the recognition the
+ending test asks for); **the lens as a leaf** and **the kinship records kept
+because the body changes** (two author's claims the record neither holds nor
+contradicts, filed as valid for the reader); **the reader's reason for the
+guilds' reticence** (that a thing nobody earns must stay a thing nobody can
+earn: the author's own, marked as not the guild's, with the record's account
+of the guilds' institutional interest left standing beside it in the desk's
+closing note); **the one-way compact kept one-way** (from the chapter's canon
+fact that the compact's words run toward the Corps, given a reader's reason
+and no reference to the session); **the shadow under the canopy** (seen once,
+not a ray, never identified, kept unexplained on the Marked Absences
+doctrine and the shadow-shaped rule); **the inside of the shell** (not
+described, at the author's choice, on the tone rule); **the title** (the
+lore page's phrase, turned twice); **the title card** (stamp AS READ, since
+the account's provenance is a reading at a table, neither a rendering of a
+recital nor an unconverted count); **the second Prismeri** (Orisseth is the
+second Prismeri individual the record names).
+Not asserted: any year, in any reckoning; the Federation's contact survey of
+Prismere or Prismere's charter membership dated (both on PR #1380's owed
+list); the trigger of the Emergence beyond the page's own *current Federation
+xenobiology holds*; the Prismeri language, which `language-design.md` does
+not cover, so no Prismeri word is rendered; how a settlement or a guild
+decides anything (`mind-design.md` marks it not established); a guild's
+name; what a Prismeri on a Ranger liaison posting is on the Corps' rolls;
+whether *Prismeri* is the people's own word; any chapter. Not done: no
+chapter; one See-also clause each on `prismeri.md` and `isserith.md`
+(extensions); no image generated.
+
+---
+
+## The Ovruhn history, Mhoren — the daily Fable fill of 23 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Ovruhn line of the *Histories in their own voices* series below, taken by
+the daily Fable fill ahead of the Cerebraun and Ollune lines. Drafted as
+`src/codex/the-quiet-has-no-far-side.md`, the fifth entry of the series, with
+its author's page `src/characters/mhoren.md`, grounded only in `ovruhn.md`,
+`characters/vhen.md`, `codex/the-two-songs-of-the-loud-people.md`,
+`federation-of-sentient-beings.md`, `the-ladder-in-other-tongues.md`
+(*Ovruhn*), `glossary/xenomusicology.md` and the ruled Ovruhn sections of
+`species-design.md`, `mind-design.md` and `civilian-dress.md`, with the rest
+marked absent in a *What the Record Does Not Carry* section; portrait prompt
+in `images.md` § 28, not generated, so the page carries no `image:`; the
+entry's title card made with `make-codex-cover.ps1`.
+
+**Why the author is not Vhen.** Vhen keeps the meeting-chorus, which the
+record says keeps the loud people, and the lore page puts the history
+elsewhere: *history is the thing the oldest chorus still carries*, and
+*different choruses keep different things* (`mind-design.md`, Ovruhn). A
+history of the Ovruhn in Vhen's mouth would have made the meeting-chorus keep
+two things the record gives it one of, and the lore page explicitly invites
+further named Ovruhn. So the entry's desk note has the meeting-chorus send
+the asking on, and Vhen is deferred to on everything that walked out of the
+landed craft, the Osune-to-Ulessa pattern of the first entry.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Mhoren*, coined, rendered as the record's spelling of a name
+that arrives *already part-translated* from a grammar carried in the
+under-song, as the lore page says every Ovruhn person-form does; it follows
+the one attested Ovruhn name, *Vhen*, in shape, a breathed consonant and a
+long open vowel, and asserts no meaning; the alternatives are *Ohlen* and
+*Dhurel*, in the same pattern, or a name he gives); **the pronoun** (*they*,
+his ruling of 29 August 2026 for every Ovruhn individual in the translation
+register; nothing new); **the role** (a keeper of the oldest chorus, which
+the lore page names as the chorus that carries history, and no office beyond
+that: `mind-design.md`'s open choice 4 recommended A, no separate body of
+elder keepers, and the entry and page say nothing that would settle it the
+other way); **the frame** (the Vhen precedent entire: a rendering by the
+Archive's translation desk at one recital, by consent, no master,
+*Circulating and scattered holdings*, the chorus's responses marked in
+italics where unmistakable; the desk's asking routed through the Federation
+record and the meeting-chorus, since the Archive has no other door onto
+Thavren the record names); **the loss register** (the music's register for
+loss, which the lore page says it keeps *for nothing else*, is marked twice
+and rendered neither time, at the keeper's asking as well as the desk's, on
+the Marked Absences doctrine and the tone rule; the second mark is for the
+Ovruhn who serve away from Thavren, out of reach of the under-song, whom the
+entry says in the keeper's voice are not dead); **the near edge** (the
+entry's governing figure, that an Ovruhn history begins at the reach of the
+oldest living voice, is the lore page's *a fact dies with its last keeper*
+and *history is the thing the oldest chorus still carries* read together in
+the author's voice; it asserts nothing about what was lost); **the fire
+heard before it was lit** (an author's claim the record neither holds nor
+contradicts: Thavren's air burns willingly and sound is the far sense, so a
+fire heard from far off before the people had one is valid for its keeper
+and is filed as such); **the three days** (the lore page's own line, given
+from the hearing side); **the title** (the climbers' line, *there is a quiet
+above us, and it has no far side*, which the lore page holds as *a silence
+with no far side*; the ending turns it, since the Federation came out of
+the quiet, and the entry's last line turns it again on the rendering itself,
+which is the recognition the ending test asks for); **the title card**
+(stamp RENDERED, as Vhen's entry's card is stamped, since this is the same
+provenance); **the second Ovruhn** (Mhoren is the second Ovruhn individual
+the record names, and the *An Ovruhn Ranger* worklist line stays unticked,
+since a chorus keeper on Thavren is not a Ranger).
+Not asserted: any year, in any reckoning (the Ovruhn keep none a desk could
+convert, and the entry says so in the desk's voice); the Thavren–Federation
+contact or membership year, left undated as he ruled on 29 August 2026; who
+speaks for Thavren in the assembly (`mind-design.md` marks it not
+established); any other Thavren life, place or count (Thavren has no page
+and gets none here); the first Ovruhn in Federation service or in the Corps,
+which the keeper holds and declines; Ovruhn sex, birth or lifespan; whether
+*the old keepers* are an office; any chapter. Not done: no chapter; no
+Thavren page; one See-also clause each on `ovruhn.md` and `vhen.md` (an
+extension); no image generated.
+
+---
+
+## A Prismeri glass-fuser, Isserith — the daily Fable fill of 22 October 2026 — DRAFTED same day on Fable, choices named in the PR
+
+The Prismeri line of the 14 October worklist below, taken by the daily Fable
+fill. Drafted as `src/characters/isserith.md`, grounded only in
+`prismeri.md`, `planets/prismere.md`, `codex/plates-of-the-prismeri.md`,
+`characters/halle-ostrander.md`, `federation-of-sentient-beings.md`,
+`the-ladder-in-other-tongues.md` (*Prismeri*), `the-shape-of-a-life.md`,
+`what-the-record-refuses.md`, the one chapter that places a Prismeri
+(*Nobody Present*, S01E00C08, Prismere's delegate, unnamed) and the ruled
+Prismeri sections of `species-design.md`, `mind-design.md` and
+`civilian-dress.md`, with the rest marked absent in a *What the Record Does
+Not Carry* section; portrait prompt in `images.md` § 26, not generated, so the
+page carries no `image:`.
+
+**Two open things are left open, not settled.** Choice 4 of the 14 October
+*In the Corps* section (whether a Prismeri on a *Ranger liaison posting* is a
+sworn Ranger or a seconded guild member) is untouched: Isserith is at home, in
+no guild and on no posting, and the page says it does not touch the question;
+the *A Prismeri on a Corps posting* worklist line stays unticked. The
+*Histories in their own voices* Prismeri line (voice: the astrogation guilds,
+a life read across both forms) is not foreclosed: Isserith is First Wings and
+cannot be a guild member, so that entry's author is still to be named, a Full
+Wings reader, and the line now says so.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the name** (*Isserith*, coined, rendered as the Federation record's
+spelling with no meaning asserted, since the record gives the people no naming
+practice and no attested personal name; it is built from the sibilants and
+open vowels of the two attested words, *Prismeri* and *Iridess*, and carries
+no lip-sound, since the page gives the mouth as a rasping plate behind a hard
+lip rather than lips, a reading the page itself does not state; the
+alternatives are a name rendered by its meaning on the Tally convention,
+which the kinship-record idiom would invite, or a name fitted to a sound he
+gives); **the pronoun** (*they*, the translation default and the people's
+page's own usage of an individual, *whether the Second Emergence will ever
+come for them*; `mind-design.md`'s gender table marks the two forms read as
+two sexes as a trap, and the page avoids it; no pronoun system is declared
+and none proposed); **the form** (First Wings, for whom the Emergence has not
+come, which the page allows, *a meaningful fraction of Prismeri live a full
+natural lifespan in First Wings form*, and which keeps Isserith out of the
+guilds and the Corps by biology rather than by choice, so neither open line
+is touched; the alternative, a Full Wings guild reader, would have been the
+history entry's author and foreclosed it); **the trade** (glass fused by
+focused sun from the hang, the one trade the people's page describes, *their
+glass is fused by focused sun rather than by flame*, and the thing in the
+First Wings plate's hands; the page itemises nothing made, and neither does
+Isserith's); **the age** (past *the first several decades* the page gives as
+the first form's usual span, and no further figure, since no page gives a
+Prismeri lifespan); **the place** (a lumenspire settlement the record does
+not name, since the planet page names no settlement); **the era** (2826
+UCSD, the record's present, and nowhere else); **the delegate** (Isserith is
+not Prismere's delegate of *Nobody Present*, so that unnamed Full Wings
+figure stays unnamed and the chapter's canon is untouched).
+Not asserted: the trigger of the Emergence beyond the page's own *current
+Federation xenobiology holds*; what the settlement's glass is for; the
+Prismeri language, which `language-design.md` does not cover; how a
+settlement decides anything (`mind-design.md` marks it not established);
+whether Isserith has met a Ranger; any chapter. Not done: no chapter; no link
+from `prismeri.md` or `prismere.md`, since neither lists people; no image
+generated.
+
+---
+
+## A plural system whose members want different things — raised 21 October 2026, RULED 23 October 2026: A (Dermot's *"Option A as recommended"*); Sen Lovax's system, Wyn's want to sign
+
+**Ruled 23 October 2026.** Dermot, verbatim: *"Option A as recommended"*. Wyn
+wants the desk to sign and keeps wanting it, and the desk does not; Options B
+and C are not taken. The 21 October condition binds the drafting unchanged.
+Nothing is written into a chapter or onto `src/characters/sen.md` by this
+ruling alone. The next step is a Sen block in one of the two slots under
+*Where it shows* below, which is Fable work and goes to the Waiting for Fable
+list. The page's *Character Notes* line about reopening stands as it is.
+
+**The block exists, 23 October 2026 (Fable), in the first slot:** S07E01C04
+*Not Under a Name*, 2831 UCSD, Deep Winter, the shift after *Enough Is
+Enough*, one Sen block after a short Wender block (the schema wants two
+viewpoints). The desk writes its note on the binder copy of the
+High Captain's account, both halves, and stops at the blank line for the
+archivist's name; Wyn wants it signed and says it will be wanted tomorrow,
+Sen declines, Cael holds that a name moves no standing; the three go home.
+The 2833 slot was not taken because the Comparanda already holds that
+evening in Sen's own hand, and a chapter at its date would restate a Codex
+entry as canon; 2831 is where the Comparanda's *"since the first week"* and
+*"for two years"* begin, so the block grounds them rather than repeating
+them. The page extension naming the standing difference (the recommendation's
+*when he picks*) followed the same day, after his *"Merge PR #1441 as drafted"*:
+one paragraph in `sen.md`'s *Character Notes*. The reopening line stands, and
+no *harmonious* line anywhere is touched. His four remarks on plural systems
+are in `intake-2026-10-23.md`, last section.
+
+Dermot, 21 October 2026, to the opening that a survey of the 148 character
+pages had found Sohrel the only plural mind with an inner pull, and Shepherd,
+Tobble and Asteria, Sen, and the Eden Warden recorded as harmonious
+(`intake-2026-10-21.md`), verbatim: *"Yes, agreed."* Then, verbatim and
+binding on every option below: *"However I do not want plural systems to ever
+be seen as a mental disorder of any kind if is there are conflicting views
+within the system."* The condition is now a rule in `CLAUDE.md` (*Disagreement
+inside a plural system is never disorder*). Which system, which member and what
+they want are canon and his; this section puts three options and recommends
+one. Nothing on a character page, chapter or lore page changes until he picks.
+
+**What the record already holds, read before the options.** The survey read
+the character pages, and on the pages the three systems are harmonious. The
+chapters and the Codex are less tidy, and this is grounding, not a correction
+of the survey: (1) at Dock Seven Shepherd told Tobble, inward, *"You should go
+with the ship's second"*, and Tobble answered *"We are not on a shuttle. Do the
+arithmetic again"* (S05E02C03); at the Starwarden posting he *"had opinions
+about Wender that he kept, for once, to himself"* (S05E00C01). (2) Sen's three
+declined to file the Arilon comparandum *"not quickly"* and *"not for the same
+reasons"*, Wyn having *"wanted to file it since the first week"* and Sen
+declining because *"I am not yet willing to pay what signing costs"*
+(`src/codex/shepherd-among-the-comparanda.md`, Part Two, Sen's own hand, valid
+for its author); in S06E02C01 Cael says *"You could"* annotate and Sen does
+not. So the opening is not the record's first disagreement between members.
+It is the first time one member's want is made a standing difference the
+others do not share, placed in a scene. Two notes on scope: Sohrel is a
+Cerebraun, and the 20 October pronoun ruling declares the nine centres one
+person (`cerebraun.md`; `mind-design.md` closes *"a plural reading"*), so the
+survey's one inner pull is a body's negotiation with itself, not a plural
+system's; and Asteria, the member of Shepherd's system, has no line anywhere
+in the record, so anything she wanted would be invented, and she is not
+offered below. Dail Coppen, the four-member rigger of
+`scene-draft-one-warmth-in-the-room.md`, is a draft and a minor figure, and is
+not offered either.
+
+**What every option is bound by.** The disagreement reads as ordinary
+difference between real people sharing a life, the way two colleagues at one
+desk or two people in one house differ: never a symptom, a breakdown,
+instability or a case for treatment, and no Medical Corps or clinical reading
+of it stands in the record's voice; a character who reads it that way is
+answered on the page, the way Assessor Marchant's *"assessment road"* is
+answered in *One Warmth in the Room*. Plural terms as the record uses them
+(`src/glossary/plural-minds.md`, morethanone.info and Pluralpedia in
+`ideas.md`): system, member, headmate, fronting; *every member is real*. The
+dialect device (ruled 10 October 2026) carries who is speaking in lexis and
+rhythm, never a tag and never phonetic spelling, and *a speech difference is
+never a tell for the dangerous one*; there is no dangerous one. Refused by the
+trope default: the hidden member who takes over, the evil alter, and fusion or
+integration offered as a cure; the word *well-integrated* on Shepherd's page
+describes people working together and is never a resolution. *A layer is
+structure, never standing* (`what-a-mind-is-carried-by.md`): the member who
+fronts most, or signs, holds a role, not a rank over the others, and a
+disagreement is never settled by one member outranking another.
+
+### Option A (recommended): Sen Lovax, Wyn
+
+- **The want.** Wyn wants the desk to answer for what it finds: the cost of a
+  silence named *on the record and under a name*, where Sen wants the desk
+  unsigned and read, and Cael wants nothing said that the shelf does not hold.
+  Grounding, all on record: Wyn is *"the reason Sen's marginal annotations
+  tend to name the cost of an institutional silence"* and *"Sen's signed work
+  is smaller than Sen's unsigned work"* (`src/characters/sen.md`); *"Eleven
+  years of notes, and not one of them had ever argued"*, Cael's *"You could"*,
+  and Sen's *"an argument wearing one"* (S06E02C01); Wyn's *"I am saying what
+  it cost to carry"* and the *"fifth thing"* the desk did not say (S07E01C03);
+  and the Comparanda, where Wyn wanted the filing, Sen named the real reason
+  for declining as the price of a signature, and Marginalia closed with *"You
+  have signed it. It is at the top of the page."* The pull is already there in
+  Sen's own account. The option makes it standing: Wyn wants the desk to sign,
+  and keeps wanting it, and the desk does not.
+- **Where it shows.** A Sen block in Season 7 after S07E01C03 (2831 UCSD, Deep
+  Winter), where Wender's account and Rook-7's element have left the desk a
+  thing it declined to say; or the Comparanda's own date, 2833 UCSD, Early
+  Spring, when the document that *"requires only a signature it does not
+  currently have"* is reopened. Both slots exist in the record; neither chapter
+  is written. The unpublished *One Warmth in the Room* (slot unfixed) already
+  has Wyn's *"Say who it's for"* and Sen complying, and could carry the
+  difference instead if he prefers a hearing to the desk.
+- **Runs against.** `src/characters/sen.md`, *Character Notes*: *"Sen has never
+  lost an argument about whether a closed incident report should stay closed.
+  Colleagues describe this as persistence. It is more precisely three people
+  agreeing, independently, that it shouldn't."* That line is about one subject,
+  reopening, and stands; the option disagrees about signing, not reopening.
+  S06E02C01's *"not one of them had ever argued"* is about the notes, not the
+  people, and stands. `intake-2026-10-21.md` lists Sen among the harmonious;
+  Sen's page itself never uses the word.
+- **The condition.** A method dispute among three archivists about what their
+  desk owes the record, in a Codex entry that already files three different
+  reasons as *"not indecision"*. Nobody in the Survey Corps has standing to call
+  it anything else, and the one character who has tried (Marchant) was answered.
+- **Illustrative only, not canon and not for a chapter**, to show the register:
+  *"Sign it," Wyn said, "or stop calling it a scruple." Sen filed the note as it
+  stood, unsigned, and the three of them went home in the one body, still
+  disagreeing, which was how most evenings ended and nobody's business.*
+
+### Option B: the Eden Warden, Custos
+
+- **The want.** Custos wants to ask the welfare question nobody has asked:
+  whether the cyber-enhanced animals the Undercover Pets Detective Agency keeps
+  at Eden fall under the Warden's welfare authority, which the page says is
+  *"not a question Custos has been asked, and therefore not one Custos has
+  answered"*, and to exercise that authority *"on the public record"*, where
+  Ward wants the collective to answer what it is asked, carry questions *"to
+  the offices that hold authority"*, and never let one office *"hear a version
+  of events the other didn't"* (`src/characters/eden-warden.md`). Custos has
+  already filed that the two lines of authority are *"worth watching rather
+  than trusting"* and corrected a memo by question; Ward's warmth is read by
+  Wayland as Custos *"leaking through"*. The pull: Custos wants to raise it
+  unasked; Ward wants not to.
+- **Where it shows.** The Undercover Pets thread, Season 2, after S02E11C01, or
+  a Codex filing from Eden's records office; the page supplies the device,
+  *"two distinct voices, two distinct decision records, one accountable
+  system"*, so a filing where Ward's record and Custos's record differ is
+  already lawful in-world. The Warden holds no POV block (ruled 29 September
+  2026), so a chapter sees it through Reeves, Lucene-9000, Oyelaran or Barsik.
+- **Runs against.** Nothing on the page says harmonious; *"The two lines have
+  never yet conflicted"* is about Oyelaran's line and the Warden's, not Ward and
+  Custos. But two live constraints weigh: whether the Warden is plural at all
+  is unsettled and the record declines to file it (`plural-minds.md`,
+  *A synthetic case*; `what-a-mind-is-carried-by.md`; `intake-2026-10-14.md`,
+  the inward-speech ruling), so a disagreement must read consistently with both
+  readings and the narration may not settle it; and the Warden is a made mind,
+  so a reader could take two personas disagreeing for a fault under the Kernel,
+  which the draft would have to answer in Custos's own idiom. The Warden page
+  sits on undercover-pets.com, so the register must hold read aloud; roommates
+  who disagree holds there well.
+- **The condition.** Two custodians of one habitat differing about when to
+  speak: an administrative difference, and the Compact administrator who reads
+  it as a malfunction is answered by the question idiom the page already gives
+  Custos.
+
+### Option C: Tissadelle Shepherd's system, Tobble
+
+- **The want.** Tobble wants her back, and wanted her to stay; she wanted him
+  safe and wants a clean ending. Both halves are on record and have never been
+  set against each other as a standing difference: *"Do the arithmetic again"*
+  at Dock Seven (S05E02C03); he *"has never once called it a rescue"*
+  (`src/characters/tobble.md`); *"he had wanted her back. He had wanted it
+  every morning since the morning she said the thing she said"*
+  (`scene-draft-youre-up-early.md`, approved 5 September 2026); and her
+  terminus register, fond farewell with almost no grief, *enough is enough*,
+  *"Happy New Universe, Tobble dear"* (`tissadelle-arc-s6-7.md`, 27 August
+  2026). The pull: he wants to keep her and lets her go; she wants to go
+  cleanly and does not ask him to agree.
+- **Where it shows.** `scene-draft-terminus-farewell.md` (directions approved
+  27 August 2026, slot unfixed): one exchange where he says what he wants and
+  she declines it, before the authored closing line; *You're Up Early* already
+  carries the want stated afterwards.
+- **Runs against.** `src/characters/tissadelle-shepherd.md`, *Who fronts, and
+  when*, verbatim: *"**Hers is a harmonious, well-integrated system** — the
+  members work together, the handovers are unremarkable to everyone involved,
+  and the arrangement has never once produced the incoherence a reviewer
+  looking for it expects to find."* This is the strongest harmonious line in
+  the record. Its plain sense is about handovers and coherence, not identical
+  wants, and the Dock Seven exchange already sits under it; but the option does
+  run against the sentence as a reader meets it, and he should pick it knowing
+  that. The 23 September rule also binds: the system's part in one noögenic
+  founding is one case, never a property of plural minds.
+- **The condition.** The hardest of the three to write safely, because the
+  difference lands at the catastrophe, beside *"catastrophic paradox load
+  fractures a plural mind unevenly"* (S05E02C03 canon fact), which is exactly
+  where a reader could mistake difference for fracture. The draft would have to
+  keep the want and the fracture in separate sentences and let nobody on the
+  station read one as the other; the reviewer *"looking for a welfare concern"*
+  is already answered on her page.
+
+**Recommendation: A, Wyn.** The basis, named: the pull is already in the
+record in Sen's own hand and in two published chapters, so making it standing
+is an extension of a page, not a new assertion about a mind; the dialect device
+was ruled for these three first, so who wants what is carried in how a
+sentence is built and needs no tag; the three hold a live question only they
+can settle, whether the desk signs, which gives the disagreement somewhere to
+go and a plain ending available as a recognition rather than a reveal
+(Marginalia's *"You have signed it"* is the shape); the lines it runs against
+are narrower than the Shepherd page's and are about other subjects; and the
+matter is work, what a desk owes a record, which keeps the difference in the
+roommate register and as far from the Medical Corps as the record can put it.
+Against it: it is the least novel option, since a reader has seen the three
+differ, and it is set at a desk rather than at the arc's centre. B is the most
+novel and the most constrained, since the record declines to say whether the
+Warden is plural; C carries the most feeling and the most risk under his
+condition. **When he picks:** Fable drafts the scene for that slot in the house
+voice and the system's page gains an extension naming the standing difference;
+the *harmonious* line stays, clarified if C, since harmony and identical wants
+were never the same claim. Until then nothing in `src/` changes.
 
 ## The Cerebraun pronoun — `mind-design.md`, *Gender, kinship and the self*, raised 20 October 2026, RULED the same evening: A (Dermot's *"Cerebraun pronoun A: they, and match the four its on cerebraun.md"*); declared on `cerebraun.md` with the four *it*s turned to match
 
@@ -234,15 +2431,27 @@ same rule:
     Fliade entry marks open (other communities, the people's own word, the
     boundary feature). No `canon_facts`; the Fliade entry and the glossary's
     *not recorded in any medium the Archive keeps* stay true unchanged.
-- [ ] **Cerebraun** — `src/lore/cerebraun.md`, `src/lore/cerebraun-hegemony.md`,
+- [x] ~~**Cerebraun** — `src/lore/cerebraun.md`, `src/lore/cerebraun-hegemony.md`,
   `src/lore/planets/meridian.md`, `src/lore/planets/sentinel.md`,
   `src/characters/sohrel.md`, `tavesh.md`. Voice: **the Hegemony's filing**,
   the Prime Ganglion's office's register (*formally noted*, *reserved*), the
   three-part answer, the second line beneath that reads as routine caution,
   and the skin-display channel no transcript carries. The Union–Hegemony
   arrangements stay unpublished, the Sentinel's authorship unsettled, and the
-  Hegemony's own dating of anything is not held.
-- [ ] **Krenyi** — `src/lore/krenyi.md`, `src/glossary/krenyi.md`,
+  Hegemony's own dating of anything is not held.~~ — **drafted 26 October 2026** (Opus, the weekly pass,
+  stage 3c, the line being a filing; PR #1536):
+  `src/codex/what-the-limbs-already-were.md`, by Essaran, an officer of the
+  Prime Ganglion's office who drafts its filings to outside parties
+  (`src/characters/essaran.md`, *they*), the fourth Cerebraun the record names
+  and not Sohrel or Tavesh. The office's filing, under its seal and, once,
+  the drafting officer's name; every item in three parts, lines beneath three
+  items and the close, three passages marked as given in display and *not
+  carried*; the history read limbs first and the voice after. No year in any
+  reckoning, no population, the Union arrangements unpublished, the
+  Sentinel's authorship reserved and open. Title card made (stamp FORMALLY
+  NOTED). The section *The Cerebraun history, Essaran* at the top of this
+  file records the choices.
+- [x] ~~**Krenyi** — `src/lore/krenyi.md`, `src/glossary/krenyi.md`,
   `src/characters/syra.md`, `ilvane.md`, `arashobal.md`, `toval.md`,
   `src/codex/the-cloth-as-taught.md`. Voice: **in their own calendar**, in the
   material form. They withhold the *placing*, so the entry gives history and
@@ -250,48 +2459,236 @@ same rule:
   conversion between their calendar and UCSD (Toval's page names *the Corps'
   conversion* and gives no figures), so before this entry either the
   conversion is defined (a definition, Opus's) or its dates stay in the Krenyi
-  reckoning, unconverted and marked.
+  reckoning, unconverted and marked.~~ — **drafted 21 October 2026** (Fable,
+  by the daily Fable fill; taken ahead of the Cerebraun line at the fill's
+  brief; PR #1414): `src/codex/what-still-does-work.md`, by Sevrane, a Krenyi formerly
+  of the Star Rangers, corps and rank withheld at her asking
+  (`src/characters/sevrane.md`). The second shape was taken, no conversion
+  defined: every figure is in the Krenyi count, unconverted and marked so by
+  the receiving desk; the count's beginning and its unit are withheld by the
+  author as a placing, and no count is set beside any event the record dates
+  in UCSD, including her own joining, so nothing in the entry fixes a
+  conversion. A history as the Krenyi keep one, what still does work: the
+  oldest kept thing a gap, two figures with nothing at either; a rounded
+  figure withdrawn; the blood given to a human; a Champion written up
+  afterwards; her going, her rank gone from speech, one colleague seen out,
+  and the placing declined in words. No homeworld, no origin, no first Krenyi
+  in the Corps. Sevrane's portrait was filed 23 October 2026 from round 2 of
+  `images.md` § 25, and the entry's title card was made the same day.
 - [ ] **Ollune** — `src/lore/ollune.md`, `src/lore/planets/cirrane.md`,
   `src/glossary/ollune.md`, `src/characters/ilyare.md`. Voice: **the far word and the near word**, terms
   drafted to hold between parties who cannot confer, and a first contact filed
   in the alarm vocabulary. When their procedure entered the Federation's
   (*generations ago*) stays undated.
-- [ ] **Ovruhn** — `src/lore/ovruhn.md`, `src/characters/vhen.md`. Voice:
+- [x] ~~**Ovruhn** — `src/lore/ovruhn.md`, `src/characters/vhen.md`. Voice:
   **chorus-keeping**, a record kept in living memory and retold together, loss
-  mourned in the register the music keeps. Thavren has no page.
+  mourned in the register the music keeps. Thavren has no page.~~ —
+  **drafted 23 October 2026** (Fable, by the daily Fable fill; taken ahead of
+  the Cerebraun and Ollune lines at the fill's brief):
+  `src/codex/the-quiet-has-no-far-side.md`, by Mhoren, a keeper of the oldest
+  chorus of Thavren (`src/characters/mhoren.md`), not Vhen, whose
+  meeting-chorus keeps the loud people and not the Ovruhn (the lore page's
+  *history is the thing the oldest chorus still carries*). Rendered by the
+  Archive's translation desk at one recital, by consent, on the Vhen
+  precedent; `library: "Circulating and scattered holdings"`, no archival
+  master. A history with a near edge, kept only while a living voice holds
+  it: the fire heard before it was lit, the first wrong ring, the climbers who
+  found the quiet, the three days, the chorus's long yes, the ones in the
+  quiet now; no year anywhere, the membership interval kept at *unhurried*,
+  no first Ovruhn in Federation service or the Corps named, Thavren given
+  nothing the people's page does not hold. The two places the under-song
+  went into the register for loss are marked and not rendered. The title
+  card is made; Mhoren's portrait was filed 23 October 2026 from round 2 of
+  `images.md` § 28, cropped to keep the legs out of frame. The section
+  *The Ovruhn history, Mhoren* at the top of this file records the choices.
 - [ ] **Verdani** — `src/lore/verdani.md`, `src/lore/planets/verdance.md`,
   `src/lore/greenward-habitat.md`, `src/characters/isren-farrowkin.md`.
   Voice: **the Fourfold Accord**, one Verdani position made from four
   governments, argued from specifics, counted in local years. Mind the open
   question below on the reciprocal instrument's year.
-- [ ] **Prismeri** — `src/lore/prismeri.md`, `src/lore/planets/prismere.md`,
-  `src/codex/plates-of-the-prismeri.md` (a human naturalist's plates). Voice:
+- [x] ~~**Prismeri** — `src/lore/prismeri.md`, `src/lore/planets/prismere.md`,
+  `src/codex/plates-of-the-prismeri.md` (a human naturalist's plates),
+  `src/characters/isserith.md`. Voice:
   **the astrogation guilds**, a life read across First Wings and Full Wings.
-  No Prismeri has a page yet, so the author is the first the record names.
-- [ ] **Ilveth** — `src/lore/ilveth.md`, `src/characters/suvra-kel.md`.
+  The first Prismeri the record names, Isserith (22 October 2026), is First
+  Wings and no guild member, so the author is still to be named: a Full Wings
+  reader of the guilds, the second Prismeri the record names, and not
+  Isserith, whose page is written so as not to foreclose this entry.~~ —
+  **drafted 23 October 2026** (Fable, by the daily Fable fill; taken ahead of
+  the Cerebraun, Ollune and Verdani lines at the fill's brief):
+  `src/codex/two-points-in-one-life.md`, by Orisseth, a Full Wings reader of
+  an astrogation guild of Prismere, formerly a First Wings scout
+  (`src/characters/orisseth.md`), the second Prismeri the record names and
+  not Isserith. Given at a Survey Corps confirmation table on Prismere,
+  hanging, in the working rendering the guild's confirmations come in;
+  `library: "Survey Archive, Threshold Station"`, the Sevrane pattern. A
+  history read as a guild reads a life: First Wings the forest (the hang,
+  the curfew, the lens, the kinship records), the shell (the first readers
+  going up into the haze; the trigger withheld with a reader's reason),
+  Full Wings (the survey that counted the people twice, the undated charter
+  membership, the compact that runs one way, the postings with nothing to
+  hang from), then one life across both forms and a correction set against
+  the record at the close. Every interval by the form of the one who saw it
+  and nothing by a year; no guild named; choice 4 of *Non-humanoid peoples
+  in the Corps* untouched. The title card is made; Orisseth's portrait
+  failed the photograph test in both rounds of `images.md` § 29 on
+  23 October 2026 and was filed as a render the same day at Dermot's
+  *"Allow a render-style portrait on the Prismeri pages"*. The section *The Prismeri history,
+  Orisseth* at the top of this file records the choices.
+- [x] ~~**Ilveth** — `src/lore/ilveth.md`, `src/characters/suvra-kel.md`.
   Voice: **written in warmth**, the signalling vanes, a word that costs a
-  calorie. Sardain has no page.
-- [ ] **Pelagene Littoral** — `src/lore/pelagene-littoral.md`,
+  calorie. Sardain has no page.~~ — **drafted 24 October 2026** (Fable, by
+  the daily Fable fill; taken ahead of the Cerebraun, Ollune and Verdani
+  lines at the fill's brief; PR #1444): `src/codex/shown-to-the-sky.md`, by
+  Idrun Hesk, a sealer of a buried working floor on Sardain
+  (`src/characters/idrun-hesk.md`), the second Ilveth the record names and
+  not Suvra Kel. Given in the warm-write, outside, at night, at her asking,
+  to a Survey Corps reader with an imager that passes the thermal band and
+  decides nothing; the warm-write is on file and the Archive cannot read it,
+  and what is filed is her own click-speech gloss, with three passages
+  warm-written and not glossed, marked and not rendered;
+  `library: "Survey Archive, Threshold Station"`, the Sevrane pattern. A
+  history as a ledger of what was spent: the first wall, the going down
+  after old warmth, the stars counted and not wanted, the courtesy of not
+  answering a body, the three nights the landing party burned on the ice,
+  the faces answered by mistake, the Ilveth held to click-speech in warm
+  hulls, the ladder explained from the inside, and the sky as the reason.
+  No year in any reckoning; the landing and the contact undated; no
+  polity, Federation standing, trade, lifespan or name for themselves
+  asserted; Sardain given nothing the people's page does not hold. The
+  title card is made; the portrait prompt is `images.md` § 31, not
+  generated. The section *The Ilveth history, Idrun Hesk* at the top of
+  this file records the choices.
+- [x] ~~**Pelagene Littoral** — `src/lore/pelagene-littoral.md`,
   `src/characters/mira-of-brine.md`. Voice: **the original is the document**:
   every human word for their medium is a translation made early, and the
-  entry keeps that visible. Nerath has no page.
-- [ ] **Serephine Dunekin** — `src/lore/serephine-dunekin.md`,
+  entry keeps that visible. Nerath has no page.~~ — **drafted 25 October
+  2026** (Fable, by the daily Fable fill; taken ahead of the Cerebraun, Ollune
+  and Verdani lines at the fill's brief; PR #1486):
+  `src/codex/where-it-was-put.md`, by Vela of the Seam, a Pelagene Littoral of
+  the Star Rangers posted to Threshold Station
+  (`src/characters/vela-of-the-seam.md`), the second Pelagene the record names
+  and not Mira of Brine. Written by the author in the Archive's working
+  language in her own humid section, the desk's reader sent down to her;
+  `library: "Survey Archive, Threshold Station"`, the Sevrane pattern. A
+  history given under the record's own early words, *water*, *littoral*,
+  *brine*, *fire*, *fix*, *hydration*, *season*, *century*, each left standing
+  where the first filers put it and marked in italics, none replaced, no
+  original supplied; under each, what it was set beside and which way it has
+  moved since, by rate and direction and never by where it was; why her people
+  let the words stand (they expected them to be revised, as every reading is);
+  three words of hers for the Archive at the close, marked revisable. No year
+  in any reckoning; no Pelagene word, language, settlement, polity, Federation
+  standing or contact date asserted; *Nerath* left unmarked by the author as a
+  word of unknown ownership; Nerath given nothing the people's page does not
+  hold. The title card is made (stamp REVISABLE); the portrait prompt is
+  `images.md` § 36, filed 26 October 2026. The section *The Pelagene history, Vela of
+  the Seam* at the top of this file records the choices.
+- [x] ~~**Serephine Dunekin** — `src/lore/serephine-dunekin.md`,
   `src/characters/sethka-ru.md`. Voice: **the exposure window**, acting when
   conditions permit, as Sethka Ru's file method records. The *leave as
   absences* ruling on their language channel stands, so the entry renders no
-  Serephine speech.
-- [ ] **Veyr Basaltborn** — `src/lore/veyr-basaltborn.md`,
+  Serephine speech.~~ — **drafted 25 October 2026** (Fable, at Dermot's
+  *"Yes, start the Serephine Dunekin history ... on Fable"*; taken ahead of
+  the Cerebraun, Ollune and Verdani lines at his word; PR #1497):
+  `src/codex/read-at-the-next-margin.md`, by Kesta Ul, a Serephine Dunekin
+  formerly of the Star Rangers, at home on Kharis Belt IV
+  (`src/characters/kesta-ul.md`), the second Serephine the record names and
+  not Sethka Ru. Written by the author in the Archive's working language, in
+  parts, each in one of the two hours a day her people are open, headed dawn
+  or dusk, sent as written and joined by nobody; `library: "Survey Archive,
+  Threshold Station"`, the Sevrane pattern (the rolls of former officers). A
+  history given as the shape of a day and refused a length: the two lethal
+  hours and a history with no middle; the thing heavy enough to be slow; the
+  mirrors, the furnace nobody stands beside and the melt read at the next
+  margin; the swing run on; what a closed body cannot do; her service in the
+  Corps and the day she read finished; the patience misread; the stations
+  with no sky. No Serephine speech or word rendered; no year in any
+  reckoning; the contact, the polity, whose reading opens a window, the
+  role-mark and what is done at dusk all left unsaid; open choice 3 of
+  `species-design.md` (who keeps the lethal hours) untouched. The title
+  card is made (stamp IN PARTS); the portrait prompt is `images.md` § 39,
+  filed 26 October 2026. The section *The Serephine history, Kesta Ul* at the top
+  of this file records the choices.
+- [x] ~~**Veyr Basaltborn** — `src/lore/veyr-basaltborn.md`,
   `src/characters/qiren-tal.md`. Voice: **precision fought for**, fire handed
-  to them free. The same language-channel ruling stands.
-- [ ] **Meridian sapients** — `src/lore/planets/meridian.md`,
+  to them free. The same language-channel ruling stands.~~ — **drafted
+  25 October 2026** (Fable, at Dermot's *"Yes, start the Veyr Basaltborn and
+  Meridian sapients histories on Fable"*; taken ahead of the Cerebraun, Ollune
+  and Verdani lines at his word): `src/codex/what-it-will-carry.md`, by Oshek
+  Var, a Veyr Basaltborn of the Star Rangers, a thermal transit specialist by
+  their own word, posting withheld at their asking
+  (`src/characters/oshek-var.md`), the second Veyr the record names and not
+  Qiren Tal. Written by the author in the Archive's working language, in
+  parts, each closed by the author's own rating, what it will carry and where
+  it was struck; `library: "Survey Archive, Threshold Station"`, the Sevrane
+  pattern. A history as the Veyr rate a thing: the fire nobody's name is on,
+  the first rating that held, a ground never at rest, the margin and what an
+  overstated one costs, a body that is a truss, the fight with no opponent and
+  no moment, where the Veyr are poor, the Corps and the one who would not sign
+  (Qiren's file, deferred to and not added to), and what the account itself
+  will carry. No year in any reckoning; no Veyr word, language, polity, social
+  order, Federation standing, contact date or own mark asserted; nothing on
+  Veyr-3 supplied beyond the people's page. The title card is made (stamp
+  RATED); the portrait prompt is `images.md` § 40, filed 26 October 2026. The section
+  *The Veyr history, Oshek Var* at the top of this file records the choices.
+- [x] ~~**Meridian sapients** — `src/lore/planets/meridian.md`,
   `src/lore/planets/sentinel.md`, `src/characters/sixth-course.md`. Voice:
   **claw-percussion and the water column**, a council's petition carried in
   its exact shape. The settlers' year stays unfixed, as the record declines to
-  fix it, and the Sentinel's authorship stays open.
-- [ ] **Spiralites** — `src/lore/planets/corryn.md`,
+  fix it, and the Sentinel's authorship stays open.~~ — **drafted 25 October
+  2026** (Fable, at Dermot's *"Yes, start the Veyr Basaltborn and Meridian
+  sapients histories on Fable"*): `src/codex/what-came-in-the-water.md`, the
+  council of the Long Shelf's petition, struck by Second Outwork, who strikes
+  for the council (`src/characters/second-outwork.md`), the second Meridian
+  person the record names and not Sixth Course. Carried on the relay station's
+  channel in its exact shape at the council's asking, the strike and the water
+  rendered separately, the channel's second renderings kept in brackets;
+  `library: "Survey Archive, Threshold Station"`, the Sevrane pattern. A history
+  reckoned in courses laid and never in years: the low courses heard and not
+  addressed; the two surveys the city struck to and filed as weather; the
+  terms with the ones who count differently; the deep beds struck about four
+  times; the settlers' anchor survey as the one strike ever answered from above
+  the water, placed in no course; the 2828 petition and the comparison's
+  finding in the council's own words; the authorship question not put and not
+  answered; the petition at the close that the shape be kept. The settlers'
+  year unfixed, the Sentinel's authorship open, the Hegemony's dating not
+  held, no Meridian name, word or pronoun supplied. The title card is made
+  (stamp EXACT SHAPE); the portrait prompt is `images.md` § 41, filed 26 October 2026.
+  The section *The Meridian history, Second Outwork* at the top of this file
+  records the choices.
+- [x] ~~**Spiralites** — `src/lore/planets/corryn.md`,
   `src/lore/halvern-combine.md`. Voice: **electromagnetic pulse**, habitats
   tuned to the Carillon's rings. No Spiralite has a page yet; the entry must
-  not settle the colony's standing.
+  not settle the colony's standing.~~ — **drafted 27 October 2026** (Fable,
+  the last unticked line in order after the Ollune and Verdani lines, which
+  are the far word and the Accord and so Opus's by their mode):
+  `src/codex/beside-the-ringing.md`, by Inner Turn, a Spiralite of Corryn
+  Prime who keeps the inner turn of a habitat tuned to the Carillon
+  (`src/characters/inner-turn.md`, no pronoun supplied), the first Spiralite
+  the record names. The one entry of the series the Archive did not ask for:
+  a telling in pulse, said beside the Carillon's ringing *so whoever keeps
+  the count will find it*, recorded by the Corryn system's own listeners
+  among their recordings of the Carillon, carried in the local literature
+  the record already reads, and rendered by the translation desk as a
+  working rendering (arithmetic first, the ringing's count; then the
+  sequence's own teaching), each part opened by a figure of the ringing
+  marked and not rendered, two shapes unplaced and marked;
+  `library: "Survey Archive, Threshold Station"`, the Sevrane pattern. A
+  history as the people keep one: said beside the ringing and found at the
+  return; the ringing before everything, asked for its count and nothing
+  else; the turns built to it and the inner turn kept clean; a new one
+  answered until it keeps a count, which is the people's rule for who is
+  somebody; the unkept thing that began in the bands, kept no count and
+  widened; the quiet smaller and not gone. No year in any reckoning, no
+  return set beside any dated event, so no conversion; the unkept identified
+  with nothing by the author and with the colony by the record alone; nobody
+  speaks for the people, by the author's word; the Carillon's question left
+  as the Corryn entry leaves it; the colony's standing case moved nowhere,
+  and whether anyone on Corryn Prime read the sequence not held. The title
+  card is made (stamp UNASKED); no portrait prompt, since the people have no
+  body sheet. The section *The Spiralite history, Inner Turn* at the top of
+  this file records the choices.
 
 Not on the list, and why: the **Doreth** have one sentence on Aspenar's page
 and no page of their own (add a line when one exists); the **Levrils** are
@@ -479,7 +2876,7 @@ Settled by Fable under the dilemma-only rule, each his to overrule:
 Not done: no portrait generated (desktop); no intake file for the day, the
 record of the draft being this entry and the PR.
 
-## A Chthonari Ranger, Kettsa — Dermot's direction of 19 October 2026 — DRAFTED same day on Fable, choices named in the PR; one line open
+## A Chthonari Ranger, Kettsa — Dermot's direction of 19 October 2026 — DRAFTED same day on Fable, choices named in the PR; the one open line SETTLED BY FABLE 26 October 2026 (A, his to overrule)
 
 Dermot, 19 October 2026: *"start a Chthonari Ranger in the Engineering Corps
 now on Fable (page plus portrait prompt)"*, filling the worklist line below.
@@ -535,6 +2932,14 @@ members (the one who left Thrum on Eden, `thrum.md`; the one who brought
 Thrum to Drithane in 2827, S02E04C01) are rendered *she* under the earlier
 usage, are not Kettsa, and stay unidentified.
 
+**(A), settled by Fable 26 Oct 2026, his to overrule.** The section itself
+says it is not a dilemma and the page stands without it, so under the
+dilemma-only rule the recommendation is the answer: the chapter names nobody,
+the page claims no chapter, and identifying the two would assert a posting and
+a first appearance no page needs, against *explain the epistemology, never
+invent the fact*. A chapter that needs Kettsa at Eden's Passage proposes B in
+its own PR, revising the page and S10E01C07's cast together.
+
 ## Arashobal, a Krenyi chief of staff — raised 17 October 2026, DRAFTED same day, all readings ruled
 
 `intake-2026-10-17.md`. Drafted from Dermot's note as
@@ -569,7 +2974,7 @@ Chapter ids allow two digits (`s00`–`s99`), and seasons 90–99 are reserved f
 
 ## Dress, ornament and surface colour of the non-human peoples — `civilian-dress.md`, *Peoples in their own media*, 14 October 2026 — RULED same day, all as recommended
 
-At his two questions of 14 October (*"Dress codes, styles and ornamentation for non-humanoid peoples"*; *"Skin or surface colour variations in non-humanoid peoples"*), each people was worked out from the record, line by line derived or proposed, with principle 15 proposed as the general rule. Five choices are put to him there as options with recommendations: (1) the Pandoid coat, grey or black-and-white markings, A recommended; (2) the four Chthonari portraits alike, vary at the next re-roll or keep one carapace for the people, A recommended; (3) whether a Cerebraun's resting tone is individual or regional, A (individual) recommended; (4) the Pelagene's own role medium, a carried object or a skin display, A (object) recommended; (5) a Verdani token, none with the reason stated or a worn or grown one, A (none) recommended. The proposals stand as recommended until he rules.
+At his two questions of 14 October (*"Dress codes, styles and ornamentation for non-humanoid peoples"*; *"Skin or surface colour variations in non-humanoid peoples"*), each people was worked out from the record, line by line derived or proposed, with principle 15 proposed as the general rule. Five choices are put to him there as options with recommendations: (1) the Pandoid coat, grey or black-and-white markings, A recommended; (2) the four Chthonari portraits alike, vary at the next re-roll or keep one carapace for the people, A recommended; (3) whether a Cerebraun's resting tone is individual or regional, A (individual) recommended; (4) the Pelagene's own role medium, a carried object or a skin display, A (object) recommended; (5) a Verdani token, none with the reason stated or a worn or grown one, A (none) recommended. ~~The proposals stand as recommended until he rules.~~ Ruled the same day, all five as recommended (`civilian-dress.md`, *His choices — ruled 14 October 2026*, his *"All approved as recommended. Sounds good."*); the stale line corrected 26 October 2026.
 
 ## Peoples and settlements the record names but nobody yet lives in: a worklist, raised 14 October 2026, OPEN, fill when a chapter needs one
 
@@ -578,32 +2983,35 @@ Dermot asked, 14 October 2026: *"Any other people groups that seem under represe
 **Federation peoples with full lore and nobody to speak for them** (no character, no POV):
 - [x] ~~**Mnemari**: `src/lore/mnemari.md`, with no home-world page (Ilenne).~~ — **filled 19 October 2026** (Fable, PR named in the section *A Mnemari treaty-witness, Ulessa* above): `src/characters/ulessa.md`; the portrait waits on a body design, `images.md` § 20. Ilenne still has no page. *Update, same night:* Ilenne's page and the Mnemari body landed at his *"1 A"* (section above); the portrait prompt is Fable's.
 - [x] ~~**Ollune**: `src/lore/ollune.md`, `src/lore/planets/cirrane.md`.~~ — **filled 20 October 2026** (Fable, at Dermot's *the Ollune line*; the section *An Ollune marker of the crossing, Ilyare* above records the choices): `src/characters/ilyare.md`, at home in Freyari and in no uniform, so the choice-3 absence stands; portrait prompt `images.md` § 21, not generated.
-- [ ] **Prismeri**: `src/lore/prismeri.md`, `src/lore/planets/prismere.md`. They are seen only through Halle Ostrander's drawings.
+- [x] ~~**Prismeri**: `src/lore/prismeri.md`, `src/lore/planets/prismere.md`. They are seen only through Halle Ostrander's drawings.~~ — **filled 22 October 2026** (Fable, by the daily Fable fill; the section *A Prismeri glass-fuser, Isserith* above records the choices; PR #1421): `src/characters/isserith.md`, a First Wings Prismeri of a lumenspire settlement on Prismere, the settlement's glass-fuser, for whom the Second Emergence has not come; at home, in no guild and on no posting, so choice 4 of *Non-humanoid peoples in the Corps* below stays open and the *A Prismeri on a Corps posting* line stays unticked; portrait prompt `images.md` § 26, filed 23 October 2026 as a render at Dermot's *"Allow a render-style portrait on the Prismeri pages"*, after two rounds failed the photograph test. Before this page the record had placed one Prismeri in prose, unnamed: Prismere's delegate in *Nobody Present*, Full Wings, on the floor.
 
 **Peoples under a power not their own:**
-- [ ] **Corryn**: the Spiralites and the Imperium-remnant human colony (`src/lore/planets/corryn.md`) have no characters. The colony's charter story is ready settlement material.
+- [x] ~~**Corryn**: the Spiralites and the Imperium-remnant human colony (`src/lore/planets/corryn.md`) have no characters. The colony's charter story is ready settlement material.~~ — **the colony half filled 23 October 2026** (Fable, by the daily Fable fill; the section *A keeper of the shielding on Corryn Prime, Oriane Kessel* above records the choices): `src/characters/oriane-kessel.md`, a colony-born keeper of a settlement's electromagnetic shielding, at home in 2826 UCSD, never off-world, in a settlement the record does not name; grounded only in the Corryn, Combine, Imperium, Protocols and *What Nobody Certifies* pages and the 2796 timeline entry, the rest marked absent; portrait prompt `images.md` § 30, filed 23 October 2026. **The Spiralite half stays unfilled on purpose**: who speaks for the Spiralites is choice 5 of the social-order section (A, recommended: not established until a chapter takes the Corps to Corryn Prime), `contact-design.md` has no meeting on record, and the page meets no Spiralite. The standing case is untouched.
 
 **Human peoples and places with pages and no people:**
-- [ ] **The Commonwealth and New London**: two pages, no character.
-- [ ] **Earth in the present**: three Codex authors, no chapter set there in 2826, and no Earth-resident POV.
-- [ ] **Winterbourne** and **Saltmere**: one page each, no character.
+- [x] ~~**The Commonwealth and New London**: two pages, no character.~~ — **filled 24 October 2026** (Fable, by the daily Fable fill; the section *A clerk of the Commonwealth's correspondence on New London, Winifred Adebayo* above records the choices; PR #1445): `src/characters/winifred-adebayo.md`, a New London-born clerk of the Commonwealth secretariat who keeps the association's correspondence, the writing-to that is its only membership test, the archive comparisons and the standing invitation to the Celtic Union, renewed in her hand and unanswered; at home at Earth–Moon L5 in 2826 UCSD, never off the habitat; grounded only in the two pages and what they link, the rest marked absent; portrait prompt `images.md` § 32, filed 24 October 2026. The line was read as a person of the Commonwealth at home on New London: the record's two other New Londoners, Luke Valerius (born there, a Ranger far from home) and Rosamund Hallam (a Codex author, her page after this line was written), are named on the new page and are not of the Commonwealth's work.
+- [x] ~~**Earth in the present**: three Codex authors, no chapter set there in 2826, and no Earth-resident POV.~~ — **Paid 26 October 2026 by S01E00C10 *Correction Applied*** (Dermot's *Yes, start two extra Fable jobs now from the record*, to the offer of this line): the Sceir Light on the shore below Threshold Station, late summer 2826, in the POVs of its attendant Nuala Beirne, who is of Earth and already in S01E01C03 without a block or a page, and an unnamed Lights Board inspector only. Six readings settled at Fable, his to overrule (`intake-2026-10-26.md`): the line read, after PR #1405 put Threshold on Earth, as a 2826 chapter whose POV holder lives on Earth rather than is posted to it; Beirne over an Earth Standards Office officer, Venice or a preserve; the slot, S01E00, a season before Episode 1; the second head an unnamed Board inspector over Aldera or a Threshold cadet; the sea's slow rise shown as three datum plates on the gauge steps and no figure; the correction's direction withheld. Left open: whether Beirne gets a character page (recommended: yes, next, on the Holm precedent); **settled 27 October 2026 on the recommendation** (Fable): `src/characters/nuala-beirne.md`, grounded only in S01E01C03 and S01E00C10 and the pages they link, the rest marked absent; no portrait prompt yet, on the Holm precedent, where the prompt followed the page at his word. The three Codex authors on Earth (Adair, Quaile, Ansell) are untouched.
+- [x] ~~**Winterbourne** and **Saltmere**: one page each, no character.~~ — **the Winterbourne half filled 24 October 2026** (Fable, by the daily Fable fill; the section *A shepherd of the Marlbrook parish flock on Winterbourne, Hester Aldous* above records the choices): `src/characters/hester-aldous.md`, a Marlbrook-born shepherd who keeps the Marlbrook parish flock on the high down, where the turf is a product of the sheep and goes to scrub within a decade if the flock is lost; at home in the Albion system in 2826 UCSD, never off-world; grounded only in the planet page and the pages that link or cite it, the rest marked absent; portrait prompt `images.md` § 35, filed 24 October 2026. Winterbourne was taken over Saltmere because its page grounds a trade, a parish and a record and Saltmere's names no city; the Saltmere half is split out below so it is not lost.
+- [x] ~~**Saltmere**: one page, no character. A keeper of a mooring tower, or the person an aquabot escalates a finding to, would ground in the page as it stands; Sofia Santos on Thalassa stands beside its engineering but is not of Saltmere.~~ — **filled 25 October 2026** (Fable, by the daily Fable fill; the section *A keeper of a mooring tower on Saltmere, Hollis Orme* above records the choices; PR #1488): `src/characters/hollis-orme.md`, a Saltmere-born keeper of one mooring tower, the person its aquabots surface to with a finding they will not certify, who keeps the tension log that is the only tide gauge his world has; at home in the Annwyn system in 2826 UCSD, never off the water; grounded only in the planet page and the pages that link or cite it, the rest marked absent; portrait prompt `images.md` § 37, filed 26 October 2026. The two offers on this line turned out to be one person, since on the planet's page the finding surfaces at the tower.
 
 **Peoples with one character and no home-world page** (a plain gap, not ruled anywhere):
-- [ ] **Krenyi**: three characters and nine POV chapters, but no homeworld page.
-- [ ] **Ovruhn** (Thavren), **Ilveth** (Sardain), **Pelagene** (Nerath), **Serephine** (Kharis Belt IV), **Veyr Basaltborn** (Veyr-3): one character each, no home-world page. Further named Ovruhn are explicitly invited (see the Ovruhn entry below). The Veyr and Serephine *leave as absences* ruling covers their language channel only.
-- [ ] **Verdance**: one Verdani character, but the planet holds four civilisations.
+- [x] ~~**Krenyi**: three characters and nine POV chapters, but no homeworld page.~~ — **answered in-world, not a gap** (noted 31 October 2026 by the gap sweep): `src/lore/krenyi.md`, *No interest in being placed*, says that a homeworld offered as an explanation is the one use of the past the Quiet-Built refuse outright, so the absence is the record's own and stays marked.
+- [x] ~~**Ovruhn** (Thavren), **Ilveth** (Sardain), **Pelagene** (Nerath), **Serephine** (Kharis Belt IV), **Veyr Basaltborn** (Veyr-3): one character each, no home-world page. Further named Ovruhn are explicitly invited (see the Ovruhn entry below). The Veyr and Serephine *leave as absences* ruling covers their language channel only.~~ — **filled 26 October 2026** (Opus, by the weekly pass, one line a week at Dermot's 19 October direction): `src/lore/planets/thavren.md`, `sardain.md`, `nerath.md`, `kharis-belt-iv.md` and `veyr-3.md`, one home-world page each, each grounded only in its people's entry, the people's character pages and Codex history, and the design notes, with the rest marked absent in the Archive's voice. No star, system or catalogue number is named for any of the five, since no page gives one. Thavren alone is a Federation member world; the other four have no polity or Federation standing on record and their pages say so. Kharis Belt IV is filed as a *World*, not a planet, because nothing on record says what kind of body it is or what *Belt* names. Each people's page now links its world, and Mhoren's page no longer says Thavren has no page. Further named Ovruhn stay invited, and the language-channel ruling is untouched.
+- [x] ~~**Verdance**: one Verdani character, but the planet holds four civilisations.~~ — **filled 25 October 2026** (Fable, by the daily Fable fill; the section *A tidewright of the Fenmarch Republic on Verdance, Meril Duskkin* above records the choices): `src/characters/meril-duskkin.md`, a fenland-strain Verdani of the Fenmarch Republic's Tidewrights' Guild, who keeps one flood-gate across a fen channel on the flood cycle a stilted city depends on, in the dim light under marsh mist his kinbeds were bred for and cannot leave; at home in the Calyx system in 2826 UCSD, in no delegation and in no room; grounded only in the Verdance and Verdani pages and the pages that link or cite them, the rest marked absent; portrait prompt `images.md` § 38, filed 26 October 2026. The Fenmarch Republic was taken because the planet page's filed illustration already shows its flood-gate, at Dermot's 12 October ruling; the Stonewake Dominion and the Aurelin Herdlands still have nobody, the Herdlands by the 14 October ruling that holds the herd back, so the planet's four civilisations now have people in two. *Update, 26 October 2026:* the Stonewake Dominion's share filled (Fable; the section *A Deep Clan right-holder of the Stonewake Dominion on Verdance, Tavin Ledgekin* above records the choices): `src/characters/tavin-ledgekin.md`, a high-terrace Verdani of one of the Dominion's Deep Clans, who holds with his lineage the right to take mineral from one stretch of the high terraces, under the unfiltered highland sun his pale kinbeds were bred to reflect; at home in the Calyx system in 2826 UCSD, in no assembly and in no room; grounded only in the Verdance and Verdani pages and the pages that link or cite them, the rest marked absent; portrait prompt `images.md` § 44, filed 26 October 2026. Three of the four civilisations now have a person; the Aurelin Herdlands alone have nobody, and stay held back by the 14 October ruling until a chapter needs a herd.
 
 **Peoples the record says serve in the Corps, or could, with no Ranger on record** (added 14 October 2026 from `species-design.md`, *In the Corps*):
 - [x] ~~**A Chthonari Ranger**: `chthonari.md` and the Federation page say Chthonari are disproportionately represented in the Engineering Corps' fold-scaffold specialization, and name Chthonari recruiters, but no Chthonari Ranger is named. Tsikk, Tekka, Tikket and Kattik are a Federation contractor crew.~~ **Filled 19 October 2026** on Fable at Dermot's direction: Kettsa, Senior Officer, Engineering Corps, fold-scaffold specialization, the Earth–Sun L5 fold-staging zone, 2826 UCSD (`src/characters/kettsa.md`; portrait prompt `images.md` § 19, not generated; the section *A Chthonari Ranger, Kettsa* above records the choices; PR #1362).
-- [ ] **An Ovruhn Ranger**: `ovruhn.md`, *In the Corps*, describes Ovruhn Rangers in structural survey, search, acoustic watch and disaster mass care; the one named Ovruhn, Vhen, is a chorus keeper on Thavren. This line is the Corps half of the Ovruhn entry's *"any Corps character"*.
-- [ ] **A Prismeri on a Corps posting**: guild astrogators do Survey Corps fold-route confirmation under the compact, and Prismeri contracts name *Ranger liaison postings*, but no Prismeri individual is on record (the *Federation peoples* Prismeri line above is the people as a whole; this one is the posting). Whether such a posting is a Ranger or a seconded guild member is choice 4 in that section.
-- [ ] **A Verdani in or beside the Corps**: Verdani need only full-spectrum light, which Ranger vessels already carry, and Isren Farrowkin sponsored the Survey Corps data-sharing proposal, but no Verdani Ranger is on record.
+- [x] ~~**An Ovruhn Ranger**: `ovruhn.md`, *In the Corps*, describes Ovruhn Rangers in structural survey, search, acoustic watch and disaster mass care; the one named Ovruhn, Vhen, is a chorus keeper on Thavren. This line is the Corps half of the Ovruhn entry's *"any Corps character"*.~~ **Filled 24 October 2026** (Fable, by the daily Fable fill; the section *An Ovruhn Ranger, Rhuven* above records the choices): Rhuven, Field Officer, Survey Corps, Meteorology Branch, the acoustic observer of a world with weather the record does not name, posted alone, 2826 UCSD (`src/characters/rhuven.md`; portrait prompt `images.md` § 34, not generated). The acoustic-watch line of the four was taken because it is the one the record already gives a branch and a doctrine (`star-rangers-survey-corps.md`, the Meteorology Branch's locally posted observers); which corps holds search and rescue, and which the Ovruhn mostly join, stay not established.
+- [x] ~~**A Prismeri on a Corps posting**: guild astrogators do Survey Corps fold-route confirmation under the compact, and Prismeri contracts name *Ranger liaison postings*, but no Prismeri individual is on record (the *Federation peoples* Prismeri line above is the people as a whole; this one is the posting). Whether such a posting is a Ranger or a seconded guild member is choice 4 in that section. **Choice 4 was ruled A on 14 October and narrowed 29 October 2026** (Dermot, verbatim: *"Only the Academy would needed seconded or external faculty as instructors but would create a conflict of interests and neutrality if used for General Operations or Special Missions"*; `species-design.md`, choice 4): the line is fillable either as a sworn Prismeri Ranger on a field posting, or as a seconded guild member teaching at the Academy, never as a seconded member on a general operations or special purpose mission. Notes above that call choice 4 open are stale on this point.~~ **Filled 29 October 2026** (Fable, by the daily Fable fill; the section *A Prismeri instructor at the Academy, Essarith* above records the choices): Essarith, a Full Wings reader of an astrogation guild of Prismere, seconded under the compact as an instructor at the Survey Corps' college of the Academy, in the piloting and navigation school, 2826 UCSD; on the Corps' rolls as the guild's, not a Ranger, no rank and no tab (`src/characters/essarith.md`; portrait prompt `images.md` § 45, not generated). The Academy shape was taken over a sworn Ranger because every Prismeri off-world line on record is a guild reader under contract (the contracts' *Ranger liaison postings*, the readers who come back in *Two Points in One Life*) and no page has any Prismeri enlist; `prismeri.md` gains the ruling's sentence as an extension. A sworn Prismeri Ranger stays open, named absent on the page, and would be a field posting under the ordinary ladder.
+- [x] ~~**A Verdani in or beside the Corps**: Verdani need only full-spectrum light, which Ranger vessels already carry, and Isren Farrowkin sponsored the Survey Corps data-sharing proposal, but no Verdani Ranger is on record.~~ **Filled 25 October 2026** (Fable, by the daily Fable fill; the section *A Verdani Ranger, Elsha Rootkin* above records the choices): Elsha Rootkin, Deputy Officer, Survey Corps, Ecology Branch, on the planetary survey crew of a Survey vessel the record does not name, on a watered world it does not name, 2826 UCSD (`src/characters/elsha-rootkin.md`; portrait prompt `images.md` § 42, not generated). *In* the Corps rather than beside it, since a secondment is the shape choice 4 below reserves for the Prismeri and the record gives the Verdani no compact instrument for one; the Ecology Branch because its *habitable for* is the question the people's light budget already asks. One option is left for him in that section, the strain colour, with the canopy belt recommended.
 - [ ] **The corps of the four non-humanoid Rangers on record**: Mira of Brine, Qiren Tal, Sethka Ru and Suvra Kel each have a role and no corps or rank on their pages; fill when a chapter or portrait needs one, on the Veyr precedent of one plain seated tab until then.
 
 **The wider scales: lore with no prose** (added 19 October 2026 at Dermot's *"other concordants, membrane-universes, archclusters, formclusters and mathematical regimes"*, then his option (a)). A count on main that day: *Concordant* appears on 95 Archive pages and in 6 chapters, all of them the Solar System's own; the four universe pages under `src/lore/universes/` appear in no chapter; *archecluster* is on 36 pages and in 4 chapters, none set outside the local one. Each line below is prose (Fable's: a chapter, or a POV block in one) set at or reaching that scale, grounded only in its pages, with the rest marked absent.
-- [ ] **Another Concordant**: no page names one besides the Solar System's (`solar-system-concordant.njk`, `concordant-membranes.md`). A chapter that meets one needs a name first, and a name is a canon decision, so this line is skipped and brought to him as options until a page supplies one.
+- [x] ~~**Another Concordant**: no page names one besides the Solar System's (`solar-system-concordant.njk`, `concordant-membranes.md`). A chapter that meets one needs a name first, and a name is a canon decision, so this line is skipped and brought to him as options until a page supplies one.~~ — **RULED 28 October 2026: a Concordant Zone is written by its universe's name, *Deadwater's Concordant*, and carries no proper name of its own** (Dermot, verbatim *"Option 1: Deadwater's Concordant, zones named by their membrane"*, of three options drafted on Fable; the other two were *Comhréir na nDaoine Maithe*, the Union's word for Tír Tairngire's zone, and *Filinesse*, the Caomhari's). **The line's premise was wrong, and is corrected here:** the Solar System Concordant is the civil compact of 2543 UCSD, restyled the Concord in 2790, not a Concordant Zone (`solar-system-concord.md`: the Solar System sits *inside* one and is *not a small Concordant*), so the record named no zone at all, the home one included. Every zone edge inside our own universe lies a horizon or more away (`boundary-zones.md`, `concordant-membranes.md`), so the only zones a chapter can meet are a neighbouring universe's, and Deadwater's is the one a person can reach, by its single certified fold route, QSH never having worked there (`universes/deadwater.md`). Grounding: the registry *names what it meets* (`archecluster.md`); the record already writes *Tír na nÓg's own Concordant* (`universes/tir-tairngire.md`); and *there is no unclaimed interior* (`concordant-membranes.md`), so Deadwater's staged system lies in one zone. Commits the record to: a zone takes its universe's name in the possessive, never a proper name, because no observer can bound one from inside; our own zone stays unnamed, as the local archecluster does. Leaves open: how many zones any universe holds, and every zone edge. Nothing in `src/` changes until a page or chapter needs the phrase; the prose half of the line is now ready for Fable, set in Deadwater. — **The prose half paid 28 October 2026 by S01E00C12 *Left Blank*** (Fable, the same evening): the Deadwater platform's twenty-first return, early spring 2826, with a *Zone* line new on the sheet, in the POVs of the platform's Section Lead Agnete Solvang and Field Officer Benedek Rónai of the Archive Branch only; the platform leaves the line for the Archive, and the Archive on Threshold writes *Deadwater's*, the first zone other than the local one written into the record, by its universe's name and with no proper name, while the home sheets' lines stay blank. Seven readings settled at Fable, his to overrule (`intake-2026-10-28.md`): the phrase entering by the registry and not by a survey; 2826 and the S01E00 slot; two new named people with no pages yet, Sen's desk not used; the line left blank by the platform and filled at the Archive; the Medical Corps' column as initials with no word; Solvang at term with no reason given; the home lines blank, never *the local*. Left open there as options: character pages for the two (recommended: yes, next), and a lore line on the possessive convention citing the chapter (recommended: yes, Opus's, its own PR).
 - [x] **Deadwater**: `src/lore/universes/deadwater.md`, reached by the record's single certified route. The only membrane universe a person in the record can travel to, so the likeliest first. **Paid 20 October 2026 by S01E00C09 *Under Full Power*** (Dermot's *a Deadwater chapter*): a Survey Corps relief run by the certified route, late winter 2809, in Senior Karla Wender's and Star Captain Asteria Wessex's POVs only. Five readings settled at Fable, his to overrule (`intake-2026-10-20.md`): the pre-2810 Wender window and Asteria over a present-day Survey crew; the slot, S01E00; the year, 2809; the Medical Corps' word *radiation* shown on the 2809 list; the hull named, the sites and station not.
-- [ ] **Sí Gaoithe, Threnos-Omega and Tír Tairngire**: one page each under `src/lore/universes/`, met so far only as boundary observation. Fill as boundary observation from this side, never a crossing the pages do not license.
+- [x] ~~**Sí Gaoithe, Threnos-Omega and Tír Tairngire**: one page each under `src/lore/universes/`, met so far only as boundary observation. Fill as boundary observation from this side, never a crossing the pages do not license.~~ — **The Sí Gaoithe share paid 28 October 2026 by S01E00C11 *Nothing Taken*** (Fable, by the daily Fable fill; the line split below so the other two are not lost): a fairy-wind incident at a Sí Gaoithe boundary zone on a Union charter world the record does not name, late autumn 2826, in the POVs of the holding's keeper Donncha Ó Laoire and the post's Senior Éilis Ní Mhurchú only; the aftermath and the readings, nobody and nothing seen, the classification filed open. Six readings settled at Fable, his to overrule (`intake-2026-10-28.md`): Sí Gaoithe first of the three; the world unnamed rather than Drithane; the slot, S01E00; the year, 2826; two new named people with no pages yet; the strain-channel resolution logged after the event and never before. Left open there as options: character pages for the two (recommended: yes, next, on the Beirne precedent).
+- [x] ~~**Threnos-Ω**: `src/lore/universes/threnos-omega.md`. No page gives it a boundary zone, a route or a station on this side; every mention outside its own page is a reference case (the entropy horizon, predictive closure, the AUC economy), and its page cites *Threnos-Ω records* without saying how the Archive holds them. So a boundary observation from this side cannot be written until a page says how the record documents it, which is a canon decision on the *Another Concordant* pattern above. Options for him: (a) extend the page with how it is documented (a certified route, a Levril report or a Telearch-line continuity record), Opus's lore, then prose; (b) a Codex entry in a named author's voice that reads Threnos-Ω records, valid for its author; (c) leave it a reference case, skipped here. Recommended: (c) until a chapter needs it, since nothing in the record reaches it and inventing the route would be inventing the fact.~~ — **Ruled 28 October 2026** (Dermot, verbatim: *"leave Threnos as a reference case"*): option (c). No prose is written at or toward Threnos-Ω, its page stands as published, and no page is extended to say how the record documents it; a chapter that needs it reopens the question as a canon decision then. Direction check: a confirmation of the recommendation on a question put to him the same day, so a decision made, not one changed; it reverses, narrows, widens and re-grounds nothing. Recorded in `intake-2026-10-28.md`, *Left open*.
+- [x] ~~**Tír Tairngire**: `src/lore/universes/tir-tairngire.md`, with `caomhari.md` and `luminescent-ethereal-beings.md`. Next of the three. The page licenses a bodily crossing during a Conjunction window, witnessed at the tree line or the tide line, and the Union's doctrine (don't follow, don't detain, don't publish the timing), and it says no instrumented Survey team has ever been on site during a confirmed Conjunction; so the chapter is a Union witness's POV at the window, never a Survey instrument, and never the far side. Reading to settle before drafting: whether a Caomhari is seen at all or only the window's light (recommended: the light rising and dying with the window, and at most a figure at the tree line that the witness does not approach, so that *no confirmed account describes an object, a message or a request* stays true).~~ — **Filled 28 October 2026 by S01E00C13 *Before the Close*** (Fable, by the daily Fable fill; the section *A boundary observation from this side: Tír Tairngire* in `intake-2026-10-28.md` records the choices): a Conjunction night at the tree-line site on Tír na nÓg, in the POVs of Mairéad Ní Dhálaigh, keeper of the holding below the trees, and her daughter Úna only; the recommended reading taken, the light rising and dying with the window and one tall figure at the tree line, not approached, nothing passed, nothing asked, no date recorded. Six readings settled at Fable, his to overrule, there. Left open as options: character pages for the two (recommended: yes, next, on the Ó Laoire precedent).
 - [ ] **Counterpane**: `src/lore/counterpane-archecluster.md`, the one surveyed archecluster whose quantum kernel is not ours, measured by survey route. A survey crew's chapter, the readings told from the instruments.
 
 **The immanent strata: Levrils and Celestials** (added 19 October 2026 at Dermot's *"Levrils or Celestials as characters"*, then his option (a)). Two Levrils have pages, The Kept Line and Turquoise Dove, and neither has a POV block; Levrils are named in 7 chapters, Celestials in 1, and no Celestial has a page. Rarity is right for them (the 11 October rule: a theophany is usually a Levril and more rarely a Celestial), so the line is one witnessing, not a census.
@@ -613,13 +3021,13 @@ Dermot asked, 14 October 2026: *"Any other people groups that seem under represe
 
 Not on this list, with reasons in that section: the Ollune and the Cerebraun (marked absences, choices 3 and 2), and the Told, Meridian sapients, Spiralites and Doreth (not gaps: not met, not members, or known by one line).
 
-**Kept thin on purpose, so not on this list:** Elvira's kind (a marked absence), New Cotswolds (nothing has come back from it), and the Five Islands' marked absences (meanings and names, not missing people).
+**Kept thin on purpose, so not on this list:** Elvira's kind (a marked absence; if romantic affection ever forms between her and Galahad, it is the singular exception to the Krenyi rule on romance, Dermot 2026-10-25, `intake-2026-10-25.md`; *The Word She Did Not Like* (S01E03C05, 2026-10-25), at Dermot's direction, thickens it by evidence toward the Krenyi reading through Syra's unfiled reading, without closing it, and rules out time displacement in Galahad's POV; **settled as authorial intent 25 October 2026**, same intake, last section: she is Krenyi, and Galahad learns it in a chapter still to be written, by her blood on his skin, the species fact now on `krenyi.md`; her page and his change only when that chapter lands, citing it; **landed 26 October 2026** as S01E03C06 *No Instrument to Hand*, her page now says Krenyi, and the household's knowledge and her origin stay marked absences), New Cotswolds (nothing has come back from it), and the Five Islands' marked absences (meanings and names, not missing people).
 
 **How to fill one:** a character page is Fable's work under CLAUDE.md, grounded only in its people's pages with the rest marked absent, and it gets a portrait prompt in the same PR. The Knarr, Tally, Cerebraun and Meridian pages of 14 October are the worked examples. A home-world page is lore, Opus's unless it is narrated history. Strike each line here with the PR that fills it.
 
 ## Non-humanoid peoples in the Corps — raised 14 October 2026, RULED same day, all five option A (*"Yes Options A approved for all"*); choice 1 realised on the command page
 
-Dermot, 14 October 2026: *"Non-humanoid people in the Star Rangers organisation"*. Answered people by people in `species-design.md`, *In the Corps — non-human peoples in the Star Rangers, people by people*, each line marked derived, proposed or not established, with a census. Five choices are put there with recommendations, and all are open: (1) the service ages as the human instance, set per physiology by the Medical Corps (recommended), or binding on all; (2) keep the marked absence of any Cerebraun Ranger (recommended), or state that individuals may serve; (3) the Ollune as not established with the reason marked (recommended), or an Ollune serving from a hull; (4) a Prismeri *Ranger liaison posting* as a seconded guild member (recommended), or Prismeri Rangers on the ordinary ladder; (5) adopt the draft principle *the Corps adapts to the Ranger in everything it provides, in nothing it certifies, and says where it cannot* (recommended), or leave it unstated. Choice 1 is a genuine dilemma (Syra at about 150 against the 110 limit); the others are canon or taste calls. The gaps went to the worklist above.
+Dermot, 14 October 2026: *"Non-humanoid people in the Star Rangers organisation"*. Answered people by people in `species-design.md`, *In the Corps — non-human peoples in the Star Rangers, people by people*, each line marked derived, proposed or not established, with a census. Five choices were put there with recommendations, ~~and all are open~~ and all five were ruled A the same day (`species-design.md`, *His choices — ruled 14 October 2026*; the stale *all are open* corrected 26 October 2026): (1) the service ages as the human instance, set per physiology by the Medical Corps (recommended), or binding on all; (2) keep the marked absence of any Cerebraun Ranger (recommended), or state that individuals may serve; (3) the Ollune as not established with the reason marked (recommended), or an Ollune serving from a hull; (4) a Prismeri *Ranger liaison posting* as a seconded guild member (recommended), or Prismeri Rangers on the ordinary ladder; (5) adopt the draft principle *the Corps adapts to the Ranger in everything it provides, in nothing it certifies, and says where it cannot* (recommended), or leave it unstated. Choice 1 is a genuine dilemma (Syra at about 150 against the 110 limit); the others are canon or taste calls. The gaps went to the worklist above.
 
 ## Characters for the Knarr Line and the Tally — Dermot's direction of 14 October 2026 — DRAFTED same day, choices named in the PR
 
@@ -707,6 +3115,15 @@ mention the tagline once or not at all.
 polities PR and the 19 October triage PR (this file's own) each carry
 decisions Fable settled, recorded in their bodies. The entry is drafted at
 the next release cut; the 30 November drop date stands only if no cut comes.
+
+*26 October 2026 (Fable):* five release cuts have come since the trigger was
+met (1.46.0 to 1.50.0, 21 to 25 October) and no entry is drafted, so the
+trigger is spent and the *next release cut* clause has lapsed. **Settled by
+Fable 26 Oct 2026, his to overrule:** the entry is drafted at the next Fable
+session with the capacity for it (a Journal entry, not this triage's work),
+with the worked cases now plentiful (every daily fill since 19 October names
+the choices it settled in its PR body); the 30 November 2026 drop date stands,
+and if no draft exists by then this section closes with that reason.
 
 ## The four polities' populations — raised 10 October 2026, RULED same day (*Option 1, Celtic Union has better diplomatic ties the the Federation and Hegemony*)
 
@@ -1188,7 +3605,7 @@ reading would have tempted, and it is still not taken.
 board** (his *Yes please* to the recommendation, after asking whether the
 site's admin address would help). Not the admin address, which carries the
 deploy mail and is tied to the hosting account; a forwarder,
-`grownups@fianilchruinne.com`, created on the fianilch cPanel account the same
+`grownups@fianilchruinne.com`, created on the fianilchruinne.com cPanel account the same
 evening and pointed where the account's two existing forwarders already
 point. One address for every children's door, since the About is the tier's.
 The second grown-ups paragraph now names it as a mailto link before the
@@ -3268,6 +5685,12 @@ at his word. What the treatment leaves his is below.
   (recommended); no convergence; or the officer's arrival read from below.
 - From the eighteenth section: whether Five-O's second season carries the
   handover beat, and who on the Rangers' side is the one called in.
+  *Bearing on it (26 October 2026, `intake-2026-10-26.md`):* he lost interest
+  in the Hawaii Five-O series *"either too violent or too formulaic"*, so the
+  season refuses both: no case-of-the-week loop that resolves the same way twice.
+  What it keeps: *"the sense of inevitable justice and the confrontation of
+  evil rather than fear of evil"*: the wrong is reached and faced, unafraid,
+  with the wrongdoer still a person and any larger shadow left marked.
 
 ## Language design — `language-design.md`, written 8 September 2026 at Dermot's line (`intake-2026-09-08.md`, seventeenth section) — OPEN
 
@@ -3872,8 +6295,8 @@ with machine intelligence.* Read as an extension of the morning's ruling that
 *engineering intelligence* stays a theme word, since it names a profession
 rather than a lens or a title. Four shapes put: record only (recommended);
 an in-world profession as a glossary or lore entry, name and seat his; a
-paragraph in `local-agent`'s decisions file, which partly reopens *undefined
-in public*; a Journal entry, which the morning declined for the lens.
+paragraph in a private repository's decisions file, which partly reopens
+*undefined in public*; a Journal entry, which the morning declined for the lens.
 
 ## Three questions from the character-growth audit — raised and ruled 10 October 2026
 
@@ -4027,3 +6450,25 @@ S01E00C06 *The Time the Study Needs* keeps Shepherd's POV singular and says in i
 Dermot's ruling of 19 October (an older entrant with prior experience may spend days or weeks as a Novice) was read against her record: she came young, in her early twenties, and her prior training was a police college on Tír na nÓg, not the branch's work; the Slipwave entry puts her Novice year at about a year, the band's last, which is the ordinary length. So the chapter has the Principal take her on the ordinary road and say why, without naming the fast track as a rule. `canon_facts` assert neither track by name. If he reads the Garda boards as prior experience in the ruling's sense, the fix is one sentence in Varga's block and her Novice year shortens, which would then need the Slipwave entry's *last year* revisited.
 
 - **The Oversight Council confirming flag officers for a Corps drawn partly from beyond the Solar System** (raised by the 19 October critic read, Dermot's choice A: left as ruled). The Council's voting seats are one system's, yet it confirms every Star Captain and High Captain, while the Union supplies a large share of the Corps' outer officers. Left open: whether any polity has objected, and whether confirmation is tied to the charter's accountability clause on the Council page. No page changes until a chapter needs it.
+
+## Earth in 2826: the plateau and the AMOC — `earth-2826.md`, 20 October 2026 — RULED the same evening, both as recommended (Dermot's *"Yes, agreed"*): drawn down slowly to about 1.5–2 °C; the AMOC weakened, never collapsed
+
+Raised by the Earth geography note at his direction (option A, and *Gulf stream towards Ireland*). Both are put as options in the note's *Open items for Dermot*; nothing is written to `src/` either way.
+
+- **Has the drawdown lowered the plateau, or only held it?** (A) held at about 2 °C; **(B) drawn down slowly to about 1.5–2 °C, recommended**; (C) back to pre-industrial, refused as the pristine-Earth trap.
+- **The AMOC: weakened or collapsed?** **(A) weakened by a quarter to a half, never collapsed, recommended**; (B) collapsed in the crisis and partly recovered; (C) collapsed and not recovered.
+
+## Smart uniforms — 23 October 2026
+
+Raised by `intake-2026-10-23.md`; the section *What the Shell Does, and Where It Stops* marks both absent and nothing is drafted.
+
+- ~~**A powered frame that adds to a wearer's strength**: whether any corps issues one, for heavy salvage or rescue.~~ **Ruled 23 October 2026**, Dermot's *"Option A for the powered strength frame"*: job kit, not uniform. The Engineering and Safety Corps issue a powered load frame for heavy salvage and rescue, worn over the shell and handed back after the job. It has no mind, is driven by the wearer, fails safe, is not armour, and confers nothing at a boundary. On `rank-insignia-and-uniform.md`.
+- ~~**Custody of a shell's telemetry of the body**, beyond the system that acts on an emergency.~~ **Ruled 23 October 2026**, Dermot's *"Option A for telemetry custody"* (of A hers like a medical record, B the service's log like a flight recorder, C not kept at all): the wearer's own. The emergency system keeps nothing after the incident; Medical Corps reads it with consent or when she cannot give it; Provost only inside a stated inquiry, and she is told. Readings of the place go with the survey. It reads a body, never a person. On `rank-insignia-and-uniform.md`.
+
+## Sub-officer, Technician, Station Manager, Watch Officer — `video-prompts.md`, *Director briefs*, D1, 29 October 2026 — RULED the same day
+
+Raised by the Fable draft of the Director briefs: the 2815 Codex documents (`incident-report-001.md`, `dock-seven-night-watch-addendum-day-52.md`) give Pren Halvard, N. Isern, Cors Delveyne and Mera Soln these four titles, and none is on the rank ladder in `src/lore/star-rangers-command-hierarchy.md`. Dermot, verbatim: *"Sub-officer, Technician, Station Manager, Watch Officer are roles or postings but not ranks or job titles".* **Commits the record to:** these name what a person was doing or where they were posted, never their rank; the ladder is complete without them, and a page or brief that uses one gives the person no ladder rank unless another page does. **Leaves open:** the four people's ranks, which the record does not state. Nothing in `src/` changes until a page needs it.
+
+## The orbital ring and Station Lúnasa — `intake-2026-10-30.md`, 30 October 2026 — RULED the same day, all three as recommended
+
+Dermot described the ring from *The Long White Trail* as a chain of thousands of habitat stations, a beaded arc low in the southern sky that never moves, with Station Lúnasa one bead among them; the reading puts it at geostationary height. Dermot, verbatim: *"1a, 2a, 3a as recommended".* **Commits the record to:** nothing. The description is the settled look of the ring on screen, for a remake of the film and for Director briefs and image prompts. On screen it circles Earth, seen from an Irish bay, and Lúnasa there has no forty seconds, which stay at Threshold's Dock Seven. **Leaves open:** whether the record ever gets an orbital ring, which waits for a chapter that needs one.

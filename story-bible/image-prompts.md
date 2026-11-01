@@ -1094,6 +1094,41 @@ side-by-side pairs. His word on the three picks: *Approved*.
 - **Prompt / recipe:** the blockquote in `images.md` § 1 under the same date; 16:9, 2K, two variants, no reference. Heritage not in the record and not in the prompt.
 - **Notes:** both variants held the shut carrier with nothing visible inside, which was the brief's point. Variant 1 carried it sideways under a doorway of onlookers with ceiling light panels showing; variant 2 was the plainer corridor, the boy's eyes on the door of the box, the deck walking away behind him, and was picked (*Approved*). Lettering check: one blank wall panel, nothing readable. Filed with `import-image.ps1 -MaxEdge 1200`. Run kept as `image-out/characters-lev/`.
 
+## 2026-10-25 — Tissadelle's header re-made as the older Line Captain
+
+Run on the desktop from the new `story-bible/images.md` § 9 entry for
+`tissadelle-shepherd.jpg`, four variations, `gemini-3.1-flash-image`, 2K, the
+re-made Halyx frame the only reference. Dermot noticed that the header
+"looks more like her as a cadet": it was the cadet frame's photograph with
+the rank tab changed, a cadet's face under a Line Captain's tab.
+
+- `tissadelle-shepherd.jpg` — variation 1 of 4, picked by Dermot: the Halyx
+  face, about thirty, hair pulled back loosely, three rings countable on the
+  tab with the diamond patch and ribbon row, both hands at an open access
+  panel. Flaw accepted with the pick: her eyes go past the panel rather than
+  onto it. Variation 2 has her eyes on the work but reads nearer forty;
+  variation 3 is flatter; variation 4 carries four rings and fails. Filed
+  through `import-image.ps1 -MaxEdge 1200` at finish strength 1. The
+  5 September header is retired to
+  `story-bible/reference-art/tissadelle-shepherd-header-retired-2026-10-25.jpg`.
+
+## 2026-10-24 — Tissadelle's Season 5 Halyx frame, re-made five years older
+
+Run on the desktop from the revised `story-bible/images.md` § 9 entry, four
+variations, `gemini-3.1-flash-image`, 2K, the published header the only
+reference (the cadet frame was dropped because it pulled the face young).
+Dermot: the filed frame looked the same age as the cadet, and the Line
+Captain tab could not be read at gallery size. She is five years older than
+in Season 1 (2826 to 2831), and he agreed five years is right.
+
+- `tissadelle/season-5-halyx-corridor.jpg` — variation 4 of 4, picked by
+  Dermot (*looks perfect*): the face visibly older and tired, the three rings
+  countable on the tab. Her hair is down rather than tied back and a blank
+  sleeve patch appears; both were accepted with the pick. Variations 1 to 3
+  still read young with a tab too small to count. Filed through
+  `import-image.ps1 -MaxEdge 1200` at finish strength 1; run kept as
+  `image-out/characters-tissadelle-season-5-halyx-corridor/`.
+
 ## 2026-10-08 — Tissadelle's second Season 1 and Season 5 frames (issue #1013)
 
 Run on the desktop from `story-bible/images.md` § 9, two variations each,
@@ -1755,3 +1790,123 @@ author's page carries no portrait, since the record says nothing of the body.
 ```powershell
 .\scripts\make-codex-cover.ps1 -TitleLines "THE ELVES OF","WOOD, SKY AND WATER" -Category "CULTURAL RECORD" -Subtitle "A traveller's sorting, with the desk's note" -Institution "Westminster Ring Press, New London" -Author "ROSAMUND HALLAM" -Stamp "FILED WITH NOTE" -Motif rules -Out src\images\codex\the-elves-of-wood-sky-and-water.jpg
 ```
+
+## 2026-10-23 — *What Still Does Work*, codex title card
+
+No generator prompt: a deterministic card from `make-codex-cover.ps1`, in the
+house template, for Sevrane's Codex entry (PR #1414; issue #1415). The stamp
+*UNCONVERTED* is the receiving desk's word for the dates. Checked at full size
+after drawing.
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "WHAT STILL","DOES WORK" -Category "CULTURAL RECORD" -Subtitle "A Krenyi account, in their own count" -Institution "Set down at the Survey Archive, Threshold Station" -Author "Sevrane, Nai" -Stamp "UNCONVERTED" -Motif rules -Out src\images\codex\what-still-does-work.jpg
+```
+
+## 2026-10-23 — The powered load frame, inline lore figure
+
+### powered-load-frame.jpg — prompt written 23 October 2026, GENERATED AND FILED 23 October 2026
+- **Type:** generation, an artefact (job kit, not uniform) worn by an anonymous Ranger seen from behind; an inline figure in *What the Shell Does, and Where It Stops*
+- **Tool:** Gemini `gemini-3.1-flash-image`, 2K, one round of four; `node scripts/image-prompts.js --generate --only powered-load-frame`
+- **Source:** `src/lore/rank-insignia-and-uniform.md` (*It does not move her*: kit issued by the Engineering and Safety Corps, worn over the shell, joints lock safe without power, built to lift and brace, not to strike, nothing lit)
+- **References:** none
+- **Prompt / recipe:** of record in `images.md` § 27; not duplicated here.
+- **Run:** variation 1 filed at strength 1 through `import-image.ps1 -MaxEdge 1600` (issue #1431). Variation 3 failed the modesty bar on its pose; 2 hid the frame behind the body.
+
+## 2026-10-26 — Pelagos Minor, lore header, prompt written (Opus), nothing generated
+
+### pelagos-minor.jpg — prompt written 26 October 2026; filed the same day
+- **Type:** generation, a place (a world's evacuation basin after the Basin Collapse, nobody in frame); header image for `src/lore/planets/pelagos-minor.md`
+- **Tool:** `node scripts/image-prompts.js --generate --only pelagos-minor --variations 4`, gemini-3.1-flash-image at 2K (Opus, desktop)
+- **Source:** `src/lore/planets/pelagos-minor.md` and *The Order of Evacuation* (S01E03C04): the equatorial basin, the escarpment above the floodline, three lost launch corridors, the water settled in a false calm over the neighbourhoods; launch cradles per `src/lore/ascent-javelins.md`
+- **References:** none
+- **Prompt / recipe:** of record in `images.md` § 43; not duplicated here.
+- **Run:** one round of four, 26 October 2026. **Variation 3 filed** through `import-image.ps1 -MaxEdge 1600` at strength 1 (1600×893). It passes the § 43 triage in order: no wreckage or bodies, no tower, nobody in frame, nothing of Earth, three straight corridors with the nearest above water and carrying small tilted cradles, the shelters kept and unlit, a pale dawn sky. Variations 1, 2 and 4 drew four corridors, or cradles on the far corridors as well, and were not taken. Dermot saw all four on the contact sheet and called them ready for triage.
+
+## 2026-10-26 — Portrait run, two rounds (Opus, desktop)
+
+Nine prompts written in `images.md` §§ 36 to 44 and never generated were run on 26 October 2026 with `node scripts/image-prompts.js --generate --variations 4 --only …`, gemini-3.1-flash-image at 2K, and judged against each entry's own triage; Dermot picked among the frames that passed. Each entry's note in `images.md` records what every round drew.
+
+- **Filed, round 1:** `meril-duskkin.jpg` (variation 4), `tavin-ledgekin.jpg` (3), and the lore header `pelagos-minor.jpg` (3, above).
+- **Filed, round 2** after a rendering revision (Opus): `vela-of-the-seam.jpg` (1), `hollis-orme.jpg` (3), `oshek-var.jpg` (1).
+- **Not filed after two rounds:** `kesta-ul.jpg` and `second-outwork.jpg`, both drawn as tortoises; each needs a body revision.
+- **Refused by the filter twice:** `elsha-rootkin.jpg`.
+- **Held back, not run:** `pekkat.jpg`, `vaurel.jpg` and `rhuven.jpg`, each already past two failed rounds on 24 October and owed a revised prompt.
+- **Prompts of record:** as revised in `images.md` on this date; the generator sent each entry's blockquote verbatim.
+
+## 2026-10-26 — Portrait run, round 3: references and edits (Opus, desktop)
+
+At Dermot's *"Yes: reference-led generation for Kesta Ul, Second Outwork and Rhuven, edit-from-filed-frame for Pekkat and Vaurel, and a shortened prompt for Elsha."* Same model and size as the run above, four variations each.
+
+- **Reference-led, filed:** `kesta-ul.jpg` (variation 3, reference `sethka-ru.jpg`) and `second-outwork.jpg` (variation 4, reference `sixth-course.jpg`). The prompts of record are the `images.md` entries as revised this date, sent verbatim with the reference.
+- **Reference-led, refused by the filter:** `rhuven.jpg` (reference `vhen.jpg`).
+- **Shortened, refused by the filter:** `elsha-rootkin.jpg`, a third refusal.
+- **Edited from a filed frame, not filed:** `pekkat.jpg` from `tikket.jpg` (a beetle with a face-like head) and `vaurel.jpg` from `sohrel.jpg` (a near miss on one limb tip). The edit instructions, sent with the source frame to the same model, are in each entry's note in `images.md`; the run used a one-off script outside the repository.
+
+## 2026-10-26 — Vaurel by the 3D pipeline (Opus, desktop)
+
+### vaurel.jpg — filed 26 October 2026
+- **Type:** a 3D blockout made photographic; portrait for `src/characters/vaurel.md`
+- **Tool:** Blender 5.2 (`scripts/blockouts/vaurel.py`, Cycles render, 1600×900), then gemini-3.1-flash-image at 2K as an image edit of the render, four variations
+- **Source:** `story-bible/species-design.md`, *Cerebraun* (the body plan); `images.md` § 33, Vaurel (the scene)
+- **References:** the blockout render only; no filed frame
+- **Prompt / recipe:** the edit instruction of record is in `images.md` § 33 under Vaurel; not duplicated here.
+- **Run:** all four variations kept the body; variation 3 chosen by Dermot, cropped to 62% of the width around the body, filed through `import-image.ps1 -MaxEdge 1200` at strength 1.
+- **Why this route:** two text rounds and three edits drew an octopus, then an elephant. The blockout fixes the shape; the edit supplies skin, light and grain.
+
+## 2026-10-27 — Vaurel, second pass by the 3D pipeline (Opus, desktop)
+
+### vaurel-2.jpg — filed 27 October 2026, superseding vaurel.jpg
+- **Type:** a 3D blockout made photographic; portrait for `src/characters/vaurel.md`, superseding the 26 October frame (removed from `src/images/`, kept in git and in `images.md` § 33)
+- **Tool:** Blender 5.2 (`scripts/blockouts/vaurel-2.py`, Cycles render, 1600×900), then gemini-3.1-flash-image at 2K as an image edit of the render
+- **Source:** `story-bible/species-design.md`, *Cerebraun* (the body plan); `images.md` § 33, Vaurel (the scene)
+- **References:** the blockout render only; no filed frame
+- **Prompt / recipe:** the round-4 edit instruction of record is in `images.md` § 33 under `vaurel-2.jpg`; not duplicated here.
+- **Run:** four rounds of four (one round-4 request timed out at the provider). Round 1 drew fingers on a slab in a miniature diorama; round 2 a headless crouching torso; round 3 a disc body whose raised limb sat on the back unattached; round 4, with the limb rooted in the body, variation 3 chosen by Dermot from a labelled sheet, filed uncropped through `import-image.ps1 -MaxEdge 1200` at strength 1.
+- **Why a second pass:** Dermot read the first frame as *"a child's model of a Cerebraun"*: no scale, no shadow, uniform tubes. Scale, hard light and skin are now fixed in the geometry, not left to the edit.
+
+## 2026-10-27 — Idrun Hesk, blockout attempts (Opus, desktop), nothing filed
+
+- **Target:** `idrun-hesk.jpg`, to replace the 24 October thermal frame, which Dermot read as a slug
+- **Tool:** Blender 5.2 (`scripts/blockouts/idrun-hesk.py`), then gemini-3.1-flash-image at 2K as a thermal-band image edit of the render
+- **Run:** one edit round, three of four returned (one refused by the provider's content filter): rectangular vanes read as lit signboards on a train, a crest vane as a visor. A second blockout with upright fan-ribbed vanes read as a sail-back and was not sent. Not filed; the frame of 24 October stands.
+- **Next:** a body-design pass under `people-body-design` before another prompt or blockout. Recorded in `images.md` § 31.
+
+## 2026-10-28 — Pekkat, blockout attempts (Opus, desktop), nothing filed
+
+- **Target:** `pekkat.jpg`, the last owed portrait of § 33 (issue #1457)
+- **Tool:** Blender 5.2 (`scripts/blockouts/pekkat.py`, Cycles, 1600×900), then gemini-3.1-flash-image at 2K as an image edit of the render, three rounds of four (twelve frames)
+- **Run:** no face in any frame, the failure that stopped the 24 and 26 October rounds; every frame failed on the nearest Earth thing and the model surface (a beetle figurine, then a rubber beetle toy, then a beetle or woodlouse model). Not filed.
+- **Next:** a body decision under `people-body-design`, not another roll. Recorded with the round-3 edit instruction in `images.md` § 33.
+
+## 2026-10-29 — Pekkat, the one fundamental difference (Opus, desktop)
+
+### pekkat.jpg — filed 29 October 2026
+- **Type:** generated portrait for `src/characters/pekkat.md`, a close frame on one foreleg and the carapace rim, the head out of frame
+- **Tool:** gemini-3.1-flash-image at 2K via `node scripts/image-prompts.js --generate --only pekkat --variations 4`, imported with `import-image.ps1 -MaxEdge 1200` at finish strength 1
+- **Source:** `src/lore/chthonari.md` (the vibration-sensing organs *distributed along each limb and the lower carapace*); `images.md` § 33, Pekkat; the Earth-creature convention in `images.md`, *Conventions* (29 October 2026)
+- **References:** none; the 26 and 28 October rounds with references or a blockout came back as models
+- **Prompt / recipe:** the prompt of record in `images.md` § 33 under `pekkat.jpg`, round 2's text; not duplicated here.
+- **Run:** two rounds of four. Round 1 drew the ridges as a painted stripe on a rubber model; round 2, with a hard pitted surface and the ridges as rows of domed organs, gave variation 4, filed at Dermot's pick.
+
+## 2026-10-29 — Rhuven and Elsha Rootkin, Grok Imagine stills (Opus, Dermot's Chrome), nothing filed
+
+- **Tool:** Grok Imagine, Image mode, 16:9, under the 24 October grant; prompts shortened subject-first, recorded in `images.md` §§ 34 and 42
+- **Rhuven:** one round; no refusal, but every frame a horse's back with the shell as a saddle and the limbs hanging like fingers. Next is a body question, not a roll.
+- **Elsha Rootkin:** two rounds, the first requests the filter passed. Round 1 drew Earth leaves with studs down each midrib; round 2, the nodes moved to the rim and the midrib dropped, drew bead-rimmed fan vanes with no Earth leaf, but every vane whole and the hide like a tarpaulin in two frames. Near miss, round 2 variation 2.
+- **Files:** nothing downloaded; the batches stay with the generator.
+- **Later the same day:** Elsha Rootkin rounds 3 and 4 (the two extra rounds a near miss earns): round 3 cropped every vane and made the hide a body, but read as *"a potato sprouting ferns"* (Dermot); round 4 removed the mound and rooted each vane in a collar of hide, but put the beads down the midribs. Rhuven, option A of the body review (Vhen's flank framing): a horse's flank with strap-like tendrils. Nothing filed; an artist's impression is open for both under the rule of the same day.
+
+## 2026-10-29 — Rhuven and Elsha Rootkin, artist's impressions (Opus, Dermot's Chrome)
+
+### rhuven.jpg — filed 29 October 2026
+- **Type:** an artist's impression (gouache survey plate), portrait for `src/characters/rhuven.md`, under `images.md`, *When a photograph keeps failing*
+- **Tool:** Grok Imagine, Image mode, 16:9; saved from the page at Dermot's word; `import-image.ps1 -MaxEdge 1200 -Finish 0`
+- **Prompt / recipe:** impression round 2 in `images.md` § 34, verbatim
+- **Run:** two impression rounds of four; round 1 an elephant, round 2 variation 2 chosen.
+
+### elsha-rootkin.jpg — filed 29 October 2026
+- **Type:** an artist's impression (gouache survey plate), portrait for `src/characters/elsha-rootkin.md`, under `images.md`, *When a photograph keeps failing*
+- **Tool:** Grok Imagine, Image mode, 16:9; downloaded by Dermot from the Library; `import-image.ps1 -MaxEdge 1200 -Finish 0`
+- **Prompt / recipe:** impression round 2 in `images.md` § 42, verbatim
+- **Run:** two impression rounds of four after four Grok photographic rounds; impression round 2 variation 2 chosen.
+

@@ -4,9 +4,11 @@ title: "Sen Lovax"
 id: sen
 species: Human
 role: "Senior Archivist, Survey Archive"
+plural_system: "The Archivist"
 status: Active
 aliases:
   - "Sen"
+  - "The Archivist"
 tags: [survey-archive, plural-mind, archivist, threshold-station, records, ai, ai-safety-kernel]
 description: "Senior Archivist of the Survey Archive, and the person quietly correcting the institutional record for eleven years. Sen is a plural mind — Cael, Wyn, and Sen, sharing one body, one desk, and the surname Lovax."
 image: "sen.jpg"
@@ -21,9 +23,11 @@ Sen holds the Archive's least comfortable job: not writing the record, but recon
 
 Sen is plural: three people — Cael, Wyn, and Sen — sharing one body, one name on the employment record, and one desk. This is not a disorder, a possession, or a metaphor. It is simply how this particular mind is organised, and the Archive has never required it to be organised any other way.
 
-**Cael** is the verifier. Cael does not trust a record because it is tidy — tidiness is what a cover-up looks like from the outside, and Cael has seen enough closed incident files to know it. Cael cross-checks, re-derives, and asks the question underneath the question. When a report closes too cleanly, Cael is the one who reopens it.
+Among themselves the three are **the Archivist**, the collective's own name for itself. For legal and external purposes they use Sen's full name, Sen Lovax, which is the name on the employment record and the one the rest of this page uses for the system as the station meets it.
 
-**Wyn** holds what the dry record leaves out. Wyn reads the same incident report Cael just verified and asks a different question: who was protected by this closure, and who paid for it. Wyn is the reason Sen's marginal annotations tend to name the cost of an institutional silence, not just the fact of it.
+**[Cael](/star-rangers/characters/cael/)** is the verifier. Cael does not trust a record because it is tidy — tidiness is what a cover-up looks like from the outside, and Cael has seen enough closed incident files to know it. Cael cross-checks, re-derives, and asks the question underneath the question. When a report closes too cleanly, Cael is the one who reopens it.
+
+**[Wyn](/star-rangers/characters/wyn/)** holds what the dry record leaves out. Wyn reads the same incident report Cael just verified and asks a different question: who was protected by this closure, and who paid for it. Wyn is the reason Sen's marginal annotations tend to name the cost of an institutional silence, not just the fact of it.
 
 **Sen** fronts most often, holds the desk, signs the timesheets, and is, in every practical sense the Survey Corps deals with, simply "the Archivist." Sen does not experience Cael and Wyn as intrusions or symptoms. They experience them the way anyone experiences a colleague whose judgment they trust enough to stop double-checking: as a second and third opinion that arrived without having to be asked for.
 
@@ -56,6 +60,8 @@ The desk reads fiction, and shelves it. [Ariel Pinya](/star-rangers/characters/a
 Sen does not explain the arrangement to people who haven't earned the explanation, not out of shame but out of the same instinct that makes a good archivist withhold an unverified hypothesis: stated too early, to the wrong audience, it becomes a rumor instead of a fact. People who work with Sen for long enough tend to notice the shift in register between an answer that sounds like Cael and one that sounds like Wyn, and are usually trusted with the plain explanation shortly after.
 
 Sen has never lost an argument about whether a closed incident report should stay closed. Colleagues describe this as persistence. It is more precisely three people agreeing, independently, that it shouldn't.
+
+On signing, they do not agree, and have not for years. Wyn wants the desk to put a name under the notes it files, so that what it finds has to be answered; Sen declines, and the line for the archivist's name has stayed blank on every note the desk has filed; Cael holds that a name moves no standing, signed or not. None of the three has settled it, and none expects to. It changes nothing about how the desk is run, and it is not a fault in the arrangement: people who share a life and a desk still differ about what that desk owes the record, and these three differ about this. [Not Under a Name (S07E01C04)](/star-rangers/seasons/s07/e01/s07e01c04/) is one evening of it.
 
 ## In the Record
 

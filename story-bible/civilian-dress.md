@@ -296,10 +296,21 @@ Drafted 13 October 2026 at Dermot's *"Yes please"* to a wardrobe for each settin
 - **Everyday:** The Kingdom's own dress, wool tunics and plain high-necked dresses in the portraits, exempt from the hint of the century as an isolate's (ruling 5). *Derived, the garments from practice.*
 - **Custom:** The Tideward Sisterhood in habit; the court's ceremonial flowers in scarlet and violet-to-crimson. The Survey delegation brings nothing the court would read as a machine. *Derived.*
 
+### Winterbourne
+*Tags:* `winterbourne`
+- **Conditions:** A chalk-downland agricultural independent in the Albion system; villages on the spring line, parish strips from wet meadow to high grazing, streams that run from midwinter to early summer and are dry gravel by late summer; a native biosphere marine only, everything green Terran stock (`planets/winterbourne.md`). *Derived.*
+- **Everyday:** Not stated. Plain working outdoor cloth for a farming world with weather: a closely woven field jacket with a high soft collar, plain shirt and trousers, stout boots that chalk whitens; nothing worn carries a light or an emitter. *Proposed.*
+- **At work:** Shepherds, ploughmen and thatchers in the same cloth; the Tír na nÓg rule applies, *the crook is a tool, not a costume*, and a frame may leave it out. *Proposed, from practice.*
+- **Custom:** The founders were none of the Celtic Union's six charter traditions, and the place-names are of an older English downland register, so no heritage element is drawn beyond what the names already carry; the page describes no dress and no custom, and none is proposed. *Derived for the absence.*
+- **The century's sign:** The javelin trail in the sky and the certified thatch; the cloth carries its one detail as everywhere. *Proposed.*
+
 ### Saltmere
-*Tags:* none on record
+*Tags:* `saltmere`
 - **Conditions:** No land at all; platforms on tethers through storms that cannot be outrun (`planets/saltmere.md`). *Derived.*
 - **Everyday:** Weather gear and hull-work clothes; a lost colony four centuries out of contact, so its dress is its own, as an isolate's. *Proposed.*
+- **At work:** A tower keeper or a hull crew in the same cloth: a closely woven weather jacket with a high soft collar and a hood worn down, plain trousers, short soft-soled boots for a wet deck; nothing worn carries a light or an emitter, and nothing of a present-day harbour's kit is drawn (no high-visibility cloth, no buoyancy vest, no oilskins, no hard hat), since each is a stock form of our century and the page describes no dress. *Proposed.*
+- **Custom:** The founders are unknown and the founding record lost (`planets/saltmere.md`), so no heritage element is drawn, and none is proposed. *Derived for the absence.*
+- **The century's sign:** The aquabot at the dock and the tower itself; the cloth carries its one detail as everywhere. *Proposed.*
 
 ### Frontier settlements
 *Tags:* `frontier`, `cairn-trust`
@@ -318,6 +329,13 @@ Drafted 13 October 2026 at Dermot's *"Yes please"* to a wardrobe for each settin
 - **Conditions:** A sealed generation-ark hull moored to a scattered-disc body, a closed ecology three centuries old in which air, water, cloth and work are tallied continuously and *waste is the one obscenity in the language* (`the-tally.md`). *Derived.*
 - **Everyday:** Cloth of the hull's own loop, worn long, mended honestly and cut to be re-cut, in the few undyed or once-dyed tones a closed system affords; nothing on the person that is not on the books. *Proposed, from the count.*
 - **Custom:** No heritage element at all, since *nothing behind them is theirs* (`the-tally.md`): the one human dress in the record with nothing older than the Mooring in it. The hint of the century is the hull. *Derived for the absence, proposed for the hint.*
+
+### Corryn Prime, the colony
+*Tags:* `corryn`
+- **Conditions:** A K-type orange star; settlements *built for electromagnetic shielding, because the planet's natural fields interfere with human equipment*; mining and agriculture, the last thirty years' expansion of both (`planets/corryn.md`). *Derived.*
+- **Everyday:** Not stated. Plain outdoor work clothes for a mining-and-farming settlement, close-fitting near machinery, a high soft collar against the weather the page does not describe; nothing worn carries a light or an emitter, in a colony built around keeping its own equipment quiet. *Proposed, the last clause from the derived shielding.*
+- **Custom:** Not stated. Two and a half centuries seven hundred light years from the Inner System are not described on any page, so no heritage element is drawn, and nothing of the Imperium is worn: the charter is the colony's inheritance, not a dress. *Derived for the absence.*
+- **The century's sign:** The Carillon in the sky, and a building's seamless shielded skin; the cloth carries its one detail as everywhere. *Proposed.*
 
 ### Quern
 *Tags:* `quern`

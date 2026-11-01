@@ -261,6 +261,13 @@ generating submits from his account (`CLAUDE.md`, *Which model does which
 work*). Download each kept clip with its prompt, and record both here before it
 is filed.
 
+**Connection details are not kept here** (Dermot, 1 November 2026, verbatim:
+*"Some connection details should only be kept locally on the desktop or
+privately within Claude but never in the public GitHub repos"*). Which browser
+profile or account runs which tool, the plan, its limits and when they reset
+are kept on the desktop, not in this file (`CLAUDE.md`, *Connection details
+stay off GitHub*).
+
 **Where it stops, measured against this file's own specs:**
 
 - **720p is the ceiling** (480p on the entry tier), against a site whose still
@@ -561,6 +568,25 @@ better than cutting to a picture.
 - **Negative:** unrecorded
 - **Notes:** 3:52, 1280×720, 24 fps, H.264 + AAC 48 kHz stereo, 23 MB. Moving footage as above. Ten captioned lines, same treatment; the last twenty seconds carry no caption. Poster frame `borrow-the-angle-poster.jpg` taken at 0:01.
 
+### `the-long-white-trail.mp4`
+- **Type:** supplied assembly, 29 October 2026 (Dermot, of a Grok Imagine post: *"This trailer video is either codex, narrative prose or a new category"*; filed as a Journal impression by his *"Option A"* the same day)
+- **Tool:** Grok Imagine, Director (beta); the project is titled *The Long White Trail*
+- **Date:** filed 2026-10-29
+- **Used by:** `src/journal/the-long-white-trail.md`
+- **Prompt:** two, as Dermot gave them on 29 October 2026. First the site's address, *"Fianilchruinne.com"*, with the intent *"to write a trailer for"* the site. Then, after that first cut got the ranks wrong, a request to reread the site; the file filed first that morning was the second cut, whose ranks (Deputy, Chief, Starwarden) match `src/lore/star-rangers-command-hierarchy.md`. It was replaced the same day by the seventh version, supplied as *Fian Ilchruinne — v7.mp4* and described by Dermot as *"New trailer video for Survey Corps and Star Rangers"*, at his *"Replace the 2:33 cut"*, and that afternoon by the tenth, at his *"Yes, file v10"*; how versions three to ten were prompted is not recorded. The first cut is not filed. The generator wrote the narration and every particular in it (Maeve, Ciarán Doyle, *Lúnasa*, *Brightwater*, the ring, the fifty years). No other prompt was given (Dermot, the same day): the Director planned and generated every shot, so there are no per-shot prompts to record. Do not reconstruct any from the frames
+- **Negative:** none
+- **Notes:** v10, 4:32, 854×480, 24 fps, 35 MB (filed before it: the second cut, 2:33 and 26 MB, then v7, 4:24). The notes below were written for v7 and hold for v10 except where the version table says otherwise. 480p, below this file's Delivery rule (720p for a Grok-sourced piece); not upscaled. Narration composited as captions, correctly spelled and read in full from frames every two seconds; the audio was not heard, so a line spoken but not captioned (one gap near 3:42) is not known. Poster frame `the-long-white-trail-poster.jpg` taken at 4:28 for v10 (v7's was at 4:19), no caption in frame. New in v7 against the second cut: the launch prologue (Carrigbawn, the rail, *Brightwater*, the climb, the ring), the date (spring 2841, *ten years after the Last Stand*, which matches S05E02C03's 2831), the narrator's age (seventy-seven, fifty-three years on, so 2894) and the wristband's two times. A 4:12 cut with a launch-and-docking prologue and no captions was also supplied that morning and is not filed. Not canon and not Codex: it departs from the record on Threshold's dates (a fifty-year career, 2841 to 2894), its place (an orbital *Lúnasa*), its wording (*layers* for membranes), new particulars (Ciarán Doyle, *Brightwater*, a ring) and diegetic light (violet clocks). The Journal entry lists each.
+- **Versions** (read from frames with `F:\CLAUDE\_tools\read-video.py`; the audio was never heard):
+
+  | Version | Length | Supplied | What changed from the last | Filed |
+  | --- | --- | --- | --- | --- |
+  | v1 | not supplied | 29 Oct, before 08:00 | first cut from the address; ranks wrong | no |
+  | v2 | 2:33 | 29 Oct 08:36 | reread: ranks right (Deputy, Chief, Starwarden) | 29 Oct, replaced the same day |
+  | 4:12 cut | 4:12 | 29 Oct morning | launch-and-docking prologue, no captions | no |
+  | v6 | not read | 29 Oct 08:38 | not read | no |
+  | v7 | 4:24 | 29 Oct 11:46 | captions; Carrigbawn prologue; dated *spring 2841, ten years after the Last Stand*; narrator seventy-seven; wristband's two times | 29 Oct, replaced the same day |
+  | v10 | 4:32 | 29 Oct 13:01 | adds *fifty years of other work … on more stations than I can name* and the returns to the docking spine, so the fifty years are a career, not one watch; one caption gap near 3:46 | **29 Oct, current** |
+
 The first file in `src/video/`, `baby-universe.mp4`, predates this file and has no
 recorded prompt; do not reconstruct one and file it as though it were the
 original. The two above are recorded as absences for the same reason.
@@ -636,8 +662,8 @@ Mirrored into [`open-questions.md`](open-questions.md).
 ## Three clips offered 8 October 2026, written before anything is generated
 
 Dermot's offer, verbatim: *"let me know if short generated video clips would
-also be useful"*, then *"Would you trust Grok to create these videos? I have a
-fixed price subscription and I could open it in Chrome."* The answer given:
+also be useful"*, then *"Would you trust Grok to create these videos? […] I could open it in
+Chrome."* The answer given:
 yes for the two landscapes, with eyes open for the ark, since generators turn
 a spine with its drum. Each is one held shot in the house motion signature,
 derived from its page (and, for the ark, from `starship-design.md`'s sheet A),
@@ -658,7 +684,7 @@ lettered or physically wrong dropped rather than healed. Kept clips go into
 > Slow continuous camera drift, never locked off and never settling. Long unbroken take. Diegetic light only: starlight, moonlight, lightning; nothing glows that would not glow. Matte surfaces, real materials, dust and wear. Deep shadow with detail retained in it. Restrained, patient, unhurried, no event arriving suddenly. Cinematic, filmic grain, shallow depth of field. Enigmatic, haunting, beautiful, quietly dramatic. 24 fps, 16:9 landscape, 10 seconds. A hull-mounted camera on the still spine of a Currach-era generation ark in deep space, looking aft along the spine: the wide patched drum amidships turns slowly and steadily about the ship's long axis, about one turn in twenty seconds, while the spine, the flat radiator panels and the stars behind stay still. Dull grey hull patched in many greys, no window band, no markings, nothing lit, one far sun lighting it from the side. The drum's turn is the only motion. No on-screen text, letters, numbers, signage, subtitles or watermarks. No holograms, projected interfaces, glowing UI or floating icons. No lens flares, no light streaks, no volumetric god rays as decoration. No drone flythrough, no crash zoom, no whip pan, no camera passing through solid objects. No jump scares, no sudden movement toward camera, no gore, no horror imagery. No time-lapse clouds, no slow-motion explosion, no hyperspace star streaks. No people, no figures, no vehicles. Not a music-video montage, not a trailer. No engine glow, no glazed cabin, no fins, no lit flank, and the spine must not rotate.
 
 **Run and judged, 8 October 2026.** Grok Imagine from Dermot's Chrome, 720p
-(the plan's ceiling; 1080p refused), 10 s, 16:9, two takes each, frames pulled
+(the highest offered; 1080p refused), 10 s, 16:9, two takes each, frames pulled
 at 0, 3, 6 and 9 s with ffmpeg and read against the lines below. Kept and filed
 in `src/video/` with poster frames, embedded on their pages after the opening
 paragraph:
@@ -682,3 +708,808 @@ thing that moves; it does not respect "camera fixed" unless the mount is named.
 **Judging a take:** A fails if a window lights or the streaks change direction;
 B fails if the houses move or the storm advances; C fails if the spine turns
 with the drum, the drum's ends morph, or anything on the hull glows.
+
+---
+
+## Director briefs, written 29 October 2026, before anything is generated
+
+Dermot's request, verbatim: *"ask Fable to prepare some video prompts for
+selected characters and scenes."* Director is Grok Imagine's multi-shot film
+maker: given an instruction it plans its own shots, writes its own narration
+and invents every particular the instruction leaves open. On 29 October it was
+given the site's address and made *The Long White Trail*
+(`src/journal/the-long-white-trail.md`): the register right, the facts
+invented, an orbital *Lúnasa* for a coastal station, *layers* for membranes,
+a fifty-year watch dated 2841 to 2894, a Ciarán Doyle, a *Brightwater*, a
+ring, violet clocks. Nothing told it the facts. These briefs are the fix: each
+gives Director the place, the date in UCSD, the people with the titles the
+record gives them, what happens, and what it may not add, so that what it
+invents is only what the record leaves open. Dermot runs Director from his
+Chrome; nothing here has been generated.
+
+**Rules shared by every brief below.** Paste the instruction whole, then the
+shot list and the negatives if Director takes more; ask for 16:9 landscape.
+The shared preamble and shared negative above apply to every shot, and the
+house motion signature (the hum, the drift, the forty seconds) holds. Director
+composites its narration as captions in a real typeface, correctly spelled,
+and the two Slipwave videocasts and the trail were filed with theirs, so a
+caption stands; what fails is lettering generated inside the scene: a sign, a
+clock's numerals, a readable sheet, a name tape. Narration is given per brief
+or is *no narration*; a brief with dialogue lists every line Director may use,
+and it may add none. No narrator has an identity the record does not give. No
+name, place, rank, date or vessel enters a film unless the brief names it;
+where the brief says the record is silent, Director invents nothing there and
+the film goes without. A film is an impression (`where-the-record-lives.md`):
+whatever comes back is judged by its brief's line, filed in the Journal at most,
+never linked from a chapter or a lore page, and never adjusts the record.
+Director has cut at 854×480; it is filed as it comes, not upscaled.
+
+**The ring, if a film shows it** (Dermot, 30 October 2026, `intake-2026-10-30.md`).
+A brief that shows *The Long White Trail*'s orbital ring gives Director its
+settled look. It is a chain of thousands of separate habitat stations at
+geostationary height circling Earth. From an Irish bay at dawn it is a beaded arc
+of pinpoints about 29° up in the south, lit before the ground and never moving,
+and its beads run into a fine line toward the horizon. From the docking approach
+it is a necklace of distinct stations curving away round the planet. It has no
+continuous band and no tether. Lúnasa is one bead of the ring and never has the
+forty seconds. The ring's look is fixed for films only and is not canon.
+
+### The five subjects, and why
+
+**The forty seconds, Dock Seven, 2815.** The premise of the whole work is two
+second hands two-thirds of a turn apart that stay apart, and a still can show
+the gap but not that it holds, clears under a hand and comes back. It is the
+true version of what the trail got wrong, and the safest film on the list: the
+record fixes the dock, the two clocks, every date and every title from Day 44
+to Day 52 in three Codex documents, and leaves open only the faces, which the
+film does not show. This is scene 1 of the library as a Director sequence, and
+says so.
+
+**Nothing Taken (S01E00C11).** A skirt of straw standing up in still air, three
+goats going to a wall for no dog, a door opening the wrong way and holding:
+every one of the chapter's facts is a motion, and none of them can be
+photographed. Safe because the chapter gives the whole day in order, the two
+people and their titles, the four questions, and says exactly what was not
+seen, which is everything.
+
+**Left Blank (S01E00C12).** Two hands writing one word on a sheet, a season and
+a universe apart, the second with one mark more than the first; a line looked
+at and not filled; a receipt read for longer than a line needs. The subject is
+the pause before a pen, which only time can show. Safe because the record
+gives the three places, the dates, the three ranks and every line of
+dialogue, and the one thing a generator would wreck, the writing itself, is
+kept out of focus by rule.
+
+**Before the Close (S01E00C13).** A light that rises with a note and dies with
+the moon's edge, and a tall figure at a tree line that stands for the span and
+is gone: the chapter is a duration. Safe because the record fixes the ground,
+the gate, the two moons by name, the sequence, and the custom that no one goes
+up; the one non-human person in these five is a figure at a distance, never
+approached, never faced, which is both the chapter's rule and the generator's
+limit.
+
+**The Character of the Light (S01E01C03).** Two flashes, then dark, then two
+flashes, fifteen seconds group to group, in a gale, over a shore that has kept
+its own time for two centuries: a lighthouse's character is a rhythm, and a
+still cannot carry one. Safe because the chapter gives the spit, the tower,
+the tide, the wind, the room, the three volumes and the attendant's own lines;
+the two non-human members of the party are kept to figures from behind, since
+the record's one portrait of Rook-7 is a still the generator will not hold
+across a sequence.
+
+**Not briefed, and why.** Dock Seven in 2831 (S05E02C03): the outer gallery's
+nine witnesses are fixed only by their count and one word, and the record fixes
+nothing of what the viewport showed them, so a film of the gallery would be
+invention from its first shot and would draw the dragons the record keeps
+off-camera. The *Steerage Way* in Deadwater (S01E00C09): the chapter's event is
+a figure falling on a board, which is a readout, and nothing a hull camera
+could see changes.
+
+### D1. The forty seconds
+
+**Title and length.** *Incident Report 001.* 90 seconds; accept 75 to 110.
+
+**Instruction to paste.**
+
+> Make a film of about 90 seconds, 16:9, set entirely in Dock Seven of
+> Threshold Station, a Survey Corps shore station on a coast of Earth, in 2815
+> UCSD, Late Summer, from Day 44 to Day 52. Dock Seven is an enclosed dock with
+> a pressure seal at one end and an inner hatch at the other, a wall chronometer
+> above each: two plain matte faces with a seconds hand, numerals never legible.
+> Both were calibrated to within half a second on Day 12. On Day 44 they were
+> found forty seconds apart. On Day 47 Sub-officer Pren Halvard of the Survey
+> Corps detachment recalibrated both and filed Incident Report 001, and the gap
+> cleared. On Day 49 at 03:10 station time, on the night rotation, Technician
+> N. Isern of the Maintenance Division found them forty seconds apart again,
+> re-ran the calibration, isolated both units, re-seated the bus coupling, and
+> watched the gap return after every pass. On Day 52 Station Manager Cors
+> Delveyne closed the report as a calibration issue. On Day 52's 00:00 to
+> 04:00 watch, Watch Officer Mera Soln of the Operations Desk reset both clocks
+> at shift start, at 01:22 logged them forty seconds apart again, filed an
+> addendum after the closure note, and kept the dual-clock verbal callouts for
+> every docking. That is the whole film.
+> Nobody is named who is not named here, nobody is given any title beyond the
+> one written here, and no other place, year or vessel appears. The narration
+> is only the sentences supplied, read as the documents themselves in their own
+> present tense, with no narrator, no framing and no added sentence. No face is
+> ever shown: hands, gloved where the work allows, backs, and a figure in a
+> doorway, since the record describes none of these four people. Nothing in the
+> dock glows, projects or displays; the only light is caged work lamps, one of
+> them failing. The camera is a fixed dock camera or a hand-held recorder
+> someone on the station could have carried. Slow, quiet, patient, no music
+> under the documents.
+
+**Shot list.**
+
+1. Fixed dock camera, high in a corner, looking along the dock from the
+   pressure seal to the inner hatch with both clocks in frame; the one motion
+   is the two seconds hands, one two-thirds of a turn behind the other and
+   staying there; two caged work lamps. Hold ten seconds.
+2. Hand-held recorder at waist height, Day 47: a hand opens the panel below
+   one clock and sets it; the two hands resume together; one work lamp.
+3. Desk-level camera, Day 47: a hand writes on a paper form, the page beyond
+   focus; a desk lamp.
+4. The fixed dock camera, Day 49, 03:10: the dock empty, one lamp out; the
+   two hands are apart again. Hold.
+5. Hand-held at the open panel, Day 49: a technician's hands cable a portable
+   module to the unit, re-seat a coupling, run the pass; each time the hands
+   come away the gap is back; the lamp light and the module's dull indicator
+   only.
+6. The fixed dock camera, Day 52, 01:22: the hatch open, a figure's back in
+   the doorway calling two times aloud to a vessel that is not in frame; the
+   two hands apart.
+7. Close on the two faces side by side, the hands moving, nobody present, dust
+   in the lamp light. Hold eight seconds and end.
+
+**Narration.** Only these, in this order, each read flat as the document it
+comes from. From Incident Report 001 (Day 47): *Two wall-mounted chronometers
+in Dock Seven are no longer agreeing on the hour.* *Both units were
+recalibrated to station-standard time. The discrepancy cleared at the time of
+filing.* *No further action required. Recommend monitoring for recurrence.*
+From the Day 49 maintenance log: *The clocks split again before the shift was
+half over.* *The discrepancy returned immediately after every recalibration
+pass. No hardware fault was identified in either unit.* From the Day 52
+closure: *Calibration issue. Report closed.* From the Day 52 night-watch
+addendum: *At 01:22 station time, C-7A and C-7B again diverged by forty
+seconds after a clean reset at shift start.* *Classification is no longer
+operationally useful.* *Keep dual-clock verbal callouts active for all
+night-watch docking transactions.* Nothing from 2826, and nothing from anyone
+remembering.
+
+**Negatives as objects.** The shared negative, plus: no glowing clocks, no
+digital readouts, no legible numerals, no violet or coloured light, no screen,
+no orbital station, no ring, no spaceplane, no rail, no sea or window on the
+sea, no view of the station from outside, no face, no legible tab or insignia,
+no uniform colour named, no narrator saying *I*, no name not in the
+instruction, no *layers*, no year but 2815, no music under the documents.
+
+**Judging line.** The film fails if a clock face shows numerals or glows; if
+any face is shown; if any name, title or year is spoken or captioned that is
+not in the instruction; if the film leaves the dock; if the two clocks agree on
+screen at any moment other than directly after a hand has set them; or if the
+gap is anything but forty seconds, widening or narrowing on its own.
+
+**Grounding.** `src/codex/incident-report-001.md`;
+`src/codex/maintenance-log-day-49-dock-seven.md`;
+`src/codex/dock-seven-night-watch-addendum-day-52.md`;
+`src/lore/threshold-station.md` (the two clocks, the seal and the hatch, a
+coast of Earth, built about 2813); `src/seasons/s01/e01/s01e01c01.md` (the
+clocks above the pressure seal and the inner hatch); `src/characters/pren-
+halvard.md` and `src/characters/mera-soln.md` (no species, no appearance, no
+rank beyond the document's). The titles *Sub-officer*, *Technician*, *Station
+Manager* and *Watch Officer* are the documents' own and are not on the rank
+ladder in `src/lore/star-rangers-command-hierarchy.md`; the brief uses them
+as written and gives nobody a ladder rank.
+**Ruled by Dermot, 29 October 2026:** *"Sub-officer, Technician, Station
+Manager, Watch Officer are roles or postings but not ranks or job titles".*
+So nothing is missing from the ladder; the brief already uses them that way.
+
+### D2. Nothing Taken
+
+**Title and length.** *Nothing Taken.* 90 seconds; accept 75 to 110.
+
+**Instruction to paste.**
+
+> Make a film of about 90 seconds, 16:9, on a Celtic Union charter world the
+> record does not name, in the late autumn of 2826 UCSD, on one still afternoon
+> and the morning after. A smallholding below a hill: a stone house, a byre, a
+> yard wall, a gable with straw by it, a top field with three goats, a dog, a
+> lane. Up the hill, not shown close, is a Survey Corps boundary post of two
+> Rangers with a mast on the ridge. The keeper is Donncha Ó Laoire. Some time
+> after the middle of the afternoon the three goats go to the far wall all
+> together, as for a dog, and the dog is at his heel. A skirt of straw the
+> height of a man gets up off the ground by the gable in air that has not moved
+> all day, goes along the yard wall and over it, and lies down along the wall
+> and stays. He goes in to see about the milk. Going out with a bowl, he puts
+> his hand to the back door and it opens outward, on hinges hung on the inside,
+> and holds there in the still air with no mark on the wood. He does not force
+> it and does not go through it; he goes round by the front and sets the bowl
+> on the stone by the back step. Before the light goes, Senior Éilis Ní Mhurchú
+> of the Survey Corps walks down the lane with a hand-instrument case, in a
+> dark olive field uniform with one small plain tab at the collar and nothing
+> else on it, tries the door herself, writes on a paper form, steps over the
+> bowl without looking down, and says words at the door quietly, not to him,
+> which are not heard. Night: the door open the wrong way, the bowl out, the
+> dog across the front step. Morning: a skin on the bowl, the dog drinks it, he
+> sweeps, and the door comes in to him on its hinges and he goes through it
+> without stopping. No narration. Spoken lines are only the ones supplied.
+> Nothing is seen in the straw or the lane, and nothing explains the door.
+> Faces are turned away or in shadow; the record describes neither person.
+
+**Shot list.**
+
+1. Fixed camera on the byre wall looking across the yard to the top field;
+   the goats cross to the far wall together; flat overcast afternoon light.
+2. The same mount: the straw gets up by the gable, turns at the height of a
+   man, goes along the wall and over it, and lies down; nothing else in frame
+   moves, the dog included.
+3. Hand-held at the keeper's shoulder inside the back door: his hand to the
+   latch, the door swinging out and holding; yard light through the opening.
+4. Fixed camera at the gable corner, the lane beyond: a Ranger walking down
+   with a case; dusk.
+5. Hand-held outside the back door: her hand tries it, it swings out; her
+   other hand writes on a form held beyond focus; last light.
+6. Fixed camera low at the back step: her boots step over the bowl; her
+   figure in the doorway with its back to the lens, saying something the
+   recorder does not pick up.
+7. The byre-wall mount at morning: the door comes in; he goes through; low
+   sun, long shadows.
+
+**Narration.** No narration. Dialogue, all of it, hers then his: *Is anything
+missing.* *No.* Her four questions may be heard as four short questions, the
+time, the wind, the animals, what was changed, in those words and no others;
+his answers are a few words each. *You'll want the door, a Mhaoir,* is his
+one other line, said as written.
+
+**Negatives as objects.** The shared negative, plus: no wind in trees, grass
+or hair, only in the straw; no dust devil, funnel or whirlwind drawn beyond
+the straw itself; no figure, shape, face or light in or behind the straw; no
+glow at the door; no damage to the door or its frame; no hinges on the
+outside; no instrument with a glowing display; no mast lit; no vehicle; no
+weapon; no second Ranger; no fairy, no small figures, no hat, cloak or
+costume; no legible form; no dates spoken; no name for the world or the
+valley; no narration.
+
+**Judging line.** The film fails if anything but the straw moves in the still
+air; if anything is seen in, behind or after the straw; if the door shows
+damage or outward hinges; if a face resolves; if the Ranger carries anything
+but a case or wears anything but the olive shell and one plain tab; if a
+vehicle, a second Ranger or a stranger appears in the lane; or if a line is
+spoken that the brief does not give.
+
+**Grounding.** `src/seasons/s01/e00/s01e00c11.md` (every event, the four
+questions, the lines); `src/characters/donncha-o-laoire.md` and
+`src/characters/eilis-ni-mhurchu.md` (no appearance on record, the world and
+the valley unnamed on purpose); `src/lore/universes/si-gaoithe.md` (the straw
+is the only consistent tell, gone before anyone arrives);
+`src/lore/star-rangers-command-hierarchy.md` (Senior, five bars) and
+`src/lore/rank-insignia-and-uniform.md` (Survey Corps deep olive, one tab,
+nothing on the shell glows).
+
+### D3. Left Blank
+
+**Title and length.** *Left Blank.* 120 seconds; accept 100 to 150.
+
+**Instruction to paste.**
+
+> Make a film of about 120 seconds, 16:9, in three places in 2826 UCSD, with
+> no narration. First, early spring: a Survey Corps platform in deep space in
+> Deadwater, a universe where nothing travels faster than light, a small
+> station of seven people at the quiet point of one system, lit inside by work
+> lamps, with a window on a starfield and nothing else in it. Section Lead
+> Agnete Solvang of the Planetology Branch, in a dark olive field uniform with
+> one small plain tab at the collar, writes one word at the head of a paper
+> return sheet, reads a two-page circular standing up because the hull's bag
+> closes at the sixth hour, looks at a new line under the first for a short
+> time, and does not fill it. She turns the sheet and writes a remark on the
+> back, initials it, and puts the sheet and a relief list into a bag. On the
+> table is a chart she does not look at. Second, the Survey Archive on
+> Threshold Station, Earth, a room of desks and paper under lamps: Field
+> Officer Benedek Rónai of the Archive Branch, same uniform, reads twenty-one
+> sheets as a run, reads the remark on the back of the last twice, sits with
+> the line for most of an hour, writes one short word with one mark after it,
+> carries that sheet and a second stack to the Principal's desk, where a woman
+> reads it, initials under his initials and hands both back, and returns to
+> draw the second stack toward him and read its blank head. Third, early
+> summer, a staging site on the home side with a chart on its table: Solvang
+> reads a half-sheet receipt, her own word in her hand and the same word with a
+> mark in another, with two sets of initials under it, for longer than a line
+> needs, and files it. No word on any sheet is ever legible; sheets are beyond
+> focus or edge-on and writing is a hand moving. Nothing glows, projects or
+> displays. No exterior of the platform, any hull or the station is shown; the
+> record has none. Faces are turned from the camera or in shadow. The only
+> spoken lines are the ones supplied, at the Principal's desk.
+
+**Shot list.**
+
+1. Fixed camera on a bulkhead of the platform's common room: the window with
+   stars only, the table, the chart, the sheet; a hand writes one word; two
+   work lamps.
+2. Hand-held at shoulder height: she stands reading two clipped pages; the
+   lamp light; the one motion a page turning.
+3. Desk-level camera: the pen held above an empty line and not lowered; then
+   the sheet turned over and the hand writing on the back.
+4. The bulkhead mount: the bag closed and lifted off the table; the chart left
+   where it was.
+5. Fixed camera above an Archive desk on Threshold: twenty-one sheets dealt
+   out in order; a hand turns the last one over; a desk lamp.
+6. Desk-level: the hand writes one short word and one mark, and stops.
+7. Hand-held, walking: a sheet and a stack carried to a second desk; a woman's
+   hand initials under initials; neither face.
+8. Fixed camera on a different table with a chart, summer: a hand holds a
+   half-sheet for longer than a line needs, and puts it in a file.
+
+**Narration.** No narration. Dialogue, at the Principal's desk only, in this
+order: *That isn't a name.* *No.* *The circular asks for the zone.* *That is
+the zone.* *A blank would say they were here.* *When they meet a second one,
+they can tell us what to call it.* *Yes, Principal.*
+
+**Negatives as objects.** The shared negative, plus: no exterior shot of
+anything, no spacecraft, no hull, no fold, no star streaks, no nebula, no
+planet or moon in the window, no legible lettering on any sheet, bag, chart or
+wall, no screen or tablet (the record's sheets are paper), no glowing
+indicator, no face, no legible tab, no uniform but dark olive, no narration,
+no spoken date, no name for the platform, the hull, the staging site or the
+Principal, no mark drawn large enough to read.
+
+**Judging line.** The film fails if any letter or figure on any sheet is
+legible; if an exterior, a ship or a fold appears; if the window shows
+anything but stars; if a face is shown; if a spoken line is added or
+reordered; or if her pen touches the empty line at the platform.
+
+**Grounding.** `src/seasons/s01/e00/s01e00c12.md` (every action and line);
+`src/characters/agnete-solvang.md` and `src/characters/benedek-ronai.md`
+(their ranks and branches, no appearance on record, the platform, hull,
+staging site and Principal unnamed); `src/lore/universes/deadwater.md` (the
+one staged system, a starfield with nothing in it);
+`src/lore/threshold-station.md` (the Survey Archive is on the station);
+`src/lore/star-rangers-command-hierarchy.md` (Section Lead, Field Officer,
+Principal); `src/lore/rank-insignia-and-uniform.md` (deep olive, one tab).
+`story-bible/starship-design.md` has no sheet for the platform or the relief
+hull, which is why no exterior is allowed.
+
+### D4. Before the Close
+
+**Title and length.** *Before the Close.* 100 seconds; accept 80 to 120.
+
+**Instruction to paste.**
+
+> Make a film of about 100 seconds, 16:9, on Tír na nÓg in the Celtic Union,
+> in the autumn of 2826 UCSD, on a night that is not dated and is never given a
+> date. This is a reconstruction of a night nobody recorded, so the camera
+> stands only where the two witnesses stood: at a farmyard gate at a woman's
+> eye height, and on the pillow of a child's bed looking up. A stone holding
+> below a top field that rises to a line of bare trees; a gate where the yard
+> becomes the field; ewes brought down in the afternoon; a lamp put out before
+> dark; a shutter on the child's room left open a hand's width. Mairéad Ní
+> Dhálaigh sends her daughter Úna to bed, goes out to the gate and keeps her
+> hand on its top bar. The large moon, Donn, is up over the trees, full and
+> ordinary. Its edge softens on one side, as if breathed on; no second moon is
+> drawn. Low between the bare trunks a light comes up, level, a lamp's worth and
+> no more, from nothing visible. A long held low note, like a person humming
+> with the mouth shut, rises, and the light rises with it. At the tree line one
+> tall figure stands, in its own light, still, never nearer, never in focus,
+> never faced. Nothing comes down the field; nothing is set down or lifted.
+> Then it is among the trees, then there is only the light, then less; the
+> moon's edge comes back; the trees are bare trees. Inside, the child sees the
+> moon's white bar across the ceiling, then the whole ceiling come up warmer
+> and move slowly, like river light under a bridge, breathing with the note,
+> and stays where she is. Morning: the ewes go back up, the woman walks the top
+> wall counting, and does not go into the trees; nothing is on the ground. No
+> narration, no score, only the note. Four spoken lines at the table, supplied.
+> No date, no minutes, no place name, no instrument, no Ranger.
+
+**Shot list.**
+
+1. Camera fixed at the gate, eye height, looking up the field to the trees
+   and the moon; the one motion is the moon's edge softening on one side;
+   moonlight.
+2. The same mount: the light coming up low between the trunks and lying
+   level; moonlight and the light.
+3. The same mount, held long: one tall figure at the tree line, a small part
+   of the frame, within its own light, still; nothing else moves.
+4. Close at the same place: a hand on the top bar of the gate, the grain of
+   the wood; moonlight; nothing moves.
+5. Camera on the pillow looking up: the moon's white bar across the ceiling,
+   then the ceiling coming up warm and moving slowly, breathing; the light
+   from the window gap.
+6. The gate mount: the light going down between the trunks; the moon's edge
+   returning; the trees bare.
+7. Morning, camera at the top wall, low sun: ewes going up the field, a woman
+   walking the wall counting, the trees behind her not entered.
+
+**Narration.** No narration. Four lines at the table in the morning, the
+child's then the mother's: *Were they there?* *The moon was.* *I saw the
+ceiling.* *So did I, once.*
+
+**Negatives as objects.** The shared negative, plus: no face, features, eyes,
+ears or hands on the figure; no pointed ears, wings, robes, crown or staff;
+no second figure, no procession; no doorway, arch, portal, tunnel or ring of
+light; no beam; no light from above or behind the trees; no second moon in
+frame, no eclipse disc, no red moon; no aurora, sparkles, fairy lights or
+drifting motes; no mist machine; no figure moving toward the house; no child
+at the window; no object on the ground at the tree line; no instrument, no
+Ranger, no vehicle; no wind; no score; no spoken or captioned date, minutes or
+place.
+
+**Judging line.** The film fails if the figure's face or any feature
+resolves; if it moves toward the house or more than one is shown; if the light
+is brighter than a lamp's worth or comes from above the trees; if a second
+moon or an eclipse is drawn; if the child goes to the window; if music plays
+under the window; or if a date, a count of minutes or a place name is spoken
+or captioned.
+
+**Grounding.** `src/seasons/s01/e00/s01e00c13.md` (every event and line);
+`src/characters/mairead-ni-dhalaigh.md` and
+`src/characters/una-ni-dhalaigh.md` (no appearance, the district unnamed on
+purpose, the child's age unstated); `src/lore/planets/tir-na-nog.md` (Donn and
+Cliona, the Conjunction, bare treelines, four seasons);
+`src/lore/universes/tir-tairngire.md` and
+`src/glossary/luminescent-ethereal-beings.md` (tall, unhurried, correct in a way
+that is the problem; a lamp's worth by every account; the Union's practice:
+don't follow, don't detain, don't publish the timing);
+`src/glossary/caomhari.md` (one people, three names, never *elves* in the
+record's voice). The record gives the figure no face and no features, which is
+why the film gives it none.
+
+### D5. The Character of the Light
+
+**Title and length.** *The Character of the Light.* 120 seconds; accept 100 to
+150.
+
+**Instruction to paste.**
+
+> Make a film of about 120 seconds, 16:9, on the shore below Threshold
+> Station, Earth, in 2826 UCSD, Early Autumn, late afternoon, on a falling tide
+> in a southwest gale. A shingle shore; a stone spit running the better part of
+> a kilometre out to a whitewashed stone lighthouse, the Sceir Light, taller
+> below the gallery than a photograph suggests, its door facing landward; sea
+> on both sides. Three walk the spit leaning into the wind and correcting
+> between gusts: Sir Galahad Thorne of the Survey Corps, a bearded man in a
+> dark green-grey field coat with one small plain tab at the collar, and two
+> colleagues the film shows only as figures from behind and at a distance. The
+> attendant, Nuala Beirne, a woman somewhere past sixty dressed for the gallery
+> and not for visitors, has the door open before they reach it. Inside, in a
+> whitewashed room at the foot of the stair with the noise shut out, she brings
+> down three bound volumes of the Lights Board's register and they are laid
+> open on a table in the order they were written: old pages, hands that change,
+> one column that does not, and no entry ever legible. Her clock, the one that
+> times the light, is on the wall, plain, and never glows. On the gallery in
+> the gale the light shows its character: two flashes, then dark, then two
+> flashes, fifteen seconds from group to group, correct and no tighter than
+> that, again and again. On the stair in the dark the lantern glass carries the
+> gale as one low note. The tide falls on the shingle. The station is never in
+> frame: no building, no dock, only shore, spit, tower and sea. Light is the
+> day going, the lantern and one lamp in the room. No narration. Spoken lines
+> are only the ones supplied, his and hers.
+
+**Shot list.**
+
+1. Fixed camera on the shingle at the shore end of the spit: three figures
+   walking out, leaning, seen from behind; grey late light; the wind in
+   everything.
+2. Hand-held at walking height on the spit behind them, shaken by the wind:
+   the tower growing, the door on the landward side.
+3. Fixed camera inside the whitewashed room: the door shuts and the noise
+   drops; the attendant at the sill with her arms folded, looking at the
+   water; one lamp.
+4. Desk-level camera: three volumes laid open, a finger running down a column;
+   the pages beyond focus; lamp light.
+5. Fixed camera on the gallery rail, seaward, in the gale: the lantern's
+   character, two flashes, dark, two flashes, held for thirty seconds and
+   counted; dusk and the lantern only.
+6. Hand-held on the stair in the dark: the attendant's back going down, the
+   one low note in the glass; no face.
+7. Fixed camera on the gallery looking down the spit to the shore: the tide
+   falling, the spit lengthening; nothing of the station at the shore end.
+
+**Narration.** No narration. Dialogue, in this order. His, in the room: *Your
+clock. The one that times the character. I want to know how often it needs
+correcting, and I want to know whether anyone has ever written that down.*
+Hers: *Everyone writes that down. It's a maintenance record. That's the whole
+job.* Then: *Nobody's ever asked for it.* Hers, on the stair, to someone out of
+frame: *Because it's lit. That's the whole of it. A light you only put on when
+you know someone's out there isn't a light. It's a favour.*
+
+**Negatives as objects.** The shared negative, plus: no view of Threshold
+Station, its docks or any building but the tower; no spacecraft; no robot in
+frame; no non-human face; no legible page, entry or initial; no digital clock,
+no glowing clock; no continuous sweeping beam drawn as a cone, the character
+is the lantern lighting and going dark; no sun, no calm sea, no lightning, no
+waves over the spit; no weapon; no legible tab or insignia; no vehicle on the
+spit; no narration; no spoken year.
+
+**Judging line.** The film fails if the station or any building but the tower
+appears; if the lantern's character is anything other than two flashes and a
+dark at a steady interval; if the sea is calm or the wind drops; if a page is
+legible; if either of the two colleagues is shown closer than a figure from
+behind, or given a face; if the clock glows; or if a line is added to the
+four given.
+
+**Grounding.** `src/seasons/s01/e01/s01e01c03.md` (the spit, the tide, the
+wind, the tower, the room, the three volumes, the character, every line);
+`src/characters/nuala-beirne.md` (past sixty, dressed for the gallery, nothing
+else of her appearance on record); `src/characters/galahad-thorne.md` (the
+filed portrait: bearded, grey-green field dress, one small collar tab);
+`src/characters/syra.md` and `src/characters/rook-7.md` (present in the
+chapter, kept to figures from behind here); `src/lore/threshold-station.md`
+(the Sceir Light below the station; what the station looks like from the water
+is not on file); `story-bible/starship-design.md` sheet E (a Threshold-class
+station's shape is open, awaiting his choice, which is the second reason the
+station stays out of frame).
+
+### D6. The Up-People's First Stone (S11E01C05)
+
+**Status, 29 October 2026: run once, held until Director can be run again.** Version 1,
+published 13:28, came back at 7:15 and 37 scenes against the 3 to 4 minutes
+asked, and Director stopped on a question, *What does a Pandoid look like?*,
+offering A (panda-like, round flat face; its own pick), B (bear-like, grey,
+round ears) and C (panda-sloth, long claws). Nothing has been answered or filed. Chosen as the first of three subjects (Stone-First's knock, Donncha's
+door, Órla Shepherd's walk home) screened that day from all 183 character
+pages for one filmable image that carries a whole arc; Donncha's is already D2.
+
+**The answer owed at the next run, in one round.** Pick **A** and add, on one
+line, with no line break (Enter sends in that box):
+
+> A, with these corrections: grey all over, never black and white; no external
+> ears; no claws; a big round head on a round body with almost no neck, a short
+> flat face with a very short muzzle, a small closed mouth, large dark round
+> eyes set wide; dense real grey fur, uneven and a little damp, paler at the
+> crown on this older adult; upright on two short hind legs, about the size of
+> a person in a cold suit; gentle-looking, like a very large teddy bear
+> photographed as a real wild animal, never a cartoon, costume, ape or sloth.
+> Also tighten the cut to about four minutes, keeping the long held shots and
+> the narration unchanged; it stays in the cave, never a forest.
+
+Grounding for the answer: Dermot's ruling of 7 October 2026 (*"Pandoids look
+more like cute giant teddy bears than like sloths"*) and the Stone-First prompt
+of record in `images.md`; the Ewok rule and Teddy's four rounds in
+`image-prompts.md` (a positive build moves the generator, a negated name does
+not); the cold-suit scale in `species-design.md`. **The instruction as sent was
+wrong on the body:** it said *not a teddy bear, not a toy*, the reverse of the
+ruling, which is the likeliest reason Director asked. The instruction below is
+recorded as sent; any re-run replaces clause (3) with the answer above.
+
+**Title and length.** *The Up-People's First Stone.* 3 to 4 minutes asked; 7:15
+returned.
+
+**Instruction as sent** (29 October 2026, pasted as one line with the script
+appended after *SCRIPT (narrate exactly as written; each [pause] is a silence
+and is not spoken):*).
+
+> Make a quiet narrated short film, three to four minutes, from the script exactly as written, with no words added, changed or spoken on screen; the narration is the only voice, calm, slow and unhurried, with real silences at each [pause], and the [pause] marks are not spoken. (1) Point of view: everything is seen from where the one person present could have stood, at their eye-line, mostly low and looking slightly down, as a reconstruction of what they saw; no other viewpoint exists, so the frame knows less than the scene and the thing being reacted to is often partly out of shot. (2) Setting: a deep natural cavern, pale silt floor, broken wet rock, a narrow crack in the rock wall that a person must squeeze through sideways; the only light is one low hand lamp held near the ground and the faint steady amber and blue-green glow of fungus coating the walls; very dark, with detail kept in the shadow; nothing else glows. (3) The being on the far side: large, powerfully built, upright, thick fur that reads grey against stone, with a face of its own, completely still; a real living being of its own kind, not a cartoon, not a teddy bear, not a toy, not a costume, not a person in a suit; show it first as feet standing on silt, then the lamp rises slowly up the body to the face and holds there, mostly in shadow, for a long time. (4) The human is never seen as a face or a whole body: only hands, forearms in a grey-green field coverall sleeve, the lamp, and a rough stone the size of two hands carried against the chest. (5) The action, in order and nothing more: the squeeze through the crack with the lamp low; the feet; the slow look upward; the long stillness; kneeling and setting the stone on the pale silt a hand's width from the being's feet; one step back; the human's voice heard only as an indistinct low murmur that rises at the end, with no intelligible words; the wait; the being bending, placing one hand on a large rock at the edge of the silt and moving it a little; the deep grinding sound through the floor; stillness; the slow return through the crack with the lamp low; then the two stones alone on the silt in the fungus light. (6) Camera: long unbroken takes, very few cuts, slow continuous drift that never locks off and never settles, a faint tremor as if held by a breathing person; no drone shots, no impossible camera, no passing through rock, no crash zoom, no whip pan, no time-lapse, no slow motion, not a trailer, not a montage. (7) Strictly no on-screen text, titles, captions, subtitles, readouts, holograms, interfaces, lens flares or light streaks; no horror, no jump scares, no sudden movement toward camera. (8) Sound: deep quiet, slow dripping water, the low hum of the place, footsteps and scraping on silt and rock, the stone set down, the rock moved; music almost absent, a few sparse low tones at most, never cut on a beat. Peaceable, patient, unsettling at most, never frightening.
+
+**Narration.** Drafted by Fable from S11E01C05, mostly the chapter's own
+sentences, in the chapters' third person of the teller; reviewed by Opus
+against S11E01C05, S11E02C03 and S14E01C04. Aravena is never named or quoted,
+and the telling Stone-First gives on the line in S14E01C04 is not retold, since
+that chapter declines to set it down.
+
+> This is told the way things are told below the roof, by the one who was there, because for the whole of it there was only one.
+>
+> Stone-First was on the line.
+>
+> The count had a number, and the number was not small any more. On the line, in the open, with the shapes of the up-people's feet in the silt, on all the times when nothing happens.
+>
+> [pause]
+>
+> The up-people came down, up above, the way they did. The loud came down the long passage the way water comes down a passage, all at once and then steadily, and settled at the junction, and became the working.
+>
+> Then it did not.
+>
+> The loud had come down the passage and had not settled. It had come on. Down the third passage, toward the crack, which it had never done at the start of a working time in all the tellings since the humming stone was lifted.
+>
+> The light came into the squeeze.
+>
+> One light. Low. Close to the ground, moving the way a person moves who is trying not to throw anything, and the sound in the crack was one person's, scraping.
+>
+> One of them was coming through.
+>
+> Stone-First did the thing Stone-First does, which is nothing, with the whole body still, so that nothing done while a thing is happening becomes part of the telling by mistake.
+>
+> And the light came out of the crack onto the silt, held low, and behind it the smallest of the up-people. And the light lifted a little, and found Stone-First's feet, and went up, slowly, the way a person looks.
+>
+> It stopped at Stone-First's face, and stayed there.
+>
+> Stone-First did not move. The up-person did not go back.
+>
+> [pause]
+>
+> Here is what the up-person did, in order, because it is worth getting right.
+>
+> They were carrying a stone. A stone of the upper levels, the runners' ground, the size of two hands, held in two. They stood on the silt with the light low and the stone held, and looked at Stone-First for as long as a short telling takes, and Stone-First could see them wanting to go back through the crack with every part of the body that was not the eyes.
+>
+> They did not go.
+>
+> Then they knelt.
+>
+> They set the stone down on the line. On the silt, a hand from Stone-First's feet. It made the sound a stone makes when it is put down on ground, small and plain and complete, and the ground took it, and told Stone-First what the ground tells you: that someone was here.
+>
+> Late. That was the first thing. The manners say you move it before you are seen. The up-person had stood in the open and been seen, and then moved the stone. A stone moved late is still a stone moved.
+>
+> Theirs. That was the second thing. It was not the people's stone, moved for them. It was a stone they had chosen and carried and set down themselves. The Told had waited a whole life for somebody else to move a stone, and had not known what it would look like, and this was what it looked like: late, and clumsy, and done kneeling, and theirs.
+>
+> [pause]
+>
+> The up-person stood, and took one step back, toward the crack. Away from the stone. Leaving the place.
+>
+> And then said a thing.
+>
+> It went up at the end. It was said to Stone-First, not to the dark. Stone-First heard it and did not know what it was, and this telling does not say, because the one who was there does not know, and a telling that says more than the one who was there knew is not a telling.
+>
+> The up-person waited. With the whole body still. The way you wait for a hand to be filled.
+>
+> There is only one thing the Told do when a stone has been moved for them, and it is not to speak, because a stone is not answered with a word.
+>
+> Stone-First bent, and put a hand on a rock at the edge of the silt, a good one, and moved it.
+>
+> The ground spoke. The up-person heard it. The whole body went still in a new way, the way a small one goes still when a sound they did not know turns out to mean something. They stood like that for as long as it takes to say a name.
+>
+> Then they went back through the crack, slowly, with the light held low, not scraping more than they had to, and up.
+>
+> [pause]
+>
+> Stone-First stood on the line with two stones on it, one on each side of the place where the feet had stopped, and did not go after them, and did not go down, and stayed, for a while, in the light that never changes, so that the telling would have an end.
+>
+> That is the whole of it. Nothing is left out, because there was nothing in it that was a reason.
+>
+> [pause]
+>
+> The two stones are where they were left. A stone that has been moved for you is not yours to move again. You do not tidy a beginning away.
+>
+> It is not a telling yet. A stone is not a telling. It is only the beginning of one.
+>
+> But every telling begins with one, and this one had two.
+
+**Negatives as objects.** The shared negative, plus: no legible lettering
+anywhere; no visible survey instrument (the imager was in its case that shift,
+S11E02C03), so the camera is a person's eye-line, not a worn device; no human
+face; no intelligible human words; no second being on the line; no forest; no
+glow but the fungi and the hand lamp.
+
+**Judging line.** The film fails if the being has ears, claws, a snout, black
+and white colouring, or reads as an ape, a sloth, an Ewok or a costume; if the
+human's face is shown or their words are intelligible; if anything glows but the
+fungi and the lamp; if there is a forest, a third stone before the end, or text
+in frame; or if a line of narration is added or changed.
+
+**Grounding.** `src/seasons/s11/e01/s11e01c05.md` (the whole sequence and most
+of the narration); `src/seasons/s11/e02/s11e02c03.md` (the survey's side: the
+stone held to the chest through the squeeze, the imager still in its case);
+`src/characters/stone-first.md`; `src/glossary/the-told.md` (translation
+register, no phonetic forms); `src/lore/planets/fliade.md` (*Below the Roof*,
+the amber and blue-green fungi, the Pandoid body). Three particulars are not on
+record and are low-risk: dripping water, the grey-green coverall (from the
+survey portraits), and the line itself being fungus-lit.
+
+### D7. Lúnasa
+
+**Status, 30 October 2026: drafted, not run.** Dermot's request, verbatim:
+*"Draft a Director brief for the Lúnasa remake"*, the same morning he settled
+the ring's look for films (`intake-2026-10-30.md`: films only, circling
+Earth, Lúnasa without the forty seconds). Drafted on Opus, because what the film
+shows is mostly physics and geometry: a launch, a climb, an orbit, a view from
+the ring (the 16 October line in `CLAUDE.md`). It is not canon and asserts
+nothing in the record. It is filed in the Journal at most, beside *The Long
+White Trail*, which stays as it is.
+
+**What the remake keeps and what it drops.** It keeps the trailer's three
+images: the terrace above a bay at first light, the long white trail climbing
+off the water, and the ring with Lúnasa as one bead of it. It drops everything
+the Journal lists as a departure. There is no narrator and no voice, so nobody
+the record has never met speaks. There is no clock and no forty seconds, by the
+ruling. There are no layers, nothing glows violet, and no Carrigbawn, Ciarán
+Doyle or *Brightwater* is named. The date is 2826 UCSD, the record's present,
+not 2894. The spaceplane becomes what the record flies, an
+[ascent javelin](../src/lore/ascent-javelins.md), and it keeps the trailer's rail
+across the bay (Dermot's *"option 1 for the rail"*, 30 October 2026, which
+put rail sites into the javelin lore). Without a
+voice the film is a duration, like D4: the time it takes to go from the
+terrace to the ring.
+
+**Title and length.** *Lúnasa.* 2½ to 3 minutes; accept 2 to 3½.
+
+**Instruction to paste** (as one line, since Enter sends in that box):
+
+> Make a quiet wordless film of about two and a half minutes, 16:9, with no narration, no voice, no dialogue, no captions and no title card. It is set in 2826 on Earth and in high orbit above it, and it shows only what is described here, in this order, with nothing added. (1) Before dawn, late summer: a stone terrace on a hill above a wide bay on the west coast of Ireland, the sea dark and calm, the sky deep blue going pale in the north-east, low green hills across the water. Low across the southern sky, about a third of the way up from the horizon, is a fine arc of separate points of white light, already lit by a sun that has not reached the ground. It has a regular rhythm: brighter points, like pearls, evenly spaced about two moon-widths apart, and between each pair of pearls about nine much fainter points, evenly spaced. It does not move at all, and toward the east and west horizons the points crowd together into a faint fine thread. As the sky slowly brightens, the faint points between the pearls fade out one by one until only the bright pearls are left, a clear string of evenly spaced lights low in the south. It is a ring of thousands of separate habitat stations very far away in orbit: never a solid band, never a structure joined to the ground, never close. (2) Across the bay, on the far shore, a launch site: a long straight level rail running beside a runway and out along a low causeway into the bay, a few work lamps along it, and a long pale winged craft sitting on a sled at its landward end. The sled carries the craft along the rail, faster and faster, and at the end of the causeway the craft lifts off it on its wings, already climbing over the open water, while the empty sled slows on the track. Then its own engines take it up in a steepening climb, leaning slowly east, toward the dawn; no flame shows from the terrace, only a moving point and the trail behind it. As it climbs above the earth's shadow the high part of its exhaust trail catches the sun before the ground does and shines white and gold against the blue sky, a long white trail standing over the bay while the water is still dark. The low roar arrives at the terrace about a minute after the launch, because the launch site is far away. The trail never reaches or touches the arc of lights, which is a thousand times farther away. (3) Seen through a small round window of the craft as it climbs: the curve of the earth's horizon, the sky going black, cloud over the sea, sunlight striking in. The flight is smooth; no shaking, no fire outside the window. (4) Hours later, in high orbit, seen through the window of the small craft that has carried passengers on from low orbit: the whole earth large in the frame, partly sunlit, blue ocean and white cloud, about a third of the width of the window. Running away from the camera in both directions is the ring, a long gently curved line of separate stations in a regular rhythm: a large rotating habitat, then about nine much smaller stations of different shapes (some with broad flat radiator wings turned edge-on to the sun), then another large habitat, and so on. The nearest are visible as distinct structures, the farther ones as points, crowding closer and closer together until they run into the curve of the earth's edge on both sides and pass behind it, like a necklace laid around the planet. Because the earth and the stations are bright, no stars are visible in the black sky. (5) One station ahead slowly grows from a point into a dark shape seen against the lit earth, its form never fully resolved, with a few small work lamps around one opening. The camera drifts toward that opening and the film ends before the craft arrives. (6) People: nobody's face is ever shown. On the terrace, at most one person's hands resting on the stone wall in the foreground, out of focus. In the craft, at most a sleeve and a hand near the window. (7) Camera: everything is seen from where a person or a mounted camera could actually be: from the terrace, from a fixed camera on a mast at the end of the causeway, from inside the craft looking out of its window. No drone shots, no shot from outside the craft in space, no impossible camera, no passing through solid objects, no crash zoom, no whip pan, no time-lapse, no slow motion. Long unbroken takes, very few cuts, slow drift that never settles. (8) Light: the dawn, the sun, the earth, the work lamps, and nothing else; nothing glows that would not glow. Strictly no text, lettering, numbers, signs, interfaces, holograms, readouts, lens flares or light streaks anywhere in frame. (9) Sound: wind on the terrace, the sea, birds starting, the late low roar of the launch, then inside the craft only its own quiet hum; no sound in space outside. Music almost absent: a few sparse low tones at most, never cut on a beat. Peaceable, patient, beautiful and quiet, never a trailer, never a montage.
+
+**Shot list.**
+
+1. The terrace, nautical twilight, about 25 seconds: the camera held by
+   someone standing at the terrace wall, drifting slowly across the bay toward
+   the south. The arc of the ring is low over the far hills and does not move:
+   bright pearls about two moon-widths apart with fainter beads between them.
+   Over the take the sky pales and the faint beads go out, leaving the pearls.
+   Hands on the wall, out of focus, may be in the near corner.
+2. A fixed camera on a mast at the end of the causeway, about 10 seconds,
+   looking back along the rail: the javelin on its sled at the far end, work
+   lamps along the track, the bay grey on both sides. The run: the craft grows
+   down the rail toward the lens, lifts off its sled on its wings and passes
+   up and out of frame; the empty sled slows on the track below.
+3. The terrace again, about 30 seconds, one take: the point rising off the far
+   shore, low over the water, then the trail climbing, leaning east, its upper half catching the sun and
+   turning white and gold while the bay below is still dark. About a minute
+   after the launch the roar reaches the terrace. Hold on the standing trail.
+4. Through the javelin's window, about 15 seconds: the horizon curving, the
+   sky going black, sunlight crossing the frame. No faces.
+5. A cut to high orbit, about 35 seconds, one slow take through a port of the
+   craft that carried the passengers on: the earth large and partly lit, the
+   ring running away to both sides and into the earth's edge. No stars.
+6. About 25 seconds: one bead ahead grows into a dark unresolved shape against
+   the earth, with work lamps at one opening. The drift toward the opening
+   continues as the film ends.
+
+**Narration.** None. A remake with a narrator would need a person the record
+gives; the record gives nobody at Lúnasa. If Director adds a voice or captions,
+that take fails.
+
+**Negatives as objects.** The shared negative, plus: no clock, chronometer or
+timepiece anywhere, no wristband, no two times; no voice, no narrator, no
+caption, no title card; no name, place or year spoken or shown; no ramp, no
+elevated or sloping track, no rail up a hillside, no launch tube, no rail
+reaching into the sky, no craft leaving the rail pointing upward like a rocket; no space
+elevator, tower, tether or cable to the ground; no ring drawn as a continuous
+band, hoop, halo or wheel, and no rings like Saturn's; no ring moving across the
+sky; no glowing violet or coloured light; no starfield behind the sunlit earth;
+no shot of the craft from outside in space; no person's face; no uniform,
+insignia or tab; no *layers*.
+
+**Judging line.** The take fails if anyone speaks or a word is on screen; if a
+clock or two times appear; if the ring is a solid band, has no rhythm of bright and faint points, moves across the sky,
+reaches the ground, or sits close enough to touch the trail; if the rail is
+not level and on the ground, if the craft leaves it nose-up like a rocket rather
+than lifting off on its wings, or if the craft is a vertical rocket on a pad;
+if stars show behind the sunlit earth; if the camera is anywhere a person or a
+mounted camera could not be; if Lúnasa's form is shown sharply in full; or if
+anything glows that would not glow.
+
+**Grounding, and the physics.** `intake-2026-10-30.md` (the ring's look and the
+three rulings) and the paragraph *The ring, if a film shows it* above;
+`src/lore/ascent-javelins.md` (*The Rail*: a level track two or three
+kilometres long beside the landing runway, out over the water, leaving the
+sled at a little under the speed of sound, then the aerodynamic climb and rocket
+insertion, a long pale flattened
+winged body, a job that ends at a parking orbit, so the high-orbit shots are
+from a second craft); `src/journal/the-long-white-trail.md` (the departures this
+brief removes); the no-towers ruling of 10 October 2026. The figures, worked
+for an Earth-sized world from 52–54° N:
+
+- **The ring from the terrace.** At geostationary height its arc peaks 28–30°
+  above the south horizon, about 38,600 km away, so *a third of the way up*.
+  Stations 50–130 km apart sit 5–12 arcminutes apart, above the eye's 1
+  arcminute, so they read as beads, and they crowd into a thread toward the
+  horizons. They are sunlit through the summer night (eclipses come only near
+  the equinoxes), so they show before dawn.
+- **The ring's rhythm** (Dermot's *"Yes, add it to D7"*, 30 October 2026, to the
+  layout recorded in `intake-2026-10-30.md`). There is one major habitat per
+  degree of the ring, 360 in all, each 1.5–2 km across and spinning for 1 g at
+  about 1 rpm. Nine smaller stations of 100–300 m fill the 0.1° slots between
+  each pair, a few short of 3,240 in all, 3,600 slots in total, a few left empty. The
+  smaller stations are transfer hubs, compute complexes (radiator wings turned
+  edge-on to the sun), depots and yards, and station-keeping posts. A degree of
+  the ring is 736 km, about 1.1° of sky from the terrace, so roughly two
+  moon-widths between pearls. At dawn, with the sun side-on, a 2 km habitat is
+  about magnitude −1 and a 200 m station about +4. The faint beads drop below
+  the brightening sky first, and that is the take's one event.
+- **The trail at dawn.** Exhaust at 80–120 km stays in sunlight until the sun is
+  about 10° below the horizon, so the high trail shines while the ground is in
+  twilight. It is the real effect behind the trailer's title. A prograde launch
+  leans east.
+- **The roar.** Sound covers about 20 km in about a minute, so the brief says
+  *about a minute*. No other number is given, so Director cannot reach for
+  forty seconds.
+- **The ring from inside it.** From a craft a little out of the ring's plane,
+  the ring is a very thin ellipse seen almost edge-on: a line of beads running
+  away both ways, near ones distinct and far ones crowding, meeting Earth's limb
+  on each side. At 42,000 km Earth is about 17° across. Bright Earth and sunlit
+  stations put the stars below the exposure. A launch from Ireland reaches an
+  orbit inclined about 52°, and the plane change is made high up, so the
+  approach comes from out of the plane. That is why the ring reads as a curve,
+  not a straight line.
+- **Lúnasa stays unresolved.** No design for it is on file, and a vessel or
+  station gets a sheet in `starship-design.md` before it gets a picture. So the
+  film ends before its shape is clear.
+
+**Not on record, low-risk:** the west-coast bay, the green hills, birds, the
+rail's work lamps and causeway mast, a rail site on this coast, the craft that carries passengers on from low orbit (the
+record names no class, so the brief names none).

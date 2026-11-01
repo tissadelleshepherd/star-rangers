@@ -22,6 +22,7 @@ const {
 } = require("./lib/classify-content");
 const { threadForSeason, DEFAULT_REFERENCE_DOMAIN } = require("./lib/storyline-threads");
 const { statusKey } = require("./lib/status-key");
+const { byTitle, groupCharacters, groupLore, groupTimeline } = require("./lib/index-grouping");
 const { findArchiveBacklinks } = require("./lib/archive-backlinks");
 const { findArchiveCompanions } = require("./lib/archive-companions");
 const { getEdition, validateEditions, PRESENTATION_MODES, editionForDomain } = require("./lib/editions");
@@ -372,6 +373,12 @@ module.exports = function(eleventyConfig) {
   // The class key for a character's status badge: head clause, slugified -
   // see lib/status-key.js for why neither `lower` nor `slugify` was enough.
   eleventyConfig.addFilter("statusKey", (status) => statusKey(status));
+  // Ordering and grouping for the Characters, Lore and Codex index pages -
+  // see lib/index-grouping.js. Display only: the collections keep their order.
+  eleventyConfig.addFilter("byTitle", (items) => byTitle(items));
+  eleventyConfig.addFilter("groupCharacters", (items) => groupCharacters(items));
+  eleventyConfig.addFilter("groupLore", (items) => groupLore(items));
+  eleventyConfig.addFilter("groupTimeline", (items) => groupTimeline(items));
 
   // Distinct season numbers (sorted) that have at least one published
   // chapter in the given thread id. Templates use its length to decide

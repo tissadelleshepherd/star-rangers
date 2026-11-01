@@ -91,8 +91,10 @@ const PEOPLES = [
     },
     pageBody: ["src/lore/cerebraun.md", "eight primary limbs carries its own semi-autonomous ganglion"],
     portraits: {
+      "vaurel": { check: "agrees", evidence: ["src/characters/vaurel.md", "Vaurel"], note: "Filed 26 October 2026 from a scripted Blender blockout (scripts/blockouts/vaurel.py) turned into a photograph, the first Cerebraun portrait standing on the four ventral limbs; superseded 27 October by vaurel-2.jpg from a second blockout (scripts/blockouts/vaurel-2.py) with a teaching surface and doorway for scale, one hard light and the raised limb rooted in the body, after Dermot read the first as a child's model." },
       sohrel: { check: "agrees", evidence: [IMAGES_FILE, "There is no cephalopod in it."], note: "Filed 13 October 2026, the night the body was ruled." },
       tavesh: { check: "agrees", evidence: ["src/characters/tavesh.md", "small dark eyes set along the limbs"], note: "Briefed from the species page and Sohrel's entry, point for point." },
+      essaran: { check: "agrees", evidence: [IMAGES_FILE, "Essaran's round 3, filed"], note: "Filed 31 October 2026, round 3 variation 3 (his pick), after a body review found the body held and only the framing had failed; text-to-image with sohrel.jpg as the body reference, in the Cerebraun-made room of his A." },
     },
   },
   {
@@ -104,7 +106,9 @@ const PEOPLES = [
     },
     pageBody: ["src/lore/chthonari.md", "six-limbed, exoskeletal, and built low and dense"],
     portraits: {
+      pekkat: { check: "agrees", evidence: ["src/characters/pekkat.md", "sensing organs, like close-set beads"], note: "Filed 29 October 2026, a close frame on one foreleg and the carapace rim, after six failed rounds read as an Earth beetle and a seventh as a rubber model; the vibration-sensing organs of the species page made prominent as the one fundamental difference (images.md, Conventions, 29 October)." },
       kattik: { check: "agrees", evidence: ["src/characters/kattik.md", "a small six-legged Chthonari"], note: "Filed 11 October 2026 with Tekka, Tsikk and Tikket as one set." },
+      akkit: { check: "agrees", evidence: ["src/characters/akkit.md", "a low, broad, segmented body"], note: "Filed 20 October 2026 at his pick, variation 2, with filed Chthonari frames as body references." },
       kettsa: { check: "agrees", evidence: ["src/characters/kettsa.md", "a small six-legged Chthonari"], note: "Filed 19 October 2026 from the two filed Chthonari frames as references." },
       tekka: { check: "agrees", evidence: ["src/characters/tekka.md", "a small six-legged Chthonari"], note: "" },
       tikket: { check: "agrees", evidence: ["src/characters/tikket.md", "a small six-legged Chthonari"], note: "" },
@@ -112,11 +116,20 @@ const PEOPLES = [
     },
   },
   {
+    id: "humans", name: "Humans", page: "src/lore/humans.md", places: "humans", species: [],
+    frame: { name: "Endoskelia", evidence: [TAXONOMY_FILE, "Endoskelia contains humans and Krenyi"] },
+    design: null,
+    bodyNotRelevant: { reason: "The reader's own frame: there is no body to design. Human characters stay under NOT_A_PEOPLE, since the page files the people and not a designed body.", evidence: ["src/lore/humans.md", "filed in the frame Endoskelia"] },
+    portraits: {},
+  },
+  {
     id: "ilveth", name: "Ilveth", page: "src/lore/ilveth.md", places: "ilveth", species: ["Ilveth"],
     frame: null, design: null,
     designNote: ["The species note records the people as designed by its method straight onto the lore page", "Designed by this file's method"],
     pageBody: ["src/lore/ilveth.md", "An Ilveth is long and low"],
-    portraits: {},
+    portraits: {
+      "idrun-hesk": { note: "No visualization on record (Dermot, 27 October 2026). The thermal-band frame of 24 October, read as a slug, was withdrawn after three further rounds failed on the nearest-animal test." },
+    },
   },
   {
     id: "krenyi", name: "Krenyi (Quiet-Built)", page: "src/lore/krenyi.md", places: "krenyi", species: ["Krenyi"],
@@ -143,6 +156,7 @@ const PEOPLES = [
       note: ["The tripod with a slung body and a head on a long neck replaced the six-limbed walker of 19 October", "Dermot rejected it after three rounds"],
     },
     portraits: {
+      osune: { check: "agrees", evidence: ["src/characters/osune.md", "three tall arched legs meeting at a hub"], note: "Filed 20 October 2026 at his pick, variation 3; the tripod reads plainly." },
       ulessa: { check: "agrees", evidence: ["src/characters/ulessa.md", "standing on three tall arched legs that meet at a hub above her"], note: "Filed 20 October 2026 in the re-made body, after nine rounds." },
     },
   },
@@ -157,7 +171,9 @@ const PEOPLES = [
     frame: null, design: null,
     designNote: ["The species note records the people as designed by its method straight onto the lore page", "Designed by this file's method, and a direct continuation"],
     pageBody: ["src/lore/ovruhn.md", "An Ovruhn is among the largest bodies in Corps service"],
-    portraits: {},
+    portraits: {
+      rhuven: { note: "Filed 29 October 2026 as an artist's impression, the first under images.md's When a photograph keeps failing, after photographic rounds in two providers drew a horse with a saddle, and the first painted round an elephant; a part-body survey plate of the flank and tendrils." },
+    },
   },
   {
     id: "pelagene-littoral", name: "Pelagene Littoral", page: "src/lore/pelagene-littoral.md", places: "pelagene-littoral", species: ["Pelagene Littoral"],
@@ -168,6 +184,7 @@ const PEOPLES = [
     },
     pageBody: ["src/lore/pelagene-littoral.md", "A Pelagene body is accordingly radially symmetrical about a vertical axis"],
     portraits: {
+      "vela-of-the-seam": { check: "agrees", evidence: ["src/characters/vela-of-the-seam.md", "radially symmetrical about a vertical axis"], note: "Filed 26 October 2026 (round 2, his pick): the near flank of the folded body and its cirri at a seam, no face." },
       "mira-of-brine": { check: "agrees", evidence: [IMAGES_FILE, "a rounded radial body with vertical folds"], note: "Filed 13 October 2026, replacing a humanoid emblem card." },
     },
   },
@@ -180,7 +197,10 @@ const PEOPLES = [
       body: "wings as forelimbs, not as an addition to arms", colour: "soft grey-violet in First Wings",
     },
     pageBody: ["src/lore/prismeri.md", "The frame is a flier's"],
-    portraits: {},
+    portraits: {
+      isserith: { check: "agrees", evidence: ["src/characters/isserith.md", "a soft still-hardening exoskeleton in grey-violet tones"], note: "Filed 23 October 2026 as a render, by his ruling the same day, round 1 variation 4." },
+      orisseth: { check: "agrees", evidence: ["src/characters/orisseth.md", "came out Full Wings, too heavy for the groves"], note: "Filed 23 October 2026 as a render, by his ruling the same day, round 2 variation 1." },
+    },
   },
   {
     id: "serephine-dunekin", name: "Serephine Dunekin", page: "src/lore/serephine-dunekin.md", places: "serephine-dunekin", species: ["Serephine Dunekin"],
@@ -191,6 +211,7 @@ const PEOPLES = [
     },
     pageBody: ["src/lore/serephine-dunekin.md", "The body is closed for most of the day"],
     portraits: {
+      "kesta-ul": { check: "agrees", evidence: ["src/characters/kesta-ul.md", "a low sealed mineral-hard carapace"], note: "Filed 26 October 2026 (round 3, sethka-ru.jpg as body reference; his pick): carapace, one vane opening, one limb at the mirror." },
       "sethka-ru": { check: "agrees", evidence: ["src/characters/sethka-ru.md", "a low pale sealed carapace held clear of the ground on six slender radial limbs"], note: "" },
     },
   },
@@ -210,7 +231,10 @@ const PEOPLES = [
     },
     pageBody: ["src/lore/verdani.md", "A Verdani is not humanoid, and the reason is arithmetic rather than aesthetics."],
     portraits: {
+      "elsha-rootkin": { check: "agrees", evidence: ["src/characters/elsha-rootkin.md", "each edged along its leading margin with a row of dark bead-like nodes"], note: "Filed 29 October 2026 as an artist's impression, after photographic rounds that drew Earth leaves, a potato sprouting ferns and studded midribs; the sensing organs on the leading margins, as the species page puts them." },
       "isren-farrowkin": { check: "agrees", evidence: ["src/characters/isren-farrowkin.md", "with no head and no face"], note: "Filed 12 October 2026 (century batch 6)." },
+      "meril-duskkin": { check: "agrees", evidence: ["src/characters/meril-duskkin.md", "the duller olive-brown of a fenland strain"], note: "Filed 26 October 2026 (round 1, his pick): one olive-bronze vane over a creased mound, no head or face." },
+      "tavin-ledgekin": { check: "agrees", evidence: ["src/characters/tavin-ledgekin.md", "the pale, high-reflectance colour of a high-terrace strain"], note: "Filed 26 October 2026 (round 1, his pick): one pale vane over a creased mound, no head or face." },
     },
   },
   {
@@ -222,6 +246,7 @@ const PEOPLES = [
     },
     pageBody: ["src/lore/veyr-basaltborn.md", "The load-bearing structure is an external lattice of fine chitinous members"],
     portraits: {
+      "oshek-var": { check: "agrees", evidence: ["src/characters/oshek-var.md", "an open lattice of fine dark iridescent struts"], note: "Filed 26 October 2026 (round 2, his pick): struts of the lattice at a seam, no hub and no eyes in frame." },
       "qiren-tal": { check: "agrees", evidence: ["src/characters/qiren-tal.md", "The body is an open lattice of fine dark iridescent struts with no solid trunk", IMAGES_FILE, "Keep the filed portrait for now"], note: "The body matches; the filed frame is kept with a recorded gap, since every round since 10 October drew the lattice as a rendered spider." },
     },
   },
@@ -243,10 +268,11 @@ const PEOPLES = [
     },
   },
   {
-    id: "meridian-sapients", name: "Meridian sapients", page: "src/lore/planets/meridian.md", places: null, species: ["Meridian sapient"],
+    id: "meridian-sapients", name: "Meridian sapients", page: "src/lore/meridian-sapients.md", places: null, species: ["Meridian sapient"],
     frame: null, design: null,
-    pageBody: ["src/lore/planets/meridian.md", "The most advanced of Meridian's native crustacean lines are themselves sapient"],
+    pageBody: ["src/lore/meridian-sapients.md", "the most advanced of the world's native crustacean lines"],
     portraits: {
+      "second-outwork": { note: "Filed 26 October 2026 (round 3, sixth-course.jpg as body reference; his pick); briefed from the planet page, as Sixth Course was." },
       "sixth-course": { note: "Briefed from the planet page alone, since the record has no species page for Meridian's people." },
     },
   },
@@ -254,7 +280,9 @@ const PEOPLES = [
     id: "spiralites", name: "Spiralites", page: "src/lore/planets/corryn.md", places: null, species: ["Spiralite"],
     frame: null, design: null,
     pageBody: ["src/lore/planets/corryn.md", "The indigenous people are the Spiralites: semi-translucent, with bioluminescent"],
-    portraits: {},
+    portraits: {
+      "inner-turn": { note: "Filed 31 October 2026 as an artist's impression (survey plate 3, his pick), after two photographic rounds failed; the walking kind." },
+    },
   },
   {
     id: "doreth", name: "Doreth", page: "src/lore/planets/aspenar.md", places: null, species: ["Doreth"],

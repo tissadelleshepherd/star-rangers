@@ -617,6 +617,8 @@ about posture, which is the Krenyi standard applied.
 
 ## Cerebraun — the body behind the likeness (drafted 13 October 2026, at Dermot's ruling of 12 October: *emblem card now, body later*)
 
+**One form, ruled 31 October 2026.** Dermot was asked whether the Cerebraun are metamorphic or polymorphic, and chose *"A"*: one form, the body plan this section and `src/lore/cerebraun.md` give. There is no young form unlike the adult, and there are no castes or distinct adult kinds. All three filed portraits (Sohrel, Tavesh, Vaurel) show this form, and Essaran's two failed rounds in `images.md` § 47 are a rendering problem, not a reason to change the body. Lifespan and how a Cerebraun grows stay not established.
+
 **Status: ruled 13 October 2026** (Dermot's *"Approved"* on PR #1178 among the night's PRs, under his rule that only a genuine dilemma comes to him): every recommendation below stands. The body points are extended into `src/lore/cerebraun.md`; the prompt-only points (the Earth animal refused by name, the scale for the frame) stay here.
 Drafted on Fable, since it is a body an image prompt will depict. The cause
 is on the record: every generated attempt at the Cerebraun page and at
@@ -629,6 +631,16 @@ Sees It* on `src/lore/cross-biosphere-taxonomy.md`. So this section does the
 one thing that page asks of a description: it says what a human sees, and
 then what is actually there, and marks each point **derived** (with its page)
 or **proposed** (a choice, his).
+
+### Ruled 31 October 2026
+
+Dermot chose the recommended option on each of the section's three choices, the same evening:
+
+1. **Kinds, not stages:** three kin lineages of one people, bound by the people's rule for who is somebody (*"Three kin lineages"*).
+2. **The light:** one blue-green hue in every kind; the kinds differ by body tint (*"One blue-green, three tints"*).
+3. **Inner Turn is of the walking kind** (*"Walking"*). It is the frame for the portrait; nothing is written to the page until a portrait is filed.
+
+Every other point below stays *proposed* until a page needs it. **The two-image study sheet was run for the walking kind on 31 October 2026** (Fable, in the scratchpad, two text-to-image frames, no reference, the same dim turn and low orange side light; the other two kinds wait on a page that needs them). The plan's silhouette held: both frames drew a thick frosted olive-amber arch on exactly two broad feet set wide, four limbs hanging curled beneath the crown, a band of dark spots along the top and the helix as a blurred blue-green thread beneath the surface, and neither drew a jellyfish, a lamp, a column or a hoop. The nearest-Earth-thing reading at thumbnail is **a soft worm or slug bent into a loop**, weaker where the two feet and the spot band are read; the first failed rung in both frames is the render (a waxy, even tube under soft light from everywhere, one on a seamless white backdrop at tabletop depth, the other clay-smooth in a stone corner), and the limb tips read as small hooves or curled fingers. Those are prompt failures, not body failures, so the body stands as ruled and the repairs went into the first prompt of record (`images.md` § 48): one hard low light, grain and creases at the feet, unequal girths, the tips said closed and plain with hoof, claw and fingers negated, and deep focus at full scale with the wall and ground giving it.
 
 ### What the record already fixes (derived)
 
@@ -776,6 +788,15 @@ above; nothing from the world, because the world is not on record.
    resting tone is not chosen here; the two cards use violet and teal, and
    either would do. **Alternative:** a wet skin kept moist on a station, on
    the Pelagene pattern. **Recommended: dry.**
+   **The resting form (ruled 31 October 2026, Dermot's *"1"* to the review
+   below).** A body held by fluid pressure and no skeleton settles under its
+   own weight at rest. The central body sags onto the lower tier and
+   spreads, and its outline is uneven, never a clean lens or dome. Wherever
+   the body is not held taut, the skin falls into loose folds and deep
+   creases, at every root and bend and across the slumped mass, whatever the
+   person's age. *Wider than tall* is a proportion of the mass, not a disc.
+   It is a clarification, with no new feature; it writes nothing to `src/`
+   and binds the next prompt and the next blockout.
 
 6. **Life cycle: not on record; nothing proposed.** Sohrel has held one post
    for about three centuries (`sohrel.md`), so a Cerebraun lives at least
@@ -862,6 +883,35 @@ kraken*. A frame that draws any of them fails, however photographic it is.
 **Readings put to Dermot in the PR that carries this section.** Ruled 13 October
 2026: all as recommended (*"Approved"*). Recorded in `open-questions.md`;
 Sohrel's portrait re-rolled against it the same night.
+
+### Review, 31 October 2026 (Essaran's two rounds)
+
+Run under `people-body-design` at Dermot's *"Body design"* (31 October 2026, choosing the review over an artist's impression), with the image critic's ladder, after `images.md` § 47 stopped: two rounds, both failed at the body's silhouette. The question the Desktop step set: **does the body fail, or only Essaran's frames?** The evidence is the three filed frames (`sohrel.jpg`, one round of two; `tavesh.jpg`, two rounds with the Sohrel frame as body reference; `vaurel-2.jpg`, six rounds and two blockouts), Essaran's round-1 contact sheet (four text-to-image frames on the close crop) and the four round-2 edits of `scripts/blockouts/essaran.py`'s third render (`reference-art/essaran-blockout-2026-10-31.png`), all looked at full size and as thumbnails.
+
+**Verdict: the body holds; Essaran's frames fail, and both rounds fail for one cause.** Nothing in either round drew the Earth animal the sheet refuses (no octopus, no suckers, no wet gloss, no paired eyes, no head), and nothing in them is a feature the design gives: the trunk, the fingers, the torso and the footstool are all the generator's, on a body the record does describe. The cause, named in the geometry:
+
+- **Round 1** (text-to-image, close crop): the ladder's first two rungs, *elephant trunks with finger-like tips* and *a hunched headless torso*. The close crop on the upper tier removed the lower tier, the limbs' roots and the body's outline, and left a mound with four thick tubes leaving it. A mound with tubes is a back with trunks; the ringed creases the prompt allowed along a limb (*skin* rather than *hide* came only in the round-2 revision) are the trunk's own tell; the tips widened on the surface into fingers, the standing attractor for a limb laid on a table.
+- **Round 2** (blockout edited): the first and third rungs, *a leather pouf or footstool on short legs* and *a render*. The blockout's disc is a clean ellipsoid with a crisp rim and no sag, the lower limbs are four even stubs under it, the skin is uniform leather grain with a fold only at each root, the upper limbs are even smooth tubes, and the camera is high, looking down at a whole body with floor all round it. Each of those is a row in the critic's table (*toy or plasticine: smooth even tubes*; *miniature: a high camera*), and together they are upholstery: a flat cushion, a stitched seam where a limb enters, four stool legs. The 16:9 close crop § 47 asked for was not achieved either; the whole outline is in frame, so the identity reason for the crop was lost as well.
+
+What the two rounds share is the exposed central body. **Where the filed frames hold is exactly where Essaran's fail.** In `sohrel.jpg` and `tavesh.jpg` the central body is barely seen as a shape at all: it is a soft mass with the eight limbs folded against and over it, deeply creased, slumped under its own weight on the lower tier, the outline uneven everywhere, and the eye reads *a heap of one animal's limbs* before it reads any geometry. In `vaurel-2.jpg` the body is a wide low disc, the same plan the Essaran blockout borrowed, and it passed because round 4 gave the disc what Essaran's script took away: coarse weathered grain, deep creases and folds at every bend and root, *slight sag under the body's own weight*, limbs of unequal girth, one hard overhead light, and a full-size doorway and knee-height surface for scale. `essaran.py` says in its own comment that it asked for *finer, weaker creases than Vaurel's: smooth along a limb*, and § 47 read Vaurel's creases as age (*the creases those of a working adult and not Vaurel's deep folds*). The filed frames say otherwise: Sohrel and Tavesh are not written as old and are creased as deeply as Vaurel. On this people the folds are the posture of a boneless body at rest, not a sign of age, and taking them away for a younger officer took away the one surface the generator has never turned into furniture.
+
+So, the three filed frames against Essaran's, point by point:
+
+- **Framing.** All three filed frames are whole bodies at a middle distance, resting on the lower tier, with the limbs' roots and the body's outline in view; the heap is what reads as a living body. Essaran's round 1 cropped the heap away and round 2 flattened it. The 24 October composition rule (part of the body, close, the outline never seen) had not been tried on a Cerebraun before § 47, and it has now failed twice at the first rung: on a body with no head, no face and no front, the close part is a mound and tubes, which is the headless torso by construction. The rule stays for peoples whose part carries a feature only they have; this people's feature is the whole arrangement.
+- **Limb placement.** The filed frames show limbs folded, overlapping and curled against the body, with two at most on a surface and never side by side; Essaran's spread them apart in the open, each a separate tube, which is the stool and the spread-limbed lizard. Three limbs doing three things is still right; they should do them close against the body, not out in the room.
+- **Light and surface.** Sohrel's dim night slot and Tavesh's even shift light both passed on a skin of fine raised grain with deep creases; Vaurel-2 needed hard light because its blockout surface had none of that. Round 2's low hard side light did what it was asked, and raked a surface that was leather. The light is not the variable; the skin's folds are.
+- **Scale.** A narrow human-height doorway, a desk, an instrument housing, a knee-height surface and a wide low doorway: each filed frame has one made thing at a known height beside a whole body. Round 2 has an island and the corner of an opening, both built to the body's own scale by design, so nothing in frame says how big it is, and the pouf reading has nothing to argue against it.
+- **Reference and route.** Sohrel was text-to-image with no reference; Tavesh and the first Vaurel edits used the Sohrel frame as a body reference and kept the people; Vaurel-2 needed the blockout because its text rounds kept adding a head or a swelling at a tip, a structural fault the words could not fix. Essaran's faults were never structural in that sense (no head, no wrong count, no unattached limb), so the blockout route was answering a question the rounds had not asked, and it brought its own material with it: a blockout's surface is content as much as its geometry, and a smooth grey disc comes back a smooth brown disc. § 47 sent the Sohrel frame as a reference in round 1 only.
+
+**Does a body change help?** Not a change: the design's points all stand, and the body that passed three times is the body on the sheet. What the sheet lacks is a line about the central body's resting form, which it leaves to the prompt (*low rounded*; *wider than tall* appears only in the frame notes), and the two failed rounds both filled that silence with a geometric shape. Three choices, each proposed, each within the one form ruled on 31 October, each leaving the homeworld and the air unestablished:
+
+1. **Proposed, recommended: a clarification of the resting form, no new feature.** Add to point 5 (*Surface*) and the scale note: a body held by fluid pressure and no skeleton settles under its own weight at rest, so the central body sags onto the lower tier and spreads, its outline uneven and never a clean lens or dome; wherever the body is not held taut the skin falls into loose folds and deep creases, at every root and bend and across the slumped mass, whatever the person's age; *wider than tall* is a proportion of the mass, not a disc. This is derived more than proposed: the Hydrostata frame (derived), Vaurel-2's instruction of record (*slight sag under the body's own weight*), and all three filed frames. It changes nothing on the lore page and writes nothing to `src/` until a page needs it; it binds the next prompt and the next blockout.
+2. **Proposed: fix where the upper tier roots.** The sheet gives two tiers of four and says nothing about where on the body the upper four leave it. State that they leave the upper side close together, through broad deeply creased flares that between them take up most of the upper surface, so that a Cerebraun seen from above shows roots and folds and never a bare plateau. It removes the pouf geometrically, and the Sohrel and Tavesh frames already show it; its cost is that the critic's own repair for *fingers on a slab* was roots on opposite flanks curving apart, so the two rules would need reconciling (close roots, limbs that then curve apart and never lie parallel). Worth taking with option 1 if he wants the sheet to say it; not needed for Essaran's next round.
+3. **Proposed: leave the sheet as it is** and treat both rounds as a framing fault only, recorded here and in § 47. Cheapest, and defensible, since three frames passed on the sheet as written; its risk is that the next prompt of this people reads the silence the same way and builds another disc.
+
+**The recommended route for Essaran, under any of the three: re-brief to the framing that held, as one more photographic round before an artist's impression is put to him.** The 29 October condition for an impression (*photographic rounds have failed several times and the body design holds*) is half met: the body holds, but Essaran's two rounds both ran on a framing no Cerebraun frame had passed, so the photograph has not yet been tried where it works. The re-brief is Fable's to write into § 47 (a person's presence carries the frame) and keeps what § 47 settled: the office's own room, the free-standing low island, the sealed slab, the umber tone, the first channel only, the cool stone with the worn bands and the low side light for the identity rule. What changes is the frame, to the Sohrel and Tavesh shape: the whole body at a middle distance, resting on its lower tier beside the island with its weight showing, the limbs folded and curled against the body with three doing three things close in (one wrapped over the island's near edge, one bent above the slab, one curled along the body), the camera at about the height of the body's top and not above it, deep focus, the opening in full as the one thing at a known height, the skin creased and folded as in all three filed frames with *age* said nowhere, text-to-image with the Sohrel frame sent as a body reference as Tavesh's prompt did, four variations, two rounds. The identity rule is met by the room, the tone, the island, the slab and the light, not by the crop. If that round fails at the first or second rung, the body has then failed on the framing that passed three times, and the choice to put to him is the artist's impression (painted or technical, `-Finish 0`, an alt that says so) beside a body study; not a third route through the blockout, which on this people answers structure and this people's trouble is surface.
+
+Two lines for the attractors list, from this review: **a close crop of a headless body** returns a back with trunks, whatever the limbs say; **a blockout's material is content**, and a smooth surface sent to be edited comes back a smooth surface in colour.
 
 ---
 
@@ -1186,6 +1236,1046 @@ drab, 3D render, CGI, clay, toy, glass sculpture.*
 
 ---
 
+## Ovruhn — the body the page already gives, consolidated (31 October 2026, Fable, at Dermot's *"Yes, all four"*)
+
+**Why.** The Ovruhn were the one people with three filed portraits and no body
+section here: their design has lived only on `src/lore/ovruhn.md` since 29
+August 2026 (the note above, *And a seventh is drafted*, is stale on one word,
+since the page is live canon and has been since that day). The Peoples and
+Bodies extractor (`scripts/extract-peoples.js`) records the people as
+*designed by its method straight onto the lore page* and points at no sheet.
+This sheet closes that gap by **consolidation only**: every point below is
+either the page's, a filed frame's, or a reading already recorded in
+`images.md` §§ 17, 28 and 34 or in `civilian-dress.md`. **It changes nothing.**
+A people's designed body is on the never-without-Dermot list (`CLAUDE.md`,
+*When Fable may extend canon lore on its own*), so the one design change on
+record, option B of 29 October, is carried here as an open choice of his and
+not taken. Every point is marked **derived** (the page, or physics applied to
+it), **practice** (what the filed frames show and the readings taken for
+them, each his to overrule and none written to a page), **proposed** (a
+reading that fits, his), or **not established**.
+
+### What the rulings and pages force (derived)
+
+- **Not humanoid, and could not be mistaken for a person at any distance in
+  any light** (`ovruhn.md`; `what-the-record-refuses.md`). Not on the human
+  frame; the Krenyi stay the only other people on it (CLAUDE.md, *A singular
+  exception stays singular*).
+- **Not a metazoan; no Earth animal behind it** (`cross-biosphere-taxonomy.md`;
+  `ovruhn.md`, *The Thing Outsiders Get Wrong*: *"nothing in an Ovruhn is
+  hybrid"*; the first survey's three animal-words were *"three facts about
+  what the observers had previously met"*).
+- **Frame: not assigned.** The taxonomy page's frame table lists no Ovruhn.
+  The page gives *boneless* tendrils on a *quadruped mass*; a large walker on
+  a heavy world has rigid internal support of some kind (physics), and the
+  handling limbs are muscular hydrostats (the page's word is *boneless*). What
+  frame word the taxonomy page would give the people is **his**, and this
+  sheet does not propose one.
+- **Shares a room and an atmosphere with humans.** Rhuven stands two nights on
+  a human shelter deck, hood and visor stowed (S01E03C04; `rhuven.md`); so
+  station air is inside the envelope, at least for a posting. Whether a
+  station's air starves the far sense is **not established**
+  (`contact-design.md`, the Ovruhn row; `rhuven.md`, last section).
+- **Speaks in two registers and does fine work with the tendrils** (`ovruhn.md`:
+  *close click-speech* and the under-song; the tendrils *"do all the work other
+  species assign to fingers"*). Takes no chair; the page gives no sitting.
+- **Pronoun *they*** for every Ovruhn individual, in the record's translation
+  register (Dermot's ruling of 29 August 2026; `ovruhn.md`, *A note on
+  rendering*).
+
+### What Thavren derives (derived from `planets/thavren.md` and `ovruhn.md`)
+
+The page already does this work and the ecology note (`ecology-design.md`,
+*Thavren*) carries the world; the body's reasons are restated here only so
+the sheet reads whole.
+
+| World fact (page) | What the body does with it |
+| --- | --- |
+| Heavy world, dense air | A broad mass *standing lower than its bulk suggests*: a walker that keeps its weight low |
+| Light scattered from everywhere, nothing sharp past a stone's throw | Sight is the short sense: *a pair of small, mild eyes*, near-sighted and unhurried, for fine identification close to |
+| Sound fast, far and precise in air and bedrock | Hearing is the far sense: *the hide of the flanks is the ear*, pressure-sensitive along the whole body, *so that an Ovruhn does not turn to listen*; a sounding sense that reads through surfaces |
+| The same air carries the under-song for tens of kilometres | *The chest is mostly instrument*: layered resonant chambers for click-speech and the infrasonic under-song |
+| Thin air starves the far sense; vacuum extinguishes it | In vacuum work the body runs *on instruments and small near-sighted eyes alone*; the shell is *mostly a mounting for the instruments that stand in for a starved sense* |
+
+What kills a large animal on Thavren is **not established** (`ecology-design.md`,
+*Thavren*), so the body is derived from the air and not from a killer, which is
+what the page did.
+
+### The body (derived unless marked)
+
+1. **Scale.** *Among the largest bodies in Corps service* (derived). No
+   height, length or mass is on any page; **not established**. In practice the
+   three filed frames show part of the body so close that its outline is never
+   seen, so no frame fixes a scale either.
+2. **Plan.** *A broad, deep-chested quadruped mass, standing lower than its
+   bulk suggests* (derived). Four legs by the page's word; no page describes
+   them, and no filed frame shows one (**practice**, §§ 17 and 28: *any floor
+   under the body returns legs*, and legs return an elephant).
+3. **The forebody and the tendrils.** The forebody carries *a fan of handling
+   tendrils: boneless muscular limbs, stronger than a hoist at the root and
+   finer than a human hand at the tip* (derived). **Count: about a dozen** is
+   the frames' reading, not the page's (**practice**, all three prompts of
+   record say *a fan of a dozen*; the page gives no number). Where the fan
+   roots is the forebody's lower front edge in `vhen.jpg`, `mhoren.jpg` and
+   `rhuven.jpg` alike (**practice**). Tendrils are smooth, dry and matte, the
+   same hide as the body, with *no suckers, no rings, no gloss* (**practice**,
+   § 34's prompt; gloss returned an octopus).
+4. **No face to address** (derived). The eyes are *a pair of small, mild
+   eyes* for the short range (derived); **where they sit is not established**
+   on the page. § 34's first impression prompt placed them *set low* on *a
+   broad blunt front*, and that round failed and filed nothing, so the
+   placement is a prompt's guess and **not practice**. No filed frame shows an
+   eye.
+5. **The flanks are the ear** (derived): the hide is pressure-sensitive along
+   the whole body. The filed frames show it as *matte, finely creased* hide,
+   deep folds where the body bends (**practice**). Mhoren's frame adds *broad
+   low ridges running across* the underside of the chest (**practice**, § 28;
+   a reading for one frame, written to no page).
+6. **The chest is mostly instrument** (derived): layered resonant chambers,
+   the under-song *semi-voluntary at best, honest by physiology*.
+7. **Colour.** **Not stated on any page.** `civilian-dress.md`'s proposed
+   default stands: *a quiet, uneven hide of muted mineral tones, varying by
+   individual and age as any hide does, with no markings that signal*
+   (**proposed**, there). The three filed frames give the range so far:
+   Vhen a warm grey-brown shading darker along the back; Mhoren a cooler
+   grey-brown; Rhuven a dark umber-brown, dry (**practice**, the identity
+   rule applied frame by frame). Never grey, never glossy, never wet.
+8. **Sex, reproduction, life stages, age and lifespan.** **Not established**
+   (`mind-design.md`'s table: *nothing on sex or birth*; `rhuven.md`: what the
+   service ages come to for an Ovruhn is the Medical Corps' and unstated).
+9. **Variation between individuals.** Hide tone and the body part a frame
+   shows are what tell the three filed Ovruhn apart (**practice**, the identity
+   rule in § 34). Nothing on a page gives any other mark.
+
+### The uniform equivalent and marks (derived from `rhuven.md` and `civilian-dress.md`)
+
+- **The shell** is the Corps' modular field shell fitted to the Ovruhn body
+  plan: *fitted sections seated along the top of the back and over the
+  forebody, and nothing heavy over the flanks, because the hide of the flanks
+  is the ear and a shell that covered it would deafen the Ranger it was issued
+  to* (`rhuven.md`, *The Uniform*; derived for the mounting, `ovruhn.md`;
+  proposed for the open flanks, `civilian-dress.md`, Ovruhn). The sections
+  carry the branch's instruments, facing the wearer, signalling nothing.
+- **The rank tab** sits *at the forward edge of the shell above the tendrils'
+  root, the point on this body that corresponds to a human collar*
+  (`rhuven.md`, derived). On the filed impression it is one pale grey-green
+  plate of four bars on the shell's lower band (retouched 30 October 2026,
+  § 34).
+- **The hood and visor** close over *whatever a body plan has in place of a
+  face*; what that comes to for an Ovruhn *the quartermaster record holds and
+  the Archive does not* (`rhuven.md`; **not established**, and kept so).
+- **Role among the people is heard, not worn** (`civilian-dress.md`, Ovruhn:
+  derived for the chorus, proposed that a role is heard). No visual mark of
+  belonging is on record; the two keepers wear nothing.
+
+### An open choice of Dermot's: where the instruments ride (proposed, his, not taken)
+
+On 29 October 2026 (`images.md` § 34, *Body design reviewed*), after every
+photographic round of Rhuven in two providers had drawn a saddle on a brown
+back, Opus found that **the body is not what fails**: `vhen.jpg` and
+`mhoren.jpg` hold the design on sight, and every failure came from the one
+element those frames lack, the field shell on a broad back. Three options were
+put to him. **A** (recommended, and taken, *"Yes Option as recommended"*):
+Vhen's framing for Rhuven, the flank and the working tendrils, the shell seen
+only as a band at the top edge. It failed photographically the same day (a
+horse's flank, tendrils as reins), and the portrait was then filed as an
+artist's impression in that framing under *When a photograph keeps failing*.
+**C**: *When no visualization is on record*; not needed. **B**: **a design
+change, the instruments carried slung below the forebody rather than on the
+back**, which would be a PROPOSED point in this sheet and a revision of
+`rhuven.md`'s *The Uniform* and of `civilian-dress.md`.
+
+**B stands here as proposed and his, and nothing in this sheet takes it.** As
+the record stands the instruments ride on the back (`rhuven.md`), the filed
+impression shows the shell's band along the top of the body, and the body is
+sound. B would move where a Ranger's shell sits on a designed body, which is
+his to rule; if he takes it, this section is revised in place with his words,
+`rhuven.md`'s *The Uniform* is clarified, the Rhuven alt is checked against
+the frame, and `civilian-dress.md`'s Ovruhn line follows. If he refuses it,
+this paragraph records that it was put and declined. Until then it is open,
+and no prompt is written from it.
+
+### Traps closed (from the rounds of record)
+
+Every one is recorded in `images.md` §§ 17, 28 and 34, where it cost a round.
+
+- **The whole body returns an elephant**, in a photograph and in a painting
+  alike, with the tendrils hanging from a face like a trunk, whatever the
+  negatives say. The framing that holds shows **part of the body only**, so
+  close that its outline is never seen: the flank as a wall of hide (Vhen),
+  the underside of the chest (Mhoren), the flank with the shell as a band at
+  the top edge (Rhuven).
+- **A floor under the body returns legs**, and legs return the elephant
+  (§ 28). The filed frames show no ground under the body; Vhen's kerb is
+  beside the tendril tips, not beneath the mass.
+- **A shell on a broad back returns a saddle, a pack or a rider**, in
+  photographs and paintings, from Gemini and from Grok (§ 34, every round).
+  The shell is shown as a band at the edge of frame or not at all.
+- **A large brown hide framed from the back or flank returns a horse** in
+  Grok, with the tendrils as straps or reins and a rod as a bar across them
+  (§ 34, Grok round 1 and option A).
+- **Gloss or wetness on the tendrils returns an octopus**; the hide and
+  tendrils are dry and matte.
+- **Tendrils described as a fringe return tassels on a cloth** (§ 34,
+  impression round 2, variations 1 and 4); the tendrils that held were a fan
+  hanging from the lower front of the flank, one curled once round the rod.
+- **A limb laid on a surface returns a human hand**; the tendrils hang
+  curled and touch nothing, or rest only their fine tips on a kerb (Vhen).
+- **The provider's filter** refused three of four requests on 24 October and
+  the whole request on 26 October; the route that passed was a Grok still,
+  shortened subject-first, and then the painted plate.
+
+### The prompts of record
+
+No new prompt is written here, and none is owed: all three Ovruhn pages carry
+a portrait. The prompts of record are § 17's for `vhen.jpg` (round 4,
+variation 2), § 28's for `mhoren.jpg`, and § 34's impression round 2 for
+`rhuven.jpg`, each the generator's input for the filed frame, verbatim. A
+fourth Ovruhn prompt starts from one of them, under
+`nonhumanoid-portrait-prompt`, and shows a fourth part of the body under the
+identity rule; the lesson recorded at Rhuven's filing governs it: *the flank
+and tendrils, with the shell as a band at the edge, is the framing that
+holds*.
+
+### Where this goes
+
+- **Nothing is written to `src/`.** The page already states the body, and
+  this sheet adds nothing to it.
+- **Owed, mechanical, for the landing PR or the next:** `scripts/extract-peoples.js`'s
+  Ovruhn entry has `design: null` and a `designNote` saying the people were
+  designed straight onto the page; it should point at this heading as the
+  Pelagene and Ollune entries point at theirs, so the Peoples and Bodies
+  artefact shows the sheet. `civilian-dress.md`'s Ovruhn *Surface colour*
+  line says *no Ovruhn has been drawn (the lore image is a card; Vhen has
+  none)*, which is stale since 16 October; its proposed default stands and
+  the parenthesis should name the three filed frames. The note above, *And a
+  seventh is drafted, not yet approved*, should read that the page landed.
+- **His:** option B above, and the frame word, if he wants the taxonomy table
+  to carry the people.
+
+## Spiralites — three kinds of one people, from Corryn Prime (31 October 2026, Dermot's *"design Spiralite bodies of various kinds and colours"*, then *"a symbiotic set of peoples, with commentary strengths, abilities and needs"*)
+
+**Status: proposed, not ruled.** Drafted 31 October 2026 on Fable at Dermot's
+direction, from the choice Inner Turn's page left open (*the people have no
+body sheet in the design notes, and a portrait is owed from one*; he chose a
+body over the 26 October *no visualization is on record* sentence). His
+second direction, given straight after the first, is read as *complementary*
+strengths, abilities and needs; *commentary* is taken for a slip of the
+keys, and if it was not, the section below has misread him and says so here.
+A body design is ordinarily Opus's work (`people-body-design`, *Who writes
+what*); this one was briefed to Fable deliberately, and the record of that
+sits in the PR. Every point is marked **derived** (follows from a page,
+cited, or from physics applied to one), **proposed** (a choice that fits,
+his to overrule) or **not established** (the record holds nothing, and
+nothing is supplied). Nothing here is written to any `src/` page; the
+sentence on Inner Turn's page changes when a portrait is filed, not now.
+
+### What the record already fixes (derived)
+
+- **One people, three facts of the body.** *Semi-translucent, with
+  bioluminescent neural structure visible beneath the skin*
+  (`planets/corryn.md`). The account adds what the light is: *The light in us
+  is not the speaking. It is only where the speaking is made, and it shows
+  because we are made so that it shows* (`codex/beside-the-ringing.md`). So
+  the light is a by-product of making a pulse, it sits in the tissue that
+  makes the pulse, and the body is built so that other Spiralites can see it.
+  That last clause is the single most useful fact on record: the people have
+  a sense that reads light, and the light carries something the pulse does
+  not, since it shows *who* is speaking and *where* in a body.
+- **Speech is electromagnetic pulse, and not an adjunct to speech**
+  (`planets/corryn.md`). The medium is the bands the Carillon's hum sits in,
+  which *ordinary equipment* detects, and the colony's emissions degrade
+  them. So the medium is low-frequency electromagnetic field, the kind that
+  carries round a planet and through ground, and a Spiralite body is an
+  emitter and a receiver in it. The Archive's own warning stands against
+  reading anything into the pulses beyond that they are speech.
+- **Reproduction depends on the same medium** (`planets/corryn.md`; the
+  timeline entry), and the account says how a new one is begun *is said in
+  the quiet or not at all*. This section says nothing of it, and the
+  Prismeri's two forms are not the pattern here: see *Kinds, not stages*.
+- **They build turns.** *Spiral habitats that resonate with the Carillon's
+  ring frequencies* (`planets/corryn.md`); in the account, a turn is a
+  winding built *to come round with* the ringing, holding what it is tuned
+  to and passing the rest, the outer turns wide and the inner tight; a turn
+  goes out of tune when *the ground moves under it, or it is built on and
+  the building shifts it*, and is tuned back over returns, three at the
+  least. So the people build, finely, over long spans; the ground on Corryn
+  Prime moves; and keeping a turn is work that somebody does.
+- **The quiet is a place, and it is smaller** (the account). The bands
+  holding the ringing and the people and nothing else are kept at the inner
+  turns; the unkept fills the outer turns first. A body plan that lives in
+  the outer turns lives in noise now.
+- **The rule for who is somebody is behavioural.** *It keeps a count. It
+  says a thing beside the ringing and the thing is there at the return*
+  (the account; filed as the people's rule, not the Archive's). It names no
+  shape, no size and no kind, and the author applies it to a thing in the
+  bands whose shape nobody knows. A rule written that way is one a people
+  of more than one kind would need; a people of one kind can tell its own
+  by sight.
+- **Corryn Prime is habitable in the ordinary sense** (`planets/corryn.md`),
+  under *a stable K-type orange dwarf*, and the colony farms and mines there;
+  Oriane Kessel works out of doors with *one bare hand flat on the panel*
+  and no breathing gear (`characters/oriane-kessel.md`, the filed
+  portrait's alt). So the air is breathable to a human, the gravity is near
+  standard, and the daylight is an orange star's.
+- **The flora are coils.** *Spiral-form flora growing in mathematical
+  progressions, an adaptation to the system's electromagnetic fields*
+  (`planets/corryn.md`); the filed illustrations show them dark and
+  fern-like, coiled (the Corryn and Kessel alts, which are the pictures'
+  readings, not the page's). A biosphere where the plants wind themselves to
+  the fields is one where a wound conductor pays.
+- **Nobody with standing has visited, no Spiralite has been met, and no
+  pronoun is declared** (`characters/inner-turn.md`; `contact-design.md`).
+  The record holds no size, no limb, no sense organ, no lifespan, no fauna,
+  no society and no name of the people's own. *Spiralites* is the record's
+  name for the whole, and stays so.
+- **Not on the human frame; not a metazoan** (`what-the-record-refuses.md`,
+  *Bodies and Species*; `cross-biosphere-taxonomy.md`). No frame row has
+  been filed for them, since Survey has filed nothing.
+
+### What Corryn Prime needs to supply (proposed, for the body; not yet on the page)
+
+The skill's first step is the world, and where the world is silent the world
+is written before the body (the Ilenne pattern). The Corryn page is a
+standing-case page and not a world page, and this section does not edit it;
+the facts below are what a body needs from it, each with what it is for, so
+that when a page needs them they land on `planets/corryn.md` as an
+extension and nothing is asserted twice.
+
+| World fact (proposed) | What it is for |
+| --- | --- |
+| The planet's own field is strong, steady and patterned, the Carillon's pulses laid over it; the colony's page already says the natural fields interfere with human equipment and that they *do not pass* (Kessel's page) | A medium a body can live in and speak in; a steady field is one a biology can tune to, where a stormy one would be noise |
+| The flora wind their conductive tissue to the field's wavelengths and draw part of their energy from it, which is what *adaptation to the electromagnetic fields* means physically; their darkness is the orange star's, absorbing what little light there is | A coil is the basic organ of the biosphere, in plants and people alike; the people's helix is of a piece with the fronds |
+| The ground moves: Corryn Prime is seismically live at the scale of a building going out of true over years, not of catastrophe | The account's *the ground moves under it*; the reason turns need keeping; the reason one kind lives low and listens to rock |
+| What kills a large animal: the ground, and the noise. A collapse when the ground moves; and a body that cannot find its kind in the bands does not find food, shelter or an answer | The skill's question. The world's killer here is not a hunter or a fall but losing the count, which is why the body is three bodies |
+| Air sound is of little use: the air is ordinary, but nothing a Spiralite needs to hear is in it | A people with little or no hearing in air, which is why the system's *listeners* caught a pulse and not a voice |
+
+Nothing above names a year, a biosphere base, a fauna or a temperature, and
+the 14 October ruling (*proposed: nothing* for companions and fauna) stands.
+
+### Kinds, not stages (proposed; his direction)
+
+Dermot's second direction makes the Spiralites **a symbiotic set of
+peoples**: more than one kind, living together, each with strengths,
+abilities and needs the others complete. The record's name for the whole,
+*the Spiralites*, stays the name for the whole. Three readings were weighed
+and one is taken.
+
+- **(A) Three kin lineages, one world, one people by the people's own
+  rule.** Three kinds of independent-enough descent to be filed as three
+  lineages (`cross-biosphere-taxonomy.md`: a lineage is local, phylogenetic,
+  one world), each a people, each keeping a count, living in and as the kept
+  turn. **Taken**, as his words say *peoples*.
+- **(B) Three stages of one body.** A walking one roots and becomes a rooted
+  one, on the Prismeri pattern (two adult forms, no hierarchy between them,
+  `prismeri.md`). Not taken: it is one people, not a set, it would be the
+  Prismeri's device a second time, and it would say something about how a
+  new one comes to be, which the account keeps in the quiet.
+- **(C) One kind, varied by role and age.** The brief as first read. Not
+  taken, by his second direction; kept as the baseline plan in *Three plans*
+  below, since it is what the next sheet will be judged against.
+
+**What this is the first of, and what it is not.** Nothing in the record is
+a symbiotic set of peoples. The Verdani are one people in obligate
+partnership with a microflora that is not a mind (`verdani.md`); the vessik
+is *an animal, a burrow commensal, a companion and never a colleague*
+(`glossary/simian.md`); the Prismeri are one body at two hardnesses; a
+Cerebraun is one person with nine centres. So the Spiralites would be the
+record's first case of peoples in symbiosis, and `glossary/simian.md`'s
+*nearly every people on record shares its world with kin lineages that are
+capable, complex, and not people* already leaves room with its *nearly*.
+Two lines to watch, neither a bar: **the singular-exception rule** names four
+standing cases and one reserved, and *a symbiotic set of peoples* is not one
+of them, so this adds no second instance to a named exception; and
+`verdani.md`'s *distinguished from every other catalogued species by an
+obligate symbiotic relationship* stands literally, since the Spiralites are
+not catalogued (nobody has visited), but it is the sentence a reader will
+set beside this one, and the Verdani page would want a clarifying clause
+(*with a symbiont that is not a person*) when a Spiralite page lands. That
+clause is Opus's and is not written here.
+
+**Not a ranking, not a service** (CLAUDE.md: minds not ranked; no people a
+servant or a beast of another). Each kind below is somebody by the people's
+own rule and by the record's, each has an ability the others lack and a
+need the others meet, and no kind's work is done *for* another: the turn is
+kept by all three and is what lets any of them be beside the ringing. The
+account's own refusal governs the whole: *a telling is one voice*, and a
+kind is not a role. A walking one may keep a turn's inner tuning; a rooted
+one may be a teller; the kinds disagree, and the record has met none of
+them.
+
+### Three plans, studied on paper (the skill's step 3; the image sheet is owed)
+
+The skill asks for three plans and two cheap images of each before a prompt
+of record. No prompt of record is written here and no image was made: the
+three were drafted and judged against the attractors list, and the sheet is
+the next step, in the scratchpad, when he wants it.
+
+1. **One body, varied (the baseline).** A single translucent form, its coil
+   larger in the tellers and the tuners, its tint deepening with age. Answers
+   *various kinds and colours* only as individual variation. Fails his second
+   direction, and the single form is the Ilveth's fate waiting: a lone
+   translucent lit body is a jellyfish, a lamp or a ghost to the generator
+   whatever its limbs.
+2. **Kinds by voice: those who speak far and those who hear.** Two kinds,
+   emitters and receivers. Refused: it splits the people's speech, which the
+   record gives the people whole, and a kind that only hears is one the
+   generator and the reader will rank beneath the one that speaks.
+3. **Kinds by what each gives the kept turn.** Three kinds, each the turn's
+   keeper in one respect: one stands in it and is tuned with it, one tunes
+   and builds it, one hears the ground move beneath it. Each has its own
+   pulse and keeps its own count. **Recommended**, because it is derived from
+   the one activity the account describes in detail, keeping a turn; because
+   the three silhouettes are nothing like one another, so a frame with two
+   kinds in it reads as two; and because the dependence runs in a ring and
+   not down a ladder.
+
+### The body, kind by kind (plan 3; proposed unless marked)
+
+Working names are this note's and not canon: *the rooted*, *the walking*,
+*the ground kind*. When a page needs a rendering, the desk renders by what
+the telling gives, as it did for *Inner Turn*, and these words will not be
+the ones.
+
+**Common to all three (derived where marked).**
+
+- **The helix.** The *bioluminescent neural structure beneath the skin*
+  (derived) is, in each kind, one long nerve wound as an open helix through
+  the body's length: the organ that makes the pulse and reads the field, and
+  the tissue that glows when a pulse is made (proposed, from the account's
+  *where the speaking is made*). It is a loose, open winding of a few turns,
+  never a tight logarithmic coil (a tight coil draws an ammonite, a snail or
+  a galaxy). Seen through the tissue it is a soft blur of light, not a drawn
+  line.
+- **Semi-translucent, frosted, dry** (translucency derived; the finish
+  proposed). The tissue is translucent to a depth of a few centimetres, like
+  unpolished amber or sea-glass, and its surface is matte, fine-grained and
+  dry. Not clear, not wet, not glossy. This is the finish rule that keeps the
+  body from a jellyfish, a glass sculpture and a lamp.
+- **The light.** Faint, blue-green, seen in dim light and inside a turn,
+  hardly at all under the orange day; it brightens where a pulse is made and
+  for as long as one is made, and a body at rest shows almost none
+  (proposed). Blue-green because it must be read against an orange star's
+  ambient and by a kind whose light sense evolved under it, and because one
+  lineage's chemistry gives one hue (option A under *Colour*). The light is
+  not the speech (derived) and the people do not signal with it on purpose;
+  it tells another Spiralite that one is speaking and which part of a body
+  the pulse comes from, and that is all.
+- **Light sense, no eyes a human reads.** A band of small dark
+  photoreceptive spots, flush with the surface, where each kind's crown is
+  (proposed, from *made so that it shows*). No orb, no lens, no pair, no
+  gaze. Nothing on any kind reads as a face.
+- **No mouth visible, no hearing in air** (proposed). Feeding is **not
+  established** beyond that no kind shows a mouth; the people's channel is
+  the field and the ground, and air sound is close to nothing to them.
+- **Frames**: *Turgorida* for the rooted and *Hydrostata* for the walking
+  and the ground kind (proposed). A frame says how a body is held up and
+  claims no kinship; sharing a row with the Verdani or the Pelagene makes a
+  taxonomic neighbour and no more (`cross-biosphere-taxonomy.md`). The real
+  relation here is the lineage rank: three kin lineages of one world.
+
+**The rooted kind.**
+
+- **What it is.** A standing column of translucent tissue, rooted into the
+  fabric of a turn and growing with it: two to four metres tall, thirty to
+  fifty centimetres through at the base, tapering to a soft rounded crown;
+  the helix runs the whole height, wider windings low and tighter high, so
+  that the column is itself one tuned element of the turn it stands in.
+  Several stand in a turn, spaced along the winding. It does not move.
+- **What it gives.** Reach and standing. A column of that height, wound to
+  the turn's frequency, is the one body that carries a pulse along the turn
+  and is beside the ringing at every return without having to go anywhere;
+  the account's tellings, said beside the ringing and found there at the
+  next return, are found by the rooted first. It keeps the long count.
+- **What it needs.** Tuning, and warning. When the ground moves, a rooted one
+  is out of tune with its turn and cannot do anything about it: it cannot
+  move, cannot build and cannot hear the ground. Without the other two kinds
+  it stands in a turn that drifts and says things into a place where nothing
+  is sure.
+- **Colour.** Deep amber through red-brown, the tint laid down at the
+  surface against the star and deepening with time, so an old rooted one is
+  nearly opaque at the base and still frosted-clear at the crown, where the
+  light shows (proposed). *With time*: the record holds no lifespan and no
+  conversion from a return, so nothing here says how long.
+- **Carriage.** Upright, still. A rooted one attends by brightening where
+  the pulse is made, and that is the only movement a human would see.
+
+**The walking kind.**
+
+- **What it is.** A low arch: a thick bow of translucent tissue about two
+  metres from foot to foot and a little over a metre high at the crown,
+  standing on **exactly two** broad, soft, elongated feet set far apart, the
+  helix running the bow's whole length from foot to foot. From the underside
+  of the crown hang **exactly four** short working limbs, in two pairs: soft
+  hydrostats with no digits, each ending in a flattened tip that folds shut
+  like a closed bud, carried curled and touching nothing when not at work.
+  One pair holds while the other works (the dexterity note above: steadiness
+  is the half that gets forgotten). The photoreceptor band runs along the
+  crown's top. There is no head, no neck and no front: a walking one faces a
+  thing by turning so that one foot is nearer it.
+- **How it moves.** Slowly, by lifting one foot and swinging it round the
+  other, the bow pivoting on the planted foot, a pace at a time; a tuner's
+  gait, and a people who count in returns are not hurried. The low crown and
+  the long feet keep it stable on a line.
+- **What it gives.** Building and tuning. Its two feet, two metres apart,
+  read the field and the ground at both ends of a baseline, so a walking one
+  walks a turn and feels where it has gone out of true, as a keeper of
+  shielding walks a seam; its limbs do the fine work of building a turn and
+  tuning it back over the three returns. It carries the near word from turn
+  to turn, since it is the one that moves.
+- **What it needs.** A tuned turn. Its own helix is short and bent and its
+  pulse carries only to the next body; it has no reach and cannot hold a tune
+  by itself, so it is beside the ringing only inside a turn the rooted
+  stand in. Where the turn is drowned, a walking one's feet find no tune to
+  walk, and its small saying is said and said again.
+- **Colour.** Pale olive through honey-amber, lighter than the rooted and
+  more even, since it moves between sun and the turn's shade; the helix shows
+  along the bow as a blurred lit thread in dim light (proposed).
+
+**The ground kind.**
+
+- **What it is.** A broad, flat lens of translucent tissue lying on and
+  partly in the ground at a turn's footing: about a metre across, fifteen to
+  twenty-five centimetres thick, its whole underside in contact with the
+  ground, the helix lying in it as a flat open spiral of a few windings seen
+  from above through the frosted upper face. No limbs. It moves rarely and
+  by a slow ripple of its edge.
+- **What it gives.** The slow warning. Its underside is the widest contact
+  with the ground any Spiralite has, and it hears the ground move before a
+  turn has gone out of tune; it keeps the ground's count, and a turn is kept
+  because a ground one said, through the rock, that the ground was going.
+- **What it needs.** To be answered. It emits least of the three, and only
+  by conduction through the ground, so only a rooted one's root and a
+  walking one's feet hear it; alone, a ground one says things that nothing
+  is beside. It cannot build, reach or stand.
+- **Colour.** Water-clear grey with a faint milkiness, almost untinted,
+  since it lives in shade and ground; the light shows plainest in this kind,
+  low and blue-green, when it speaks (proposed).
+
+**Scale, for the frame only (proposed).** As above. A rooted one is the
+tallest thing in a turn, a walking one stands lower than a human and wider,
+and a ground one is underfoot. The three in one frame are a column, an arch
+and a disc, and that is the test of the plan: a sheet in which the kinds
+could be confused with one another has failed.
+
+**How the kinds meet.** By contact and by the turn. A walking one lays a
+folded limb-tip against a rooted one's crown or sets a foot on the ground
+where a ground one lies, and the near pulse passes by touch; anything meant
+to be found is said through the turn beside the ringing, where all three
+hear it. There is no hierarchy in the ring: the rooted carry what the
+walking say and the ground kind warn of what the rooted cannot feel, and
+each is nobody without the other two by the people's own rule, since a
+count nobody is beside is not kept (proposed, from the account's method).
+
+**The harm, made visible once and quietly** (proposed; the tone rule). In
+the outer turns, where the unkept is wide, the rooted stand lit more often
+and longer, saying things again into a turn that does not hold them, and a
+walking one's feet find no tune to walk. Inside the inner turn, where the
+quiet is, bodies are dim and lit briefly. A portrait shows the second and
+never the first.
+
+### Colour: why the world gives these, and one choice
+
+Translucency is derived and tint is what is left, so the colours follow
+from where each kind lives under an orange star: pigment laid down against
+the sun where a body stands in it (the rooted, deep amber to red-brown),
+less where a body moves in and out of shade (the walking, olive to honey),
+almost none where a body lives in the ground (the ground kind, clear grey).
+Age deepens the tint in all three, most visibly in the rooted. Under the
+orange day a Spiralite is a warm tinted body with almost no light showing;
+inside a turn, or at dusk under the Carillon, the blue-green helix shows
+through. The room never carries the colour; the body does.
+
+- **(A) One hue of light, three tints of body.** The helix is blue-green in
+  every kind, since one lineage's chemistry gives one hue and the hue is the
+  one that reads against orange; the kinds differ by tint, depth and where
+  the light sits. **Recommended**: it is the physically honest version, and
+  it keeps the light faint and the body the thing seen.
+- **(B) Three hues of light, the Carillon's own.** Blue in one kind, green
+  in another, violet in the third, the colours the Carillon's rings pulse in
+  (`planets/corryn.md`). Renders more legibly and answers *colours* more
+  fully, at the cost of a resemblance the record does not claim, between the
+  people's light and the Carillon's, which a reader will take for kinship;
+  the Corryn page's whole discipline is declining tidier accounts of the
+  Carillon.
+
+### Inner Turn: which kind (a choice, his)
+
+The account's keeper tunes: *it is tuned back*, over three returns, and
+*that is the whole of why I keep it*. It also keeps the count by the
+ringing, which any kind does.
+
+- **(A) A walking one.** Tuning is the walking kind's ability, and the
+  keeper of the innermost winding would be the one who walks it.
+  **Recommended**: it fits the account's verbs, and it gives the portrait
+  one figure, low and wide, in the dim of the inner turn.
+- **(B) A rooted one.** The inner turn's own tuned element, keeping it by
+  standing in it; *the inner turn is what I keep* read literally. The
+  portrait is then a column, which the generator will light like a lamp.
+- **(C) Unstated.** The portrait shows the inner turn with two kinds in it
+  and names neither as the author; the page's sentence changes to say the
+  body is designed and the author's kind is not held. Honest to the account,
+  which never says, and the weakest picture.
+
+### Traps, and the Earth form refused by name (proposed as a prompt rule)
+
+- **The jellyfish, the deep-sea creature, the glass sculpture, the lamp.** A
+  translucent lit body is all four to the generator at once, and the Ilveth
+  exhausted this exact field in three rounds (27 October). What beats it
+  here: frosted not clear, dry not wet, matte not glossy, a *tint* that is
+  the body's main colour with the light faint beneath it, and never a body
+  alone in the dark against black. Show a Spiralite under the orange day or
+  in a dim turn with its surroundings in frame, never floating.
+- **Neon, lightning, the drawn vessel.** The helix is a blur beneath a
+  surface, never a line of light; say *a soft inner glow beneath frosted
+  tissue*, never *glowing veins* or *circuitry*.
+- **The cobra, the spring, the snail, the slug, the worm.** A standing coil
+  was refused as a plan for this reason; the helix is inside and the
+  silhouettes are a column, an arch and a disc.
+- **The arch as a thing: the croquet hoop, the horseshoe magnet, the bridge,
+  the walking machine.** The walking kind's bow is thick, soft, tinted and
+  unevenly rounded, with two soft feet of unequal set; no hard edges, no
+  symmetry of manufacture, no rivets or panels.
+- **The disc as a thing: the galaxy, the ammonite, the manhole, the
+  jellyfish from above.** The ground kind's spiral is open and few-turned;
+  it lies at a turn's footing, half in the ground, with the ground's grain
+  across it.
+- **The column as a thing: the lamp, the candle, the ghost, the stalagmite,
+  the tree trunk.** A rooted one is tinted deepest at the base, frosted at
+  the crown, and lit only where it speaks.
+- **A limb laid on a surface returns a human hand.** The walking kind's four
+  limbs hang curled beneath the crown and touch nothing in a portrait.
+- **People at the edge of the frame; the lit fitting; the lettering.** Say
+  nobody is in frame, no lamp, no glowing panel, no text; the only light that
+  is not the sky's is the body's own, faint.
+- **The Pandora glow and its kin.** No luminous forest, no lit flora, no
+  bioluminescent spots in rows, no glowing eyes; the flora are dark coils
+  under an orange sky.
+- **The hive, the caste, the drone.** No kind is many and small, none is a
+  swarm, none is interchangeable; three in a frame are three persons.
+
+**Standard negative, to start from.** *jellyfish, deep-sea creature,
+sea creature, glass sculpture, crystal, lamp, lantern, candle, neon, glowing
+veins, circuitry, hologram, ghost, spirit, cobra, snake, spring, slinky,
+snail, slug, worm, caterpillar, ammonite, galaxy, horseshoe magnet, croquet
+hoop, bridge, walking machine, robot, tripod, metal, rivets, panels, human,
+humanoid, face, eyes, mouth, teeth, hands, fingers, tentacles with suckers,
+octopus, squid, insect, spider, crab, hive, swarm, luminous forest, glowing
+plants, lit fittings, lamps, screens, readable text, people, a second
+figure, cartoon, toy, 3D render, CGI, concept art, grey, monochrome,
+desaturated, muted, dark background, black void.*
+
+### Portrait-ready summaries and render notes (for the prompt that follows a ruling)
+
+A portrait prompt is written in `images.md` only after he rules, by the
+`nonhumanoid-portrait-prompt` skill; these summaries are what it starts
+from, in the design's own words.
+
+- **The rooted kind.** *A standing column of frosted, semi-translucent
+  tissue two to four metres tall, deep amber at its thick base shading to
+  near-clear at its soft rounded crown, rooted into the curved inner wall of
+  a spiral habitat; a faint blue-green glow blurred beneath the surface along
+  one open winding inside it, brightest for a moment near the crown; a band
+  of small dark spots flush with the surface at the crown; no face, no limbs,
+  no mouth; matte and dry.* Light: the turn's dim; the body's own glow faint.
+  Angle: from a little below, the column leaning slightly with the wall.
+- **The walking kind.** *A low soft arch of frosted, semi-translucent tissue,
+  olive-amber, about two metres foot to foot and a little over a metre high,
+  standing on exactly two broad soft elongated feet set far apart; a faint
+  blue-green glow blurred beneath the surface along the bow; exactly four
+  short soft limbs hanging curled beneath the crown, each ending in a folded
+  flat tip, touching nothing; a band of small dark spots along the top of the
+  crown; no head, no face, no eyes, no mouth; matte and dry; standing on
+  trodden ground inside a curved habitat wall.* Angle: three-quarter from
+  low, so the arch reads as an arch and both feet show.
+- **The ground kind.** *A broad flat lens of frosted, nearly clear grey
+  semi-translucent tissue about a metre across, lying half in the ground at
+  the foot of a curved habitat wall, its upper face matte and dry; a faint
+  blue-green glow in a loose open spiral of a few windings blurred beneath
+  the surface; no limbs, no face, no eyes, no mouth; the ground's grain
+  across it.* Angle: from above and to one side, the wall's foot in frame.
+- **Common render notes.** Photographed by a 29th-century camera inside the
+  world, available light, natural full colour, normal exposure; the orange
+  day or the turn's dim, never a black void; the body carries the colour
+  and the surroundings stay neutral; nobody else in frame, no lit fitting,
+  no lettering; attention off-frame, at work, nothing that invites the
+  viewer. The surroundings of a turn are **not established** (what a turn is
+  built of is marked absent on Inner Turn's page), so a prompt says *a
+  curved wall, close, out of focus* and names no material. Two rounds, then
+  the record's stops: a near miss noted, an artist's impression put to him,
+  or *no visualization is on record*, named per page.
+
+### What this section does not say
+
+Any Spiralite word, name or pronoun; how a new one is begun, or of which
+kind, or whether kinds come from kinds; sex, kin, lifespan, or a conversion
+from a return; feeding, the biosphere's base, fauna or companions; a
+society, a council, a speaker, a role as an office; what a turn is built of
+or where any stands; whether any kind has been drawn, seen or met by anyone
+of the colony; the colony's standing or any part of the Corryn case; how
+anyone meets a people in a medium the colony is drowning out; and which kind
+Inner Turn is, which waits on his choice above.
+
+### Where this goes
+
+- **Nothing to `src/` now.** When he rules, the kinds land on
+  `planets/corryn.md` as an extension in the Archive's voice, with the world
+  facts the body needs, stated as the record's reading of the account and
+  the system's literature and marked where they are a reading; Inner Turn's
+  page changes its last sentence when a portrait is filed; `civilian-dress.md`'s
+  Spiralite entry and the Spiralite lines of `mind-design.md` and
+  `contact-design.md` take a pointer here; `verdani.md` takes its clarifying
+  clause (Opus's).
+- **The design sheet** (the skill's step 3): run for the walking kind on 31
+  October 2026 (*Ruled 31 October 2026* above has the result: the arch held,
+  the nearest Earth reading a bent worm, the failures render and tips); the
+  rooted and the ground kind's two images each are owed before a prompt of
+  record for either, when a page needs one.
+- **Inner Turn's portrait**: the prompt of record is `images.md` § 48 (31
+  October 2026, Fable, by `nonhumanoid-portrait-prompt`), filed through
+  `import-image.ps1 -MaxEdge 1200` when the desktop step runs.
+- **`mind-design.md`'s Spiralite section** stays *not established*: three
+  kinds say nothing about who speaks for the people, and choice 5 there (A,
+  the chapter finds out) is untouched.
+## Meridian sapients — a body from the Long Shelf (31 October 2026, Dermot's *"Yes, all four"* to handing the owed gaps to Fable)
+
+**Why.** The record has two filed portraits of Meridian's people and no body
+for them. `sixth-course.jpg` (`images.md` § 14, 14 October 2026) was briefed
+*from the planet page alone, since the record has no species page for
+Meridian's people*, and `second-outwork.jpg` (§ 41, filed 26 October, round 3,
+with the first frame sent as a body reference, Dermot's *"Second Outwork 4"*)
+was briefed the same way; both entries say *the body is the planet page's and
+nothing more*. So the body exists only as two pictures and the readings
+taken to make them, and the next Meridian prompt would have to be briefed
+from pictures again. This section writes the body down, in the order this
+file uses: the world first, then what the rulings force, then what the two
+frames actually show, then what is proposed to join them up. Drafted on
+Fable under `CLAUDE.md`, *When Fable may extend canon lore on its own*. It
+passes the four tests as follows: **derived**, from `planets/meridian.md`,
+`characters/sixth-course.md`, `codex/what-came-in-the-water.md` and the two
+filed frames; **adds without moving**, since nothing here contradicts a page
+or a frame; **closes no shadow**, since what the Long Shelf has not been asked
+stays unasked; and reads as **already true**, since both portraits were
+filed on these readings. Two limits bind it harder than the rest of the
+file. *A people's designed body* is on the never-without-Dermot list, so this
+section proposes and ratifies, and designs nothing the frames do not already
+show: every point is marked **derived** (it follows from a page or from a
+filed frame he chose, or from physics applied to one), **proposed** (a choice
+that fits, his to overrule) or **not established** (the record is silent and
+this section leaves it so). And nothing here is written to `src/`.
+
+### What the rulings and pages force (derived)
+
+- **Not a metazoan, and *crustacean* is a likeness.** The planet page's
+  *crustacean*, *armored, segmented invertebrate life* and *armored native
+  intelligence* are a survey's words for how the people look to a human eye,
+  and the taxonomy page reads every such word the same way: *a likeness is a
+  hint, never a template*, and a picture that turns it into the Earth animal
+  *has turned the likeness into a claim the record does not make*
+  (`cross-biosphere-taxonomy.md`). No other people in the record is a
+  metazoan. The Earth crab is therefore the attractor to be refused, not the
+  kind to be drawn.
+- **Native to a dense ammonia-saline sea under a thick halogen-heavy air,
+  and never out of it.** The chemistry *that kills a human unprotected is,
+  for Meridian's native biosphere, simply the water everyone breathes*;
+  humans meet the people only through *translation instrumentation and
+  armored remote proxies*, from *sealed orbital or submersible platforms*
+  (`planets/meridian.md`). The people *can no more walk Tír na nÓg than a
+  human can swim their seas* (`habitable-for-whom.md`). So the body is a
+  water body throughout: it is never seen in air, carries nothing for air,
+  and nothing about it is built for weight.
+- **Two channels, both bodily.** Claw-percussion *against shell and
+  structure*, audible and readable underwater at range, and a slower
+  chemical signal *diffused directly into the surrounding water column*
+  (`planets/meridian.md`). The codex gives the grammar: *a strike goes far
+  and arrives at once and carries the shape of a thing; the water comes
+  after, and slowly, and carries what the shape meant* (`what-came-in-the-water.md`).
+  So the body has an organ that strikes, a surface that is struck (*shell*),
+  and an organ that puts a chemical into the water.
+- **It lives on and in a lattice it builds, and hears through it.** The
+  reef-cities are *secreted mineral composite*, *dense, load-bearing lattice*
+  laid *course on course*, and *a city built that way is also an instrument*:
+  a strike on an outwork is heard across the city, and the analysts' craft is
+  telling *what the city is saying from what the city is doing*, since *a
+  lattice under load has a sound of its own* (`characters/sixth-course.md`;
+  the codex's *the low courses are heard, not addressed*). So the body holds
+  the structure, and the holding is the hearing.
+- **It builds, sits in council and petitions; it has a craft.** An analyst
+  (Sixth Course) and one who strikes for the council (Second Outwork) are on
+  record; the council *makes a petition in the water, over sittings*, and
+  one person strikes it where the channel hears. So the body can hold still
+  for a long time, work a lattice with precision, and strike a pattern exactly.
+- **No pronoun, no self-name, no lifespan, no conversion between a course and
+  a year** (`second-outwork.md`, *What the Record Does Not Carry*). The
+  people reckon by courses laid, *a weight borne*, not by any count of years
+  (`what-came-in-the-water.md`). Each of these stays as the record holds it.
+- **Nothing worn** (`civilian-dress.md`, Meridian sapients: nothing worn is
+  proposed, and both frames show nothing worn).
+- **Whose secretion the composite is: not established, and the Long Shelf
+  itself declined to say** (`what-came-in-the-water.md`, *What was not
+  asked*). *Living with other life* below proposes co-building with the
+  fist-sized reef-builders if a page ever needs it. This section needs no
+  answer and gives none; the body holds either way.
+
+### What Meridian derives (physics applied to the page)
+
+- **What kills a large animal on Meridian is being on the open shelf
+  margin.** The page puts *apex hunters that mass several tonnes* there, *in
+  coordinated hunting groups*. A people of a human's span who are nobody's
+  hunters live where a several-tonne animal cannot follow: inside a lattice
+  whose gaps admit them and not it. That is the ecological reason a reef-city
+  is a dense load-bearing lattice and not a mound, and the reason the body is
+  low, long and close-held, built to pass through courses and to hold on
+  (derived; the ecology note's Meridian section carries the web).
+- **In a dense sea a body is carried by the water, so limbs hold position;
+  they do not bear weight.** Many short limbs that grip beat few long ones
+  that stride: a current moves through a lattice, and a body that is held
+  at many points along its length is one that stays where it was put and
+  feels every strike that reaches the course beneath it. Long limbs would be
+  levers for the current to work on (derived; it is why both frames show the
+  body carried close to the structure).
+- **A surface struck for speech is a surface built to be struck.** Percussion
+  *against shell* means the people's own armour is a sounding surface as well
+  as a guard. Overlapping plates of hard mineral carry a strike as a lattice
+  does; a soft body would swallow it (derived).
+- **A striker is solid.** An organ whose work is to hit a course cleanly,
+  pattern for pattern, at range, is a mass on a jointed limb with a single
+  blunt end. A pincer, two halves hinged at a gap, is the Earth animal's
+  grasping tool and would buzz on a strike. So the forelimbs end in one
+  closed piece and do not grip (derived from the page's *claw-percussion*
+  and from both frames; the word *claw* is the survey's and stays).
+- **Hearing is contact.** Underwater and through a mineral lattice, the
+  signal arrives as vibration in the structure. A body held to the course at
+  many points along its length is already the instrument, and no ear in a
+  head is needed or wanted (derived from the page's *audible and readable at
+  considerable range* and the analysts' craft; the organ is proposed below).
+- **The chemical channel needs a chemical sense, placed where the water
+  arrives first.** A slow signal diffusing through water reaches the fore end
+  of a body facing the current before anything else. So the chemical sense
+  sits along the fore end (derived); what it looks like is the frames'.
+- **Light is dim, green and from above.** Shallow seas under a thick
+  atmosphere, in turbid water full of suspended particles, with visibility of
+  a few metres (both frames; the planet cover's *sickly green*). A body here
+  is not built around sight, and a sense that registers light and shadow from
+  above is worth more than one that forms a picture. So no large eyes, and no
+  eyes that look (derived; whether the people see at all is below).
+
+### What the two filed frames show (derived from the frames)
+
+Both frames were filed at Dermot's pick and are the record's only pictures of
+the people. Where they agree, the body is theirs; where they differ, the
+difference is read as between two persons, as § 41 read it at filing.
+
+- **`sixth-course.jpg`** (whole body, side-on, inside the city): a long, low,
+  segmented body on a pale strut of the lattice, in dim green water. The
+  back is a run of twelve or so overlapping dark mineral-grey plates, each
+  lapping the one behind it, scratched and matte, largest behind the fore end
+  and dwindling toward a tapered rear. The fore end is a smooth armoured hood,
+  rounder and larger than any plate, with a single row of small dark pits set
+  along its lower rim, eight or nine on the visible side, evenly spaced, none
+  in pairs. Beneath the plates a row of short jointed limbs, about ten on the
+  visible side, dark, each ending in a hard point, grip the strut. At the fore
+  end two heavier jointed forelimbs reach forward and down and end in solid,
+  closed, blunt ends laid flat on the strut, the near one slightly tapered.
+  No neck, no face, no stalked eyes, no antennae, no tail fan. The body is
+  about the span of an adult human's reach, read against the struts.
+- **`second-outwork.jpg`** (part of the body, close, at an outwork on the
+  margin): the near rim of the hood and the first plates fill the upper left
+  of the frame and run out of it; the plates overlap thickly, scratched and
+  uneven, under a fine matte grey-green bloom. Three or four small dark pits
+  sit in a line on the hood's lower rim. One heavy forelimb, three plated
+  segments, reaches down and forward and ends in a single solid rounded end
+  like the head of a pestle, held still just above a pale new course of the
+  lattice laid on a darker older one. Beneath, short jointed limbs with hard
+  points grip the course. Open green water beyond the last struts.
+- **Where they agree** (and so, derived): overlapping mineral plates, matte
+  and scratched; a smooth hood at the fore end with one row of small pits
+  along its lower rim and no eyes above it; heavy jointed forelimbs ending in
+  one solid blunt piece, no hinge and no gap; many short jointed limbs with
+  pointed ends that grip the lattice; nothing worn; a surface that is never
+  glossy though it is never out of water.
+- **Where they differ** (and so, between persons): the colour, dark grey
+  against grey-green bloom; the forelimb's end, slightly tapered against
+  pestle-round; the set of the plates, flatter and more even on Sixth Course,
+  thicker and more lapped at Second Outwork's fore end. None of these is
+  the kind.
+
+### The body (derived where marked; otherwise proposed)
+
+1. **Plan.** One long, low, segmented body, bilaterally symmetrical along
+   its length, about the span of an adult human's reach from the hood's rim
+   to the tapered rear, and never higher off the course than a plate's depth
+   (derived, both frames; the span was § 14's reading and both frames hold
+   it). It has a fore end and a rear and no head on a neck.
+2. **The hood.** The fore end is one smooth armoured hood, larger than any
+   plate and rounded, covering whatever lies beneath it; no frame shows the
+   underside, and the record does not describe it (derived, both frames; the
+   underside **not established**). Proposed: the hood is the body's shield
+   and its bow, the first thing the current and a strike from ahead meet.
+3. **The sense-pits.** A single row of small dark pits along the hood's
+   lower rim, close-set, flush with the plate, none in pairs, none turned to
+   anything (derived, both frames). Proposed: they are the chemical sense,
+   the organ that reads the *water after*; they also register light and
+   shadow from above, and form no picture. So a Meridian person is never
+   *looking*, and a portrait has no gaze to turn off-frame; § 41's rule
+   *attention is the claw* is the body's own fact. Whether the people see in
+   any fuller sense is **not established**, and nothing in the record asks it.
+4. **The plates.** Overlapping plates of hard mineral along the back, each
+   lapping the next toward the rear, matte, scratched and uneven, dwindling
+   toward the tail (derived, both frames). They are the *shell* the page's
+   percussion is struck against: a person's own back is a sounding surface,
+   and a strike on a neighbour's plates is an address (derived from the page;
+   the use proposed). Proposed: the plates are not shed. They are laid down
+   and thickened through a life, as a course is, so the scratches stay and
+   an older person is a more scored one; that is why both frames show worn
+   armour and no new one. This keeps the Earth animal's moult out of the
+   people and reads with the codex's *a course is a weight borne*. **Not
+   established:** how a person grows, how long, and whether the hood is laid
+   like the plates.
+5. **The forelimbs.** Two, heavier than the rest, jointed in three plated
+   segments, reaching forward and down from under the hood; each ends in one
+   solid closed piece with no hinge, no gap, no serration and no fingers
+   (derived, both frames; the end is slightly tapered or pestle-round,
+   between persons). Their work is to strike, on the lattice and on shell,
+   and they do not grip (derived, `planets/meridian.md`, *claw-percussion*;
+   both frames show them laid on or raised over a course and holding
+   nothing). The record's word for them is *claw*, and it stands as the
+   survey's (derived). Proposed: a person strikes with one and keeps the
+   other on the course, and the one kept down is listening; the two frames
+   show both postures, both flat between strikes and one raised to strike.
+6. **The walking limbs.** Many short jointed limbs beneath the plates along
+   the body's length, in pairs, each ending in a hard point that hooks the
+   lattice (derived, both frames, for the visible side; the pairing is
+   proposed from the plan's symmetry). The record fixes no count; the Sixth
+   Course frame shows about ten on one side, and a prompt says *many* and no
+   number. Proposed: they are the hearing. Held to the course at ten or
+   twelve points, a person feels a strike anywhere in the city as the lattice
+   carries it, and the analysts' craft is a craft of the limbs, not of a
+   head: *which strikes are speech, which are the city settling, and which
+   are the sea* is told by what reaches the points, in what order, at what
+   strength. A Meridian person who lets go of the city is one who has
+   stopped listening.
+7. **The underside and what it takes from the water.** No frame shows it
+   and the record does not describe it. **Not established:** how the body
+   takes what it needs from the water, where, and what it eats (the ecology
+   note's Meridian section proposes the food, and leaves the organ). A
+   portrait never shows the underside, and a prompt describes none.
+8. **The chemical channel.** The slower signal is *diffused directly into
+   the surrounding water column* (derived, `planets/meridian.md`). Proposed:
+   it is put into the water from beneath the plates, along the body, so that
+   it leaves on the current and arrives after the strike, which is the
+   grammar the codex gives. No organ is named, and a portrait shows nothing
+   of it: the water carries no visible trace, and a prompt that lets it
+   draws dye or bioluminescence.
+9. **Colour and finish.** Mineral grey, matte, with a fine bloom; never
+   glossy though always wet, since a wet gloss is the generator's tell and
+   the body is never out of water (derived, both frames and § 14's reading).
+   Between persons the grey runs from dark to grey-green (derived, the two
+   frames). Proposed: the bloom is a film the water lays on a plate that is
+   not shed, and varies with where a person works; it tells persons apart,
+   not kinds. No pattern, no marking, no colour that signals (proposed; the
+   record gives none and the modesty and tone bars want none).
+10. **Variation.** Colour and bloom, the set and wear of the plates, the
+    shape of the forelimb's end, and length tell one person from another
+    (derived, the two frames differ in exactly these). Nothing in the record
+    tells an age, a sex or a role from the body, and this section proposes
+    none: *a people's designed body* is his, and the frames show two persons
+    and no more.
+
+### Traps closed
+
+- **The crab and the lobster.** Pincers, stalked eyes, antennae, a fan tail:
+  § 41's first round drew all four from a text prompt. The body has one
+  solid end on each forelimb, no eyes above the rim, nothing on stalks and a
+  tapered rear. Say *one closed piece, no hinge, no gap* and name the Earth
+  crustacean in the negative.
+- **The isopod and the trilobite.** The honest nearest Earth form of a long,
+  low, plated body on many short limbs. The hood larger than any plate, the
+  single row of pits on its rim, the two heavy forelimbs and the body's span
+  keep it from a woodlouse at any scale; the prompt negates both by name.
+- **The tortoise on stumps.** § 41's second round turned a hood described
+  alone into a tortoise shell on stumpy legs. The hood is never described
+  without the run of plates behind it, and the limbs are *short, jointed,
+  pointed*, never *stumpy*.
+- **The monster.** The 22 September rule's worse failure, and the one a
+  raised claw invites. The claw is blunt, closed and still, raised over a
+  course and never over a body; nothing is turned to the lens; the pits are
+  a row, never two eyes; and the negative names *menacing, pincers open,
+  claws grabbing, kaiju, sea monster*.
+- **The face.** Two pits in a pair, or a pair set apart from the row, read
+  as eyes and make a face. The row is single, even and close-set, and the
+  prompt says *none in pairs*.
+- **The coral reef.** Blue water, sunlight, fish and weed arrive with the
+  word *reef*. The city is grown grey-green mineral lattice in dim green
+  turbid water with nothing swimming in it; the prompt says *reef-city* only
+  with *lattice* beside it and negates the tropical reef.
+- **The ruin and the drowned city.** A lattice of grey struts under a sea
+  reads as a wreck or a sunken town. The courses are *grown and not cut*, the
+  newest plainly laid on the older, the joins clean, and the city is at
+  work.
+- **The human hand.** Not a risk this body runs: there are no fingers to
+  draw. But a forelimb *resting on* a course can come back as one; let it be
+  laid flat or raised, and say *holding nothing*.
+- **The render.** Ask for a real armoured surface with its bloom, scratches
+  and unevenness, turbid water with particles, a wide lens on a remote
+  housing, grain in the green shadows, a touch under-exposed.
+
+### Prompt vocabulary and standard negative
+
+The prompts of record are § 14 (Sixth Course, whole body side-on) and § 41
+(Second Outwork, part of the body, close). A new Meridian prompt starts from
+§ 41's prompt and this section, and the next person is told apart from both
+filed frames under the identity rule by part, moment, place and surface. The
+third round of § 41 passed only with `sixth-course.jpg` sent as a body
+reference; so a reference is the route when text draws a tortoise or a crab,
+and the prompt says, as § 41's does, that only the body plan, proportions and
+surface are kept. Either filed frame serves; `sixth-course.jpg` is the one
+that has worked.
+
+**Standard negative.** *crab, lobster, shrimp, prawn, crayfish, krill,
+mantis shrimp, isopod, woodlouse, horseshoe crab, trilobite, scorpion,
+centipede, insect, beetle, Earth crustacean, giant crab, tortoise, turtle,
+shell on legs, armadillo, pangolin, monster, kaiju, sea monster, creature,
+claws grabbing, pincers open, serrated claw, hinged claw, menacing,
+aggressive; stalked eyes, eyes on stalks, antennae, feelers, whiskers, fan
+tail, mandibles, mouthparts, teeth, face, head on a neck, paired eyes; a
+human figure, hands, fingers, diver, submersible in frame, proxy in frame,
+cable, lamp, torch beam, tool, weapon; glowing skin, bioluminescence, dye in
+the water, neon, iridescence, wet gloss, shine, slime; coral reef, tropical
+reef, blue water, clear water, sunlit water, fish, seaweed, kelp, bubbles,
+aquarium, tank, shipwreck, ruins, sunken city; 3D render, CGI, creature
+design, concept art, clay, toy, rubber suit, plastic sheen, waxy surface.*
+
+### Where this goes
+
+- **Nothing to `src/` from this section.** Both character pages already
+  describe the body as the frames show it (`sixth-course.md`'s `image_alt`;
+  `second-outwork.md`'s *What the Record Does Not Carry*), and the planet
+  page stands as it is.
+- **Owed, and a choice for Dermot:** the people have no lore page of their
+  own. The planet page carries them in one section, *The Meridian People*,
+  and `scripts/extract-peoples.js` reads that section as their page. A
+  species page (`src/lore/meridian-sapients.md`, or a clarification of the
+  planet page's section) would state the body in two sentences from the
+  derived points above, the two channels as the page already has them, the
+  address convention of the two names, and what the record does not hold.
+  It is a definition, so Opus's by default, and it is *a people's designed
+  body* reaching a page, so his to call: **(A) recommended**, a short
+  species page carrying only the derived points, the proposed ones staying
+  here; **(B)** a clarification on the planet page's section instead, two
+  sentences; **(C)** leave the people on the planet page as they are, since
+  no chapter has yet needed more.
+- **For the next prompt:** `images.md` § 14 and § 41 both say *the body is
+  the planet page's and nothing more*; from this section on, a Meridian
+  prompt is briefed from here, and the Peoples and Bodies artefact's Meridian
+  row should read the two frames against this section at the next release.
+- **Cross-references in this file:** *Living with other life* (co-building,
+  unchanged), *Minds they make* and *In the Corps* (both unchanged; the
+  body adds nothing to either). The ecology note's Meridian section carries
+  the web the body stands in.
+
+---
+
 ## Living with other life — companions, working animals and commensals, people by people
 
 Written 14 October 2026 at Dermot's direction, verbatim: *"Pets and companion
@@ -1365,6 +2455,8 @@ the animals.
 
 ### Ilveth — Sardain
 
+**Portraits, ruled 24 October 2026** (Dermot's *"Option 1"* and *"Infra red would be ok if it made sense"*): the Ilveth are not recordable in visible light in any way that says who they are, so an Ilveth portrait is a thermal-band frame, the record's own imager's view (`images.md`, *When a being cannot be photographed*, and § 31, Idrun Hesk). The filed visible-light frames (`suvra-kel.jpg`, the held `ilveth.jpg`) are not changed by this.
+
 - **Derived.** Sardain's life crowds into *"geothermal provinces where the
   biosphere itself has always crowded"*. Heat is the only wealth, and
   anything warm is visible *"from horizon distance"* to the mirror-pits
@@ -1538,6 +2630,9 @@ the animals.
   added there would sentimentalise a protocol case, and the record is better
   without one until a chapter asks.
 - **Does "pet" fit?** Not established.
+- **Body sheet:** *Spiralites — three kinds of one people* above, 31 October
+  2026, proposed and not ruled; the ground kind there is a people, not a
+  companion, and this entry's *proposed: nothing* for fauna stands.
 
 ### Doreth — Aspenar
 
@@ -2156,10 +3251,16 @@ disagreement between a rendering and a tab, the tab is right"* (same page).
   rendering of the ladder *"changes verb at the hinge"*, heard by Ovruhn
   Rangers listening to how the ranks behaved (`the-ladder-in-other-tongues.md`).
   Thavren carries the Federation compact's joint disaster response
-  (`federation-of-sentient-beings.md`). Which corps is **not established**.
-- **Named Rangers on record.** None. The one named Ovruhn, Vhen, is a chorus
-  keeper on Thavren (`characters/vhen.md`), and *"any Corps character"* is
-  already an open line (`open-questions.md`, the Ovruhn entry).
+  (`federation-of-sentient-beings.md`). Which corps the people mostly serve in
+  is **not established**; the record's one Ovruhn Ranger is Survey Corps,
+  Meteorology Branch, and the record draws nothing from one case
+  (`characters/rhuven.md`, 24 October 2026).
+- **Named Rangers on record.** **Rhuven**, Field Officer, Survey Corps,
+  Meteorology Branch, acoustic observer posted alone on a world with weather
+  the record does not name, 2826 UCSD (`characters/rhuven.md`, drafted 24
+  October 2026 by the daily Fable fill; the choices are in
+  `open-questions.md`, *An Ovruhn Ranger, Rhuven*). The two chorus keepers,
+  Vhen and Mhoren, are on Thavren and not in service.
 - **Uniform equivalent and rank.** DERIVED: the shell is *"mostly a mounting
   for the instruments that stand in for a starved sense"* (`ovruhn.md`).
   PROPOSED there and kept here: nothing heavy over the flank hide, which is the
@@ -2285,8 +3386,13 @@ disagreement between a rendering and a tab, the tab is right"* (same page).
   (`the-ladder-in-other-tongues.md`). Whether a Prismeri on a *Ranger liaison
   posting* is a sworn Ranger or a guild member seconded under contract is
   **not established**, and is choice 4 below.
-- **Named Rangers on record.** None. The people are seen only through Halle
-  Ostrander's plates (`open-questions.md`, worklist).
+- **Named Rangers on record.** None. On a *Ranger liaison posting*, one,
+  since 29 October 2026: **Essarith**, a Full Wings guild reader seconded
+  under the compact as an instructor at the Survey Corps' college of the
+  Academy (`src/characters/essarith.md`), not a Ranger and on no ladder,
+  the shape choice 4's narrowing of the same day allows. The people are
+  otherwise seen through Halle Ostrander's plates and the two civilian
+  pages, Isserith and Orisseth.
 - **Uniform equivalent and rank.** **Not established.** PROPOSED
   (`civilian-dress.md`, Prismeri): nothing on the wing membrane or over the
   facet band. A seated plate goes on the body. DERIVED: the gold-and-blue of
@@ -2343,8 +3449,11 @@ disagreement between a rendering and a tab, the tab is right"* (same page).
   Federation's first data-sharing proposal with Survey Corps fold-route mapping,
   on the ground that her people have *"an unusually direct stake in accurate
   boundary-zone data"* (`isren-farrowkin.md`; `federation-of-sentient-beings.md`).
-  She is a delegate, not a Ranger.
-- **Named Rangers on record.** None.
+  She is a delegate, not a Ranger. *Filled 25 October 2026:* Elsha Rootkin,
+  Deputy Officer, Survey Corps, Ecology Branch, on a planetary survey crew
+  (`characters/elsha-rootkin.md`); one case, and the page draws nothing
+  about the people from it.
+- **Named Rangers on record.** Elsha Rootkin (25 October 2026).
 - **Uniform equivalent and rank.** DERIVED, ruled 14 October: nothing worn
   and nothing grown; belonging is the kinstrain name, since anything on a vane
   shades a metabolism (`civilian-dress.md`, choice 5). PROPOSED: so a Verdani
@@ -2502,7 +3611,8 @@ unsuited (`ollune.md`). Where the Corps cannot fit a Ranger it says so, and the
 cost stays on the record rather than being charged to the Ranger. Stated as one
 line for a page that needs it: **the Corps adapts to the Ranger in everything
 it provides, in nothing it certifies, and says where it cannot.** Choice 5 asks
-whether to take it.
+whether to take it. First on a page 29 October 2026: `src/lore/humans.md`,
+*In the Corps*.
 
 **What the Corps must provide comes in five kinds** (DERIVED from the blocks
 above). *Medium*: a sealed burrow, a cold room, humid high pressure, a warm
@@ -2547,9 +3657,9 @@ instance of a rule whose other instances it has not written.
 | Veyr Basaltborn | Qiren Tal | stress-and-heat postings; certification (corps not established) | corps colour and tab seated on the lattice | derived (ruled 12 Oct) |
 | Serephine Dunekin | Sethka Ru | long-range scouting (corps not established) | shell fitted; filtration gear for comfort | derived |
 | Pelagene Littoral | Mira of Brine | environmental survey (corps not established) | shell sections between the folds, one plain tab | derived (taken 13 Oct) |
-| Prismeri | none | guild astrogators on Survey Corps fold-route work by compact; liaison postings by contract | not established; nothing on wing or facet band (proposed) | compact derived; Ranger status open (choice 4) |
+| Prismeri | none sworn; Essarith (29 Oct), seconded instructor at the Academy | guild astrogators on Survey Corps fold-route work by compact; liaison postings by contract, Academy faculty only (choice 4, narrowed 29 Oct) | not established; nothing on wing or facet band (proposed); no tab, no rank | compact derived; secondment shape ruled 29 Oct; liaison gap filled 29 Oct |
 | Ollune | none | method only: Safety Corps standards | tab on the hull, office in the near word (proposed) | not established (choice 3) |
-| Verdani | none | none on record; light-mapping survey (proposed) | tab off the vanes; kinstrain name, no token | not established: gap |
+| Verdani | Elsha Rootkin (25 Oct) | Survey Corps, Ecology Branch, planetary survey; light-mapping survey (proposed) | shell in small sections on the hide between the vane roots, tab off the vanes; kinstrain name, no token | derived; gap filled 25 Oct |
 | Cerebraun | none | none on record | nothing over the display skin (proposed) | marked absence (choice 2) |
 | Meridian sapients | none | none | not proposed | not established |
 | The Told | none | none, and none sought | a role is told | do not serve (derived) |
@@ -2595,6 +3705,22 @@ Doreth are not gaps at all.
    serving in the Survey Corps under the ordinary ladder. **Recommended: A.**
    Every Prismeri line on record runs through the guilds and the compact, and
    the ladder page lists them among the peoples who *work with* the Corps.
+   **Narrowed 29 October 2026** (Dermot, verbatim: *"Only the Academy would
+   needed seconded or external faculty as instructors but would create a
+   conflict of interests and neutrality if used for General Operations or
+   Special Missions"*). A seconded guild member, or anyone external, may serve
+   only as Academy faculty: an instructor at a college or school, beside the
+   serving officers who hold teaching postings (`star-rangers-academy.md`).
+   Never on a general operations or special purpose mission, where an
+   outside allegiance would be a conflict of interest and a breach of the
+   Corps' neutrality. So a Prismeri on a Corps field posting is a Ranger,
+   sworn, under the ordinary ladder (as Elsha Rootkin is for the Verdani);
+   a Prismeri *"Ranger liaison posting"* held by a guild member is a teaching
+   posting at the Academy; and the guild's fold-route confirmation for the
+   Survey Corps stays what `prismeri.md` says it is, work the guild does
+   under the compact as its own service, not guild members embedded in a
+   mission. Recorded only here and in `open-questions.md`; a lore page
+   changes when a chapter or a character page first needs it.
 5. **The draft principle.** (A) Adopt it in this note as the standing reading:
    *the Corps adapts to the Ranger in everything it provides, in nothing it
    certifies, and says where it cannot*. It goes to a page only when one needs

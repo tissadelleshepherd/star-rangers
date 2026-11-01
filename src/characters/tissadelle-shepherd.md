@@ -4,6 +4,7 @@ title: "Tissadelle Shepherd"
 id: tissadelle
 species: Human
 role: Cadet (Season 1) → Line Captain (Season 5)
+plural_system: "Tissadelle Shepherd"
 status: Active
 aliases:
   - "Shepherd"
@@ -13,21 +14,21 @@ description: "Star Ranger cadet at the start of Season 1; earns the rank of Line
 image: tissadelle-shepherd.jpg
 image_season: 5
 image_caption: "Season 5 — Line Captain"
-image_alt: "Tissadelle Shepherd in her early thirties, red hair tied back and blue-green eyes, in the dark slate-grey Ranger field uniform with a stand collar, a small square metal rank tab marked with three concentric rings on her chest, a plain diamond patch and a short row of service ribbons beside it, working at a sealed wall unit with a small window in a pale panelled compartment, her attention on the unit and not the viewer"
+image_alt: "Tissadelle Shepherd at about thirty, a few years older than in her cadet frames, red hair pinned up loosely with strands falling free and blue-green eyes, in the dark slate-grey Ranger field uniform with a stand collar, the square metal rank tab with three concentric rings on her chest, a plain diamond patch and a short row of service ribbons beside it, both hands at the open access panel of a sealed housing in the wall of a pale compartment, her eyes on the work and not on the viewer"
 known_codex: [star-rangers-anthem, ballad-of-the-stars]
 gallery:
   - image: season-1-cadet.jpg
     caption: "Season 1 — Cadet"
     season: 1
-    image_alt: "Tissadelle Shepherd in her early twenties, red hair tied back, in the dark slate-grey field uniform with a stand collar, a small metal rank tab with two slate-blue bars on her chest and a plain diamond patch beside it, nothing else on the uniform, working at a smooth sealed housing in the wall of a pale compartment, her attention on it."
+    image_alt: "Tissadelle Shepherd in her mid-twenties, red hair tied back, in the dark slate-grey field uniform with a stand collar, a small metal rank tab with two slate-blue bars on her chest and a plain diamond patch beside it, nothing else on the uniform, working at a smooth sealed housing in the wall of a pale compartment, her attention on it."
   - image: season-1-first-posting.jpg
     caption: "Season 1 — Cadet, first posting"
     season: 1
-    image_alt: "Tissadelle Shepherd in her early twenties, red hair tied back, in the dark slate-grey one-piece field uniform with a stand collar, a small metal rank tab with two slate-blue bars and a plain diamond patch on her chest and nothing else, standing in a wide pale sealed dock with her kit bag on her shoulder, looking along the dock and away from the camera."
+    image_alt: "Tissadelle Shepherd in her mid-twenties, red hair tied back, in the dark slate-grey one-piece field uniform with a stand collar, a small metal rank tab with two slate-blue bars and a plain diamond patch on her chest and nothing else, standing in a wide pale sealed dock with her kit bag on her shoulder, looking along the dock and away from the camera."
   - image: season-5-halyx-corridor.jpg
     caption: "Season 5 — Line Captain, Halyx Relay"
     season: 5
-    image_alt: "Tissadelle Shepherd in her early thirties, red hair tied back, crouched in a pale curving station corridor with her right hand laid flat on the wall at a seam, her face turned to the wall and listening, the rank tab with three concentric rings and a short ribbon row on her chest beside the plain diamond patch, a small closed case on the floor beside her."
+    image_alt: "Tissadelle Shepherd at about thirty, older and more tired than in her cadet years, red hair pulled back loosely and falling to her shoulders, crouched in a pale curving station corridor with her left hand flat on the structural frame at a seam, looking along the corridor and listening, the square rank tab with three concentric rings on her chest beside the plain diamond patch and a short ribbon row, a small closed case on the floor beside her."
 ---
 
 Cadet is the first operational rank. It is where formal training meets first operational exposure, and where the qualities that will become most useful later are not yet rewarded in proportion.
@@ -95,11 +96,19 @@ The other standing figure in her career is [Chief Ranger Galen Kane](/star-range
 
 Both relationships begin at Starwarden, in the same week of 2829 ([Not Asked (S05E00C01)](/star-rangers/seasons/s05/e00/s05e00c01/)), and the coincidence is the point. The Corps assigned her one mentor and she kept another, and the two are not redundant: Wender is answerable for her and can order her, which is what makes the mentorship binding and what makes some questions unaskable inside it. Kane can order her nothing. Shepherd has never framed this as a preference between them, and would decline the framing. She has one adviser whose judgement she is required to take seriously and one whose judgement costs her nothing to hear, and she has never confused which is which.
 
+## The name of a system
+
+*Tissadelle Shepherd* is the collective name of a [plural](/star-rangers/glossary/plural-minds/) system. No single member is Tissadelle. The name belongs to the whole system, and the officer this page and the chapters follow, *she* and *Shepherd*, is the system as the Corps and everyone else meet it, fronted by whichever member fits the work in front of it. Nothing in the published record changes by saying so: it has followed the system all along, and this page says plainly what kind of person it was following. See [Plural Minds](/star-rangers/glossary/plural-minds/) for how little the cosmology has ever had to make of this.
+
+In public every member answers to *Tissadelle*, and none of them says directly who is fronting. A change of front is not announced, and a colleague is not told. Her mother, [Órla Shepherd](/star-rangers/characters/orla-shepherd/), can tell the difference anyway: she reads it in micro-expressions, the way she reads weather.
+
+Some members look like the body they share and are told apart by how they dress. Others are more distinctive in a form of their own, Tobble and Asteria among them. Each keeps a style of dress, in the inner world and off duty, where what the body wears changes with whoever is fronting. On duty it does not show. The Rangers have no plain-clothes roles, and every member who fronts on duty does so in the same uniform ([Rank, Insignia and Uniform](/star-rangers/lore/rank-insignia-and-uniform/)).
+
 ## Tobble
 
-Shepherd is plural. [Tobble](/star-rangers/characters/tobble/) is a headmate — a distinct person sharing one body with her, on the ordinary terms Concord personhood standards have recognised for well over a century. See [Plural Minds](/star-rangers/glossary/plural-minds/) for how little the cosmology has ever had to make of this.
+[Tobble](/star-rangers/characters/tobble/) is a headmate: a distinct person sharing the system's one body, on the ordinary terms Concord personhood standards have recognised for well over a century.
 
-Tobble is a ginger cat, and uses he/him. Not a costume, a coping image, or a figure Shepherd invented to make something easier — a nonhuman member, whose own identity is simply not the species of the body he shares. Asked during cadet intake why a cat, Tobble's answer went onto the record as *because that is what I am*, and the reviewing officer, to their credit, wrote it down and moved on to the next item.
+Tobble is a ginger cat, and uses he/him. Not a costume, a coping image, or a figure Shepherd invented to make something easier — a nonhuman member, whose own identity is simply not the species of the body he shares. Asked, when the registration was filed, why a cat, Tobble's answer went onto the record as *because that is what I am*, and the reviewing officer, to their credit, wrote it down and moved on to the next item.
 
 The obvious mistake gets made constantly. The [Smart Pet](/star-rangers/glossary/smart-pet/) programme is established enough that a Ranger who mentions a cat is assumed to be mentioning an animal, and the assumption holds right up to the moment it is applied to a person. [Agent Barsik](/star-rangers/characters/agent-barsik/)'s file is the study in how useful it is to be underestimated in that direction. Tobble's is the other half of it: being addressed as somebody's animal is only tradecraft when you chose it.
 
@@ -109,7 +118,7 @@ Her file carries a plural registration, filed by her after the Starwarden postin
 
 ### Who fronts, and when
 
-Shepherd lets Tobble front when she is working with cats and comparable animals. It is not an accommodation and not a quirk of hers to be indulged; it is the obvious allocation. He is better at it, and the system uses whoever is better at the thing in front of it — the same reasoning any competent crew applies to any watch.
+Shepherd lets Tobble front when she is working with cats and comparable animals. It is not an accommodation and not a quirk of hers to be indulged; it is the obvious allocation. He is better at it, and the system uses whoever is better at the thing in front of it — the same reasoning any competent crew applies to any watch. On the system's own account, Angela fronts in security and operational roles, and she fronted through the Garda college on Tír na nÓg, the training the system left two weeks short of the oath ([The Time the Study Needs (S01E00C06)](/star-rangers/seasons/s01/e00/s01e00c06/)).
 
 The same principle accounts for the shape of her service record. Her rotation across corps and branches is wider than most officers manage, and reads from the outside as restlessness or as a career being managed by somebody else. It is neither. **Different members front in different roles**, and a system carrying that much range has more postings it can do well than a singlet does. The record is the honest trace of it rather than an anomaly in it.
 
@@ -123,11 +132,23 @@ The architecture is load-bearing, not decorative. That different members front i
 
 **Tobble's own subsystem sits deeper than the questing layer, and runs on a different discipline entirely: far more ordered, far more scientific** — kept records, checked procedure, arithmetic done twice because once is an opinion. Deeper describes structure, not standing; there is no hierarchy in it, and neither architecture is the truer one. They are two idioms of one working interior, and the officer the Corps sees is the collaboration showing — the romance kept where only the system can see it, and beneath the romance a registry. Which is why the Ranger who will not claim past her evidence has never once run short of somewhere to put what she cannot yet claim.
 
+### Pandora and Angela
+
+Two more members are named on the system's own account, and the record holds little of either beyond the name and the work. **Pandora** is a musician, and one of the members who fronts for [Slipwave](/star-rangers/glossary/slipwave/). **Angela** is a protector and guardian. She fronts in security and operational roles, and she was the member who fronted through the Garda training. What the training left the system, evidence chains and the rule that the empty line on a signed form is the one a court asks about, is on the record already ([The Time the Study Needs (S01E00C06)](/star-rangers/seasons/s01/e00/s01e00c06/), [Testing, Inspection and Certification (S02E02C01)](/star-rangers/seasons/s02/e02/s02e02c01/)); whose habit it became, the chapters did not say. The record does not say when either came.
+
+### Others named
+
+The system's own account names five more members: **Valentina**, **Lucas**, **Elara**, **Skye** and **Celestine**. The record holds their names and that they are members, and nothing else. There are others besides, and the record has not been told all their names.
+
+### Inside, not outside
+
+Tissadelle Shepherd has formed no romantic relationship outside the system, and cannot. Her members are of different minds about what they want and whom they like, and they prefer to form their relationships among themselves. That is not a fault in a harmonious system, and the record does not treat it as one: people who share a life sometimes differ, and these have settled the difference inward. Not every plural system meets this; some do ([Plural Minds](/star-rangers/glossary/plural-minds/#relationships)). What the relationships inside are is the system's own, and the record holds nothing of them.
+
 ### Asteria
 
-There is a second member the record can name, on the same authority as everything above: the system's own account. She is called Asteria, and she has the face of [Asteria Wessex](/star-rangers/characters/asteria-the-sage/) as a younger woman — a woman Shepherd never met. Wessex had withdrawn to her chapter house years before Shepherd's cadet intake. What Shepherd had of her was [Karla Wender](/star-rangers/characters/karla-wender/)'s memory: Wender was Wessex's pupil while Wessex was still serving, and became Shepherd's mentor in turn, and a mentor's mentor arrives in the telling, described rather than seen. The image Shepherd formed from that telling is the form the member took. The name came with the image, and so did the chapter's word for the woman it was drawn from: when the system speaks of her as Asteria the Sage it is repeating Wender, not claiming anything of the [Fellowship](/star-rangers/lore/fellowship-of-light/), in which the system has no standing.
+There is another member the record can name, on the same authority as everything above: the system's own account. She is called Asteria, and she has the face of [Asteria Wessex](/star-rangers/characters/asteria-the-sage/) as a younger woman — a woman Shepherd never met. Wessex had withdrawn to her chapter house years before Shepherd's cadet intake. What Shepherd had of her was [Karla Wender](/star-rangers/characters/karla-wender/)'s memory: Wender was Wessex's pupil while Wessex was still serving, and became Shepherd's mentor in turn, and a mentor's mentor arrives in the telling, described rather than seen. The image Shepherd formed from that telling is the form the member took. The name came with the image, and so did the chapter's word for the woman it was drawn from: when the system speaks of her as Asteria the Sage it is repeating Wender, not claiming anything of the [Fellowship](/star-rangers/lore/fellowship-of-light/), in which the system has no standing.
 
-The record does not say when she came, or why a mind would take a mentor's mentor for a member, and has not been asked to. It says what the registration says: more members than the form has boxes for, all of them stable, and now two of them with names. A painter who never saw her has since made a picture from the system's description, filed in the Codex as [an artist's impression](/star-rangers/codex/asteria-the-sage-impression/) and as nothing more.
+The record does not say when she came, or why a mind would take a mentor's mentor for a member, and has not been asked to. It says what the registration says: more members than the form has boxes for, all of them stable, and now several of them with names. A painter who never saw her has since made a picture from the system's description, filed in the Codex as [an artist's impression](/star-rangers/codex/asteria-the-sage-impression/) and as nothing more.
 
 ## The Sentinel Signal
 

@@ -94,6 +94,18 @@ function checkAgainstSchema(data, schema) {
     }
   }
 
+  for (const field of schema.booleans || []) {
+    if (data[field] !== undefined && typeof data[field] !== "boolean") {
+      problems.push(`field "${field}" must be true or false, got ${JSON.stringify(data[field])}`);
+    }
+  }
+
+  for (const [field, allowed] of Object.entries(schema.enums || {})) {
+    if (!isBlank(data[field]) && !allowed.includes(data[field])) {
+      problems.push(`field "${field}" must be one of ${allowed.join(", ")}, got ${JSON.stringify(data[field])}`);
+    }
+  }
+
   return problems;
 }
 
@@ -802,6 +814,9 @@ function main() {
   fileProblems.push(...checkDuplicateImages(imageFiles));
   fileProblems.push(...checkStoryBibleImageRefs(imageIndex));
   fileProblems.push(...checkEditionHeroCasts(characterPages));
+  for (const { relativePath, problems } of require("../lib/index-grouping").pluralSystemProblems(characterPages)) {
+    fileProblems.push({ relativePath, label: "Character", problems });
+  }
 
   if (fileProblems.length === 0) {
     console.log(`Content validation passed (${files.length} files, ${imageIndex.byRelPath.size} images checked).`);

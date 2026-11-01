@@ -54,7 +54,7 @@ The cultural version is worth noticing too: a people whose engineering is founde
 
 Veyr Rangers are usually placed where mechanical stress and thermal risk overlap: outer-ring hull junctions, coolant transit nodes, emergency patch corridors. This is not tokenism and not coincidence — it is a service placing a specialism where it is genuinely useful, and the specialism is a whole planet's worth of practice at the exact failure class those postings produce.
 
-Uniform is the modular shell fitted per body plan, as it is for everyone; the Veyr are among the reasons that standard exists at all. See [Rank, Insignia, and the Ranger Uniform](/star-rangers/lore/rank-insignia-and-uniform/).
+The uniform standard is the modular shell fitted per body plan, and the Veyr are among the reasons that standard exists at all; on a Veyr it is no garment, as it is none on Rook-7's chassis: corps colour and rank tab are seated directly on the lattice, by the wearer's own quartermaster record like every other tab. See [Rank, Insignia, and the Ranger Uniform](/star-rangers/lore/rank-insignia-and-uniform/).
 
 ## The Thing Outsiders Get Wrong
 
@@ -62,4 +62,4 @@ Not the strength — that misunderstanding corrects itself the first time someon
 
 Veyr-3 is not a hostile world to a Veyr. It is simply the world, and a civilisation that grew up with unlimited heat and no clean surfaces developed the temperament that suits it: patient, tolerant of noise, unbothered by conditions that alarm everyone else, and entirely willing to wait for a reading to settle. What the environment produced was not hardness. It was **composure**, which looks like hardness only to people who have not asked.
 
-See also: [Qiren Tal](/star-rangers/characters/qiren-tal/), [Krenyi](/star-rangers/lore/krenyi/), [Cerebraun](/star-rangers/lore/cerebraun/), [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/).
+See also: [Veyr-3](/star-rangers/lore/planets/veyr-3/), [Qiren Tal](/star-rangers/characters/qiren-tal/), [What It Will Carry](/star-rangers/codex/what-it-will-carry/) (a Veyr history in their own voice, by [Oshek Var](/star-rangers/characters/oshek-var/)), [Krenyi](/star-rangers/lore/krenyi/), [Cerebraun](/star-rangers/lore/cerebraun/), [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/).

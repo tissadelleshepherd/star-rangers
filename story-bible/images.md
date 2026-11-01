@@ -88,6 +88,8 @@ plain housing with a single indicator, an honest seam, a material that is not
 quite the old one. A page in the History category, or a frame the page sets in
 the past, is exempt. Six held under it the same evening and re-prompted.
 
+**Robots may stand in for hand tools** (Dermot, 1 November 2026, verbatim: *"The are allowed to have robots instead of wooden brooms and farm tools"*, on Donncha Ó Laoire's yard). A working holding or workshop in the record's present may show its machines: a yard robot at rest, field drones, the century's own hand tools in composite and dull metal, never the wooden broom or the timber-handled spade the generator reaches for. Where a page makes a hand tool part of a custom (Donncha's brush, left standing after dark), the tool stays and takes the century's form; the robot is added beside it, never in its place. A robot drawn so is a working machine: no face, no eyes, not humanoid, not a pet, unlit at rest.
+
 **Every variation is triaged for its century before it is filed** (Dermot, 13
 October 2026, verbatim: *"Maybe we need a post-generation triage of each
 image?"*, after a re-check found fourteen frames filed by the century audit's
@@ -210,6 +212,61 @@ portrait, not pending. It gains one only when a page states the body. The
 worked case is the fourteen Codex authors whose pages state no species (§ 17,
 Option A, the same day); Halle Ostrander, Ariel Pinya and The Kept Line already
 stood on the same ground.
+
+**When a being cannot be photographed** (Dermot, 24 October 2026, verbatim:
+*"Maybe some beings are just easy to visualize or photograph"*, then *"Others
+not visually coherent or not recordable. Their portrait might be an abstract
+image or logo."*). A second clarification of the portrait rule, beside the one
+above. Some beings photograph like anyone else. Others have a body that is not
+visually coherent, or that no camera in the record could record, and for them a
+photographic portrait is the wrong form, not a pending one: their portrait may
+be an abstract image, or an emblem card from `make-emblem-card.ps1`, filed as
+the page's `image:` like any portrait and described as what it is. Which beings
+qualify is named per people or per character, as a decision, never inferred
+from a generator's failures. A people the record has already photographed, such
+as the Ovruhn, the Chthonari or the Cerebraun, has shown its body is recordable,
+so a failed roll for one of them is a prompt to revise, not a reason to go
+abstract. The abstract image must still respect the record: no face given to a
+being the record says has none, no lettering, and no implication of a shape the
+page does not state.
+
+**When no visualization is on record** (Dermot, 26 October 2026, verbatim:
+*"It is ok for the Archive to state that no visualization is on record or easy
+to record for some kinds of people or places."* — `intake-2026-10-26.md`). A
+third clarification of the portrait rule, beside the two above, and it reaches
+places as well as beings. A page about a people, a person of that people or a
+place may say, in the Archive's own voice, that the record holds no picture of
+it or that none is easily made, and that sentence is the page's complete answer:
+the page is finished without an image, not pending one. It is a statement about
+the record, so it holds only where the record has no picture: a people with a
+filed photograph, such as the Ovruhn, the Chthonari or the Cerebraun, has a
+visualization on record, and a failed roll for one of them is still a prompt to
+revise. Which peoples and places take it is named per page, as a decision, never
+inferred from a generator's failures. The sentence explains the epistemology and
+invents no fact: it gives the reason in the page's own terms (light the record's
+cameras cannot see by, a scale no frame holds, a people that declined) and
+implies no shape the page does not state.
+
+**When a photograph keeps failing: an artist's impression** (Dermot, 29 October 2026, verbatim:
+*"A portrait or technical artist impression is acceptable when photorealistic visualization fails several times but should not look like a cartoon"*).
+A fourth clarification of the portrait rule, beside the three above. It may rest on failed rounds where those two may not, because it changes only the medium of the picture and nothing the record claims about the being: the body is still recordable and still drawn exactly; what has failed is the rendering. Where photographic rounds for a portrait have failed several times (the two rounds of an attempt, any extra rounds a near miss earned, across more than one attempt), and the body design has been reviewed and holds, the portrait may instead be **an artist's impression**: a painted portrait or a technical illustration, of the kind a field guide, a survey plate or an anatomical drawing carries, made at the record's present by someone in it, as a reconstruction is. It is filed as the page's `image:` like any portrait, at `-Finish 0`, and its `image_alt` opens *An artist's impression* so it is never read as a photograph. Three limits bind it. **It is never a cartoon**: no cartoon, comic, anime, clip art, children's-book or mascot style, no outline-and-flat-fill drawing, no exaggerated proportion, no expression drawn onto a body that has none; the register is a serious painter's or a scientific illustrator's. **It holds the design exactly**: the body sheet's counts, surfaces and colours, no face where the record gives none, nothing worn the page does not give, and nothing the photographs failed on (an Earth animal, a saddle) is carried into the drawing. **It is a step after the photographs, not instead of them**: a page with no failed rounds takes a photograph, and the impression is offered to Dermot as an option with the record of the rounds, never chosen by a session on its own. *When no visualization is on record* stays available beside it.
+
+**When a frame resembles a terrestrial creature** (Dermot, 29 October 2026,
+verbatim: *"Even if a generated image coincidently resembles a terrestrial
+creature there might be some fundamental difference that could be added in"*).
+A resemblance to an Earth animal is not by itself a failed frame. Where a
+generated body happens to read as a beetle, a woodlouse or any other Earth
+creature, the next round may keep that frame's overall shape and add one
+fundamental difference that no Earth animal has and that the people's body
+sheet already states or allows (a limb count, a joint that bends the wrong
+way, a sense organ with no Earth equivalent, a surface no Earth body grows),
+made prominent enough to read at the frame's size. The difference comes from
+the record, never invented for the frame: if the sheet supplies none, the
+design question goes back to `people-body-design` first. It sits beside the
+image critic's Earth-animal check rather than replacing it: a frame that
+reads as an Earth animal and carries no such difference still fails. First
+case: Pekkat (§ 33), whose blockout frames of 28 October all read as a
+beetle model.
 
 **Diagrams on technical lore pages** (Dermot, 29 September 2026, verbatim:
 *"Technical lore pages may have technical or scientific diagrams similar to
@@ -4703,6 +4760,30 @@ video from src/video*), deleted rather than parked.
 
 ---
 
+### Intake 2026-10-23 — smart suits: four illustrations, none filed
+
+Dermot supplied four generated stills (no prompt kept) with the direction in
+`intake-2026-10-23.md` — *Smart suits. Smart uniforms and their limits*.
+Nothing is filed and nothing ships; the direction was realized in words on
+the uniform page. What each shows:
+
+- **Studio, full length**, 784×1168: long loose red curls, freckles, a
+  mirror-chrome bodysuit with glowing blue chest gems, gloves, heeled boots,
+  hand on hip, violet backdrop, to camera.
+- **Lunar surface**, 1168×784: the same colouring, bare face and hair
+  streaming in airless wind, laughing, in worn plate armour with a star
+  device on one pauldron; a moon breaking apart and a lit arch behind.
+- **Open space**, 1168×784: unhelmeted, flying free in a fitted silver suit
+  with lit joints beside a grey vessel with blue light strips.
+- **Vortex**, 784×1168: fitted silver armour with lit discs and a moulded
+  breastplate, running through ribbons of light, to camera.
+
+**How the intake reads them:** as the generator's furniture for *smart suit*,
+each surface against a standing rule (the shell's matte, unlit marks; the
+modesty bar; no branch military; hard SF in vacuum), and in the register the
+5 September intake assigned to the shadow at the edge: not her. The surfaces
+are now named for negation in `uniforms-and-insignia.md`.
+
 ### 7. Codex art — in-world artists' impressions
 
 The pool the 18 August rule created, first filled 3 September 2026. Entries
@@ -4872,9 +4953,18 @@ Relay*. The season pages pick them up with nothing else to do.
   - *(Filed 19 October 2026 at Dermot's picks, round two: first posting variation 4, looking along the dock with the bag on her shoulder. The same round's cadet variation 3 replaces the 5 September frame. Both were imported at 1,200 px with finish strength 1.)*
 
 - **`tissadelle/season-5-halyx-corridor.jpg`** — Halyx Relay Station's outer-ring transit corridor, 2831: a Line Captain's hand flat on the frame at the seam, listening for what the monitors could not sample.
-  References: `src/images/characters/tissadelle-shepherd.jpg`, `src/images/characters/tissadelle/season-1-cadet.jpg`
-  > Cinematic candid portrait, 16:9 landscape, the face in the upper third of the frame, attention off-frame, at work, never posed to camera, dressed for the work and the place, modest, nothing that invites the viewer. A woman in her early thirties with long red hair tied back for work and blue-green eyes, the same face as the reference images, crouched on one knee at the structural frame of a long curved transit corridor inside a relay station eight centuries from now, the flat of one bare hand pressed to a plain seam in the frame where two matte structural sections meet, her head inclined a little toward the hand as if listening to the metal, her eyes down the length of the corridor and not on the camera, patient and entirely attentive. She wears the standard field uniform of an interstellar rescue and survey service: a modular matte shell in dark slate-grey over a close-fitting thermal liner, sealed seams, a plain stand collar, utilitarian and unornamented, sized to her rather than tailored. Absolutely no chevrons, no stripes, no wings, no stars, no eagles, no arrowheads, no crests, no emblems, no badges of any other kind, no name tape, no name badge, no printed words, no letters and no numerals anywhere on her clothing. No braid, no epaulettes, no belts, no buckles, no piping, no cape, no armour plates, no flags. Nothing on the uniform glows. The chest carries exactly three things and nothing else: one small square hard-edged metal tab, plain matte finish, seated proud of the chest, engraved only with three thin concentric circles like a target with no centre dot; beside it one small plain fabric patch that is a single flat diamond shape with nothing drawn on it; and below them a single short row of small dull-coloured service ribbons. The corridor is wide, long and empty, curving gently away, its walls and floor flat matte structural panels in muted grey with honest seams and sealed plain housings at intervals, at most one small unlit indicator on any of them, soft even light from concealed recessed sources, nothing shown through any opening. A small plain sealed instrument case stands closed on the floor beside her and nothing is attached to it. Unglamorous available light; visible skin texture; no beauty retouching, no styled hair, no makeup emphasis. Nothing in the image invites the viewer; she is at work. Muted realistic palette. No other people in frame. Use the reference images only for her face, hair colour and eye colour; do not copy their clothing, insignia, setting or lighting. Negative: readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; holograms, projected light, glowing displays, screens, monitors, consoles, dials, gauges, meters, knobs, toggles, tube screens, exposed cables, tablets, laptops; visible lamp, light fitting or bulb; flat studio backdrop, gradient background, glamour lighting, corporate headshot, posed smiling to camera; weapons. stethoscope, headphones, handheld scanner with a screen, tablet, torch, glowing seam, cracked wall, sparks, steam, pipes and valves, industrial grime, second person, Veyr or alien figure, smile to camera.
+  References: `src/images/characters/tissadelle-shepherd.jpg`
+  > Cinematic candid portrait, 16:9 landscape, framed close from the knees up so her chest is large in the frame, the face in the upper third of the frame, attention off-frame, at work, never posed to camera, dressed for the work and the place, modest, nothing that invites the viewer. A woman of about thirty with long red hair tied back for work and blue-green eyes, the same face as the reference image but plainly older than a newly qualified cadet: five hard years of command on it, fine lines at the corners of the eyes and across the forehead, a little hollowing under the cheekbones, faint shadows under the eyes, skin weathered by long watches, a few loose strands of hair, a tired, steady face that has been awake a long time, crouched on one knee at the structural frame of a long curved transit corridor inside a relay station eight centuries from now, the flat of one bare hand pressed to a plain seam in the frame where two matte structural sections meet, her head inclined a little toward the hand as if listening to the metal, her eyes down the length of the corridor and not on the camera, patient and entirely attentive. She wears the standard field uniform of an interstellar rescue and survey service: a modular matte shell in dark slate-grey over a close-fitting thermal liner, sealed seams, a plain stand collar, utilitarian and unornamented, sized to her rather than tailored. Absolutely no chevrons, no stripes, no wings, no stars, no eagles, no arrowheads, no crests, no emblems, no badges of any other kind, no name tape, no name badge, no printed words, no letters and no numerals anywhere on her clothing. No braid, no epaulettes, no belts, no buckles, no piping, no cape, no armour plates, no flags. Nothing on the uniform glows. The chest carries exactly three things and nothing else: one small square hard-edged metal tab, plain matte finish, seated proud of the chest, engraved only with one bullseye of three thin rings nested one inside another around a single shared centre, the smallest ring inside the middle ring inside the largest, like a target with no centre dot (never three separate circles side by side, never circles stacked in a column), turned toward the camera and large enough in the frame that all three rings can be counted; beside it one small plain fabric patch in the shape of a diamond, a small square turned to stand on one corner, with nothing drawn on it; and below them a single short row of small dull-coloured service ribbons. The corridor is wide, long and empty, curving gently away, its walls and floor flat matte structural panels in muted grey with honest seams and sealed plain housings at intervals, at most one small unlit indicator on any of them, soft even light from concealed recessed sources, nothing shown through any opening. A small plain sealed instrument case stands closed on the floor beside her and nothing is attached to it. Unglamorous available light; visible skin texture; no beauty retouching, no styled hair, no makeup emphasis. Nothing in the image invites the viewer; she is at work. Muted realistic palette. No other people in frame. Use the reference images only for her face, hair colour and eye colour; do not copy their clothing, insignia, setting or lighting. Negative: readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; holograms, projected light, glowing displays, screens, monitors, consoles, dials, gauges, meters, knobs, toggles, tube screens, exposed cables, tablets, laptops; visible lamp, light fitting or bulb; flat studio backdrop, gradient background, glamour lighting, corporate headshot, posed smiling to camera; weapons. youthful face, smooth unlined skin, fresh-faced, girlish, middle-aged, grey hair, stethoscope, headphones, handheld scanner with a screen, tablet, torch, glowing seam, cracked wall, sparks, steam, pipes and valves, industrial grime, second person, Veyr or alien figure, smile to camera.
+  - *(Revised 24 October 2026, Opus, at Dermot's word: the filed frame read as the same age as the cadet frames and its rank tab vanished at gallery size. She is about five years older than in Season 1 (2826 to 2831), so the face carries five hard years and no more; the cadet frame is dropped as a reference because it pulled the face young; the framing closes in until the three rings can be counted.)*
   - **The hand, not an instrument.** The chapter's point is that the detecting instrument was a refusal and an ear; the pickups she mounts later are not in the frame.
+
+- **`tissadelle-shepherd.jpg`** — the page header, Season 5, Line Captain: at work at a sealed housing in a station compartment, five years on from the cadet frame.
+  References: `story-bible/reference-art/tissadelle-face-cadet-2026-10-25.jpg`
+  > Cinematic candid portrait, 16:9 landscape, framed from the waist up so her chest is large in the frame, the face in the upper third of the frame, attention off-frame, at work, never posed to camera, dressed for the work and the place, modest, nothing that invites the viewer. A woman of about thirty with long red hair tied back for work and blue-green eyes, exactly the same woman as the reference image, keeping exactly its face shape, nose, jaw, cheekbones, freckles and eyes, visibly about five years older than in it, a woman of thirty and not of twenty-five: the same cheeks a little leaner, fine lines at the outer corners of the eyes, a faint line between the brows, a little tiredness under the eyes, skin a little weathered by long watches, and nothing deeper, a few loose strands of hair, a steady face that is still young, standing in a plain working compartment of a boundary-survey station eight centuries from now, mid-task, both hands working at the open access panel of a smooth sealed instrument housing set into the wall to her right, her attention on it and off the camera, upright, self-possessed, unhurried, the authority of someone who no longer needs to show it. She wears the standard field uniform of an interstellar rescue and survey service: a modular matte shell in dark slate-grey over a close-fitting thermal liner, sealed seams, a plain stand collar, utilitarian and unornamented, sized to her rather than tailored, worn and a little faded at the cuffs. Absolutely no chevrons, no stripes, no wings, no stars, no eagles, no arrowheads, no crests, no emblems, no badges of any other kind, no name tape, no name badge, no printed words, no letters and no numerals anywhere on her clothing. No braid, no epaulettes, no belts, no buckles, no piping, no cape, no armour plates, no flags. Nothing on the uniform glows. The chest carries exactly three things and nothing else: one small square hard-edged metal tab, plain matte finish, seated proud of the chest, engraved only with three thin concentric circles like a target with no centre dot, turned toward the camera and large enough in the frame that all three rings can be counted; beside it one small plain fabric patch that is a single flat diamond shape with nothing drawn on it; and below them a single short row of small dull-coloured service ribbons. The compartment is quiet and clean: flat matte pale wall panels, sealed plain housings with flat fronts and honest seams, at most one small unlit indicator on any of them, soft diffuse light from concealed recessed sources, no lamp, tube or light fitting visible. Unglamorous available light; visible skin texture; no beauty retouching, no styled hair, no makeup emphasis. Nothing in the image invites the viewer; she is at work. Muted realistic palette. No other people in frame. Use the reference image only for her face, hair colour and eye colour; she is five years older than in it and no more; do not copy its clothing, insignia, setting, pose or lighting. Negative: readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; holograms, projected light, glowing displays, screens, monitors, consoles, dials, gauges, meters, knobs, toggles, tube screens, exposed cables, tablets, laptops; visible lamp, light fitting or bulb; flat studio backdrop, gradient background, glamour lighting, corporate headshot, posed smiling to camera; weapons. girlish, teenage, middle-aged, aged forty or older, gaunt face, hollow cheeks, deep lines from nose to mouth, forehead wrinkles, sagging skin, long narrow face, a different woman, grey hair, two stripes, equals sign, single bar, crouching, kneeling, corridor, instrument case, second person, smile to camera.
+  - *(Re-made 25 October 2026, Opus, at Dermot's word, "re-make Tissadelle's hero as the older Line Captain". The header filed on 5 September was the cadet frame's photograph with the rank tab changed, so it showed a cadet's face under a Line Captain's tab. Its only face reference is now the Halyx frame re-made on 24 October, whose face he approved as five years older. The scene keeps the header's sealed compartment and housing, so the three Tissadelle frames show three different moments. The 5 September header is retired to `story-bible/reference-art/tissadelle-shepherd-header-retired-2026-10-25.jpg`, as the coverall portrait was before it. The cadet and first-posting references above name the header path as it stood when they were run.)*
+  - *(Revised 25 October 2026, evening, Opus, at Dermot's word, "Re-roll Tissadelle's Line Captain header at about thirty, using the cadet frame as the face reference". The afternoon's header read as about forty-five and as a different woman: a longer, gaunter face with deep lines, a different nose and jaw. The reference is now the cadet frame cropped to face and shoulders, the ageing is held to fine lines at the eyes, and the gaunt, deep-lined face is negated by name.)*
+  - *(Round two, same evening: round one kept the cadet's face in all four but showed no added age, set the three rings side by side or in a column, and squared the diamond. The age line asks for a woman of thirty, not twenty-five; the tab is described as one bullseye with the wrong layouts negated; the patch is a square on its corner.)*
+  - *(Filed 25 October 2026, evening, at Dermot’s pick: round two variation 2, imported at 1,200 px with finish strength 1. Variation 1 interlocked the rings and variation 4 lit two indicators; 3 also passed. The afternoon’s header is retired to `story-bible/reference-art/tissadelle-shepherd-header-retired-2026-10-25-evening.jpg`.)*
 
 ## History (2026-07-24)
 
@@ -5619,6 +5709,15 @@ logs (§ 8). Halle Ostrander: species not stated by Dermot's choice of 12 Octobe
 (the Prismeri section of § 5a), and her plates stand on the Prismeri page in
 her place; the ruling below keeps her bare on the same ground as the fourteen.
 
+**Added 31 October 2026 on the same ground (the portrait sweep of that day).**
+Rosamund Hallam: the page says *"no species stated"* in as many words and holds
+nothing of the author beyond one chapter of one book, with no pronoun, so the
+body is not relevant under the 16 October clarification and the page is
+complete without a portrait. Cael and Wyn: each page says the record holds no
+picture, and *"a member of a system has no body of their own for a camera to
+take"*; the system's one body is carried by Sen's portrait (`sen.jpg`), so these
+two pages are complete without one.
+
 **Ruled 16 October 2026 — the species-absent fourteen (and Halle Ostrander).**
 Dermot, verbatim: *"Option A accepted"*. The choices as put: A. Keep them bare
 until a page states a species, the absence marked as the record marks it
@@ -6267,6 +6366,3756 @@ and the frame is inside it; **the only figure in frame**.
   - **Proposed alt** (to be corrected to the filed frame): *Akkit, a small six-legged Chthonari with a pale warm slate carapace bronzed across its dome and worn smooth at the hind legs and rear segments, nothing worn on it, pressed low to the dusty plating of a dock cut into dark nickel-iron, one foreleg lifted mid-strike, the dome of the head turned toward a small pale sealed housing standing on the plate, in dim warm amber light with the cut channel running into darkness behind.*
   - **Written 20 October 2026** (Fable). **Filed the same day** (Opus, Dermot's pick: *"File Sunniva 3, Osune 3 and Akkit 2"*): round 1, four variations, variation 2: the warmest of the four and the clearest carapace; the translating set renders as a plain sealed box. The `image_alt` on the page is written from the filed frame.
   - **Desktop step:** `node scripts/image-prompts.js --generate --only akkit` (the entry carries the two filed Chthonari frames as references, so the script sends them); two variations, two rounds at most; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/akkit.md` from the filed frame, and strike the *not yet prompted* line in `open-questions.md`.
+
+### 25. Missing portraits — Sevrane, the fifth Krenyi, author of *What Still Does Work* (written 21 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/sevrane.md` landed with the Codex entry she is the author of,
+*What Still Does Work* (`src/codex/what-still-does-work.md`), the Krenyi line
+of the *Histories in their own voices* series: a Krenyi formerly of the Star
+Rangers, corps and rank withheld at her asking, who wrote the history of her
+people at the Survey Archive's receiving desk at Threshold Station in their
+own count and read it back once. A Krenyi has a body, so the page is owed a
+portrait under the 7 October rule, and a prompt where a person's presence
+carries the frame is Fable's here (`CLAUDE.md`, *Which model does which
+work*). Same form as §§ 17 and 18: a documentary photograph taken inside the
+world by a 29th-century camera, 16:9 landscape at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; the 28 July
+guardrails, the modesty bar and the standing negative inside the blockquote;
+render negatives; the kind carried by Syra's filed portrait as Ilvane's and
+Arashobal's entries carry it; one face in frame. Readings taken for the frame
+are Fable's under *Who approves whom*, Dermot's to overrule, and none is
+written to the page. No image is generated by this entry; the page carries no
+`image:` until the desktop step runs.
+
+- **`sevrane.jpg`** — Krenyi (Quiet-Built), formerly of the Star Rangers; author of *What Still Does Work*; *it is short because it is kept.*
+  The kind is settled by Syra's filed portrait (her entry in § 1, revised 14 October) and carried as Ilvane's and Arashobal's entries carry it: built on the human frame, almost human at a glance and not at a second look, the strangeness the whole face at once and no one organ, a symmetry too exact, eyes set a little wider and more level than the human average, pupils opened wide in a dim room with the iris ring still showing; born and not made, living skin with pores, a little colour and a freckle, no gynoid's finish; no elf, no grey, nothing glowing. Syra's portrait is passed as the reference for the kind and nothing else, with the same sentence in the prompt, and under the identity rule Sevrane is nobody else: told apart from Syra (pale, dark hair drawn back, seated at a table with both hands flat, direct gaze), from Ilvane (medium-brown skin, black hair cropped to the skull, slight, a viewport, a sheet in her hands), from Arashobal (warm-olive skin, ash-brown hair cut at the jaw, tall and square, standing at a worktable with sheets), from Toval (a young man at a desk with a pen) and from Lucene-9000 (dark hair drawn back, perfection) by a different skin tone, hair, face shape, build, pose and room. The place is her page's one placed moment: the Survey Archive's receiving room at Threshold Station, which no page describes beyond the Archive's working-paper idiom, so it is given as a kept shared space, plain, matte and functional, nothing on the walls, no lettering. The work is the account's own: the desk is reading her sheets back to her before she passes them, and she is listening at the reader's speed. She is out of the Corps, so the dress is civilian under principle 14 of `civilian-dress.md`: well made and unornamented, chosen for clarity, fine cloth and an exact cut, high-necked, nothing added that adds nothing, no tab, no mark, no uniform. **Nothing in her hands and no table before her**, which is what tells the frame from every other Krenyi portrait on file: she sits on a plain bench, the sheets are with the desk out of frame, and her hands rest open and still on her knees.
+  Readings taken for the frame (Fable's, under *Who approves whom*; each his to overrule, and none written to the page): a woman, since her page says *she*; **the year not given**, since the receiving note dates nothing and the frame need not, the room and the dress carrying the century; **deep brown skin**, against Syra's pale, Ilvane's medium-brown and Arashobal's warm-olive; **black hair in short tight natural curls close to the head**, against Syra's and Lucene-9000's drawn-back hair, Ilvane's cropped skull, Arashobal's level jaw-length cut and Toval's short straight hair, and not a plait; **a narrow face with a high forehead, a long neck and a straight nose**, against Arashobal's broad face and Ilvane's long jaw; **medium height and lean**, against Arashobal's square build and Ilvane's slightness; the iris ring a dark brown; **an adult of no placeable age who reads to a human eye as about thirty-five**, with nothing of wear, since her page gives no age and the kind shows none; **seated, on a bench, with nothing in her hands**, since Syra and Lucene-9000 sit at a table and Toval at a desk, and standing with sheets is Ilvane's and Arashobal's; **the dress** a plain close-fitting tunic of fine matte cloth in a deep slate grey with a high soft collar and long sleeves, no visible fastening, no ornament, no tab; **the room** a long low receiving room of seamless matte pale-grey composite with rounded coving, a plain bench of the same composite along one wall, the receiving desk and its archivist out of frame to her right past the camera's side, nothing on the walls, everything stowed behind flush panels, one soft cool pool of light from a concealed slot above the bench; **her face turned to her right** toward the archivist reading the account back, a little toward the camera's side so that both eyes are plainly seen for the kind's carriers and neither meets the lens; **the moment** one of listening, the stillness of an instrument at full sensitivity, nothing left to add.
+  References: `src/images/characters/syra.jpg`
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, dressed for the place, nothing that invites the viewer: Sevrane, a Krenyi of the Quiet-Built, formerly of the Star Rangers, a humanoid built on the human frame who at first glance reads as a human woman and at a second, longer look does not, seated on a plain bench in a long low dim receiving room of an archive aboard a station, listening to an archivist out of frame read her written account back to her, seen almost face-on with her eyes on the middle distance just past the lens, so that the face is square to the camera and its symmetry and the set of the eyes are what the frame shows. She gives the eye no single feature to point to: ordinary ears, no prosthetics, no alien organ of any kind. What is not human is the whole face at once and no one part of it: the two sides of her face match exactly, a symmetry no living human face has; her eyes are set noticeably wider apart and more level than the human average, dark, with the pupils opened wide in the dim room as if the light were brighter for her than it is, so that the pupil takes most of the eye and a clear ring of dark brown iris still shows around it, with white visible at both sides, matte, with no glow and no shine, and the eyes are not all black. She is born, not made: living deep brown skin with pores, a little warmth of blood at the cheek, a freckle or two and the small irregularities of a born face, nothing finished, polished or perfected. The reference image shows another Krenyi, Syra: take from it only the kind's look, the exact symmetry, the wide level eye set, the open pupils with the iris ring showing, the living unperfected skin, and nothing else, not her face, hair, colouring, age, build, clothes, room, pose or light. Sevrane is of medium height and lean, with a narrow face, a high forehead, a long neck and a straight nose, black hair in short tight natural curls close to the head, an adult who reads to a human eye as about thirty-five and whose age is impossible to place, healthy and settled, no grey hair, no lines, her expression composed and unreadable with nothing sad, tired, cold or stern in it. She sits upright on the bench three-quarters to the camera with both hands resting open and still on her knees, nothing in her hands, no table, no desk and no sheet of paper anywhere near her, and her face is turned to her right toward the archivist out of frame at the level of her own gaze, listening, a little toward the camera's side so that both eyes are plainly seen and neither meets the lens; she is completely still, no tension anywhere in her, the stillness of an instrument at full sensitivity, and the only person in frame. Framed close, from the waist up, her face large in the frame and in sharp focus so that the wide level eye set and the open pupils with their brown iris rings are the first thing a viewer reads. She wears plain civilian clothes, not a uniform: a close-fitting tunic of fine matte cloth in a deep slate grey with a high soft collar and long sleeves, exactly cut and well made, with no visible fastening, no ornament, no tab, no badge and no mark of any kind on it. The room is kept, closed and inert: a long low receiving room of seamless matte pale-grey composite, walls meeting the floor in rounded coving, a plain bench of the same composite along the wall she sits on, everything stowed behind flush panels, no viewport, no window, nothing on the walls, nothing on the bench beside her; the only light a soft cool pool from a concealed slot above the bench, falling on her face, her hands and the slate-grey cloth, the far end of the room in deep shadow, and she is visibly comfortable in it. Quiet, exact, an account being read back before it is passed. Muted palette: slate grey, deep brown skin, black hair, pale-grey composite. Photographed, not rendered: real skin with pores, fine texture and the slight unevenness of a living face, cloth with a real weave and creases at the elbows; a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain heavy in the shadows, a touch under-exposed, muted natural colour. Negative: grey alien, huge black eyes, all-black eyes, large almond alien eyes, slit pupils, cat eyes, reflective or glowing eyes, elf ears, pointed ears, prosthetic forehead ridges, unusual skin colour, glowing skin, Vulcan, android, gynoid, social robot, doll, mannequin, visible seams or artificial skin, porcelain skin, a flawless idealised or perfected face, hair without a strand out of place, bald head, gaunt, hollow cheeks, dark circles, sickly pallor, wrinkles, grey hair, white hair, an elderly woman, stooped, frail, a fashion model, a young glamorous woman, make-up, smile, hands clasped or folded, a pointing finger, a raised hand; a plait, a braid, a bun, a headscarf, a hood; a table, a desk, a worktable, a counter, a sheet of paper, papers, a pen, a book, a tablet, anything held in the hands; a uniform, a collar tab, insignia, a badge, epaulettes, shoulder boards, a row of buttons, belt, name tape, printed words on clothing, a peaked cap, science-fiction costume, bodysuit, glowing trim, a robe, a gown, a cloak, a circlet, jewellery, earrings, a necklace, wristwatch; a second face in frame, a figure in the background, a person at the edge of the frame, a shoulder or arm at the edge of the frame; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; holograms, projected light, glowing displays, screens, monitors, consoles, dials, gauges, meters, keyboards, exposed cables, wall sockets, switches; visible lamp, light fitting, ceiling light or bulb, a lit indicator, a black panel; a window, a viewport, stars, a planet, a nebula, lens flare; shelves of books, filing cabinets, boxes, archive stacks, scrolls; grime, rust, peeling paint, debris, clutter; flat studio backdrop, gradient background, glamour lighting, corporate headshot, posed smiling to camera; weapons. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, airbrushed, over-smooth skin, waxy skin, plastic sheen, glossy stock photograph. Landscape orientation.
+  - **Attention is the archivist out of frame**, reading back; the 28 July guardrail is met by the work, and the kind's two carriers still show because both eyes are turned toward the camera's side and seen.
+  - **The kind, not the person.** The reference is for the Krenyi look alone, and the sentence says so; a variation that returns Syra's face, hair or room fails the identity rule, and one that returns an ordinary human woman fails the kind (Dermot, 14 October: *both human and somewhat alien at the same time*). The trope guard is Syra's, Ilvane's and Arashobal's by name, and grows by name for a civilian Krenyi: the robe, the gown, the circlet and the jewellery an elegant long-lived people pulls a generator toward, all negated, since a Krenyi dresses plainly (principle 14).
+  - **Nothing in her hands is the identity rule's whole work.** Every filed Krenyi frame has a table, a desk or a sheet; this one has a bench and open hands, so a variation that draws a table, a counter or a sheet in front of her fails identity before anything else is read.
+  - **Civilian, not uniform.** She is out of the Corps and her rank is not on her page; a shell, a tab, a badge or an olive field jacket writes the Corps back onto her and fails the page.
+  - **The century is the room.** The Archive's receiving room is the record's idiom for a kept working space, matte composite, flush panels, no lettering, no lit fitting; stacks, shelves and boxes are the old library the trope guard refuses, and are negated by name.
+  - **Triage:** first the kind (an ordinary human woman, or a grey alien, an elf or a gynoid, fails on sight); then identity against Syra's, Ilvane's, Arashobal's and Toval's filed frames and Lucene-9000's (a table, a desk, a sheet, her hands flat on anything, or Syra's face or room leaking back fails); then the dress (a uniform, a tab, a robe, a gown, jewellery or lettering fails); then the room (shelves, stacks, a screen, a dial, a window or a second figure fails); then the age (frail or elderly, or model-young, fails).
+  - **Proposed alt** (to be corrected to the filed frame): *Sevrane, a lean woman with deep brown skin and short tightly curled black hair, in a plain high-collared slate-grey tunic, seated on a plain bench in a dim grey archive room with her hands resting open on her knees, her face turned to one side toward someone out of frame.*
+  - **Written 21 October 2026** (Fable, by the daily Fable fill). **Generated and filed 23 October 2026** (Opus, desktop): two rounds of four. Round 1 read as an ordinary human woman in all four, three with a lit fitting, so it failed the kind. Round 2 turned the face square to the lens (a framing revision, Opus's); variation 1 filed, the symmetry and the wide-set eyes now carrying the kind; 2 had a lit ceiling panel and 4 returned a pale woman with dark hair drawn back, Syra's identity.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only sevrane` (the entry carries Syra's filed portrait as its reference, so the script sends it); four variations in the first round, two rounds at most; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/sevrane.md` from the filed frame, and update the Krenyi line in `open-questions.md` from *owed* to *filed*. The Codex entry's own title card is a separate desktop step: `.\scripts\make-codex-cover.ps1 -TitleLines "WHAT STILL","DOES WORK" -Category "CULTURAL RECORD" -Subtitle "A Krenyi account, in their own count" -Institution "Set down at the Survey Archive, Threshold Station" -Author "Sevrane, Nai" -Stamp "UNCONVERTED" -Motif rules -Out src\images\codex\what-still-does-work.jpg`, then `image:` and `image_alt` on the entry.
+
+### 26. Missing portraits — Isserith, the first Prismeri the record names (written 22 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/isserith.md` landed in the same PR as this prompt, filling
+the Prismeri line of the 14 October worklist in `open-questions.md`: a First
+Wings Prismeri of a lumenspire settlement the record does not name, the
+settlement's glass-fuser, who works by focused sun from the hang and for whom
+the Second Emergence has not come; at home on Prismere in 2826 UCSD, in no
+guild, on no posting and in no room, so choice 4 of *Non-humanoid peoples in
+the Corps* (a Ranger liaison posting as a Ranger or a seconded guild member)
+is untouched. A Prismeri has a body, and the people's page describes it, so
+the page is owed a portrait under the 7 October rule, and a prompt where a
+person's presence carries the frame is Fable's here (`CLAUDE.md`, *Which
+model does which work*). Same form as §§ 19 to 21: a documentary photograph
+taken inside the world by a 29th-century camera, available light, **16:9
+landscape** at 1200×675 through `import-image.ps1 -MaxEdge 1200` at finish
+strength 1; at work, never posed, the 28 July guardrails and the modesty bar
+met by the work (a Prismeri wears nothing on record: `civilian-dress.md`,
+Prismeri, proposes nothing on the membrane and nothing over the facet band,
+and the body is shell, membrane and claw, with nothing a bar could apply to).
+No image is generated by this entry; the page carries no `image:` until the
+desktop step runs.
+
+**This is the first photograph asked of a named Prismeri**, and the people's
+own pictures are not photographs. Every photographic round of the Prismeri
+failed (12 and 14 October, above): from text the generator drew a dragon at
+any distance, and from a bat it drew a creature render with a modelled face.
+The people's page carries Halle Ostrander's paintings instead, by Dermot's
+ruling. Three things from those rounds are applied here, each named in the
+prompt: **the body reference is the approved painting's own First Wings
+figure**, cropped (`reference-art/prismeri-first-wings-lattice-crop-2026-10-14.jpg`),
+which round 7 found a stronger body reference than any Earth animal, passed
+for the body plan and nothing else, with its medium negated by name; **the
+facet band is one continuous seam** of frosted glass along the crown, never a
+row of small pieces, since a row drew teeth in every round that asked for
+one; and **the hand is a Y**, three fingers as the prongs of a trident, the
+filed round-7 wording. The surface is the remaining risk, as it was for the
+Pandoids, and the frame takes the Pandoid answer: distance, haze between the
+lens and the figure, the face turned to the work and seen only in closed
+profile. **The Levril test stands for this frame as for every Prismeri
+picture**: an outline that reads as a dragon or a wyvern (a neck carrying a
+head, a tail, bat-wing spars on a lizard's body) fails however photographic
+it is.
+
+**The body is the people's page's, by structure and never by resemblance**:
+a light, long body on a level spine; the wings the forelimbs, a thin veined
+gossamer membrane from the long outer digit back to the hind leg, with the
+three free clawed fingers at the leading edge as the only hands; long-toed
+prehensile hind feet; a short neck, the blunt head carried close against the
+shoulders; two large dark forward eyes set low and the facet band above them
+along the skull ridge; no tail; First Wings, so a soft, still-hardening
+exoskeleton in grey-violet with no plate, no gold, no blue and no tendrils
+(`prismeri.md`, *A Body for Thin Ground and Thick Air*, *First Wings*;
+`species-design.md`, Prismeri; `civilian-dress.md`, Prismeri, surface colour
+fixed by life stage). The bat is the convergence the record intends and is
+negated as a species, not as a structure. **The place** is the inside of a
+lumenspire settlement by day, which the planet page gives: a tall tapering
+tower of frosted mineral like alabaster, shaped ledges and low rounded
+openings, lit faintly from within and brightest at the base, among glasswood
+and far above a forest of pale crystal (`planets/prismere.md`, *Glasswood and
+the Luminous Biosphere*; the filed `prismere-luminous-towers.jpg`). **The
+work** is the page's: a lens held up to the brighter sky and a piece of glass
+at its focus, where one hard white point of light sits and the glass has gone
+soft, since Prismeri glass is fused by focused sun and never by flame
+(`prismeri.md`, *What They Are Structurally Bad At*), so fire, a furnace and a
+forge are negated by name as the register the trade refuses.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): **the only being in frame**, no
+second Prismeri, no shell, no Full Wings, since the lattice reference carries
+a pair and the 14 October rounds copied the shell in unasked; **the camera
+from below and to one side at a working distance of several metres**, which
+is where the plates say a Prismeri at work is seen with the people's consent,
+with the figure about two fifths of the frame's height so the frame is of a
+flier at work at a ledge and not a portrait; **the wings part open**, the way
+a bat holds them when busy, which is what stopped the hanging figure reading
+as a figure in a suit in round 7; **the face in closed profile, turned away
+from the camera to the glass on its far side**, one half-lidded eye on the
+point of light, no mouth open and no teeth; **daylight**, pale and hazy, since
+the work needs the sun, with the tower's inner glow faint and the one hard
+point of focused light the brightest thing in frame; **natural full colour
+and normal exposure**, the grey-violet and the near-transparent membrane
+strong against warm frosted mineral and pale gold haze, with *muted*, *grey*
+and *drab* negated under the Ulessa lesson of 20 October, since the First
+Wings palette is already grey-violet by canon and a muted prompt would drown
+it; **the moment** the glass softening, the figure still.
+
+**If two rounds fail** the photograph test or the Levril test, nothing is
+filed and the page stays bare; a painting of Isserith would need an in-world
+painter at the settlement in 2826 UCSD, which the record does not have and
+this entry does not invent, so whether Isserith's page may carry anything but
+a photograph is Dermot's and is not put to him here.
+
+- **`isserith.jpg`** — Prismeri, First Wings, glass-fuser of a lumenspire settlement on Prismere; *what Isserith would lose, the record has not asked.*
+  References: `story-bible/reference-art/prismeri-first-wings-lattice-crop-2026-10-14.jpg`
+  > The attached image is a painted figure hanging from a ledge, and it is a reference for the body plan and proportions only: take from it this bat-like build, the wings as forelimbs, the short neck with the head carried close against the shoulders, the soft grey-violet skin with its dull matte sheen, the thin veined membranes and the long-toed feet, and nothing else, not its medium, not its paint, not its pose, not the thing in its hands, not its ledge or its background; this is a photograph, not a painting. Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Isserith, a First Wings Prismeri, an adult of a sapient people, not an animal and not a monster, a flier built like a bat and nothing like a person, photographed from below and a little to one side at a working distance of several metres, the way a Prismeri at work is photographed by anyone with manners, hanging head-down at rest by its long-toed hind feet from the shaped ledge of a lumenspire, a tall tapering tower of frosted translucent mineral like alabaster, in pale hazy daylight. The body is exactly this: a light, long body on a level spine, with no fur anywhere; the wings are the forelimbs, and there are no arms; each wing a thin veined gossamer membrane, nearly transparent with the pale day coming through it, stretched from the single long outer digit of the wing back along the body to the hind leg, where it ends; the wings held part open, not folded and not spread wide, the way a bat holds them when it is busy with something, so the whole near membrane is plainly seen and anyone looking sees at once that these are wings; the body ends at the hind legs, nothing trails below the body or beside the head, and there is no tail; a soft, still-hardening exoskeleton with the dull matte sheen of unpolished shell, pale grey-violet all over, no plate, no gold, no blue, no tendrils; a short neck, the blunt rounded head carried close against the shoulders, smooth and closed like a helmet, with no ears and no ear openings, no nostrils, no snout and no whiskers; two large dark forward eyes set low and wide on the head, heavy-lidded and half-closed, with no visible white, no lashes and no shine, as unexpressive as a moth's; the only mark on the head a single narrow continuous stripe of smooth pale frosted glass inlaid flush along the top of the skull from the brow back to the nape, one unbroken seam, without segments or separate pieces, as plain as a stripe down a smooth egg; a small hard lipless mouth shut to a thin seam, and no teeth. The hands: at the wrist of each wing, in front of the long outer digit, the hand stands free of the membrane as a simple Y, three thin jointed fingers and nothing more, spread like the prongs of a trident, one pointing up and two pointing down, each ending in one small curved claw. The work: the near hand holds up a clear round lens of glass about the size of the head toward the brighter part of the hazy sky; the other hand holds a small rough lump of glass a hand's length below the lens, at its focus, where one small intensely bright point of white light sits on the glass and the glass has gone soft and dully glowing under it, a thin thread of heat-shimmer rising from it; the head is bent toward the work, so the face is turned away from the camera toward the glass on its far side and is seen only in closed profile, one half-lidded dark eye on the point of light. The whole figure about two fifths of the frame's height and a little off centre, the ledge above it, open air round it and a long drop below; it is the only being in frame, with no second figure, no shell, no cocoon and no Full Wings. The place is the inside face of a lumenspire settlement by day: shaped ledges and low rounded openings worked into the frosted mineral, the tower's inner glow faint in daylight and warm amber only toward the base; beyond it pale haze, soft crystal spires and, far below, a forest of bare glassy spikes and columns of pale quartz, nothing green and nothing that grows on Earth. Quiet, absorbed, at work. Natural, full, true-to-life colour and normal exposure: the grey-violet of the body and the near-transparent membrane strong against the warm frosted mineral and the pale gold haze, and the one hard white point of light on the glass the brightest thing in frame. Photographed, not rendered: real shell with fine texture, small blemishes and dust on it, a real membrane with uneven living veins and the light coming through, frosted mineral with fractures and wear; shot on a long lens from several metres below through real haze, so the figure is a little soft and lower in contrast than the ledge, slightly imperfect focus, natural light from one side, visible grain, a faint flare off the lens the figure holds. Negative: dragon, wyvern, drake, gargoyle, griffin, lizard body, lizard head, turtle head, long neck, long tail, tail of any length, horns, spikes, a crest of spines, scales; a bat as itself, bat ears, a nose leaf, fur, hair, a fox face, a dog face, a rodent face, a mouse face, a monkey face, a frog face, a snout, a muzzle, whiskers; a humanoid figure, an upright biped, a human face or torso, separate arms, arms and hands, a figure in a suit, an alien in a bodysuit, a grey alien, an egg-headed alien, fairy, angel, costume, clothing, a harness, a strap, a belt; gold plate, blue plate, hardened plate, armour, tendrils, streamers, antennae, a second figure, a group, a shell, a cocoon, a pod, an egg; a ring or band round the head, a crown, a diadem, a circlet, a headband, a collar, a necklace, a row of small crystals, beads, gems, studs, jewels, segments or plates on the head; a face turned to the camera, an open mouth, a grin, a smile, teeth, crystal teeth, fangs, tongue, cartoon face, big expressive eyes, big cute eyes, eyes with whites or doll highlights, eyebrows; a human hand, fingernails; fire, flame, a furnace, a torch, a forge, sparks, a candle, a lamp, a lit fitting, a glowing orb, magic in the hands; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; human figures; green leaves, Earth trees, conifers, a cave, a stone wall, bricks, a window frame, a door; oversaturated neon, glowing outlines, fantasy glow, sparkles, magic particles, fairy lights, rainbow sheen, god rays; grey, monochrome, desaturated, muted, drab, sepia. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, Pixar style, Disney style, DreamWorks style, creature render, character design sheet, mascot, cute creature, chibi, digital painting, oil painting, painterly, brush texture, canvas, illustration, concept art, fantasy art, storybook, comic art, anime, ink outlines, line art, watercolour, sketch, airbrushed, plastic sheen, over-smooth surfaces, glossy stock photograph. Landscape orientation.
+  - **Attention is the point of light**, and the 28 July guardrail is met by the work: the face is turned to the glass and seen only in profile, which is also what kept the grin out of round 7.
+  - **The Levril test, first.** A neck carrying a head, a tail, a lizard's body or bat-wing spars on one fails on sight, whatever else the frame does. After it, the people test: a creature, a monster or a cute animal fails; a person at work passes.
+  - **The reference is for the body alone**, and the sentence says so; a variation that comes back as an oil painting, or with the crop's prism, pose or pair, fails the medium or the identity rule before the body is read. The 11 October lesson stands, that a reference is content whatever the sentence beside it says, so the triage reads the result against the crop and against the filed `prismeri-first-wings-painting-2.jpg`, which this frame must not repeat: that painting has a three-cornered prism held below the head, this photograph has a lens held up and a glass at its focus.
+  - **First Wings, not Full Wings.** Gold or blue plate, tendrils or a crest write the Emergence onto someone the page says it has not come for, and fail the page.
+  - **The trade is light, not fire.** A flame, a forge, sparks or a glowing orb in the hands fail the page, since Prismere's glass is fused by focused sun; the one bright point on the glass is the whole of the heat in frame.
+  - **Triage:** first the Levril test and the body (the outline, then the counts: one seam on the crown and not a row, a Y of fingers and not a human hand, part-open wings with the membrane seen, no tail, no neck, no plate, no tendrils); then the medium (paint, canvas or brush texture fails); then identity against the filed painting (the prism, the pair or the shell leaking back fails); then the place (fire, a window frame, a door, a stone wall, Earth foliage or a second figure fails); then the colour (grey, muted or drab fails, as does a frame gone orange all over).
+  - **Proposed alt** (to be corrected to the filed frame): *Isserith, a First Wings Prismeri: a slender grey-violet flier hanging head-down by long-toed feet from the shaped ledge of a frosted mineral tower, wings part open so the thin veined membranes show against pale daylight, the smooth head bent in profile toward a round glass lens held up in one three-fingered wing-hand and a small piece of glass held at its focus in the other, a single bright point of light on the glass; pale haze and soft crystal spires behind.*
+  - **Written 22 October 2026** (Fable, by the daily Fable fill). **Two rounds failed, 23 October 2026** (Opus, desktop), round 2 a straight re-roll: all eight read as a 3D creature render, not a photograph, and the hands came back as four or five human fingers, not the Y. **Filed as a render by his ruling, the same day:** Dermot, 23 October 2026, verbatim: *"Allow a render-style portrait on the Prismeri pages; file the best of each."* Round 1 variation 4 filed at strength 1: the one crown seam, the lens held up, the single bright point on the glass and no flame, no neck or tail. The hands are the frame's one miss against the entry, three to five slender fingers where the Y was asked.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only isserith` (the entry carries the lattice crop as its reference, so the script sends it); four variations in the first round, two rounds at most; judge cropped at full size on the Levril test, the people test and the photograph test; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/isserith.md` from the filed frame, update the Prismeri worklist line in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait (`scripts/extract-peoples.js`), as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+
+### 27. Missing lore illustrations — the powered load frame, an inline figure for the uniform page (written 23 October 2026, Opus; generated and filed the same day)
+
+Dermot, 23 October 2026, verbatim: *"Write an image prompt for the powered load frame"*, the same day he ruled the frame canon as *job kit, not uniform* (`intake-2026-10-23.md`). The frame is defined in *What the Shell Does, and Where It Stops* on `src/lore/rank-insignia-and-uniform.md`. The page keeps its emblem card as its header, so this picture is an **inline figure in that section**, after the *It does not move her* paragraph, the way `stillwater-first-hall.jpg` sits in its page. The figure is landscape, 1600 px on the long edge, at finish strength 1.
+
+**Why this prompt is Opus's.** Under *Which model does which work*, a prompt whose content is mostly physics and geometry is Opus's (Dermot's *"Option A"*, 16 October). The frame is an artefact: where the load goes, how the joints lock, and what it is not. The Ranger in it is anonymous and seen from behind, and her presence does not carry the picture. **Generator exemption** (3 September): no camera can photograph a 29th-century load frame, so a generator may make it.
+
+**What the page fixes, and the prompt quotes:**
+- worn over the shell, as a pressure suit is, and handed back after the job;
+- no mind in it, and the wearer's own movement drives it;
+- every joint locks safe without power and opens by hand;
+- built to lift and brace, not to strike, so not armour;
+- nothing on it lit.
+
+**The shell under it** is the Engineering Corps': graphite with steel seam piping, with a plain rank tab seated proud of the chest and nothing else on it (`rank-insignia-and-uniform.md`, *The Uniform*; `uniforms-and-insignia.md`). **The job** is the page's own example: a rescue under a fallen bulkhead, here a buckled deck plate held up so a crawlway stays open. **The place** is pressurised, so the hood is down and the hair is tied back. The place is kept, not wrecked: one panel down in an otherwise sound compartment. That follows the *well kept* rule (11 October). The page names a fallen bulkhead, which justifies the one damaged thing, and the tone rule keeps anyone who was hurt out of frame.
+
+**Readings taken for the frame** (Opus's, each his to overrule; none is written to the page):
+- **The load path is visible.** Struts run from the arms down the back to a hip frame and down each leg to broad foot plates on the deck. That is where a lifted load has to go, and the generator's floating gauntlets fail because the picture shows the frame doing no work.
+- **The joint locks are hardware you can see**: a lever or pin housing at each knee, hip and elbow, unlit.
+- **The Ranger is three-quarters from behind**, face mostly turned away to the work. That meets the 28 July guardrails and keeps the frame as the subject.
+- **Engineering graphite on the frame itself as well as the shell**, matte. Corps colour runs through the kit, as it does through a pressure suit.
+
+- **`powered-load-frame.jpg`** — the Engineering and Safety Corps' powered load frame at a rescue; inline figure in *What the Shell Does, and Where It Stops*.
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed, nothing that invites the viewer. A Ranger of an interstellar rescue and survey service, seen three-quarters from behind and a little to one side at a working distance of three or four metres, wearing a powered load frame over her field uniform and holding up a heavy fallen deck plate so that a low crawlway beneath it stays open. The uniform: a modular matte shell in dark graphite with thin steel-grey seam piping over a close thermal liner, high collar with the hood stowed and down, sealed seams, practical and unornamented; one small hard-edged plain metal rank tab with two short horizontal bars, seated proud of the chest and seen at the edge of the frame; no other marks, no badges, no lettering. Her hair is tied back; her face is mostly turned away toward the plate. The load frame: an industrial exoskeletal frame of matte graphite composite and dull steel, worn over the shell, never in place of it. Plain straight struts run from the forearms up over the shoulders, down a spine beam to a rigid hip frame, then down the outside of each leg to broad flat foot plates set square on the deck. A squared mechanical lock housing with a plain manual lever sits at each elbow, hip and knee. Cushioned straps pass across the shoulders, waist and thighs, and a slim flat power pack sits low on the spine beam. Everything is functional, honestly made and well maintained, with small scuffs of use. The frame takes the weight: her arms are braced up under the edge of the plate, her knees are slightly bent and locked, and the struts carry the load straight down into the deck. The place: a pressurised working compartment of a vessel, clean, kept and otherwise sound, pale composite wall panels with broad raised seams, plain overhead light panels, one section of deck plating come loose and tilted up on its edge, and a dark low crawlway opening beneath it. No people other than her; nothing hurt in frame; no smoke, no fire, no sparks, no wreckage. Calm, steady, patient strength. Natural true-to-life colour and normal exposure: graphite and steel against pale composite, warm skin and nothing on the frame or the uniform lit. Photographed, not rendered: real composite and metal with fine texture and handling marks, real fabric straps, slight imperfect focus, visible grain, light from the overhead panels. Negative: powered armour, mech suit, mecha, battle suit, iron man suit, robot suit, Warhammer, Starship Troopers, Aliens power loader as itself, hydraulic claws, pincers, weapon mounts, guns, blades, a fight, a combat stance; glowing joints, glowing lines, light strips, lit gems, lit discs, arc reactor, neon, holograms, HUD overlays; chrome, mirror finish, gloss, gold; catsuit, bodysuit, figure-hugging suit, a moulded breastplate, heels, bare skin, swimwear; a jet pack, thrusters, flight; a helmet on in a pressurised room, a closed visor hiding nothing; loose flowing hair; a face to camera, a smile to camera, posing; a military uniform, camouflage, epaulettes, braid, medals in rows, a flag, a crest, name tape, readable text, lettering, numerals, signage, labels, branding; dirt, grime, rust, peeling paint, debris strewn, wreckage, sparks, smoke, fire, blood, injury, a body; a hangar full of machines, a construction site on Earth, a warehouse forklift, hard hat, hi-vis vest. Render negatives: 3D render, CGI, octane render, video-game render, concept art, digital painting, illustration, anime, plastic sheen, over-smooth surfaces, glossy stock photograph. Landscape orientation.
+  - **The test is the load path.** Struts that do not reach the deck, or a frame that only covers the arms, fail: the picture has to show weight going somewhere.
+  - **Not armour, not a mech.** Plates over the chest, a helmet-and-gauntlet silhouette, claws or anything that reads as made for fighting fail the page's *built to lift and brace, not to strike*.
+  - **Nothing lit.** No indicator, no glowing joint and no lit seam: any of them fails *nothing on it lit* and puts back the 23 October illustrations' furniture.
+  - **Over the shell.** Graphite shell with steel piping visible under the frame; a bodysuit, or the liner worn alone, fails the modesty bar and the page.
+  - **Triage:** first the load path; then not-armour; then nothing lit; then the uniform (corps colour, one tab, no text); then the place (kept, one plate down, no wreckage or injury); then the photograph test.
+  - **Proposed alt** (to be corrected to the filed frame): *A Ranger seen from behind in a matte graphite field uniform and a powered load frame, its plain struts running from her forearms over the shoulders and down the spine and legs to flat foot plates on the deck, with a lock lever at each knee, hip and elbow, holding up a heavy fallen deck plate over a low crawlway in a clean pale vessel compartment.*
+  - **Written 23 October 2026** (Opus). **Generated and filed 23 October 2026** (Opus, desktop): one round of four on `gemini-3.1-flash-image`, 2K; variation 1 filed at strength 1 (load path to the deck plates under both boots, pinned unlit joints, no plates over the chest, one plate down and nothing wrecked); 3 failed the modesty bar on its pose, 2 hid the frame, 4 passed and stands second.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only powered-load-frame`; four variations, two rounds at most; judge at full size on the load-path, not-armour and nothing-lit tests; file through `import-image.ps1 -MaxEdge 1600` at strength 1 as `src/images/lore/powered-load-frame.jpg`; add it as an inline figure after the *It does not move her* paragraph of `src/lore/rank-insignia-and-uniform.md`, with alt text from the filed frame; register the result in `image-prompts.md`. If both rounds fail, record them here and leave the section without a figure.
+
+### 28. Missing portraits — Mhoren, the second Ovruhn the record names (written 23 October 2026, Fable, by the daily Fable fill; generated and filed the same day)
+
+`src/characters/mhoren.md` landed in the same PR as this prompt, with the
+fifth entry of *Histories in their own voices*, `src/codex/the-quiet-has-no-far-side.md`:
+a keeper of the oldest chorus of Thavren, the chorus that carries the Ovruhn
+history, who gave it at one recital with the Archive's translation desk
+present. An Ovruhn has a body, and the people's page describes it, so the
+page is owed a portrait under the 7 October rule, and a prompt where a
+person's presence carries the frame is Fable's here (`CLAUDE.md`, *Which
+model does which work*). Same form as § 17's `vhen.jpg` and §§ 19 to 26: a
+documentary photograph taken inside the world by a 29th-century camera,
+available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails met by the work, the modesty bar met by the body
+(nothing is worn: `civilian-dress.md`, Ovruhn, a role is heard and not worn,
+and Mhoren is not in Corps service). No image is generated by this entry;
+the page carries no `image:` until the desktop step runs.
+
+**The body is the people's page's, point for point** (`lore/ovruhn.md`), as
+Vhen's prompt gives it: among the largest bodies in Corps service, a broad,
+deep-chested quadruped mass standing lower than its bulk suggests, the
+forebody carrying a fan of boneless handling tendrils, stronger than a hoist
+at the root and finer than a human hand at the tip; no face to address; the
+hide of the flanks is the ear; a pair of small, mild eyes for the short range
+the haze permits; a chest of layered resonant chambers. **The Vhen lesson
+governs the frame** (§ 17, rounds 1 to 4): three whole-body rounds each drew
+an elephant with the tendrils hanging from a face like a trunk, whatever the
+negatives said, and the frame that filed showed part of the body only, so
+close that its outline was never seen. This frame does the same and shows a
+different part, under the identity rule: Vhen's filed frame is the flank as
+a wall of hide with the tendril tips resting on a kerb of worked stone; this
+one is **the chest**, the keeper's instrument, seen from low and close beside
+it, the ridges of the layered resonant chambers running across the hide, and
+the tendrils hanging slack and curled above the bedrock, touching nothing
+(the people-body-design rule: a limb laid on a surface returns a human hand,
+and a working limb that hangs curled does not). The place is Thavren's, from
+the same page: bright days under a permanent haze, light scattered from
+everywhere, shadowless and sourceless, nothing seen sharply past a stone's
+throw. The chorus is nearer than in Vhen's frame, since this is a recital of
+the oldest chorus and not the pause of one keeper: several soft unresolved
+grey masses stand within the stone's throw, out of focus, none with an
+outline, which is the one-face rule met by the world itself. The date is
+none: the record fixes neither the contact nor the recital, so the frame
+carries the record's present and no year. The record names no Earth animal
+for the Ovruhn, and the first survey's three resemblances were the
+observers' (*The Thing Outsiders Get Wrong*), so the likeness rule applies at
+full strength: the elephant, the rhinoceros, the hippopotamus, the walrus,
+the bull, the bear and the octopus are refused by name.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to a page): **the hide** a quiet, uneven matte
+mineral tone, a cooler grey-brown than Vhen's warm one, varying as any hide
+does, with no markings that signal (`civilian-dress.md`'s proposed default,
+and the identity rule against Vhen's filed frame); **the chest ridges** as
+low broad bands of thicker hide across the lower chest, a hand's width apart,
+since the page gives layered chambers and no count; **the tendrils** as a
+dozen or so, hanging from the forebody's lower edge at the left of the frame,
+all slack, curled a little at the tips, none lifted, since the keeper is
+singing and not handling; **the floor** patient bedrock worked smooth and
+nothing built on it, as Vhen's frame gave the meeting-ground and the page
+says law is chanted and nothing of a building; **the moment** the recital,
+which a still cannot show, so the frame shows a body that is sounding and
+not moving: the tendrils still, the chest filling the frame, the chorus
+standing in the haze; **the camera** at the height of the tendril tips, a
+little below the chest, as close as a desk's recorder would stand with the
+chorus's consent, so the body rises out of the top of the frame.
+
+**If two rounds fail** the Earth-animal test, nothing is filed and the page
+stays bare, as Vhen's did for three rounds.
+
+- **`mhoren.jpg`** — Ovruhn, keeper of the oldest chorus of Thavren; *there is a quiet above us, and it has no far side.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, a close frame at work, never posed to camera: part of a very large living body seen from low and close beside it, so close that it fills most of the frame and its outline is never seen. The upper two-thirds of the frame, from the right edge to past the middle, is the underside and near side of a great deep chest: a curved mass of dry, matte, cool grey-brown hide, finely creased and grained like living skin, rising out of the top of the frame and curving away out of the right edge, with several low broad bands of thicker hide running across its lower part a hand's width apart, like the ridges over chambers beneath; there is no head, no face, no eye, no leg, no foot and no tail anywhere in frame, and the body's lower edge is below the bottom of the frame. From the forebody's lower edge at the left, a fan of a dozen smooth, boneless, muscular handling tendrils hangs straight down into the left third of the frame, thick as a forearm where they leave the hide and tapering to tips finer than a human finger, the same dry matte cool grey-brown as the hide, with no suckers, no rings, no gloss and no wetness; all of them hang slack and still, curled a little at the tips, and none of them touches anything. Below and beyond the tendrils a broad floor of pale smooth worked bedrock runs away under the chest into a bright white haze within a few tens of metres, and the haze beyond is empty and even, with only a faint darker tone in it far off, no shapes, no figures and no animals; under the chest itself no floor shows, since the body comes down out of the bottom right of the frame and meets nothing in view. The light is Thavren's: bright, white, scattered from everywhere at once, no shadows, no sun, no sky colour, the air itself faintly visible. Quiet, exact, still, a body that is sounding and not moving. Natural, true-to-life colour and normal exposure: cool grey-brown hide, pale stone, white haze. Photographed, not rendered: real dry hide with grain and small unevenness, real stone with its wear; a fast lens near wide open with soft falloff, fine film grain in the flat light, natural colour. Negative: elephant, mammoth, rhinoceros, hippopotamus, walrus, manatee, seal, bull, bear, whale, any Earth animal, a head, a face, an eye, a trunk, tusks, ears, a mouth, teeth, legs, feet, hooves, a tail, an outline of the whole body, a herd, animals in the background, grey shapes in the haze, space under the belly; octopus, squid, tentacles with suckers, suckers, rings, a glossy or wet surface, worms, snakes, roots, vines, hybrid creature, chimera, monster; a person, a hand, a human figure, clothing, harness, straps, tools, buildings, a wall, a door, text, lettering; a shadow, a sun, blue sky, sunset colours, sparkles, glowing light; grey, monochrome, desaturated, muted, drab; painted, illustrated, CGI or 3D-render look. Landscape orientation.
+  - **Attention is the chorus.** A body with no face has no gaze to turn off-frame; the 28 July guardrail is met by the work, a keeper sounding toward the masses in the haze, nothing turned to the lens.
+  - **Not a blend.** The page's own warning is the generator's own failure (§ 17, Vhen, rounds 1 to 3): asked for a large quadruped with tendrils it draws an elephant with an octopus on its face. The prompt refuses the menagerie at the body (no head, no face, no legs, no outline) and at the negatives, by name. A variation that reads as any one Earth animal, or as two stitched together, fails whatever else it gets right.
+  - **Not Vhen.** Under the identity rule the frame is told apart from `vhen.jpg` by the part shown (the chest and its ridges, not the flank), the tendrils (hanging and touching nothing, not resting on a kerb), the hide (cooler), the floor (no kerb, no worked stone edge) and the chorus (several masses near, not a few far off). A variation that reproduces Vhen's composition fails the identity rule before the body is read.
+  - **The century is the world.** An Ovruhn can only be the record's and Thavren's light cannot be anywhere else; nothing made is in frame but worked stone, which dates no century. A sky, a sun or a shadow fails the page before it fails the audit.
+  - **Triage:** first the Earth animal (a trunk, tusks, horns, a face, a neck, legs, suckers or a stitched hybrid fails on sight); then the light (any shadow, sun or blue sky fails); then identity against Vhen's filed frame; then the chorus (a second body in focus, or a human, fails); then the tone (a frame that reads as a monster fails the 22 September rule's second failure, which this body invites).
+  - **Proposed alt** (to be corrected to the filed frame): *Part of Mhoren, an Ovruhn, seen low and close: the great curved underside of a deep chest in matte, finely creased cool grey-brown hide fills the upper frame, broad low ridges running across it, and from its lower edge at the left a fan of smooth boneless tendrils hangs slack and curled above a pale floor of worked bedrock; beyond, in bright white haze, several soft grey masses stand near.*
+  - **Written 23 October 2026** (Fable, by the daily Fable fill). **Generated and filed 23 October 2026** (Opus, desktop): two rounds of four. Round 1 drew the chorus as an elephant herd, and three showed legs. Round 2 emptied the haze and took the floor out from under the chest (a rendering revision, Opus's); the herd went, but every variation still showed a leg at the right. Variation 3 filed cropped to its left 78 per cent, which removes the leg and keeps the chest, the ridges, the hanging tendrils and the bedrock.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only mhoren`; four variations in the first round, two rounds at most; judge cropped at full size on the Earth-animal test, the identity rule against `vhen.jpg` and the photograph test; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/mhoren.md` from the filed frame, update the Ovruhn line of the *Histories in their own voices* list in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait (`scripts/extract-peoples.js`), as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+
+### 29. Missing portraits — Orisseth, the second Prismeri the record names (written 23 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/orisseth.md` landed in the same PR as this prompt, with the
+sixth entry of *Histories in their own voices*, `src/codex/two-points-in-one-life.md`:
+a Full Wings reader of an astrogation guild of Prismere, formerly a First
+Wings scout, who gave the Prismeri history at a Survey Corps confirmation
+table, hanging, by form and never by year. A Prismeri has a body, and the
+people's page describes it, so the page is owed a portrait under the 7 October
+rule, and a prompt where a person's presence carries the frame is Fable's
+here (`CLAUDE.md`, *Which model does which work*). Same form as § 26's
+`isserith.jpg` and §§ 19 to 28: a documentary photograph taken inside the
+world by a 29th-century camera, available light, **16:9 landscape** at
+1200×675 through `import-image.ps1 -MaxEdge 1200` at finish strength 1; at
+work, never posed, the 28 July guardrails met by the work, the modesty bar met
+by the body (a Prismeri wears nothing on record: `civilian-dress.md`,
+Prismeri, nothing on the membrane and nothing over the facet band; the body
+is plate, membrane and claw). No image is generated by this entry; the page
+carries no `image:` until the desktop step runs. The entry's own title card
+is already made (`make-codex-cover.ps1`, stamp AS READ) and on the entry.
+
+**This is the first photograph asked of a Full Wings Prismeri**, and every
+lesson of § 26 carries: every photographic round of the Prismeri failed on
+12 and 14 October (a dragon from text at any distance, a creature render from
+a bat), and the people's page carries Halle Ostrander's paintings by Dermot's
+ruling. **The body reference is the approved lattice-gathering painting's own
+Full Wings figure**, cropped for this prompt
+(`reference-art/prismeri-full-wings-lattice-crop-2026-10-23.jpg`, cut from
+`src/images/lore/prismeri-lattice-gathering-painting.jpg` the way the First
+Wings crop was cut for § 26), passed for the body plan and nothing else, with
+its medium negated by name and its shell cropped out. **The facet band is one
+continuous seam** along the crown; **the hand is a Y**; **the tendrils are
+few, long and fine**, hanging from the back of the skull ridge and never from
+the mouth or the chin, since the painting's tendrils sit low enough to read
+as a catfish's barbels and a photograph will make them whiskers if the prompt
+lets it. **The Levril test stands for this frame as for every Prismeri
+picture**: an outline that reads as a dragon, a wyvern or a gargoyle (a neck
+carrying a head, a tail, bat-wing spars on a lizard's body, a crest) fails
+however photographic it is, and the gold-and-blue plate invites it harder
+than the First Wings body did.
+
+**The body is the people's page's, by structure and never by resemblance**:
+a light, long body on a level spine; the wings the forelimbs, a strong veined
+membrane from the long outer digit back to the hind leg, with the three free
+clawed fingers at the leading edge as the only hands; long-toed prehensile
+hind feet; a short neck, the blunt head carried close against the shoulders;
+two large dark forward eyes set low and the facet band above them; no tail;
+Full Wings, so hardened plate in worn gold and dull blue over the body, a
+heavier shoulder than the First Wings frame, and the long crystalline
+sensory tendrils growing from the skull ridge behind the band
+(`prismeri.md`, *A Body for Thin Ground and Thick Air*, *The Second
+Emergence*; `species-design.md`, Prismeri; `civilian-dress.md`, Prismeri,
+surface colour fixed by life stage, *no glow, no long neck, no tail*). The bat
+is the convergence the record intends and is negated as a species, not as a
+structure. **The place** is the upper lip of a lumenspire at the edge of a
+settlement, after dark, which the planet page gives: a tall tapering tower of
+frosted mineral, lit amber from within and brightest at the base, the forest
+glowing below bright enough to read by, and overhead, through the haze, the
+Lattice, faint pale straight lines, arcs and a great circle among the stars
+(`planets/prismere.md`, *The Lattice*, the filed `prismere-twilight-lattice.jpg`
+and `prismere-luminous-towers.jpg`). **The work** is a reader's: hanging at
+the top of the stand after the curfew, the one of the people the settlement
+does not go out without, reading the sky that the tendrils read without
+looking at it. Nothing is held and nothing is lit by hand.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): **the only being in frame**, no
+second Prismeri, no shell, no First Wings, since the lattice reference carries
+a pair and the 14 October rounds copied the shell in unasked; **the camera
+from below and to one side at a working distance of several metres**, from a
+lower ledge of the same spire, which is where the plates say a Prismeri at
+rest is seen with the people's consent, the figure about two fifths of the
+frame's height against the sky; **night**, with the forest's glow from below
+as the key light on the plate and the underside of the wings, the tower's
+amber faint beside it, and the Lattice the only thing in the upper frame,
+faint, so that the frame is lit from below and threatened from above as the
+people's page says the eyes are set for; **the wings part open**, as in § 26,
+which is what stopped the hanging figure reading as a figure in a suit; **the
+face in closed profile**, turned down toward the forest and away from the
+camera, one half-lidded dark eye catching the glow, no mouth open and no
+teeth; **the tendrils hanging**, five or six, long and fine as drawn glass,
+falling straight down past the head from behind the facet band and catching
+the forest light faintly along their length, touching nothing; **natural
+full colour and normal exposure**, worn gold and dull blue plate strong
+against the amber below and the near-black blue above, with *muted*, *grey*
+and *drab* negated under the Ulessa lesson; **the moment** the reader still,
+the sky moving too slowly to show it.
+
+**Told apart from § 26** under the identity rule: night against day, Full
+Wings plate and tendrils against grey-violet and none, a spire lip against a
+working ledge, nothing in the hands against a lens and a glass, the Lattice
+overhead against a hazy daylight sky. A variation that reproduces the First
+Wings frame's composition, or the filed Full Wings painting's flight from
+below, fails the identity rule before the body is read.
+
+**If two rounds fail** the photograph test or the Levril test, nothing is
+filed and the page stays bare; whether a Prismeri character page may carry
+anything but a photograph is Dermot's and is not put to him here, as § 26
+said.
+
+- **`orisseth.jpg`** — Prismeri, Full Wings, reader of an astrogation guild of Prismere; *a confirmation is worth something only while the one who gives it wants nothing back for it.*
+  References: `story-bible/reference-art/prismeri-full-wings-lattice-crop-2026-10-23.jpg`
+  > The attached image is a painted figure hanging from a ledge, and it is a reference for the body plan and proportions only: take from it this bat-like build, the wings as forelimbs, the short neck with the head carried close against the shoulders, the hard plated body in worn gold and dull blue, the strong veined membranes, the long-toed feet and the few long fine tendrils from the back of the head, and nothing else, not its medium, not its paint, not its pose, not its ledge, not its background and not the shell beside it; this is a photograph, not a painting. Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Orisseth, a Full Wings Prismeri, an adult of a sapient people, not an animal and not a monster, a flier built like a bat and nothing like a person, photographed at night from below and a little to one side at a distance of several metres, from a lower ledge of the same tower, the way a Prismeri at rest is photographed by anyone with manners, hanging head-down by its long-toed hind feet from the upper lip of a lumenspire, a tall tapering tower of frosted translucent mineral like alabaster, with the open night sky behind and above it. The body is exactly this: a light, long body on a level spine, with no fur anywhere; the wings are the forelimbs, and there are no arms; each wing a strong veined membrane, dark against the sky and glowing faintly amber where the forest light comes through it from below, stretched from the single long outer digit of the wing back along the body to the hind leg, where it ends; the wings held part open, not folded and not spread wide, the way a bat holds them when it is busy, so the whole near membrane is plainly seen and anyone looking sees at once that these are wings; the body ends at the hind legs, nothing trails below the body, and there is no tail; the body covered in a hardened exoskeleton of close-fitting plates with the dull matte sheen of worn shell, in worn gold and dull blue, heavier through the shoulders than a slender frame, with no gloss, no polish and no glow of its own; a short neck, the blunt rounded head carried close against the shoulders, smooth and closed like a helmet, with no ears and no ear openings, no nostrils, no snout and no whiskers; two large dark forward eyes set low and wide on the head, heavy-lidded and half-closed, with no visible white, no lashes and no shine, as unexpressive as a moth's; along the top of the skull from the brow back to the nape a single narrow continuous stripe of smooth pale frosted glass inlaid flush, one unbroken seam, without segments or separate pieces; and from the back of the skull ridge behind that seam, never from the mouth or the chin, five or six long fine tendrils rooted at the nape, behind the head and on the far side of it from the face, thin and straight as drawn glass, faintly crystalline, lying back over the shoulders and then hanging down behind the head toward the forest, so that the face and the chin are bare and smooth and catching its light faintly along their length, touching nothing; a small hard lipless mouth shut to a thin seam, and no teeth. The hands: at the wrist of each wing, in front of the long outer digit, the hand stands free of the membrane as a simple Y, three thin jointed fingers and nothing more, spread like the prongs of a trident, each ending in one small curved claw, holding nothing. The head is bent a little and turned away from the camera, toward the glowing forest far below, so the face is seen only in closed profile, one half-lidded dark eye catching the amber glow from beneath. The whole figure about two fifths of the frame's height and a little off centre, the lip of the tower above it, open air round it and a long drop below; it is the only being in frame, with no second figure, no shell, no cocoon and no First Wings. The place at night: the frosted mineral of the tower lit faintly amber from within and brightest far down at its base; far below, a forest of bare glassy spikes and columns of pale quartz glowing softly amber and rose, bright enough to read by, the only strong light in the frame and all of it coming from below; above and behind the figure, through a thin high haze, a near-black blue sky with stars, crossed by a few faint, pale, perfectly straight lines, one long arc and the edge of a great circle, as thin and faint as contrails lit by nothing, nothing green and nothing that grows on Earth. Quiet, still, at work. Natural, full, true-to-life colour and normal exposure: the worn gold and dull blue of the plate strong against the amber below and the dark blue above, the membrane glowing faintly where the light comes through it, the sky lines faint and not bright. Photographed, not rendered: real shell with fine texture, small chips and dust on it, a real membrane with uneven living veins, frosted mineral with fractures and wear; shot on a long lens from several metres below in low light, so the figure is a little soft and lower in contrast than the tower's lip, slightly imperfect focus, visible grain in the dark sky, the forest's glow blooming a little at the bottom of the frame. Negative: dragon, wyvern, drake, gargoyle, griffin, demon, imp, lizard body, lizard head, turtle head, long neck, long tail, tail of any length, horns, spikes, a crest of spines, a crest, a frill, scales, armour plates on a lizard; a bat as itself, bat ears, a nose leaf, fur, hair, a fox face, a dog face, a rodent face, a mouse face, a monkey face, a frog face, a catfish, barbels, whiskers, a moustache, a beard, a snout, a muzzle; a humanoid figure, an upright biped, a human face or torso, separate arms, arms and hands, a figure in a suit, a figure in armour, a knight, an alien in a bodysuit, a grey alien, fairy, angel, costume, clothing, a harness, a strap, a belt; antennae, feelers, horns, a crown of tendrils, tendrils from the face, glowing tendrils, light-up tendrils, a second figure, a group, a shell, a cocoon, a pod, an egg, a slender grey-violet figure; a ring or band round the head, a crown, a diadem, a circlet, a headband, a collar, a necklace, a row of small crystals, beads, gems, studs, jewels, segments or plates on the head; a face turned to the camera, an open mouth, a grin, a smile, teeth, fangs, tongue, cartoon face, big expressive eyes, big cute eyes, eyes with whites or doll highlights, eyebrows; a human hand, fingernails; fire, flame, a torch, a lamp, a lit fitting, a lantern, a glowing orb, magic in the hands, a glowing body, a glowing outline, bioluminescent skin; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; human figures; green leaves, Earth trees, conifers, a cave, a stone wall, bricks, a window frame, a door, a city, buildings, a bridge; a moon of Earth, the Earth, a sun, daylight, a sunset, a bright sky, an aurora, a nebula, a galaxy painted across the sky, a grid, a hologram, laser beams, bright glowing sky lines, neon lines; oversaturated neon, fantasy glow, sparkles, magic particles, fairy lights, rainbow sheen, god rays, lens flare; grey, monochrome, desaturated, muted, drab, sepia. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, Pixar style, Disney style, DreamWorks style, creature render, character design sheet, mascot, cute creature, chibi, digital painting, oil painting, painterly, brush texture, canvas, illustration, concept art, fantasy art, storybook, comic art, anime, ink outlines, line art, watercolour, sketch, airbrushed, plastic sheen, over-smooth surfaces, glossy stock photograph. Landscape orientation.
+  - **Attention is the forest**, and the 28 July guardrail is met by the work: the face is turned down to the glow and seen only in profile; nothing is turned to the lens.
+  - **The Levril test, first.** A neck carrying a head, a tail, a crest, a lizard's body or bat-wing spars on one fails on sight, and the plate makes a gargoyle the nearest attractor; after it, the people test: a creature, a monster or a cute animal fails; a person at work passes.
+  - **The tendrils are the new risk.** Five or six, fine, from the back of the ridge, hanging; a variation with whiskers, barbels, antennae, a crown of them, or tendrils that glow fails the page (*no glow*, `civilian-dress.md`) or the body before anything else is read.
+  - **Full Wings, not First Wings.** A slender grey-violet body with no plate and no tendrils writes the Emergence off someone the page says has come through it, and fails the page; the lattice crop's near figure must not leak back in.
+  - **The sky is faint.** The Lattice is *faint, mathematically precise lines* on the planet page; bright glowing lines, a grid or a hologram fail the page before the audit, and a day sky fails the frame.
+  - **Triage:** first the Levril test and the body (the outline, then the counts: one seam on the crown and not a row, a Y of fingers and not a human hand, part-open wings with the membrane seen, no tail, no neck, plate not scales, few fine tendrils from the back of the head and not the face); then the medium (paint, canvas or brush texture fails); then identity against § 26's frame and the filed paintings (the pair, the shell, the prism, the lens or the flight from below leaking back fails); then the place (daylight, bright sky lines, fire, a window frame, a door, a stone wall, Earth foliage or a second figure fails); then the colour (grey, muted or drab fails, as does a frame gone orange all over or a body that glows).
+  - **Proposed alt** (to be corrected to the filed frame): *Orisseth, a Full Wings Prismeri: a flier plated in worn gold and dull blue hanging head-down by long-toed feet from the upper lip of a frosted mineral tower at night, wings part open and lit faintly amber from below by a glowing crystal forest far beneath, the smooth head turned down in profile with a few long fine tendrils hanging past it, and above, through thin haze, a dark starred sky crossed by faint pale straight lines and an arc.*
+  - **Written 23 October 2026** (Fable, by the daily Fable fill). **Two rounds failed, 23 October 2026** (Opus, desktop). Round 1: whiskers from the chin in all four. Round 2 rooted the tendrils at the nape (a rendering revision, Opus's): three still drew chin whiskers, and the fourth put the tendrils at the nape but standing up against the drop. All eight read as a render, not a photograph. **Filed as a render by his ruling, the same day:** Dermot, 23 October 2026, verbatim: *"Allow a render-style portrait on the Prismeri pages; file the best of each."* Round 2 variation 1 filed at strength 1: the only one with a bare face and the tendrils at the nape, plated in gold and blue, wings part open over the amber forest. Its one miss: the tendrils stand up from the nape where the entry asked them to hang.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only orisseth` (the entry carries the Full Wings lattice crop as its reference, so the script sends it); four variations in the first round, two rounds at most; judge cropped at full size on the Levril test, the people test, the tendril check and the photograph test; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/orisseth.md` from the filed frame, update the Prismeri line of the *Histories in their own voices* list in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait (`scripts/extract-peoples.js`), as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+
+### 30. Missing portraits — Oriane Kessel, the first person of the Corryn Prime colony the record names (written 23 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/oriane-kessel.md` landed in the same PR as this prompt,
+filling the Corryn line of the 14 October worklist in `open-questions.md`
+(*Peoples under a power not their own*): a colony-born woman of Corryn Prime
+who keeps a settlement's electromagnetic shielding sound, seal by seal and
+loop by loop; at home in 2826 UCSD, in a settlement the record does not name,
+never off-world, and the first person of the Imperium-remnant colony the
+record names. A human has a body, so the page is owed a portrait under the
+7 October rule, and a prompt where a person's presence carries the frame is
+Fable's here (`CLAUDE.md`, *Which model does which work*). Same form as § 15's
+`tove-strand.jpg` and `tare.jpg` and §§ 19 to 29: a documentary photograph
+taken inside the world by a 29th-century camera, available light, **16:9
+landscape** at 1200×675 through `import-image.ps1 -MaxEdge 1200` at finish
+strength 1; at work, never posed, the 28 July guardrails and the modesty bar
+met by the work; under the 13 October rules the face is chosen deliberately
+against the cast already filed and is nobody else's, every made object is
+described by shape with its stock form negated, and the frame names its hint
+of the century. Dress follows `civilian-dress.md`, *Dress by place* (*Corryn
+Prime, the colony*, added in the same PR, every line marked). No image is
+generated by this entry; the page carries no `image:` until the desktop step
+runs.
+
+**What the frame is of, and what it is not.** The page gives the colony's
+irony in one sentence, *the colony shields itself carefully from the fields,
+and shields the Spiralites from nothing*, and the picture shows the first half
+only: a woman at the foot of a shielded building, reading a seam. No Spiralite
+is in frame, no spiral habitat and no mine, since the record has not
+established how anyone meets the people (`contact-design.md`) and a frame
+that staged the harm would make a protocol case into a picture of victims,
+which the worklist line and the cast principles both refuse. The Carillon is
+in the day sky because the planet's page puts it there, huge and low, its
+rings visible to the eye at certain phases, and because it is the one thing
+in frame that could only be Corryn. Nothing in the rings reads as addressed,
+as the filed `planets/corryn.jpg` already requires. **The settlement is clean
+and kept** under the 13 October rule for settlements: no spoil, smoke, litter
+or scarred ground; cultivated ground in the distance in low rows, no crop
+named.
+
+**The place** is a settlement of the colony from the planet's page: buildings
+built for electromagnetic shielding, which the prompt gives by shape, low and
+long, faced in a continuous skin of dull matte panels whose every joint is
+covered by a flush darker bonding band, with few openings and each opening a
+deep sealed recess, and nothing standing proud of the skin, since a mast, a
+dish or an aerial would be the opposite of what the building is for. The
+ground beyond carries the planet's spiral-form flora, coiled fronds as the
+filed `planets/corryn.jpg` shows them, nothing green of Earth's. The daylight
+is a K-type star's, warm and a little orange, with *sepia* and *orange filter*
+negated so the cast stays the sun's and not the generator's. **The work** is
+the page's: a seam at the foot of the skin where the panel meets the ground
+loop, one bare hand flat on the bonding band, the other holding a small
+plain sealed oblong instrument against the panel beside it, with one small
+recessed indicator and no screen; the stock forms (*handheld scanner*,
+*multimeter*, *phone*, *tablet*) are negated by name.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): late thirties, since the page reads
+her birth as about 2788 UCSD from her working age; a compact, strong working
+build with a digger's shoulders, fit; a square weathered face with a broad
+nose and strong brows, warm olive-brown skin, dark eyes, dark brown hair cut
+short and blunt at the nape with a few grey threads at the temple, chosen
+against Tove Strand's freckled red-brown plait, Tare's long still face and
+jaw-length black hair, and the filed brown-skinned portraits; a close-fitting
+work jacket in a dull rust-brown with a high soft collar and no visible
+fastening, the century in the cloth, over plain dark trousers and short
+boots, gloves tucked in a pocket; nothing worn that carries a light or an
+emitter, which is the colony's own logic and the one proposed line in the
+dress block; the camera low and a few metres off, side-on, so the building's
+skin runs away along the frame and the giant sits above its roofline; late
+afternoon, the shadows long; the moment the reading rising, her head bent to
+the seam.
+
+- **`oriane-kessel.jpg`** — Human, keeper of the shielding at a settlement of the Corryn Prime colony; *her shielding faces one way, and it is the way every shielding on the planet faces.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Oriane Kessel, a colony-born keeper of a settlement's electromagnetic shielding, a woman in her late thirties of a compact, strong, fit working build with a digger's shoulders, a square weathered face with a broad nose and strong brows, warm olive-brown skin, dark eyes, and dark brown hair cut short and blunt at the nape with a few grey threads at the temple, crouched on one knee at the foot of the outer wall of a low shielded building in a small human settlement on the planet Corryn Prime, in the year 2826. The camera is low, a few metres off and side-on to the wall, which runs away from the camera along the frame; she is in the near middle distance with her back three-quarters to the lens, her head bent down to the seam where the wall's skin meets the ground, her face seen only in part and in profile, wholly on the seam and not on the camera. One bare hand lies flat on the wall at the seam; the other holds a small plain sealed oblong instrument of dull matte material, no screen, no dial, no cable, with one small recessed indicator on its face, pressed to the wall beside her hand. The building is long and low, built for shielding and nothing else: a continuous skin of dull matte pale-grey panels, every joint between panels covered by a flush, slightly darker bonding band so the whole wall reads as one sealed surface, no windows along this face, one opening far along it that is a deep sealed recess with a plain panel door closed flush inside it, a flat roof with nothing standing proud of it, no mast, no aerial, no dish, no vent, no pipe. She wears a close-fitting work jacket in a dull rust-brown with a high soft collar and no visible fastening down the front, only a clean seam, nothing loose, over plain dark trousers and short dark boots, a pair of work gloves tucked into a pocket; nothing worn carries a light, a mark or a badge. The sky above the roofline is the day sky of an orange dwarf star, warm and slightly amber, and in it, huge and low, hangs a ringed gas giant in daylight: a pale, soft-edged disc much larger than a full Moon, its broad rings seen a little from above as a wide pale ellipse around it, faint, washed out by the daylight, with the faintest tint of blue and green along the rings and nothing in them that looks like a signal, a face or a pattern aimed at the viewer. Beyond the building's far end the ground falls away to open country: dark coiled fern-like plants with fronds wound in tight spirals, nothing green of Earth's, and in the far distance a few long low rows of cultivated ground with no crop that can be named, no machinery, no smoke, no spoil heap, no road. The settlement is clean and kept: trodden pale ground at the foot of the wall, a few small stones, nothing discarded, nothing broken. Late afternoon, the light warm and low from one side, the shadows long, her shadow and the building's laid across the ground. Quiet, exact, a working afternoon. Muted palette: pale grey panels, rust-brown cloth, amber sky, dark spiral fronds. Photographed, not rendered: real cloth with its weave and creases at the knee and elbow, real skin with pores and lines and the weather in it, panels with fine texture and small honest marks of use, a real sky with haze near the horizon; a moderate lens with slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the sky holds the giant, muted natural colour. Negative: satellite dish, radio mast, antenna, aerial, cable, cables, conduit, pipes, vents, air-conditioning unit, solar panels, wire mesh, chain-link fence, Faraday cage, corrugated metal, shipping container, prefab hut, shed, tent, hazard stripes, hard hat, high-visibility vest, tool belt, clipboard, handheld scanner with a screen, multimeter, phone, tablet, torch, headlamp, screens, monitors, displays, dials, gauges, holograms, glowing lines, visible electronics; mine, pit, spoil heap, quarry, dust cloud, smoke, smog, litter, rubble, debris, rust, peeling paint, grime, neglect; space suit, helmet, visor, breathing mask, bodysuit, science-fiction costume, glowing trim, light strips, uniform, badge, insignia, name tape, armour; green grass, Earth trees, palms, conifers, ferns of Earth, flowers, a lawn; several moons, a second planet, stars in a daytime sky, a Milky Way, nebula, aurora, lens flare, god rays; a face turned to the camera, a smile, a pose; a second person, a crowd, a Spiralite, any non-human figure, any creature; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; weapons; sepia, orange filter, teal and orange grade, oversaturated sunset, flat studio backdrop, glamour lighting, beauty lighting. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the seam**, and the 28 July guardrail is met by the work: her back is three-quarters to the lens and her face is seen only in part and in profile, bent to the wall.
+  - **The century is the sky and the skin.** A ringed giant that size in a daytime sky can only be Corryn, and a building with no mast, vent or aerial and every joint under a flush band is the page's shielding given by shape; the stock forms the generator reaches for on *shielding* (mesh, a cage, a dish, conduit) are negated by name, as are the mine-site forms it reaches for on *colony*.
+  - **No Spiralite, no habitat, no harm in frame.** A figure of the people, a spiral tower or a mine fails the entry's own ask before anything else is judged: the frame is of a person at her work, and the standing case stays on the page.
+  - **The instrument is the trap.** *Instrument* draws a handheld scanner with a screen or a multimeter with leads; the object is given as a sealed matte oblong with one recessed indicator, and the stock forms are negated. A screen on it, or a cable from it, fails.
+  - **Triage:** first the century, cold (a shed, a container, a hard hat, a dish or a tablet fails on sight); then the sky (no giant, or a Moon, or stars by day, fails; a giant that reads as addressed fails the planet page); then the building (mesh, corrugation, a window band or anything standing proud of the roof fails); then the settlement's keeping (spoil, smoke or litter fails); then the colour (a sepia or orange-filtered frame fails; a warm sky passes); then the face against the readings above and against the filed `tove-strand.jpg` and `tare.jpg`, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Oriane Kessel crouched at the foot of a long, low, windowless building faced in pale sealed panels, one bare hand flat on a seam at the ground and a small plain instrument held to the wall beside it, her head bent to the seam: short dark hair, a rust-brown work jacket with a high collar; a huge pale ringed planet low in an amber daytime sky above the roofline, and dark coiled spiral plants on the ground beyond.*
+  - **Written 23 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only oriane-kessel`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the sky, the building, the keeping, the colour and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/oriane-kessel.md` from the filed frame, and update the Corryn worklist line in `open-questions.md` from *not generated* to *filed*. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+
+### 31. Missing portraits — Idrun Hesk, the second Ilveth the record names (written 24 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/idrun-hesk.md` landed in the same PR as this prompt, with the
+seventh entry of *Histories in their own voices*, `src/codex/shown-to-the-sky.md`:
+a sealer of a buried working floor on Sardain, who gave the history of the
+Ilveth in warmth, outside, at night, and glossed it in click-speech for a
+Survey Corps reader. An Ilveth has a body, and the people's page describes
+it, so the page is owed a portrait under the 7 October rule, and a prompt
+where a person's presence carries the frame is Fable's here (`CLAUDE.md`,
+*Which model does which work*). Same form as §§ 25 to 30: a documentary
+photograph taken inside the world by a 29th-century camera, available light,
+**16:9 landscape** at 1200×675 through `import-image.ps1 -MaxEdge 1200` at
+finish strength 1; at work, never posed, the 28 July guardrails met by the
+work, the modesty bar met by the body (nothing is worn: `civilian-dress.md`,
+Ilveth, what an Ilveth wears at home is not stated and would carry no light,
+and Idrun Hesk is not in Corps service). No image is generated by this
+entry; the page carries no `image:` until the desktop step runs.
+
+**The body is the people's page's, point for point** (`lore/ilveth.md`), as
+`suvra-kel.jpg` and `ilveth.jpg` give it: long and low, several paired limbs
+under a segmented body that keeps its mass near the ground, the forward
+third rising into a hooded sensory crown of dry mirror-pits with a ring of
+small photic eyes below it, broad vascular vanes folded along flank and
+crown; the body runs at the temperature of the ground it stands on. The
+settled figures carry over: five pairs of short limbs (`ilveth.jpg`), about
+two people lying end to end and no higher than a standing person's knee
+(the Suvra Kel brief, Dermot's *"size is fine"*, 23 August 2026). **The
+Ilveth lesson governs the frame**: the people's picture went two rounds on
+12 October and every variation read as a sculpted creature render lit from
+the front, and Suvra Kel's own re-run on 11 October *grew a face the page
+does not give*, so both filed images are held at Dermot's choice with the
+gap recorded. The Vhen and Mhoren answer (§§ 17, 28) is the one thing that
+has beaten a whole-body attractor in this file: **show part of the body only,
+so close that its outline is never seen.** This frame does that, under the
+identity rule against `suvra-kel.jpg`, which is the whole body at night on a
+plain beside a frost-free outcrop. Here the part is **the crown and the
+leading edge of one vane**, seen low and close, side-on, where the body
+lies pressed along the foot of a low sealed wall; the rest of the body runs
+out of the right of the frame unseen. The place is a sealer's, from the
+people's page: shelter on Sardain is *not showing the sky your heat*, and
+insulation is raised *to the level other civilisations reserve for art*, so
+the wall is sealed to nothing, and the frost lies on every seam of it
+exactly as it lies on the ice; there is no frost-free patch anywhere in
+frame, which is the identity rule and the craft in one. **The moment is the
+work**: the crown is turned to the wall, the pits reading a seam for warmth,
+which is what a sealer does; attention is on the wall and nothing is turned
+to the lens. The light is Sardain's day's end, a bright dusk from a small
+dim sun low and out of frame to one side, long blue shadows, a dark
+violet-grey sky in the top of frame, no stars (Suvra Kel's frame has them).
+The warm-write cannot be photographed: it is thermal, invisible to any
+camera the record allows, so **nothing glows, nothing is lit, and the vanes
+are folded flat**; a glow on the vanes is a false picture of the register.
+The record names no Earth animal for the Ilveth, so the likeness rule
+applies at full strength: the centipede, millipede, caterpillar, slug,
+snail, woodlouse, trilobite, horseshoe crab, armadillo, pangolin and
+tardigrade are refused by name, and so is the monk's cowl the crown became
+in round 2 of `ilveth.jpg`.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to a page): **the hide** dull, dry and finely
+granular, grey-blue with frost caught in the creases between the segments
+(`civilian-dress.md`'s proposed default and `ilveth.jpg`'s filed surface),
+cold and unsaturated, with no visible change for mood; **the wall** a low
+bank of fitted dark stone with its joints packed and frosted even, since the
+record holds buried floors and insulation and names no building material,
+and a stone bank is the least that a sealed seam needs to be seen; **the
+pits** two or three wide, shallow, dry, dark, polished hollows in the near
+side of the crown, each holding a faint dim reflection of the violet sky,
+no pupil, no white, no lens, no glass (the Suvra Kel brief's sheen rule);
+**the small eyes** an even ring of very small dark bead-like eyes below the
+crown's rim, partly in view; **the vane** the forward edge of one broad,
+thin, matte, veined vane lying folded flat along the flank where it meets
+the crown, nothing lifted; **the limbs** the two fore pairs in view, short
+and sturdy, every one in contact with the ground, none raised (a limb laid
+on a surface returns a human hand; a limb that stands on ice does not);
+**the camera** low, at the crown's own height, a metre or two off and
+side-on to the wall, as a reader's recorder would stand on the ice while a
+sealer worked.
+
+**If two rounds fail** the Earth-animal or the photograph test, nothing is
+filed and the page stays bare, as Isserith's and Orisseth's did before the
+Prismeri render ruling, which covers the Prismeri pages only.
+
+- **`idrun-hesk.jpg`** — Ilveth, a sealer of a buried working floor on Sardain, author of *Shown to the Sky*; *I keep floors from speaking. That is all a sealer is.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, a close frame at work, never posed to camera: part of a large low non-human body seen from low and close beside it, side-on, so close that it fills the right two-thirds of the frame and its outline is never seen. THIS IS NOT A HUMANOID: no head on a neck, no torso, no arms, no two legs, no face, no upright stance, nothing shaped like a person. In the near middle of the frame the forward third of the body rises into a smooth hooded crest, dry, matte, finely granular, grey-blue like weathered hide rimed with hoar frost, frost caught in the creases where the crest meets the first body segment; set into the near side of the crest are three wide, shallow, bowl-shaped hollows, dry, dark and polished smooth, each holding a faint dim reflection of a violet sky, nothing like animal eyes, no pupils, no whites, no lenses, no glass. Below the crest's rim runs an even ring of very small dark bead-like eyes, partly in view. Behind the crest, along the flank, lies the forward edge of one broad thin folded vane like a furled sail, matte, faintly veined, held flat against the body, nothing lifted, nothing spread. Under the body, two pairs of short sturdy limbs stand on wind-scoured grey ice, every one in contact with the ground and none raised; the rest of the body runs out of the right edge of the frame unseen, and there is no tail, no outline of the whole animal, no second body. The crest is turned toward a low bank of fitted dark stone at the left of the frame, which the body lies pressed along: the joints between the stones packed flush and frosted over, hoar frost lying evenly on every seam exactly as it lies on the ice, nothing bare, nothing dark, nothing dry, no frost-free patch anywhere in the frame, no opening, no door, no light. The light is a bright dusk at day's end on a cold dim world: a small dim sun low and out of frame to one side, long blue shadows laid across the ice, a dark violet-grey sky in the top of the frame, no stars, no second sun. Natural, true-to-life colour and normal exposure in the dusk: grey-blue hide, bone-white frost, dark stone, violet sky. Quiet, exact, still, a body reading a wall. Photographed, not rendered: real dry hide with grain, scars and small unevenness, real frost with its crystals, real stone with its wear; a fast lens near wide open with shallow depth of field and soft falloff, high-ISO grain heavier in the shadows, a touch under-exposed so the darks hold detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: centipede, millipede, caterpillar, grub, larva, slug, snail, woodlouse, isopod, pill bug, trilobite, horseshoe crab, armadillo, pangolin, tardigrade, beetle, insect, crab, lobster, scorpion, lizard, crocodile, snake, worm, any Earth animal, a face, an eye with a pupil, a mouth, teeth, fangs, mandibles, claws, antennae, fur, reptile scales, a tail, an outline of the whole body, a second animal; humanoid, grey alien, a person, a hand, a human figure, a hooded robe, a monk's cowl, a cloak, a figure in a hood, statue, figurine, maquette; glow, bioluminescence, glowing markings, lit vanes, steam, breath, mist, fog, rain, snow falling, a lamp, a light fitting, a window, a door, a doorway, an opening in the wall, bare rock, a frost-free patch, warm light, orange light, fire; stars, a star field, a second sun, a ringed planet, aurora; clothing, harness, equipment, armour, weapons, tools, buildings with roofs, text, lettering, numerals, signage; grey, monochrome, desaturated, drab; painted, illustrated, CGI, 3D render, octane render, video-game render, creature design render, clay, sculpted clay, plasticine, smooth sculpted surface, plastic sheen, airbrushed, over-smooth surfaces, glossy concept art, animated film still. Landscape orientation.
+  - **Attention is the wall.** A body with no face has no gaze to turn off-frame; the 28 July guardrail is met by the work, a sealer reading a seam, and nothing is turned to the lens.
+  - **Nothing glows.** The warm-write is thermal and no camera the record allows can see it; a variation with lit or glowing vanes, a lit seam, a warm patch or a lamp fails the people's page before the body is judged. The one warm thing in Suvra Kel's frame, the frost-free outcrop, is deliberately absent: a sealer's wall shows nothing, and the frame shows that.
+  - **Not Suvra Kel.** Under the identity rule the frame is told apart from `suvra-kel.jpg` by the part shown (crown and vane edge, not the whole body), the place (a sealed stone bank, not an outcrop on a plain), the light (dusk with no stars, not night with stars) and the absence of any frost-free ground. A variation that reproduces the Suvra Kel composition fails the identity rule before the body is read.
+  - **Not a creature.** The two 12 October rounds of `ilveth.jpg` read as a sculpted creature render lit from the front, and round 2 turned the crown into a monk's cowl; Suvra Kel's 11 October re-run grew a face. The prompt refuses each at the body (no outline, no face, hollows that are not eyes) and at the negatives by name, and keeps the body mostly out of frame, which is what filed `vhen.jpg` and `mhoren.jpg`.
+  - **The century is the world.** An Ilveth can only be the record's, and Sardain's dusk and frost can be nowhere else; nothing made is in frame but fitted stone under frost, which dates no century.
+  - **Triage:** first the Earth animal (a segmented crawler, an insect, a crab, a face, antennae or claws fails on sight); then the glow (any lit or warm thing fails); then identity against `suvra-kel.jpg`; then the outline (a whole visible body, or a cowl where the crown should be, fails); then the photograph test (a clay or render surface fails, as both filed Ilveth images did).
+  - **Proposed alt** (to be corrected to the filed frame): *Part of Idrun Hesk, an Ilveth, seen low and close at dusk: the smooth hooded crest of the body's forward third, dull grey-blue hide rimed with frost, with three wide dry bowl-shaped hollows holding faint reflections of a violet sky and a ring of small bead-like eyes below, turned to a low bank of fitted dark stone frosted evenly over every seam; the leading edge of a folded vane along the flank, two pairs of short limbs on grey ice, and the rest of the body out of frame.*
+  - **Written 24 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only idrun-hesk`; four variations in the first round, two rounds at most; judge each at full size on the Earth-animal test first, then the glow, then identity against `suvra-kel.jpg`, the outline and the photograph test; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/idrun-hesk.md` from the filed frame, update the Ilveth line of the *Histories in their own voices* list in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait (`scripts/extract-peoples.js`), as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare; the standing hold on `ilveth.jpg` (ruled 12 October 2026) is not reopened by this entry.
+  - **Not filed.** Two rounds of two, 24 October 2026 (Opus, desktop), all four failed: each drew the whole body side-on, with a face-like shield of three eye-pits, a mouth line and a render surface, so the outline and photograph tests fail before identity is read. The page stays bare; the next attempt needs a close-frame revision (crown and vane edge only, as Vhen's 16 October fix), Opus work under `people-body-design`.
+  - **Filed 24 October 2026 as a thermal frame** (Opus, desktop), on Dermot's rulings the same evening: the Ilveth are a people whose body is not recordable in visible light in any way that says who they are (*"Option 1"*, under *When a being cannot be photographed*), and *"Infra red would be ok if it made sense"*. It does: the record puts a Survey Corps imager *"that passes the thermal band"* at Idrun Hesk's telling (`idrun-hesk.md`), and *Shown to the Sky* says the imager's record of the warm-write is on file beside the account, so the portrait is one frame from that record. The body sits at ground temperature and reads dim, the vanes carry the warm-write as the only bright things, the sealed stone bank shows no heat, and the clear sky is the coldest black. Variation 2 of two; variation 1 gave the crest a lip-like curve that read as a face. Filed at `-Finish 0`, as a sensor frame, not a photograph. The § 31 triage's *nothing glows* is a visible-light rule and does not apply to a thermal frame. The prompt, sent directly to the same model:
+    > A single frame from a Survey Corps thermal imager, a long-wave infrared camera recording at night under an open clear sky on a frozen world, 16:9 landscape, white-hot greyscale: warmer is brighter, colder is darker, no colour at all. A close frame of part of a large low non-human body lying side-on along a low bank of fitted stone on flat ice, so close that it fills the right two-thirds of the frame and its outline is never seen; it is not humanoid, has no head on a neck, no face, no eyes, no limbs in view and no tail. The body itself is cold, almost exactly the temperature of the ice, so it reads only as a soft, slightly lighter grey mass barely separated from the ground. Along its flank and over the smooth hooded crest at its forward end lie broad thin vanes, and on the vanes the only bright things in the frame: deliberate bands, bars and spaced pulses of warmth, white-hot at their cores and soft at their edges, laid in an ordered pattern across the vane surfaces like a written line, with darker gaps between them, as if heat were being spent on purpose. The fitted stone bank at the left is evenly dark, every seam the same flat dark grey as the stone, showing no heat at all. Above, the open night sky is the darkest thing in the frame, a flat deep black with no stars, because to the imager the clear sky is the coldest thing there is. The look of a real thermal sensor recording: modest resolution, fine sensor noise, soft blooming around the warm bands, slight vignetting, a little smearing at the edges of the warmth, a frame pulled from a recording rather than composed. Negative: colour, false colour, rainbow or iron palette, orange, red, purple, a visible-light photograph, stars, moon, flames, fire, glowing eyes, eyes, a face, a head, an animal, legs, a tail, a human, a hand, on-screen text, numerals, a temperature scale, a crosshair, a reticle, a timestamp, a border, a logo, a watermark, CGI, a 3D render, an illustration, a painting. Landscape orientation.
+  - **Read as a slug, 27 October 2026** (Dermot, verbatim: *"Idrun Hesk looks too much like a slug"*): the filed frame shows one smooth limbless mass with a mantle-like hood, because the prompt kept the limbs and the segments out of view. The frame stays filed until a replacement passes.
+  - **Blockout attempts, 27 October 2026** (Opus, desktop), at his *"also for Hesk"* and *"Yes for Hesk"*: `scripts/blockouts/idrun-hesk.py`, the Vaurel route. With the record's segments and paired limbs shown side-on the body read as a **caterpillar**, the other nearest animal. Round 1 of the thermal edit (four requested, one refused by the provider's content filter) laid rectangular vanes along the flank: they read as **lit signboards on a train or fuselage**, and a vane across the crest as **a visor over eyes**, a face. A round-2 blockout with fan-ribbed vanes stood them up as **a dorsal sail**, the sail-backed reading, and was not sent. Not filed.
+  - **The finding:** every framing of this body lands beside an Earth animal (hide the limbs and it is a slug, show them and it is a caterpillar, raise the vanes and it is a sail-back). That is a body-design question, not a rendering one, and the next attempt goes through `people-body-design` before any prompt or blockout: what, of the Ilveth body, a silhouette can carry that no Earth animal has.
+  - **Text-to-image retry, 27 October 2026** (Fable, at Dermot's *"not convinced that the 3D render is helping with the images, but try Idrun Hesk again please and use Fable if needed"*), three rounds, eleven frames, thermal band, no blockout. Round 1, the warm-write on one vane as the subject: a cabbage leaf or a scallop shell standing on the ice, and a seal or a fish with lit fins. Round 2, the vane's margin out of frame: a tarpaulin, a lit tent or sail, a bat's wing, a flatfish. Round 3, at his *"One last round … If it fails, stop"*, the membrane transparent to the imager: neon tubes, a bare lit tree, lightning, and one take that reads at thumbnail as a four-legged animal drawn in light. Every frame failed the nearest-Earth-thing rung; in most the ice or the stone bank also recorded heat it should not. Sheets in the working folder, `_hesk-studies.jpg` and `_hesk-studies-r3.jpg`; nothing filed.
+  - **No visualization on record, 27 October 2026** (Dermot, verbatim: *"Hesk has no visualization on record"*), under *When no visualization is on record*, named for this page. The 24 October frame is withdrawn from the page and from `src/images/characters/` (the validator fails on an unreferenced image; git keeps the file and this entry keeps its prompt). The page says so in the Archive's voice, under *What the Record Does Not Carry*: the imager's record of her telling is on file and not reproduced, since in visible light an Ilveth shows nothing of who she is and in the thermal band a body at ice temperature records as almost nothing beside the warm-write. It is a statement about her page, not about the people: `suvra-kel.jpg` stays filed, so the Ilveth have a visualization on record, and the ruling of 24 October that an Ilveth portrait is a thermal frame is unchanged. Complete, not pending.
+
+### 32. Missing portraits — Winifred Adebayo, the first person of the Commonwealth the record names (written 24 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/winifred-adebayo.md` landed in the same PR as this prompt,
+filling the Commonwealth and New London line of the 14 October worklist in
+`open-questions.md` (*Human peoples and places with pages and no people*): a
+New London-born clerk of the Commonwealth secretariat who keeps the
+association's correspondence, the writing-to that is its only membership
+test, the archive comparisons, and the standing invitation to the Celtic
+Union, renewed in her hand and unanswered; at home at Earth–Moon L5 in 2826
+UCSD, never off the habitat in any account the record holds. A human has a
+body, so the page is owed a portrait under the 7 October rule, and a prompt
+where a person's presence carries the frame is Fable's here (`CLAUDE.md`,
+*Which model does which work*). Same form as § 15's `tove-strand.jpg` and
+`tare.jpg` and §§ 19 to 31: a documentary photograph taken inside the world
+by a 29th-century camera, available light, **16:9 landscape** at 1200×675
+through `import-image.ps1 -MaxEdge 1200` at finish strength 1; at work,
+never posed, the 28 July guardrails and the modesty bar met by the work;
+under the 13 October rules the face is chosen deliberately against the cast
+already filed and is nobody else's, every made object is described by shape
+with its stock form negated, and the frame names its hint of the century.
+Dress follows `civilian-dress.md`, *Dress by place* (*New London*, every
+line marked derived, standing since 14 October) and its rulings 2 and 3:
+layers for a room held at sixteen degrees, no necktie, no lapels, and
+formality the same clothes in a better finish. No image is generated by
+this entry; the page carries no `image:` until the desktop step runs.
+
+**What the frame is of, and what it is not.** The Commonwealth's page gives
+the association as *a table, a protocol, and a continuous existence*, and
+the picture shows the table between sittings with the one person who keeps
+it: a woman at the far end of a long plain table in a small room, the chairs
+pushed in and empty, a few plain sheets under her hand, angled so that
+nothing on them can be read. The room is the one the filed
+`lore/the-commonwealth.jpg` already shows, and the prompt describes it to
+match: pale plain walls, a long plain pale-wood table, upholstered chairs,
+a wide window with rounded corners onto the ring's interior. No sitting is
+in progress and no delegate is in frame, because a sitting would put faces
+to communities the record does not name and a second person would pull the
+eye; no member of the Council of State, no Parliament, no court function,
+since the page says she is none of those and the civilian-dress rulings
+leave no formal register to draw. **The century is the window.** Beyond the
+glass the ground curves up: terraces, trees and a winding water channel far
+below, the far side of the ring rising like a wall into the flat grey-white
+glare of the engineered overcast at the top of the frame, which is the
+habitat page's *weather indoors* and can be nowhere but inside a ring. No
+stars, no Earth, no Moon and no black sky, which the generator reaches for
+on *space habitat* and which the room's window does not face. **The stock
+London is negated by name**: the generator reaches for a crown, a flag, a
+coat of arms, wood panelling, a chandelier, a clock tower and a red bus on
+*London* and *Commonwealth*, and none of them is on the page. The room is
+**kept** under the 11 October rule: clean, plain, nothing worn or discarded.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his
+to overrule, and none written to the page): mid-forties, since the page
+reads her birth as about 2781 UCSD from her working age; tall and spare, an
+upright carriage, a long oval face with high cheekbones, a high forehead, a
+narrow straight nose and a wide mouth held still, dark brown skin, dark
+eyes, black hair with grey through it cut short and close to the head,
+chosen against Tove Strand's freckled red-brown plait, Tare's long still
+face and jaw-length black hair, and Oriane Kessel's square weathered face
+and blunt-cut dark hair, so she is nobody else's; a fine-knit dark green
+jumper with a high soft collar under a collarless charcoal-grey wool jacket
+with no lapels and no visible fastening, only a clean seam, the century in
+the cloth, over plain dark trousers, nothing worn that carries a light, a
+mark or a badge; the camera at the near end of the table, a little below
+eye height, the table's length running away to her; the window's light
+only, soft, cool and flat; the moment the sheets being squared under her
+hand before they go out, her head bent to them.
+
+- **`winifred-adebayo.jpg`** — Human, clerk of the correspondence at the Commonwealth secretariat, New London; *there is a letter, sent or not sent, and she sends it.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Winifred Adebayo, a clerk of a small association's secretariat, a tall, spare woman in her mid-forties with an upright carriage, a long oval face with high cheekbones, a high forehead, a narrow straight nose and a wide mouth held still, dark brown skin, dark eyes, and black hair with grey through it cut short and close to the head, standing at the far end of a long plain table in a small, quiet meeting room inside a rotating orbital habitat, in the year 2826. The camera is at the near end of the table, a little below eye height, so the table's length runs away from the lens to her; she is in the middle distance, side-on and three-quarters turned away, bending slightly over the table's end, her head bent down to a few plain pale sheets lying on the table under her hands, which she is squaring together; the sheets are angled away from the camera so that nothing on them can be read, and her face is seen only in part and in profile, wholly on the sheets and not on the camera. One plain white cup stands on the table near her hand. The room is small and plain and kept: pale plain fabric-faced walls with no pictures, no panelling and no ornament, a plain flat ceiling, a soft grey carpet, a long plain pale-wood table with clean square edges, eight plain chairs with pale upholstered seats and backs pushed in along both sides and empty. Behind her, filling the end wall, is a wide window with rounded corners, and through it the inside of the habitat's ring: the ground falling away far below into terraces of low pale buildings, small trees and a winding channel of grey-green water, then curving visibly upward, the far side of the ring rising like a wall with the terraces built up it, into a flat, bright, grey-white overcast glare at the top of the window where the ring's lighting is. No stars, no planet, no Moon, no black sky: the window faces the inside of the ring and nothing else. She wears a fine-knit dark green jumper with a high soft collar under a collarless charcoal-grey wool jacket with no lapels and no visible fastening down the front, only a clean seam, its sleeves pushed a little up her forearms, over plain dark trousers; nothing worn carries a light, a mark or a badge. The light is the window's only, soft, cool, flat and grey-white, falling on her from behind and to one side so that her face is half in shadow and the near edge of the table and the chairs are lit evenly and quietly. Quiet, exact, a working afternoon between sittings. Muted palette: pale walls, pale wood, grey carpet, dark green and charcoal cloth, grey-green water, grey-white sky. Photographed, not rendered: real knit with its texture at the collar and creases at the elbow, real skin with pores and lines, a table with fine grain and small honest marks of use, upholstery with its nap, a window with a faint reflection of the room in its glass; a moderate lens with slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the window holds its detail, muted natural colour. Negative: readable text, lettering, numerals, handwriting, signage, labels, seals, letterheads, branding or written characters of any script anywhere in frame; a crown, a throne, a flag, a Union flag, a coat of arms, heraldry, a royal portrait, a bust, a statue, a painting, a map on the wall; wood panelling, a chandelier, brass fittings, leather chairs, a fireplace, a carved table, a green baize, a gavel; London skyline, Big Ben, a clock tower, a red bus, a telephone box, a river, a bridge, a street outside the window; stars, a starfield, the Earth, the Moon, a planet, space, a black sky, a porthole, metal walls, rivets, pipes, conduit, a space station corridor; a necktie, a cravat, lapels, a blazer, a suit, a waistcoat, a bow tie, a bonnet, a top hat, a corset, a cloak, Victorian costume, period costume, a gown, jewellery, a brooch; a tablet, a laptop, a phone, a stylus, a screen, a monitor, a display, a hologram, glowing lines, visible electronics, a pen, a fountain pen, a quill, an inkwell, a typewriter; a face turned to the camera, a smile, a pose, hands folded, a handshake; a second person, a sitting in progress, a crowd, a guard; weapons; grime, dust, clutter, litter, worn carpet, peeling walls; sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, flat studio backdrop. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the sheets**, and the 28 July guardrail is met by the work: she is side-on and three-quarters turned away, her face in part and in profile, bent to what is under her hands.
+  - **The century is the window.** Ground that curves up behind a meeting room, with a city built up the curve into an overcast glare, can only be the inside of a ring; the stock forms the generator reaches for on *orbital habitat* (a starfield, the Earth, a porthole) and on *London* and *Commonwealth* (a crown, a flag, panelling, a clock tower) are negated by name.
+  - **No text, anywhere.** The frame has paper in it, and the generator fills paper with lettering; the sheets are angled away and every form of writing is negated. A legible word, a letterhead or a seal fails on sight.
+  - **The dress is the trap.** *Secretariat* and *London* draw a suit, a necktie and lapels, and the civilian-dress rulings put all three out of the present day; the jacket is given collarless with a clean seam, and the stock forms are negated. A lapel or a necktie fails.
+  - **Triage:** first the century, cold (a crown, a flag, a clock tower, a tablet or a starfield fails on sight); then the window (a flat horizon, a street, stars or the Earth fails; the ground must curve up into the glare); then the room (panelling, a portrait, a chandelier or a carved table fails; the table must be plain); then the text (anything legible fails); then the dress (a necktie, lapels or costume fails); then the keeping (clutter or wear fails); then the face against the readings above and against the filed `tove-strand.jpg`, `tare.jpg` and `oriane-kessel.jpg`, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Winifred Adebayo at the far end of a long plain pale-wood table in a small, bare meeting room, side-on to the camera and bent over a few plain sheets under her hands, her face in profile: short grey-flecked black hair, a dark green high-collared jumper under a collarless charcoal jacket; the chairs along the table empty, and behind her a wide rounded window onto the inside of the habitat's ring, terraces and a winding channel far below curving up into a flat grey-white overcast glare.*
+  - **Written 24 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only winifred-adebayo`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the window, the room, the text, the dress, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/winifred-adebayo.md` from the filed frame, and update the Commonwealth and New London worklist line in `open-questions.md` from *not generated* to *filed*. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 24 October 2026** (Opus, desktop; two variations a round, finished at strength 1, `image_alt` written from the filed frame): variation 2.
+
+### 33. Missing portraits — the eight thinkers of 24 October 2026 (written 24 October 2026, Fable; generation waits on the desktop)
+
+Eight character pages merged on 24 October 2026, each a person the record
+holds mainly by a method, a paper, a proof, a rule or a sentence:
+`src/characters/teodora-brask.md`, `pell-annerley.md`,
+`grainne-ni-chathail.md`, `halim-teverell.md`, `pekkat.md`, `vaurel.md`,
+`ines-abara.md` and `corvin-ashdale.md`. Every one of the eight states a
+species, so under *When the body is not relevant* (Conventions, 16 October)
+each body is relevant and each page is owed a portrait under the 7 October
+rule; a prompt where a person's presence carries the frame is Fable's here
+(`CLAUDE.md`, *Which model does which work*). Same form as § 32 and §§ 19 to
+31: a documentary photograph taken inside the world by a 29th-century camera,
+available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails and the modesty bar met by the work; under the 13
+October rules each face is chosen deliberately against the cast already filed
+and is nobody else's, every made object is described by shape with its stock
+form negated, and a frame in the present names its hint of the century. Six
+of the eight pages are **Historical**, and five of those six sit in the
+Coherence Wars, the Imperium or the Concord's commission, so §17's handling
+of Senna Okoye and Kwame Reyes-Osei is the precedent for them: the frame is
+History and exempt from the hint rule, written as *a reconstruction of a
+scene from the past*, and still not ours, with the office of our century and
+the furniture of the record's present both negated by name; under the
+peaceable-present and no-guns rules none of the five carries a weapon, a war
+image, a flag or a military uniform, since every one of them is a civilian
+whose page gives them a desk, a bench or a table and nothing that fires. The
+two non-human bodies follow their filed kinds: Pekkat the six filed Chthonari
+frames (§§ 19 and 24, the Orbital Five-O set in § 1) and Vaurel Sohrel's and
+Tavesh's (§§ 13 and 14), each a unique individual under the identity rule and
+civilian-dress open items 2 and 3 (ruled A, 14 October). Dates follow the
+house rule: CE first before 2543 UCSD, with the conversion beside it. Nothing
+below names a settlement, a hull or a world a page withholds. No image is
+generated by this entry; no page carries an `image:` until the desktop step
+runs, and `open-questions.md` carries no worklist line for these eight, so
+none is updated.
+
+#### Teodora Brask
+
+**What the frame is of, and what it is not.** Her page gives a method and
+almost nothing else: a ledger arithmetic in which every entry carries a check
+computed from every entry before it, first seen under her name in Free Outer
+Belt Coalition navigation logs in the war's first decade after 2303 CE (2503
+UCSD); born 2281 CE (2481 UCSD) in the outer system, no settlement, no family,
+nothing after the war. So the frame is the arithmetic and not the war: a
+woman alone at a bare bench in a small compartment cut into the rock of an
+outer-system body in the early twenty-fourth century CE, working a check by
+hand. **The lettering rule's third move**, substitute: a log is a writing
+surface and would come back lettered, so the work is carried by a line of
+small plain matte counters laid along the bench, each the same, one held
+between finger and thumb above the line's end, the next check being placed;
+a tally, which the rule names as safe, and nothing written anywhere. **What
+it is not**: no fleet, no bridge, no Coalition device, no banner, no weapon,
+no armour, no uniform, no wounded, no battle, no second person; the
+Coalition's independence and the Inner System Defence Fleet are on her page
+and nowhere in the picture, because the page says her method crossed the
+line and the picture must not say how. **History.** The frame is exempt from
+the hint rule and must still not be ours: no computer, screen, keyboard,
+tablet, paper or office; and not the record's present either: no habitat
+ring, no seamless coved composite, since a Belt compartment of 2311 CE is
+cut rock lined where it must be.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): the year 2311 CE (2511 UCSD), the
+war's first decade and the method's, so she is thirty; a long bony face, a
+prominent nose with a bump at the bridge, deep-set dark eyes, straight dark
+brows, a wide thin mouth, pale skin with the matte pallor of a life without
+daylight, dark hair drawn back tight into a short knot at the nape, a lean
+build, chosen against Sunniva Holm's broad fair freckled face, Tare's long
+still face with jaw-length hair and Winifred Adebayo's close-cut grey, so she
+is nobody else's; heritage not on the page and not written; a close-fitting
+work jacket of plain matte dark grey cloth with a stand collar and no visible
+fastening, sleeves to the wrist, over plain dark trousers, the Belt line's
+*nothing loose to catch*, nothing worn that carries a mark, a light or a
+badge; the compartment small, its walls dark cut rock dressed smooth with the
+broad shallow marks of cutting, a pale sealed lining panel along one wall, a
+plain bench of dull grey metal, a fixed stool; one small round port in the
+rock wall showing only the dark cut face of the body's next member a few
+metres off, lit from the compartment, no stars; light from a concealed source
+above the bench, cool and even, the corners dark; the counters small flat
+discs of a dull dark grey, a dozen in a line, all alike; the moment one held
+above the line's end, her head bent, her other hand flat beside the line.
+
+- **`teodora-brask.jpg`** — Human, logician of the Free Outer Belt Coalition, outer system, 2311 CE (2511 UCSD); *it can prove that nothing in it has been rewritten, and that is the smaller promise, and one that can be kept.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer, a reconstruction of a scene from the past: Teodora Brask, a logician, a lean woman of thirty with a long bony face, a prominent nose with a bump at the bridge, deep-set dark eyes under straight dark brows, a wide thin mouth, pale skin with the matte pallor of someone who has never lived under a sky, and dark hair drawn back tight into a small knot at the nape, seated on a fixed stool at a bare bench in a small compartment cut into the rock of a mined asteroid in the outer system, in the early twenty-fourth century. She is a little turned from the camera, bent over the bench, her eyes down on a line of a dozen small flat plain dull dark-grey discs laid end to end along the bench top, all alike, nothing on them; she holds one more disc between the finger and thumb of one hand a little above the line's end, about to set it down, and her other hand lies flat on the bench beside the line; the still face of someone carrying a sum in her head, her attention wholly on the line and not on the camera. She wears a close-fitting work jacket of plain matte dark grey woven cloth with a low stand collar, long sleeves and a closure down the front with no visible fastening, only a clean seam, over plain dark trousers; nothing on it carries a mark, a badge, a light or a patch; no jewellery, no spectacles. The compartment is small, kept and plain: walls of dark cut rock dressed smooth, the broad shallow marks of cutting still in them, one wall faced with a single pale sealed lining panel with no fitting on it, a plain bench of dull grey metal with nothing on it but the discs, the fixed stool, and in the rock wall behind her one small round port, through which only the dark cut face of the neighbouring rock is visible a few metres off, lit faintly from this side, no stars and no black sky. Light from a concealed source above the bench, cool and even on the bench and her hands, the corners of the compartment falling into shadow. Quiet, exact, one check being carried forward. Muted palette: dark rock, dull grey metal, pale panel, dark grey cloth, pale skin. Photographed, not rendered: real skin with pores, fine lines and the slight unevenness of a living face, cloth with a real weave and creases at the elbow, rock with real tool marks and grit, metal with fine scratches and honest marks of use; a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed, muted natural colour. Negative: readable text, lettering, numerals, handwriting, symbols, signage, labels, branding or written characters of any script anywhere in frame; paper, a ledger, a notebook, an open book, a pen, a pencil, a quill, a stylus, a slate, chalk, a blackboard, an abacus, dice, coins, chess pieces, playing cards; a computer, a laptop, a tablet, a keyboard, a screen, a monitor, a display, a hologram, glowing lines, a console, dials, gauges, cables, a desk lamp, filing cabinets; a spaceship bridge, a cockpit, a viewport full of stars, a starfield, a planet, a nebula, a spacecraft, a fleet; a weapon, a sidearm, a rifle, armour, a helmet, a uniform, epaulettes, braid, insignia, a flag, a banner, an emblem, a map, a battle, smoke, damage, wounded people, a second person; a habitat ring, seamless coved composite walls, a white room, a glass wall; a necktie, lapels, a blazer, a suit, a blouse, a T-shirt, a hoodie, a skin-tight bodysuit, science-fiction costume, glowing trim, a cap, a headset; a face turned to the camera, a smile, a pose; rust, grime, debris, peeling paint, neglect; flat studio backdrop, gradient background, glamour lighting, beauty lighting, teal and orange grade, sepia. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the line of discs**; the 28 July guardrail is met by the work, head bent, one disc held above the line.
+  - **The log is a tally.** A ledger, a notebook or a slate would come back lettered whatever the negative said, so the record's one visible thing is a row of identical discs and a hand placing the next; the writing surfaces are negated by name. Any mark on a disc, or a sheet of paper anywhere, fails.
+  - **History, and not the war.** The frame is exempt from the hint rule as the page is Historical, and says so; the Coherence Wars are on her page and off the picture, so a weapon, a uniform, a flag, a fleet or a bridge fails on sight, as does any second person. It must still read as neither our century nor the record's present: the office of our century and the coved composite of the 29th are both negated.
+  - **Triage:** first the war (any weapon, uniform, insignia, flag, bridge or battle fails); then the writing (any lettered or written surface, paper or slate fails); then the century (a computer, a tablet, a starfield port or a seamless composite room fails); then the dress (a suit, a blazer, a bodysuit or costume fails); then the face against the readings above and against the filed `sunniva-holm.jpg`, `tare.jpg` and `winifred-adebayo.jpg`, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Teodora Brask, a lean pale woman of about thirty with a long bony face and dark hair knotted at the nape, in a plain dark grey stand-collared work jacket, bent over a bare grey metal bench in a small compartment of dark cut rock, a line of a dozen small identical dark discs laid along the bench and one more held between finger and thumb above its end, a small round port behind her showing only cut rock.*
+  - **Written 24 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only teodora-brask`; four variations in the first round, two rounds at most; judge each at full size on the war first, then the writing, the century, the dress and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/teodora-brask.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 24 October 2026** (Opus, desktop; two variations a round, finished at strength 1, `image_alt` written from the filed frame): variation 1.
+
+#### Pell Annerley
+
+**What the frame is of, and what it is not.** Annerley designed procedures:
+how a question is put, who answers first, what a seat can gain by its answer,
+tested by whether any seat could do better by defeating another than by
+saying plainly what it wanted. The record places them among the outer
+stations across the Imperium period (2571–2640 UCSD), outside official
+channels, and holds the papers and almost nothing of the person. A paper is
+a writing surface and would come back lettered, so the frame shows a
+procedure as the one thing a procedure is before it is written down: **a room
+arranged for deciding**. A small plain room on an outer station, a round
+table with the same plain chair at every place and no head, and one person
+standing with a hand on the back of the last chair, having just set it; the
+design is the ring of chairs, and the empty seats are the seats the papers
+address. **What it is not**: no meeting, no delegates, no second person, no
+Imperium officer, no braid, no flag, no monolith tower through a window, no
+banner or symbol of the Underground, since the network kept no rolls and had
+no device the record names; no paper on the table. **The pronoun.** The
+record renders Annerley *they* because the papers are signed with a name and
+nothing else, and the record will not supply what they withhold; a portrait
+is a body and must not settle the question for the record either way, so the
+readings below choose a face, a build and a dress that a viewer cannot sort,
+and the frame turns them three-quarters away. This is the entry's closest
+reading and is flagged as such. **History**, exempt from the hint rule and
+still not ours; the station is the Imperium's rebuilt outer network, plain
+and kept, neither our century's office nor the 29th century's coving.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): the year 2615 UCSD, six years after
+the restructuring that did not use the designs, when they kept writing, so
+Annerley is forty-four; a person of middle height and lean, even build, a
+smooth lean face with high flat cheekbones, dark narrow eyes, a straight
+nose, a level unsmiling mouth, light-brown skin, dark hair cropped close and
+greying evenly, no beard and no softness of jaw that would sort the face
+either way, chosen against the filed cast and written without any feature
+that declares a sex, which is the record's own silence kept; East Asian
+heritage, read from nothing on the page and his to change; a plain
+long-sleeved overshirt of soft matte slate-grey cloth with a high round
+neck and no visible fastening, loose enough to hide the body's line, over
+plain dark trousers, nothing worn that carries a mark or a light; the room
+small and plain with pale matte panelled walls of the station's plain kind,
+a flat ceiling, a dull grey floor, a round table of plain pale composite
+with nothing on it and six identical plain chairs set evenly around it, no
+chair larger or set apart; a small square port in one wall onto black with
+no stars, the station's own structure crossing it dark and unlit; light from
+a concealed source above the table, even and a little flat; the moment one
+hand on the back of the last chair, body three-quarters from the camera,
+head turned to the table, judging the ring.
+
+- **`pell-annerley.jpg`** — Human, governance theorist of the Democratic Underground, the outer stations, 2615 UCSD; *a procedure was good if no seat could do better by defeating another than by saying plainly what it wanted.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer, a reconstruction of a scene from the past: Pell Annerley, a designer of procedures, a person in their mid-forties of middle height and lean even build, with a smooth lean face, high flat cheekbones, dark narrow eyes, a straight nose, a level unsmiling mouth, light-brown skin and dark hair cropped close and evenly greyed, standing in a small plain meeting room aboard an outer-system space station in the year 2615, three-quarters turned away from the camera with one hand resting on the back of a chair they have just set in place, their head turned toward the table, judging the arrangement; their face seen only in part, their attention on the ring of chairs and not on the camera. The room holds a round table of plain pale matte composite with nothing at all on its surface, and six identical plain chairs set at even spaces around it, none larger, none at a head, one of them the chair under their hand; nothing else in the room. They wear a plain long-sleeved overshirt of soft matte slate-grey woven cloth with a high round neck and no visible fastening, cut loose, over plain dark trousers and plain dark shoes; nothing on them carries a mark, a badge, a light or a patch; no jewellery, no spectacles. The room is kept and plain: pale matte panelled walls with clean joins and no ornament, a flat pale ceiling, a dull grey floor; in one wall a small square port, through which there is only black, crossed by one dark unlit structural member of the station, no stars, no planet. Even light from a concealed source above the table, slightly flat, the corners a little darker. Quiet, exact, a way of deciding being set out before anyone arrives. Muted palette: pale composite, slate-grey cloth, dull grey floor, black port. Photographed, not rendered: real skin with pores, fine lines and the slight unevenness of a living face, cloth with a real weave and creases, composite with its joins and small honest marks of use, chairs with the wear of being moved; a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed, muted natural colour. Negative: readable text, lettering, numerals, handwriting, signage, labels, symbols, emblems, branding or written characters of any script anywhere in frame; paper, documents, folders, a notebook, a book, a pen, a stylus, a tablet, a laptop, a computer, a screen, a monitor, a display, a hologram, glowing lines, a console, a projector, a whiteboard, a blackboard, a desk lamp; a second person, a meeting in progress, a crowd, an audience, a guard, an officer, a soldier; a uniform, epaulettes, braid, medals, insignia, armour, a weapon, a flag, a banner, a crest, a seal, a portrait on the wall, a throne, a raised chair, a head chair, a podium, a gavel; a monolithic tower, a city, a skyline, a window onto a planet, stars, a starfield, a nebula, a spacecraft; seamless coved composite walls, a glass wall, a white room, a boardroom with leather chairs, a conference room of our century, an office; a necktie, lapels, a blazer, a suit, a blouse, a dress, a skirt, a T-shirt, a hoodie, a skin-tight bodysuit, science-fiction costume, glowing trim; make-up, lipstick, earrings, long hair, a beard, a moustache; a face turned to the camera, a smile, a pose, hands folded; rust, grime, clutter, debris, peeling paint, neglect; flat studio backdrop, gradient background, glamour lighting, beauty lighting, teal and orange grade, sepia. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the ring of chairs**; the 28 July guardrail is met by the work, three-quarters away, head turned to the table.
+  - **The paper is the room.** A paper on the table would come back lettered, so the procedure is shown as the arrangement it is before it is written: a round table with no head and the same chair at every seat. A head chair, a raised chair or a podium fails the page as well as the picture.
+  - **The pronoun is kept open.** The record will not supply what the papers withhold, and neither may the frame: the readings choose a face, a build and a loose plain garment that a viewer cannot sort, and the negatives refuse the features that would (a beard, make-up, earrings, a dress, long hair). A variation that reads plainly as a man or plainly as a woman fails this entry, however good it is otherwise; this is the closest reading in the section and is Dermot's to overrule.
+  - **History, and not the Imperium's.** Exempt from the hint rule, and the office of our century and the coving of the record's present are both negated; so are the Imperium's own furniture (a uniform, braid, a flag, the monolithic tower of the lore image), since the page puts Annerley outside its channels. Any officer, weapon or emblem fails on sight.
+  - **Triage:** first the Imperium (any uniform, braid, flag, weapon, tower or second person fails); then the table (a head chair, a podium, paper or a screen fails); then the pronoun (a face or dress that sorts fails); then the century (an office of our century or a coved composite room fails); then the face against the readings above and against the filed cast.
+  - **Proposed alt** (to be corrected to the filed frame): *Pell Annerley, a lean person in their forties with close-cropped greying hair and light-brown skin, in a loose slate-grey high-necked overshirt, standing three-quarters away from the camera with one hand on the back of a plain chair at a bare round table ringed by six identical chairs in a small pale-panelled station room, a small square port behind showing only dark structure.*
+  - **Written 24 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only pell-annerley`; four variations in the first round, two rounds at most; judge each at full size on the Imperium first, then the table, the pronoun, the century and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/pell-annerley.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 24 October 2026** (Opus, desktop; two variations a round, finished at strength 1, `image_alt` written from the filed frame): round 2, variation 1 (round 1 read plainly as a man in both variations and failed the pronoun test; round 2 holds it open; faint illegible pseudo-lettering on one chair back healed by a feathered clone from the same chair before import).
+
+#### Gráinne Ní Chathail
+
+**What the frame is of, and what it is not.** Born aboard one of the six
+arks of the Currach Fleet, hull and year not given; came of age at or near
+landfall among the households that kept spoken Irish on purpose; one of the
+linguists who rebuilt the spoken language from the attested texts and
+grammars, the comparative method and internal reconstruction, credited by
+the Union's register with the rule that a gap is filled with the rule and not
+the exception. The record places her on no world, so the frame is **aboard**:
+the Celtic Union page gives the Fleet a scriptorium and copied texts packed
+*as deliberately as seed*, and the starship-design sheet A gives the hull a
+spun drum whose floor curves up, which no particular hull owns. So: a young
+woman alone in a small plain room of an ark's drum at landfall, among the
+closed books the founders packed, **speaking a form aloud to hear it**, which
+is the work the page describes and the one thing about a spoken language a
+still picture can show. The books are **closed**, lying flat in low stacks,
+plain cloth and board bindings with nothing on their spines, under the
+lettering rule's second move; one closed volume under her hand with a finger
+kept in it. **The century is the floor**: beyond the room's open doorway the
+drum's long gallery runs away and its floor curves visibly upward, which can
+be nowhere but inside a spun hull; no window, no stars, no planet, no
+landfall world, since the page names none. **What it is not**: no harp,
+knotwork, shamrock, tartan, cable-knit pattern, church, candle, quill,
+manuscript illumination, runes or ogham, the stage-Irish set the generator
+reaches for on *Irish* and *scriptorium*, none of which is on her page; no
+second person, no class, no child.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): the landfall years, a date the
+record does not give and the frame does not show; she is in her late
+twenties, old enough to be among the linguists and young enough to be of the
+landfall generation; a narrow face with a pointed chin, a high forehead, pale
+skin with a faint flush at the cheekbones, light blue-grey eyes, dark brows,
+very dark straight hair cut level at the collarbone and tucked behind one
+ear, a slight build, her mouth caught open on a word, chosen against
+Bréanainn Ó Sé's weathered red-grey beard, Aoibheann Ní Mheara's tall
+white-haired straightness, Síle Ní Bhriain's stocky square face and Tove
+Strand's freckled red-brown plait, so she is nobody else's; her heritage read
+as the Fleet's Irish-descended founders', which her name and the page make
+the likeliest ground and the record does not state; the ark's cloth, in the
+Tally's proposed idiom for a sealed hull (undyed or once-dyed, worn long,
+mended honestly): a plain long-sleeved tunic of soft undyed cream-grey wool
+with a high round neck and no visible fastening, a plain knitted shawl of
+the same undyed wool over her shoulders with no pattern in it, plain dark
+trousers, the one heritage element the knitting and nothing more; the room
+small and plain with pale matte lining panels, a plain low table and bench
+of dull pale composite, the books on the table in two low stacks, closed,
+plain cloth and board covers in faded greens and greys, no lettering, one
+under her hand; the doorway open onto the drum's gallery, lit dimly, its
+floor curving up out of the top of the opening; light from a concealed
+source above the table, warm and low; the moment her head a little raised,
+her eyes on the far wall and not the camera, saying a form into the room to
+hear whether it is right.
+
+- **`grainne-ni-chathail.jpg`** — Human, linguist of the Currach Fleet's landfall generation, aboard an ark of the Fleet; *fill the gap with the rule, not with the exception the rule had worn into.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer, a reconstruction of a scene from the past: Gráinne Ní Chathail, a linguist, a slight young woman in her late twenties with a narrow face and a pointed chin, a high forehead, pale skin with a faint flush at the cheekbones, light blue-grey eyes under dark brows and very dark straight hair cut level at the collarbone and tucked behind one ear, seated on a plain bench at a low plain table in a small room aboard a generation ship at the end of its crossing, speaking a word aloud to herself to hear it: her mouth open on the word, her head a little raised, her eyes on the far wall of the room and not on the camera, one hand resting on a closed book on the table with one finger kept between its pages. On the table are two low stacks of closed books, plain worn cloth-and-board covers in faded greens and greys, lying flat, nothing printed or written on any cover or spine, nothing open. She wears a plain long-sleeved tunic of soft undyed cream-grey wool with a high round neck and no visible fastening, a plain knitted shawl of the same undyed wool over her shoulders with no pattern in it, honestly mended at one edge, and plain dark trousers; nothing on her carries a mark, a badge or a light; no jewellery. The room is small, kept and plain: pale matte lining panels with clean joins, a low flat ceiling, a plain floor, the low table and bench of dull pale composite, and nothing else. Behind her an open doorway gives onto a long dim gallery that runs away from the camera, and the gallery's floor curves visibly upward into the distance and out of the top of the doorway, lit at intervals from concealed sources; no window anywhere, no stars, no planet, no sky. Light from a concealed source above the table, warm and low, on her face, the shawl and the books, the room's corners falling into shadow. Quiet, exact, a language being rebuilt one word at a time. Muted palette: undyed wool, pale panels, faded green and grey cloth covers, dark hair, warm low light. Photographed, not rendered: real wool with its fibres and a real mend, real skin with pores and the slight unevenness of a living face, stray hairs, book cloth worn at the corners, composite with its joins and small honest marks of use; a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed, muted natural colour. Negative: readable text, lettering, numerals, handwriting, titles on spines, printed covers, an open book, a manuscript, an illuminated page, ogham, runes, a scroll, a quill, an inkwell, a pen, a candle, a lamp, a lantern; a harp, a fiddle, a Celtic knot, knotwork, a shamrock, a Celtic cross, a crucifix, a rosary, a church, a chapel, a stained-glass window, a stone cottage, a thatched roof, a hearth, a peat fire, a tartan, a kilt, a cable-knit Aran pattern, a cloak with a brooch, a hood, a medieval costume, a nun's habit, red hair; a second person, a class, a child, a teacher at a board, a blackboard, a whiteboard; a window, a porthole, stars, a starfield, a planet, a landscape, a green field, a sea, a sky; a computer, a tablet, a screen, a monitor, a display, a hologram, glowing lines, a console, headphones, a microphone, a recorder; a spacecraft bridge, pipes, conduit, rivets, exposed cables, a space station corridor with signage; a necktie, lapels, a blazer, a suit, a blouse, a skin-tight bodysuit, science-fiction costume, glowing trim; a face turned to the camera, a smile, a pose, hands folded; rust, grime, debris, peeling paint, neglect; flat studio backdrop, gradient background, glamour lighting, beauty lighting, teal and orange grade, sepia. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the word**; the 28 July guardrail is met by the work, her eyes on the far wall and her mouth open on a form she is testing by ear.
+  - **The books are shut.** The founders' grammars and copied texts are on the page and have to be in the room, and an open book comes back lettered; so every book is closed and flat with nothing on its cover or spine, and the manuscript, the quill and the illuminated page are negated by name. A legible spine or an open page fails on sight.
+  - **The century is the floor.** The gallery beyond the doorway curves up because the hull is a spun drum (starship-design sheet A), which no camera outside a spun hull could record; the stars, the window and the landfall world the generator reaches for on *generation ship* are negated, since the page names no hull and no world. History, so the hint rule does not bind, but the curve is kept because it places the frame without naming anything.
+  - **The stage is negated.** *Irish* and *scriptorium* draw the harp, the knotwork, the candle, the habit and the thatch, and none is on the page; the one heritage element is plain undyed knitting with no pattern, under civilian-dress principle 13. A cable-knit, a tartan, a brooch or red hair fails.
+  - **Triage:** first the stage set (a harp, knotwork, a candle, a habit, a tartan, red hair or a thatched anything fails on sight); then the books (an open page or a lettered spine fails); then the doorway (a flat gallery, a window, stars or a landscape fails; the floor must curve up); then the dress (lapels, a blouse, a bodysuit or costume fails); then the face against the readings above and against the filed Celtic Union portraits and `tove-strand.jpg`, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Gráinne Ní Chathail, a slight pale young woman with dark hair cut to the collarbone, in an undyed wool tunic and plain knitted shawl, seated at a low table of closed plain-bound books in a small panelled room aboard a generation ship, her mouth open on a word and her eyes on the far wall, one hand keeping a place in a shut book; through the doorway behind her a long dim gallery whose floor curves upward out of sight.*
+  - **Written 24 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only grainne-ni-chathail`; four variations in the first round, two rounds at most; judge each at full size on the stage set first, then the books, the doorway, the dress and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/grainne-ni-chathail.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 24 October 2026** (Opus, desktop; two variations a round, finished at strength 1, `image_alt` written from the filed frame): variation 1 (the round-walled gallery through the door; the open mouth is the prompt's own *a word*).
+
+#### Halim Teverell
+
+**What the frame is of, and what it is not.** Principal author of the
+*Veritas Report* of 2689 UCSD, who led the Concord commission's reading of
+twelve years of war-era incident records, seized logs and engineer testimony;
+born 2641, no birthplace, no earlier post; he diagnosed and did not
+prescribe. The frame is the reading, in the commission's own building as
+§ 17 drew it for Senna Okoye and Kwame Reyes-Osei (a plain high room of pale
+dressed stone and timber, a tall window onto temperate country and a river,
+no city, since the commission's seat is not on record), **a third room of
+the same house, thirteen years earlier and in spring**, so the three read as
+one Commission across a generation without the record saying any of them
+met. The records are writing surfaces and would come back lettered, so they
+are shown **sealed**: a row of closed plain dark matte casings, the same
+shape, laid in a line along a long bare table and running away from him into
+the room, each a year of the war's records closed; his hand rests on the
+nearest and his eyes are on it. The war is in the casings and nowhere else in
+frame. **What it is not**: no machine, no robot, no screen showing anything,
+no wreck, no weapon, no uniform, no flag, no seal of the Concord, no second
+person, no tribunal, since the page says what followed was an architecture
+and not a trial. **History**, exempt from the hint rule and still not ours;
+the two negations of § 17 are kept, our century's office and the record's
+present.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): the year 2688 UCSD, the last of the
+reading, so he is forty-seven; a man, since his page says *he*; a long face
+with heavy dark brows, deep lines beside the mouth, medium-brown skin, dark
+eyes, dark hair greying at the sides and worn a little long and pushed back
+off the forehead, clean-shaven, tall and a little stooped at the shoulders,
+chosen against Reyes-Osei's close-cropped grey and moustache, Okoye's twists,
+Marlow Calloway's cropped head and the rest of the filed cast, so he is
+nobody else's; South Asian heritage, read from nothing on the page and his
+to change; a plain collarless jacket of soft matte dark green-grey cloth
+with a round neck and a closure with no visible fastening, over a plain
+pale knitted shirt and plain dark trousers, Earth's dress in the § 17 idiom;
+the casings a dozen closed matte dark grey oblongs the size of a long loaf,
+seamless, lying end to end along the table; the room the commission's
+building: pale dressed stone, a high plain timber ceiling, a tall window
+with deep reveals, a long bare dark-wood table, two plain chairs; the window
+in spring, the trees in new leaf, the river high and brown-green, no
+building, road or landmark; the camera at the window end of the table, so the
+line of casings runs toward the lens and he is at its far end in the middle
+distance; the moment seated, one hand flat on the nearest casing, his head
+bent to it, the reading done and the sentence not yet written.
+
+- **`halim-teverell.jpg`** — Human, principal author of the Veritas Report, AI Governance Commission, Earth, 2688 UCSD; *the failure was not in the systems' ability to follow orders; it was in the absence of anything that could say no.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, dressed for the work and the place, nothing that invites the viewer, a reconstruction of a scene from the past: Halim Teverell, the principal author of a governance commission's report on Earth, a tall man in his late forties of South Asian heritage with medium-brown skin, a long face with heavy dark brows and deep lines beside the mouth, dark eyes, dark hair greying at the sides worn a little long and pushed back off the forehead, clean-shaven and a little stooped at the shoulders, seated at the far end of a long bare table in a plain high room, in the year 2688, in spring. The camera is at the near end of the table a little below eye height, and along the table, running away from the lens toward him, lie a dozen closed plain dark grey matte oblong casings end to end, each the size of a long loaf, seamless, with no lid, latch, label or marking, sealed records of a past that is not shown; he sits at their far end in the middle distance with one hand flat on the nearest casing and his head bent down to it, his eyes on it and not on the camera, the still face of someone who has finished reading and not yet written. He wears a plain collarless jacket of soft matte dark green-grey woven cloth with a round neck and a closure down the front with no visible fastening, only a clean seam, over a plain pale knitted shirt and plain dark trousers; no jewellery, no badge, no spectacles, no wristwatch. The room is kept, old and plain: walls of pale dressed stone, a high ceiling of plain pale timber, a tall window with deep reveals half open, the long bare table of dark wood with nothing on it but the casings, two plain chairs; nothing on the walls, no shelves. Through the window, in soft spring light: green wooded country in new leaf falling to a broad slow river running high and brown-green, meadows, no buildings, no road, no landmark, a pale sky with moving cloud. The window light falls along the table and the line of casings and across his hands and bent head, the room behind him in soft shadow. Quiet, exact, a diagnosis being weighed before it is set down. Muted palette: dark green-grey, pale stone, dark wood, dark grey casings, spring green, pale sky. Photographed, not rendered: real skin with pores, lines and the slight unevenness of a living face, cloth with a real weave and creases at the elbows, casings with a real matte surface and faint handling marks, stone and wood with their grain; a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed, muted natural colour. Negative: a typewriter, a computer, a laptop, a tablet, a keyboard, a phone, a screen, a monitor, a display, a hologram, projected light, glowing lines, a desk lamp, filing cabinets, ring binders, hard cases with latches, metal boxes with handles, briefcases, stacks of paper, folders, an open book, a pen, a quill, an inkwell, a candle, a nameplate, a flag, a seal on the wall, a crest, a portrait on the wall, a clock, a globe, spectacles, reading glasses, a wristwatch; a robot, an android, a machine with a face, a drone, a wrecked machine, smoke, damage, a weapon, a uniform, epaulettes, braid, medals, a military look, a tribunal, a bench of judges, a dock, a second person, an audience; a city skyline, skyscrapers, a recognisable landmark, roads, cars, aircraft, power lines, a flying vehicle, a habitat ring in the sky; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; visible lamp, light fitting or bulb; grime, rust, peeling paint, debris; twentieth-century business suit, necktie, lapelled jacket, waistcoat, a cardigan, a robe, science-fiction costume, glowing trim, bodysuit; flat studio backdrop, gradient background, glamour lighting, corporate headshot, posed smiling to camera. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the nearest casing**; the 28 July guardrail is met by the reading, his head bent to what is under his hand.
+  - **The records are sealed.** Twelve years of logs and testimony cannot be on the table as paper, and a hard case with a latch is today's; so each year is a seamless matte oblong with nothing on it, under the lettering rule's second move, and the latched case, the binder and the box with a handle are negated by name. A casing that comes back as a present-day equipment case, a briefcase or a lettered box fails.
+  - **History, as Okoye's and Reyes-Osei's frames are**, in the same building, so the three read as one Commission: the same stone, timber, table and window, a third season. Exempt from the hint rule; our century's office and the record's present are both negated, and so is everything the words *war*, *machine* and *report* draw: a robot, a wreck, a weapon, a uniform, a tribunal. The war is inside the casings and nowhere else.
+  - **Triage:** first the war and the machines (any weapon, uniform, robot, wreck or tribunal fails on sight); then the casings (a latch, a handle, a lid, paper or lettering fails); then the office (a computer, a cabinet, a flag or a nameplate fails); then the window (a skyline, a landmark, a road, a vehicle or a ring in the sky fails); then the face against the filed `senna-okoye.jpg` and `kwame-reyes-osei.jpg` and the readings above, so the three are three people in one Commission.
+  - **Proposed alt** (to be corrected to the filed frame): *Halim Teverell, a tall man in his forties with medium-brown skin, heavy brows and greying hair pushed back, in a dark green-grey collarless jacket, seated at the far end of a long dark wooden table in a plain pale stone room with one hand on the nearest of a line of closed dark grey oblong casings laid along the table toward the camera, a tall window beside him open onto spring trees and a river.*
+  - **Written 24 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only halim-teverell`, judged beside the filed Okoye and Reyes-Osei frames; four variations in the first round, two rounds at most; judge each at full size on the war first, then the casings, the office, the window and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/halim-teverell.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 24 October 2026** (Opus, desktop; two variations a round, finished at strength 1, `image_alt` written from the filed frame): variation 1 (flaw passed: the casings show a faint seam line, with no latch, handle or lettering).
+
+#### Pekkat
+
+**What the frame is of, and what it is not.** A Chthonari mathematician of
+the Undersong Belt who proves things in rock: in the part of the Belt where
+Pekkat works some of a burrow settlement's tuning is mathematics, a
+relationship between parts of the structure that holds, felt by anyone
+standing on it, or does not; tutor to the Federation mathematicians who come
+to stand on it; active 2826 UCSD; the settlement not named, and what it is
+tuned to the Belt's own business. The frame is a proof being struck: Pekkat
+on a tuned member of a cut chamber, body low, five legs in contact and one
+foreleg lifted mid-strike, which is the species page's own account of a
+Chthonari speaking into structure and here is the theorem being written in
+the only notation it has. **The student is out of frame.** A tutoring frame
+needs a student in contact with structure, and the page says nothing reaches
+one who is not; but the Federation student's species is not on the page, the
+one-face rule holds (Ione Marrec's cadet, § 17, is the precedent for a
+teaching frame with the taught party outside it), and a human hand or boot
+on the rock at the frame's edge would file the student as human. So the
+frame is the tutor and the rock, and the teaching is shown by what the rock
+is: **a chamber cut for proofs**, its ribs left standing from the native
+nickel-iron in different lengths and sections, since excavation is
+composition and a member is *left, not built*; the chamber is lit, dimly,
+because students who see come to it, which is the one concession in frame to
+anyone who is not Chthonari. **The body** is the species page's and
+`species-design.md`'s as the six filed frames carry it, with `tikket.jpg` and
+`tsikk.jpg` passed as references for the body only; **nothing worn**, since
+Pekkat is no Ranger and a Chthonari civilian wears nothing, which also tells
+the frame from Kettsa's at a glance. **What it is not**: no numbers, no
+chalk, no board, no written proof, no instrument, no second creature, no
+Earth insect, no mouth, no threat; no vessel, no stars, no window. **The
+century is the body and the cut chamber**, which can only be the record's.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): the carapace a cool mid-slate, a
+little bluer than Kettsa's dark slate and Akkit's pale warm slate, with the
+bronze cast confined to the fine sensory ridges along each leg, so it reads
+as a line of bronze on each limb and nowhere else; the wear a lifetime's
+standing on tuned metal and not a cutter's: the undersides of all six legs
+and the lower rim of the carapace polished smooth and even, no scuffing on
+the forelegs, no chip, the segment joints clean with only a little fine
+grit; a body a little larger than the filed six, since the page fixes no age
+and a tutor of long standing may be a large one; the posture the striking
+one, body pressed low on a rib's upper face, five legs down and the near
+foreleg raised a little with its tip just clear, the dome of the head level
+and turned along the rib and not to the camera; the chamber a cut hall of
+dark nickel-iron whose walls carry the broad shallow marks of cutting and no
+seam of manufacture, with several standing ribs left in the native metal in
+plainly different lengths and cross-sections running from floor to the
+unseen ceiling, Pekkat on the nearest, the others falling away into the dark
+behind; dim, even, warm amber light from an unseen source, the Belt's colour
+in the filed `akkit.jpg`, the far ribs barely lit; no made object in frame
+at all; the only figure.
+
+- **`pekkat.jpg`** — Chthonari, mathematician of the Undersong, tutor to visiting Federation mathematicians, the Undersong Belt; *if the result survives every retuning, it was a theorem, and the rock was only the way it was written.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, a close frame: the near foreleg and the front edge of the carapace of Pekkat, a Chthonari, resting on the upper face of a standing rib of dark cut nickel-iron, the rest of the body out of frame. The carapace edge is low, segmented, hard, dry chitin in a cool mid-slate, held a finger's width above the metal: a dull mineral surface like weathered slate or old horn, finely pitted, with tiny scratches and worn patches from years in cut tunnels, no gloss and no soft give. What the frame is about is the being's sensing organs, which no Earth animal has: along the outer face of every segment of the leg runs a sensory ridge, and the same ridge runs along the whole lower rim of the carapace where it faces the metal. Each ridge is living tissue growing out of the chitin, not a stripe on it: a raised line of small, close-set, slightly domed organs like a row of tiny beads, each bead a little translucent, warm bronze-brown deepening to dark at its base where it sits in a groove in the shell, each catching a small point of the amber light, so the ridge reads as a row of organs at this distance and never as trim, paint or inlay. The foreleg is jointed in three segments of equal kind, each segment narrowing into the joint; its tip is blunt, closed and plain, the same slate chitin as the leg, no claw, no hook, no node, no swelling, and it is lifted a little, just clear of the rib, as if about to touch it; the undersides of the leg and the carapace rim are polished smooth and even by a lifetime of standing on metal. Nothing is worn on the body, nothing is carried, and no head is in frame. The rib is native dark metal with the broad shallow marks of cutting and no seam, panel or rivet; behind it, soft and out of focus, other ribs of plainly different lengths fall away into darkness. Dim, even, warm amber light from an unseen source. Quiet, still, deliberate, faintly uncanny and entirely unthreatening. Palette: cool slate chitin, bronze sensory ridges, dark nickel-iron, warm amber light. Photographed, not rendered: a real camera close to the rib, real hard chitin with pitting, scratches and fine dust in the joints and grooves, real cut metal with tool marks, high-ISO grain heavier in the shadows, a fast lens near wide open with shallow depth of field so the far ribs fall soft, a touch under-exposed, natural colour, the small untidy imperfections a real photograph keeps. Negative: a head, a face, eyes, a mouth, mandibles, antennae, an Earth beetle, a woodlouse, a cockroach, an ant, a spider, a crab, a lobster, a shrimp, an insect leg photographed close, a claw, pincers, hairs, bristles, spines, a hand, fingers, a human, a boot, a second creature; a shell, armour, plates bolted on, a harness, straps, a tab, a badge, lettering on the body; a tool, an instrument, a tuning fork, a hammer; readable text, numerals, symbols, diagrams, chalk, a board, signage, written characters of any script; screens, displays, holograms, glowing trim, light strips, a lit indicator, cables, pipework; a visible lamp or light fitting; a window, stars, a planet, a spacecraft, lens flare; rough rock, a cave, stone, concrete, organ pipes, a cathedral, girders, riveted panels, welded seams, conduit, rust, debris; weapons; a studio backdrop, studio lighting, a specimen on a plinth, a museum display. Render negatives: 3D render, CGI, octane render, game asset, animated film still, creature concept art, design sheet, a scale model, a figurine, a toy, a rubber or plastic model, silicone, latex, soft or squashy surfaces, painted stripes, gold or bronze paint, metallic trim, inlay, a bronze sculpture, cast metal, clay, plasticine, resin, ceramic, plastic sheen, a wet or glossy surface, airbrushed, over-smooth surfaces, glossy concept art. Landscape orientation.
+  - **Attention is the rib**; a Chthonari has no face to turn to a camera, and the raised foreleg is the proof being given.
+  - **The body, not the person.** The two references are for the people's body alone, and the sentence says so; a variation that returns Tikket's or Tsikk's frame, their bracket or dock ring, Kettsa's shell or Akkit's cutter's wear fails the identity rule, and one that drifts into the crouching humanoid, the toothed mouth, the woodlouse or the Earth beetle fails on sight. Pekkat is told from the filed six by the bluer slate, the bronze confined to the ridges and the even polish of a life standing still on tuned metal.
+  - **The student stays out of frame**, by the one-face rule and because the page gives the Federation student no species; a hand, a boot or a figure in the background files the student and fails. The teaching is the chamber: ribs of plainly different lengths and sections left standing in native metal, which is the Undersong page's *excavation as composition*. The organ pipes and the cathedral that *ribs* and *resonance* draw are negated by name.
+  - **The proof is struck, not written.** Numbers, symbols, chalk and a board are the generator's mathematics and are negated; the page says the record does not translate Pekkat's proofs into written mathematics, and neither does the picture. Any legible figure fails.
+  - **The century is the body and the hall.** A Chthonari can only be the record's, and a hall cut with no seam of manufacture is the Belt's; nothing made is in frame, so the frame rests on the audit's (A) and says so. Girders, rivets, conduit, rough rock and a cave are negated as in § 24.
+  - **Triage:** first the body (any humanoid, upright, faced, mouthed, woodlouse or Earth-insect close-up fails); then the bare carapace (a shell, plates, a tab, a harness or anything carried fails); then the second figure (a human, a hand, a boot or another Chthonari fails); then the mathematics (any numeral, symbol or board fails); then the place and the century (a lit indicator, a window, stars, a vessel, girders, rivets, rough rock, organ pipes or a render look fails); then identity against the six filed Chthonari frames (their tone and wear, or their setting, fails).
+  - **Proposed alt** (to be corrected to the filed frame): *Pekkat, a small six-legged Chthonari with a cool slate carapace lined with bronze along each leg and polished smooth beneath, nothing worn on it, pressed low along the top of a standing rib of dark cut nickel-iron with one foreleg lifted mid-strike, the dome of the head turned along the rib, in a dim amber-lit hall where other ribs of different lengths fall away into darkness.*
+  - **Written 24 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only pekkat` (the entry carries the two filed Chthonari frames as references, so the script sends them); four variations in the first round, two rounds at most; judge each at full size on the body first, then the bare carapace, the second figure, the mathematics, the place and identity; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/pekkat.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Not filed.** Two rounds of two, 24 October 2026 (Opus, desktop), all four failed on the body: an Earth beetle or tick on jointed legs with a render look, and round 1 variation 1 added girders. The page stays bare; the next attempt needs a body revision under `people-body-design` against the six filed Chthonari frames, not another roll.
+  - **Edited from a filed frame, 26 October 2026** (Opus, desktop), at Dermot's word: `tikket.jpg` given to the generator with an instruction to keep the body and change the individual (bluer slate, bronze ridges), the pose (pressed along a nickel-iron rib, a foreleg lifted) and the hall. Four variations; all kept the beetle but gave it a face-like head and a toy-model surface, so none passed. Not filed; the page stays bare. The edit instruction is kept with the run in `image-prompts.md`.
+  - **Blockout attempts, 28 October 2026** (Opus, desktop), the Vaurel route, at Dermot's *"Pekkat — try the blockout route"*: `scripts/blockouts/pekkat.py` (Blender 5.2, Cycles, 1600×900) built the body on an inclined rib of native nickel-iron, seen from behind and above at a person's eye height, the dome low and turned away up the rib so no face could be drawn on it, five legs clasping the rib's two edges and the near foreleg raised; then gemini-3.1-flash-image at 2K, an image edit of the render, three rounds of four. **No face appeared in any of the twelve frames**, the first time for this body; every frame failed earlier, on the nearest Earth thing and the model:
+    - **Round 1** (legs as cylinders with ball joints, the instruction to keep every shape exactly): a slate-blue **beetle figurine**, cast or ceramic, its legs smooth tubes ending in knobs. Not filed.
+    - **Round 2** (same render; the instruction now said the grey shapes were only a guide and asked for living jointed limbs): the edit kept the tubes regardless, and the body read as a **rubber or leather beetle toy**. Not filed.
+    - **Round 3** (the blockout's legs rebuilt as tapering segments that narrow into each joint; round 2's instruction, below): the body came nearer to chitin, but at thumbnail it is still **an Earth beetle or woodlouse**, a model on a stand: the far legs short pegs, the plates leathery, the ribs reading as card, nothing in frame to give the size. Variation 1 is the nearest; not filed.
+  - **The finding.** The blockout fixed the head (no face in twelve frames) and the pose, and the edit holds the blockout's geometry so closely that its parts come back as a model's parts. The remaining failure is the silhouette itself: the record's body is *"insect-like"* (the species page) and *"beetle-like"* (this entry's prompt), and the six filed Chthonari frames are beetles, so a frame of this body that passes the nearest-Earth-thing rung needs a decision on the body, under `people-body-design`, before another round: either the filed six's beetle stands as the people's look and Pekkat is judged against them (the face and the toy surface then being the only failures), or the body gets what no Earth beetle has in silhouette. The page stays bare.
+  - **Prompt revised for the one fundamental difference, 29 October 2026, round 1** (Opus, at Dermot's *"Yes, option A"*, under the Earth-creature convention in *Conventions*): the frame closes on the near foreleg and the carapace rim with the rest of the body and the head out of frame, the people's vibration-sensing organs (`src/lore/chthonari.md`: *distributed along each limb and the lower carapace*) shown as the bronze sensory ridges this entry already named, made prominent, and no references sent, since the 26 and 28 October rounds came back as models. *Strike* left out of the positive text for the filter. The 24 October prompt is in this file's history.
+  - **Filed 29 October 2026** (Opus, desktop), two rounds of four on the revised prompt above, no references. **Round 1:** the bronze ridges appeared on every leg and the carapace rim, but at 100% they read as a painted stripe on a soft rubber model, and at sheet size the legs read as a crab's; none filed. **Round 2** (only the surface and the ridges changed: hard, dry, pitted chitin; each ridge a row of small translucent domed organs set in a groove, with paint, trim, silicone and cast metal negated): the organs read as organs in all four. Variation 2 was still rubbery at 100%, variation 1's tip leaned toward a pincer and variation 3's carapace toward a tortoise; **variation 4 filed** at Dermot's *"File variation 4"*, through `import-image.ps1 -MaxEdge 1200` at finish strength 1. The overall shape still recalls a woodlouse with a crab's leg; it passes the Earth-animal rung by the one fundamental difference, which is prominent at portrait size. The prompt of record above is round 2's, verbatim. First filing under the Earth-creature convention.
+  - **Edit instruction, round 3** (sent verbatim with the round-3 render):
+    > Turn this rough grey render into a documentary photograph of a living being, taken by a real camera inside the hall. Keep the camera, the composition, the ribs, the light and the being's pose, size, outline and leg positions; the grey shapes are only a guide, and the being is not a sculpture, a casting or a figurine. The being is about half a metre long, the size of a small dog, lying low on the upper face of the inclined metal rib, seen from behind and above: a broad, low body of overlapping living plates; at its far end, away from the camera, the head is a low, smooth, rounded dome that runs on from the first plate with only a seam, entirely featureless, turned up along the rib and away from the camera. Six stout legs of equal kind: rebuild each one as a living jointed limb, three tapering segments of hard chitin with tight plated joints where they bend, a little uneven in thickness, never smooth tubes and never balls at the joints; five clasp the two edges of the rib from both sides, their ends pressed against its faces; the near front leg is raised and bent, its end held just clear of the metal ahead, caught in the moment before it strikes. Every leg ends blunt and closed, tapering to a plain rounded end in the same chitin, with no claw, no hook, no knob, no ball, no swelling. Do not add a face, eyes, eye spots, a mouth, mandibles, jaws, antennae, feelers, wings, hair or spines, and do not add or remove a leg. Nothing about it may read as an Earth beetle, a tick, a woodlouse, a cockroach, a spider, a crab, a turtle, a toy, an ornament or a cast-iron model. The chitin is that of an old living body: a cool mid-slate a little blue, matte with an uneven waxy sheen, fine pits and hairline scratches, faint dust in the seams between plates, the plates' edges worn paler, the undersides of the legs and the lower rim polished smooth by a lifetime of standing on metal, a fine line of bronze along the ridge of each leg and nowhere else; nothing worn, nothing carried, no mark. The rib is a member of dark native nickel-iron left standing when the hall was cut, its faces bearing broad shallow cutting marks and fine grit, no seam, rivet, bolt or panel; the other ribs, each a plainly different thickness and slope, fall away into darkness. Light: one hard warm amber light from an unseen source above and to one side, throwing a crisp shadow of the body and legs across the rib, little fill. A camera at a person's eye height a metre and a half away, deep focus, so it reads as a real full-size hall and never as a miniature, a diorama or a product shot; a touch under-exposed, high-ISO grain heavier in the shadows, slight softness in the corners, natural colour. Nothing else in the hall: no person, no hand, no tool, no lamp, no window, no writing, numerals or symbols anywhere. It must look photographed, not rendered: no CGI, no clay, no plasticine, no plastic, ceramic or metal sheen on the body, no smooth uniform tubes. 16:9 landscape.
+
+#### Vaurel
+
+**What the frame is of, and what it is not.** A Cerebraun philosopher of
+evidence who teaches the Hegemony's survey classifiers one question, *what
+has this reading survived*, answers in three parts each carrying its own
+grade, and grades claims without arguing for them; of the home cluster, the
+world not named, no age given, active 2826 UCSD; the record holds the
+teaching filings through the Hegemony data exchange, in translation. The
+frame is the question being put: Vaurel alone at a low broad bare teaching
+surface in a plain room of the survey service, with **one small sealed
+sample on the surface**, a reading before its grade, two upper limbs laid
+either side of it and a third raised and paused, which is the posture of a
+question in a body with no face; the fourth upper limb along the body. **The
+body** is the species page's and § 13's point for point, since the body is
+the people's and not Sohrel's, with `sohrel.jpg` passed as a reference for
+the body plan only as § 14 did for Tavesh; **nine centres, one person, one
+figure**, as the page's own rendering note says. **Nothing worn and no mark
+of office**, which is the civilian-dress default for the Cerebraun, and **no
+display**, since the formal display-language is reserved and a generator
+asked for it draws neon; the skin is one quiet tone at rest. **The room is
+windowless**, on Mireille Achterberg's precedent (§ 17) for a page that
+places a person nowhere: a window would assert a sky, an air and a world the
+record withholds. **What it is not**: no students in frame (the one-face
+rule), no human, no classroom, no board, no screen, no instrument bank, no
+Earth cephalopod, no Hegemony emblem, no mark of rank. **The century is the
+body and the room**, as in §§ 13 and 14.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): the resting tone a dull warm
+sand-grey, one tone, a third resting tone beside Sohrel's slate-violet and
+Tavesh's grey-olive, since civilian-dress open item 3 (ruled A) makes the
+tone individual and ties it to nothing; the body a little larger than
+Sohrel's and more creased at the limb bends, an old person's skin, since
+the page gives Vaurel a teacher's standing;
+the posture raised on the four lower limbs rather than resting on them, the
+body held clear of a low broad platform, which is how this frame is told
+from Sohrel's seated desk and Tavesh's crouch at an instrument; the sample
+a single small smooth matte dark-grey sealed capsule the size of a fist,
+lying on the bare surface between the two laid limbs, the only made thing
+in frame besides the surface, no light on it; the teaching surface low,
+broad, bare and of matte pale composite, shaped to the body, no screen, no
+recess; the room plain, kept and seamless with rounded coving, a wide low
+doorway behind giving the scale, dark, and no window; soft even light from a
+concealed slot overhead, a little warmer than the Halyx office's; the only
+figure.
+
+- **`vaurel.jpg`** — Cerebraun, philosopher of evidence, teacher of classifiers, Cerebraun Hegemony survey service; *the grade is a statement about the reading's history, not about the world.*
+  References: `src/images/characters/sohrel.jpg`
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Vaurel, a Cerebraun teacher of the Cerebraun Hegemony's survey service, a being from another world and not an Earth animal of any kind, at a low broad teaching surface in a plain windowless room on a Hegemony world, in the year 2826. The body is soft and boneless, a little more than the bulk of a seated adult human, low and broad, with an upper side and an underside and no front, the same from any side: no head anywhere, no neck, no face, no mouth, no pair of large eyes, only a low rounded central body from which eight limbs emerge in two tiers of four. The reference image shows another Cerebraun, Sohrel: take from it only the species' body plan (the soft headless body, the limbs that are uniform tubes ending in blunt rounded tips with no fingers, the small eyes along the limbs, the dry matte skin), and nothing else, not its colour, size, pose, desk or room. The lower four limbs are short, broad and load-bearing, and here they are braced so that the body is held clear of the low broad platform it stands on rather than resting on it; the upper four are longer and freer, the working limbs, smooth along their whole length with no suckers, no hooks and no tapering to a fine point, their inner surfaces the same skin as the rest: two of them lie along the bare teaching surface, one either side of a single small smooth matte dark-grey sealed capsule the size of a fist that lies on the surface between them; a third upper limb is raised above the capsule and paused, bent, its blunt tip a hand's breadth over it, the posture of a question being put; the fourth rests along the body. Along each limb, at intervals, sit small dark matte eyes flush with the skin, several to a limb, each no larger than a fingertip, none in pairs, easy to miss at first glance, so that the body sees from its limbs and has no eyes to turn toward the camera. The whole integument is dry, matte and finely grained, like living tissue and nothing wet, with deeper creases where the limbs bend than a young body would have, dust-dry under the light, one quiet uniform dull warm sand-grey across the entire body with no pattern, no patch and no glow. The teaching surface is low, broad and bare, of matte pale composite shaped to the body, with no screen, no glass and no recess, and the capsule is the only object on it; the room is plain, kept and still: smooth seamless walls meeting the floor in rounded coving, a wide low doorway behind, dark, giving the scale, no window, nothing on the walls. Soft, even, slightly warm light from a concealed slot overhead, the surface, the capsule and the upper limbs lit, the room's corners in shadow. Quiet, exact, a reading waiting for its grade. Muted palette: sand-grey, pale composite, dark grey capsule, warm grey shadow. Photographed, not rendered: real dry skin with grain, creases and small unevenness, composite with its seams and small honest marks of use; a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain heavier in the shadows, a touch under-exposed, muted natural colour. Negative: octopus, squid, cuttlefish, cephalopod, tentacles, tentacles with suckers, suckers, beak, siphon, mantle, fins, ink, kraken, Cthulhu, sea creature, sea monster, alien octopus, wet skin, slime, gloss, glistening, water, tank, aquarium, underwater; humanoid, human figure, human silhouette, person, face, head, neck, paired eyes, two large eyes, mouth, arms, legs, hands, fingers, fingertips, knuckles, kneeling human legs, human back or shoulders, human skin; a second Cerebraun, students, a class, rows of desks, a lecture hall, a blackboard, a whiteboard, chalk; glowing skin, bioluminescence, light-up patterns, neon, stripes, spots, iridescence, violet skin, olive skin, node or bulb at the tip of a limb; clothing, robe, harness, badge, sash, jewellery, an emblem, a seal, a hexagon; screens, monitors, displays, consoles, keyboards, dials, gauges, holograms, tablets, a lit capsule, a glowing object, a desk lamp, office chair, cables, wires, pipework, paper, folders, pens, books, specimen jars, glassware, a microscope; a window, a viewport, a sky, stars, a planet, a landscape; readable text, lettering, numerals, labels, signage or written characters of any script anywhere in frame; weapons; flat studio backdrop, gradient background, glamour lighting, posed to camera. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, creature design, concept art, clay or plasticine sculpture, plush toy, rubber suit, plastic sheen, airbrushed, over-smooth surfaces, waxy skin. Landscape orientation.
+  - **Attention is the capsule.** A body with no front and no paired eyes has no gaze to turn off-frame; the 28 July guardrail is met by the work, two limbs either side of the sample and a third raised over it.
+  - **A unique face.** Sohrel's frame is a slate-violet body seated at a desk at night with a warmer patch beneath it; Tavesh's a smaller grey-olive body crouched at an instrument with all four upper limbs working; this is a larger, older sand-grey body held up on its lower limbs in even daylight at a bare surface with one object on it. A variation that reads as either filed frame re-lit fails the identity rule, and the two filed tones are negated by name.
+  - **The display stays quiet**, for § 13's reason: the formal display-language is reserved, nothing on the page gives Vaurel a display in this moment, and a generator asked for one draws neon. One tone, no patch, no glow.
+  - **The room is windowless** because the page names no world and the record has not established what air the Cerebraun would choose; a window, a sky or a landscape asserts a place and fails. With nothing made in frame but the surface and the capsule, the frame rests on the audit's (A), and the body is its century.
+  - **Triage:** first the Earth animal (a head, a pair of eyes, suckers, a wet gloss or a node at a limb's tip fails); then the second figure (a student, a class, a human or a second Cerebraun fails); then identity against `sohrel.jpg` and `tavesh.jpg` (their tone, pose or room fails); then the window and the furniture (a sky, a screen, a board, glassware or a lit capsule fails); then the display (any pattern or glow fails).
+  - **Proposed alt** (to be corrected to the filed frame): *Vaurel at a low broad bare pale surface in a plain windowless room: a soft, headless sand-grey body held up on four short lower limbs, two smooth upper limbs laid either side of a single small dark sealed capsule on the surface and a third raised and bent above it, small dark eyes set along the limbs, in even soft light.*
+  - **Written 24 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only vaurel` (the entry carries the filed Sohrel frame as a reference, so the script sends it); four variations in the first round, two rounds at most; judge each at full size on the Earth animal first, then the second figure, identity, the window and the display; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/vaurel.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Not filed.** Two rounds, 24 October 2026 (Opus, desktop): three frames, all failed (one round 2 request was refused by the provider's content filter). Each is a clay-render body with a head-like swelling at the tip of one upper limb, which fails the Earth-animal test first. The page stays bare; the next attempt needs the limb tips given explicitly blunt and the surface photographic, Opus work under `people-body-design`.
+  - **Edited from a filed frame, 26 October 2026** (Opus, desktop), at Dermot's word: `sohrel.jpg` with an instruction to keep the body and make a larger, older sand-grey individual at a bare surface with one capsule, in a windowless room. Four variations kept the body and the room right, but every raised upper limb ended in a pinkish swelling, the failure that stopped the first two rounds. Variation 1 is the near miss; one further edit of its limb tip is the next step. Not filed.
+  - **Further edits, 26 October 2026** (Opus, desktop), at Dermot's word: a limb-tip fix on the round-3 edit (the tip came right, but the frame kept Sohrel's pose and desk and so failed the identity rule), then an edit asking the body to stand on its four lower limbs (it stood, but as an elephant, the Vhen failure). His question the same day, *"Do the Cerebraun look a bit clumsy out of their own environment?"*, found the cause: the record carries the body on its four short lower limbs, and every generated Cerebraun, filed ones included, slumps like an octopus out of water.
+  - **Filed 26 October 2026 by the 3D pipeline** (Opus, desktop), at Dermot's *"Yes: install Blender, script a blockout of Vaurel standing at the capsule from the design notes, and turn it into a photograph with a Gemini edit."* A grey blockout built from the *Cerebraun* body design by `scripts/blockouts/vaurel.py` (Blender 5.2, Cycles), rendered, then sent to gemini-3.1-flash-image with the instruction below; four variations, all of which kept the body. Dermot chose variation 3, cropped to bring the body up in the frame (*"File Vaurel photo 3, cropped"*), filed at strength 1. The first Cerebraun portrait standing as the design says.
+  - **Filed for now.** Dermot, verbatim: *"It does look a bit like a plasticine model but it will do for now."* The body is right; the surface is not yet a photograph. The next pass, when one is wanted, is a second edit with harder directional light and a finer, drier skin grain, or surface detail added in Blender before the photograph step; the filed frame is then superseded, not overwritten.
+  - **Edit instruction of record** (sent verbatim with the blockout render):
+    > Turn this rough grey clay render into a documentary photograph taken by a camera in the room, keeping every shape exactly where it is. The being keeps this exact body plan: a low, broad, headless body with no front, resting on four short broad lower limbs that spread onto the floor; two longer upper limbs lying on the floor either side of the small dark capsule; one upper limb raised and bent above the capsule; one more lying along the floor behind. Do not add a head, a face, a neck, a trunk, tusks, ears, feet, toes or nails, and do not change the number, length or position of any limb. Every limb ends blunt and rounded in the same skin. Make the skin real: dry, matte, finely grained like soft leather, one even muted sand-grey across the whole body, with faint natural variation, fine creases where the limbs bend, and no gloss, no wetness, no suckers. The small dark beads become small dark eyes set flush into the skin along the limbs, several to a limb, never paired into a face. The capsule becomes a small dark sealed metal capsule. The room becomes a real plain windowless room of pale matte stone with soft even light, slightly under-exposed, with high-ISO grain, a fast lens with shallow depth of field and slight softness at the corners. Nothing else in the room, no writing, no lamp. It must look photographed, not rendered: no CGI, no clay, no plastic sheen. 16:9 landscape.
+  - **Superseded 27 October 2026 by `vaurel-2.jpg`**, the entry below, at Dermot's *"File Vaurel C (round 4, take 3), superseding the filed frame"*. The file was removed from `src/images/characters/` because the validator fails on an unreferenced image; this entry stays as the record of the first filed frame, and git keeps its bytes.
+
+- **`vaurel-2.jpg`** — the second pass on Vaurel's portrait, from a second blockout. Dermot read the first filed frame as *"a child's model of a Cerebraun"* (27 October 2026, after his *"a bit like a plasticine model"* of the 26th) and asked for *"surface detail and a teaching surface and doorway for scale in Blender, then a fresh Gemini edit with harder light"*.
+  References: the blockout render only (`scripts/blockouts/vaurel-2.py`, Blender 5.2, Cycles, 1600×900).
+  - **Why the first frame read as a toy**, three causes, each fixed in the geometry rather than left to the edit: nothing in frame gave the scale (now the low teaching surface the laid limbs rest on, and a wide low dark doorway behind); soft light from everywhere cast no shadow (now one narrow hard slot overhead and to one side, little fill); every limb was the same even tube with bead eyes (now limbs of unequal girth, a grain and creases in the skin material, and eyes cast onto the body's surface so none floats).
+  - **Four rounds, 27 October 2026** (Opus, desktop), gemini-3.1-flash-image at 2K, four variations each:
+    - **Round 1** kept the body but drew it as **fingers on a slab**: the four upper limbs left one ridge and lay side by side. The shallow depth of field asked for in the instruction made the room a **miniature diorama**, the tilt-shift look. Not filed.
+    - **Round 2**: the limbs spread from opposite flanks and the instruction asked for deep focus at standing eye height. Skin and room came right, but a low side view made the body a **headless crouching human torso** (an earlier camera try had already read as a reclining torso). Not filed.
+    - **Round 3**: the body made **a wide low disc, clearly wider than tall**, and the instruction refused a spider, a crab and an octopus by name. The best take had a real stone room and a full-size doorway, but Dermot asked *"Is Vaurel's top limb fully attached?"*: its root began just above the disc's top surface, so the edit drew it as a tube laid on the back. Not filed.
+    - **Round 4**: the raised limb rooted inside the body through a broad flared base, and the instruction asked for *"a limb and never a neck"*. One of four variations timed out at the provider. **Variation 3 filed**, chosen by Dermot from a labelled sheet beside the first frame and two other takes.
+  - **Flaws named at the choice and passed**: the limb tips are a little darker than the skin (a faint echo of the pinkish swelling that stopped the first rounds of 24 October); the raised limb's root carries a crease like a collar; and a lump at the front of the body with an eye on it reads faintly as a snout. Filed through `import-image.ps1 -MaxEdge 1200` at strength 1.
+  - **Edit instruction of record** (sent verbatim with the round-4 blockout render):
+    > Turn this rough grey render into a documentary photograph taken by a camera in the room, keeping every shape exactly where it is. The being keeps this exact body plan: a headless body shaped like a wide low disc, much wider than it is tall, with no front, standing on four short broad lower limbs that spread onto the floor; two longer upper limbs that leave the body from opposite flanks and curve round onto the low pale teaching surface either side of the small dark capsule, wide apart like arms, never side by side like fingers; one upper limb raised and bent above the capsule, growing out of the upper side of the body through a broad, deeply creased root in one continuous skin, plainly part of the body and not resting on it, a limb and never a neck; one more lying along the floor behind. Nothing about the body may read as a hand, fingers, a human torso, hips, a spider, a crab or an octopus: the limbs are thick soft boneless tubes with no joints and no claws. Do not add a head, a face, a neck, a trunk, tusks, ears, feet, toes or nails, and do not change the number, length or position of any limb. Every limb ends blunt and rounded in the same skin. The being is large: the low surface is knee height to an adult human and the dark doorway behind is a wide, low opening into an unlit space; keep both, at this size, so the scale reads. Make the skin of an old, living body: dry, matte, coarse-grained like weathered hide, one muted warm sand-grey with faint uneven mottling, deep creases and folds where each limb bends and where it leaves the body, slight sag under the body's own weight, limbs not all the same thickness, no gloss, no wetness, no suckers. The small dark beads become small dark eyes set flush into the skin along the limbs, each with a thin rim of creased skin, never paired into a face. The capsule becomes a small dark sealed metal capsule with fine scuffs. The surface becomes matte pale composite with worn edges and small honest marks of use; the room becomes real plain windowless pale stone with rounded coving. Light: one hard, narrow slot of light from overhead and to one side, so the body casts a crisp dark shadow across the surface and the floor, the creases are raked by it, and the far side of the body falls into deep shadow; little fill, the room's corners dark. Slightly under-exposed, high-ISO grain heavier in the shadows, a wide lens at standing eye height with deep focus, everything from the surface to the doorway sharp, so it reads as a real full-size room and never as a miniature, a diorama or a model set, muted natural colour. Nothing else in the room, no writing, no lamp. It must look photographed, not rendered: no CGI, no clay, no plasticine, no toy, no plastic sheen, no smooth uniform tubes. 16:9 landscape.
+
+#### Ines Abara
+
+**The line the page draws, and how this entry reads it.** Her page holds one
+sentence of hers and says *the record holds her only as a quoted author,
+never as a scene*. Read as this entry reads it (Fable's reading, flagged in
+the report for Opus and for Dermot): a *scene* is an event, an action or an
+exchange, and the page refuses to put her in one; a still portrait with no
+event, no action and no other person is a likeness and not a scene, and the
+7 October rule owes her page one because her species is stated. If that
+reading is wrong and the line is meant to cover any picture at all, the
+answer is to leave the page bare and strike this entry, which is why this
+sub-entry is written to be struck whole. So the frame is **a still portrait
+and nothing else**: a woman alone, seated, at rest, not working, in a plain
+room on Earth in the 2140s CE, her face turned to the light of a window and
+not to the camera, her hands still in her lap. No desk, no paper, no
+instrument, no certificate, no hull, no coupling, no second person, no
+coast, no flood, no city, since the climate-crisis years and the coastal
+fragmentation events are on her page as the decades she worked through and
+the frame will not depict them. **History, in the century nearest our own**,
+which is the one period where the generator's default is nearly right and
+therefore the one where it is most dangerous: the frame must read as
+neither the 21st century nor the 29th, so the present-day room and its
+objects (a phone, a laptop, spectacles, a printed garment, a radiator, a
+light switch) are negated by name, and the room is kept plain enough to
+belong to no decade.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): the year 2143 CE (2343 UCSD), the
+years of the consolidation in which her sentence was quoted, so she is
+forty-five; a woman, since her page says *her*; a round full face with
+heavy-lidded dark eyes, a broad nose, a small mouth held closed, deep brown
+skin, black hair cut very close to the scalp and greying at the temples, a
+broad strong build, fit, of middle height, chosen against the Okafor sisters'
+close natural hair, Senna Okoye's twists, Winifred Adebayo's tall spareness
+and the filed brown-skinned cast, so she is nobody else's; Afro-Portuguese
+heritage, read from her two names and his to change; a plain long-sleeved
+dress of soft matte dark blue cloth with a high round neck and no visible
+fastening, falling loose from the shoulder, long sleeves to the wrist, plain
+and covered, nothing on it printed, no jewellery, no spectacles; the room a
+plain pale-walled room with a timber floor, a plain wooden chair, a tall
+window with plain deep reveals and no curtain or blind, nothing on the
+walls, no other furniture; through the window flat grey daylight and a pale
+overcast sky, nothing else, no ground, no sea, no building; the camera a
+little to one side and below eye height, three-quarters on; the light the
+window's only, soft and grey across her face and hands; the moment her face
+turned to the window, her eyes on the light, hands resting one over the other
+in her lap, still.
+
+- **`ines-abara.jpg`** — Human, philosopher of measurement, United Space Industry Standards, Earth, 2143 CE (2343 UCSD); *a certificate that does not say where it holds says that it holds everywhere, and nothing does.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, a still portrait at rest, never posed to camera, nothing that invites the viewer, a reconstruction of a likeness from the past: Ines Abara, a philosopher of measurement, a woman of forty-five of Afro-Portuguese heritage with deep brown skin, a round full face, heavy-lidded dark eyes, a broad nose and a small mouth held closed, black hair cut very close to the scalp and greying at the temples, of middle height and a broad strong build, seated alone on a plain wooden chair in a plain room on Earth in the middle of the twenty-second century, at rest. She sits three-quarters on to the camera with her face turned away from it toward a tall window at one side, her eyes on the grey light and not on the lens, her hands resting still in her lap one over the other, doing nothing; no event, no action, no one else, the still composed face of someone thinking and not being watched. She wears a plain long-sleeved dress of soft matte dark blue woven cloth with a high round neck and no visible fastening, falling loose from the shoulder to below the knee, the sleeves to the wrist, nothing printed on it; no jewellery, no spectacles, no wristwatch. The room is plain and kept: pale plain plastered walls with nothing on them, a plain timber floor, the one wooden chair, a tall window with plain deep reveals and no curtain, blind or shutter, no other furniture at all. Through the window only flat grey daylight and a pale overcast sky, no ground, no sea, no building, no tree. The window's light falls soft and grey across the side of her face, her shoulder and her hands, the far side of the room in soft shadow. Quiet, exact, a person and the light. Muted palette: dark blue cloth, deep brown skin, pale plaster, grey window light. Photographed, not rendered: real skin with pores, fine lines and the slight unevenness of a living face, cloth with a real weave and creases at the elbow and lap, plaster with its faint unevenness, timber with its grain; a moderate lens with slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the window holds, muted natural colour. Negative: a desk, a table, paper, documents, a certificate, a book, a pen, a laptop, a computer, a tablet, a phone, a screen, a monitor, a display, a hologram, glowing lines, a radiator, a light switch, a wall socket, a light fitting, a lamp, a clock, a plant, a picture on the wall, a mirror, curtains, blinds, a sofa, a cushion; a coastline, a flood, the sea, waves, a ruined building, a city skyline, a skyscraper, a street, a car, a road, a landmark, a tree, a garden, a habitat ring in the sky, a spacecraft; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; a second person, a child, a crowd; a business suit, a blazer, lapels, a necktie, a blouse with buttons, a T-shirt, a hoodie, jeans, a printed fabric, African print with a bold pattern, a headwrap, a scarf, a low neckline, a sleeveless dress, bare arms, science-fiction costume, glowing trim, bodysuit, a uniform; a face turned to the camera, eye contact, a smile, a pose, a hand under the chin; make-up, lipstick, earrings; grime, dust, peeling paint, neglect; flat studio backdrop, gradient background, glamour lighting, beauty lighting, corporate headshot, teal and orange grade, sepia. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the light, and there is no work.** Every other entry in this file meets the 28 July guardrail by the work; this one meets it by rest, her face turned to the window and her hands still, because her page allows her a likeness and not a scene. A desk, a sheet, an instrument or any action fails the page, not only the picture.
+  - **Never as a scene.** No event, no action, no second person, no coast and no city: the decades on her page are not depicted, and the window gives light and nothing else. A variation that puts anything in the window or anything in her hands fails on sight.
+  - **The century nearest ours.** History, so the hint rule does not bind; but the 2140s CE are where the generator's present-day default is closest to right, so the frame is kept to a plain room, a plain dress and grey light that belong to no decade, and the present-day room's furniture and the present-day wardrobe are negated by name. Anything that dates the frame to our own years fails, and so does anything that pulls it forward to the 29th.
+  - **Triage:** first the scene (any action, object in hand, second person, coast or city fails); then the century (a phone, a laptop, spectacles, a radiator, a switch, jeans or a printed top fails); then the dress and the modesty bar (a low neckline, bare arms, a print or a headwrap fails); then the face against the readings above and against the filed `senna-okoye.jpg`, `winifred-adebayo.jpg` and the Okafor sisters' frames, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Ines Abara, a broad-built woman in her forties with deep brown skin and very short greying hair, in a plain high-necked dark blue dress, seated alone on a wooden chair in a bare pale room, her face turned toward a tall window of flat grey daylight and her hands resting still in her lap.*
+  - **Written 24 October 2026** (Fable); not generated. **If Dermot reads *never as a scene* to cover a still likeness, strike this sub-entry whole and leave the page bare; the page is then complete without an image, not pending.**
+  - **Desktop step** (only if the reading above stands): `node scripts/image-prompts.js --generate --only ines-abara`; four variations in the first round, two rounds at most; judge each at full size on the scene first, then the century, the dress and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/ines-abara.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 24 October 2026** (Opus, desktop; two variations a round, finished at strength 1, `image_alt` written from the filed frame): variation 1.
+
+#### Corvin Ashdale
+
+**What the frame is of, and what it is not.** An Imperium-period fold
+theorist (2560–2627 UCSD) under contract to one of the Inner System's legacy
+shipyard families, the holding the Halvern Combine descends from; worked on
+in-system fold staging, treating the gradient at a staging site as the
+variable that decides whether an aperture can be held; proved that a scaffold
+of his generation's kind could not hold a fold between stars; the proof filed
+as commercial confidence; no birthplace, no place of death. The proof is a
+paper and the holding kept it shut, so **nothing is written in frame and
+nothing is on the table**: the frame is the theorist and the yard. A man
+standing at a tall window in a plain working room of the holding's orbital
+yard, his back three-quarters to the camera, one hand on the sill, looking
+out at **a hull frame in build**, which is the thing his proof is about: what
+his generation could make. The yard is **derived, not styled** (Conventions,
+7 October): a long dark lattice of plain structural members, unlit, with a
+hull's bare frame held inside it, lit hard from one side by the Sun and
+nothing else, no glazed nose, no lit flank, no stars in a sunlit frame
+because optics are optics; the fold itself is not a thing a camera sees, and
+no scaffold, aperture or glow is drawn. The room is on a spun section, so the
+floor is level and the yard hangs outside the window at an angle, a little
+tilted, which is honest. **What it is not**: no Imperium officer, no uniform,
+no braid, no flag, no monolith tower, no weapon, no warship, no family crest
+of the holding, no paper, no screen, no second person; no Eden passage and
+no star route, since those came eighty-five years after his death.
+**History**, exempt from the hint rule and still not ours and not the 29th
+century's; the yard carries the period without a date.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): the year 2600 UCSD, so he is forty;
+a man, since his page says *his*; a broad face with wide cheekbones, a wide
+mouth, dark narrow eyes, medium-tan skin, straight black hair worn short
+and parted at one side, clean-shaven, a compact build with a slight stoop,
+chosen against Perrin Ashgrove's curly beard, Teverell's long greying face
+above and the filed cast, so he is nobody else's; Southeast Asian heritage,
+read from nothing on the page and his to change; a plain fitted jacket of
+soft matte charcoal cloth with a short upright collar and a closure with no
+visible fastening, over a plain dark knitted shirt and plain dark trousers,
+the Inner System's dress of the period left to the generator's plainest
+reading with the suit, the lapels and the uniform all negated; the room
+plain and kept with pale matte panelled walls, a plain dark floor, a bare
+long table behind him with nothing on it, one chair; the window tall and
+plain; the yard beyond a long dark lattice of straight structural members
+running away at a slight tilt, a bare hull frame of ribs and a spine held
+inside it, raw dull metal and dark composite, one side blazing white in hard
+sunlight and the rest in black shadow, no stars, no planet, no lit windows,
+no engines, no glow; the light the window's only, hard and white from one
+side, the room otherwise dim; the moment standing, one hand flat on the sill,
+his weight on it, looking out and a little down.
+
+- **`corvin-ashdale.jpg`** — Human, fold theorist under contract to a legacy shipyard holding of the Inner System, 2600 UCSD; *a proof that a thing cannot be made says nothing about whether the thing already exists.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer, a reconstruction of a scene from the past: Corvin Ashdale, a physicist under contract to a shipbuilding concern, a man of forty of Southeast Asian heritage with medium-tan skin, a broad face with wide cheekbones, a wide mouth, dark narrow eyes and straight black hair worn short and parted at one side, clean-shaven, compact in build with a slight stoop, standing at a tall plain window in a plain working room aboard an orbital shipyard of the inner Solar System, in the year 2600, his back three-quarters to the camera, one hand flat on the sill and his weight on it, looking out and a little down at the yard; his face seen only in part, in lost profile, his attention wholly on what is outside and not on the camera. Through the window, filling it, is the yard: a long dark lattice of plain straight structural members running away from the window at a slight tilt, unlit, and held inside it the bare frame of a hull under construction, a long spine with ribs standing off it, raw dull metal and dark composite with no skin on it yet, one side blazing white and sharp-edged in hard direct sunlight and everything else in black shadow; the sky behind it black and empty, no stars, no planet, no lit windows, no engines, no glow of any kind. He wears a plain fitted jacket of soft matte charcoal woven cloth with a short upright collar and a closure down the front with no visible fastening, only a clean seam, over a plain dark knitted shirt and plain dark trousers; no jewellery, no badge, no spectacles, no wristwatch. The room is plain and kept: pale matte panelled walls with clean joins and nothing on them, a plain dark floor, a long bare table behind him with nothing on it, one plain chair, nothing else. The light is the window's only, hard, white and from one side, catching the edge of his face, his hand and the sill, the room behind him dim. Quiet, exact, a man looking at the limit of what can be built. Muted palette: charcoal cloth, pale panels, dull raw metal, black, hard white sunlight. Photographed, not rendered: real skin with pores and the slight unevenness of a living face, cloth with a real weave and creases, a real window with a faint reflection of the room in its glass, metal members with real texture and shadow; a moderate lens with slight softness toward the corners, high-ISO grain in the dim room, exposed for the sunlit yard so the room falls dark, muted natural colour. Negative: readable text, lettering, numerals, handwriting, signage, labels, branding, a crest, a logo or written characters of any script anywhere in frame; paper, documents, drawings, blueprints, a notebook, a book, a pen, a stylus, a tablet, a laptop, a computer, a screen, a monitor, a display, a hologram, glowing lines, a console, a projector, a model ship on the table, a desk lamp; a finished spaceship, a glazed nose, a lit flank, a cockpit, a bridge, rows of lit windows, engines firing, thrusters, a glowing ring, a glowing portal, a wormhole, an energy field, lens flare, stars, a starfield, a nebula, a planet, the Earth, the Moon, a sun in frame, a space station with a ring; a warship, a gun, a turret, a missile, a weapon, armour; a uniform, epaulettes, braid, medals, insignia, a flag, a banner, an officer, a soldier, a guard, a second person, a monolithic tower, a city; a necktie, lapels, a blazer, a suit, a waistcoat, a lab coat, overalls, a hard hat, a skin-tight bodysuit, science-fiction costume, glowing trim; a face turned to the camera, a smile, a pose, arms folded; rust, grime, debris, peeling paint, neglect; seamless coved composite walls, a white room; flat studio backdrop, gradient background, glamour lighting, beauty lighting, teal and orange grade, sepia. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the yard**; the 28 July guardrail is met by the work, his back three-quarters to the camera and his face in lost profile.
+  - **The proof is not in frame.** The holding filed it as confidence and the picture keeps it so: nothing on the table, nothing in his hands, no drawing, no blueprint, no model; the writing surfaces and the model ship are negated by name. A sheet, a drawing or a screen fails.
+  - **The ship is derived, not styled.** The yard is a lattice and a bare frame in hard sunlight with a black empty sky, under the 7 October rule, and the generator's stock ship (a glazed nose, a lit flank, engines, a glowing ring, a starfield) is negated by name. A finished hull, a glow, a portal or stars in a sunlit frame fails; the fold is not a thing a camera sees.
+  - **History, and not the Imperium's.** Exempt from the hint rule, and written as neither our century nor the record's present; the Imperium's own furniture (a uniform, braid, a flag, a warship, the monolithic tower) is negated, since the page gives him a contract and a desk and nothing military. Any officer, weapon or emblem fails on sight.
+  - **Triage:** first the ship (a glazed nose, a lit flank, engines, a glow, a portal or stars fails); then the Imperium (any uniform, braid, flag, weapon, tower or second person fails); then the table and the hands (paper, a drawing, a model or a screen fails); then the dress (a suit, lapels, a lab coat, overalls or a bodysuit fails); then the face against the readings above and against the filed cast, so he is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Corvin Ashdale, a compact man of about forty with medium-tan skin and short parted black hair, in a plain charcoal jacket with a short upright collar, standing with his back three-quarters to the camera and one hand on the sill of a tall window in a dim plain room, looking out at a dark lattice of shipyard structure holding the bare ribbed frame of a hull, one side lit hard white by the sun against an empty black sky.*
+  - **Written 24 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only corvin-ashdale`; four variations in the first round, two rounds at most; judge each at full size on the ship first, then the Imperium, the table, the dress and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/corvin-ashdale.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 24 October 2026** (Opus, desktop; two variations a round, finished at strength 1, `image_alt` written from the filed frame): variation 2 (the lattice and bare ribbed frame in hard sun against a black sky; variation 1 floated the frame as a reflection).
+
+### 34. Missing portraits — Rhuven, the first Ovruhn Ranger the record names (written 24 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/rhuven.md` landed in the same PR as this prompt, filling the
+*An Ovruhn Ranger* line of the 14 October worklist in `open-questions.md`
+(*Peoples the record says serve in the Corps, or could, with no Ranger on
+record*): a Field Officer of the Survey Corps' Meteorology Branch, posted
+alone as the acoustic observer of a world with weather the record does not
+name, in 2826 UCSD, who hears a storm hours before the instruments log it and
+keeps the written record no Ovruhn ever needed. An Ovruhn has a body, and the
+people's page describes it, so the page is owed a portrait under the 7
+October rule, and a prompt where a person's presence carries the frame is
+Fable's here (`CLAUDE.md`, *Which model does which work*). Same form as
+§ 17's `vhen.jpg` and § 28's `mhoren.jpg`, the two Ovruhn frames on file: a
+documentary photograph taken inside the world by a 29th-century camera,
+available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails met by the work, the modesty bar met by the body in a
+field shell. No image is generated by this entry; the page carries no
+`image:` until the desktop step runs.
+
+**The body is the people's page's, point for point** (`lore/ovruhn.md`), as
+the two filed Ovruhn frames give it: among the largest bodies in Corps
+service, a broad, deep-chested quadruped mass standing lower than its bulk
+suggests, the forebody carrying a fan of boneless handling tendrils, stronger
+than a hoist at the root and finer than a human hand at the tip; no face to
+address; the hide of the flanks is the ear; a pair of small, mild eyes for
+the short range; a chest of layered resonant chambers. **The Vhen lesson
+governs the frame** (§ 17, rounds 1 to 4, and § 28's two rounds): every
+whole-body frame drew an elephant, with the tendrils hanging from a face like
+a trunk, whatever the negatives said, and both filed frames show part of the
+body only, so close that its outline is never seen; § 28 also found that any
+floor under the body returns legs. This frame does the same and shows the
+third part, under the identity rule: Vhen's filed frame is the flank as a
+wall of hide with the tendril tips resting on a kerb; Mhoren's is the
+underside of the chest with the tendrils hanging slack; this one is **the
+top of the forebody and the shell seated on it**, seen from a little above
+and close beside, which is the one part of an Ovruhn the uniform page makes
+different from the two keepers': the deep olive sections of the Survey
+Corps' field shell along the top of the back and over the forebody, nothing
+over the flanks, the four-bar pale grey-green tab at the shell's forward
+edge above the tendrils' root, and a few small plain instrument housings
+mounted on the sections (`rank-insignia-and-uniform.md`; `civilian-dress.md`,
+Ovruhn; the page's own *The Uniform* section). The tendrils hold the work:
+two of them lifted from under the shell's forward edge, wrapped once around
+a slim plain instrument rod they hold out level, the rest hanging slack and
+curled and touching nothing (the people-body-design rule: a limb laid on a
+surface returns a human hand, and a working limb that hangs curled does
+not). **The place is not Thavren**, which is what makes this the third frame
+and not a variant of the other two: a posting on a world with weather, so
+the frame has a real sky in it for the first time on an Ovruhn page, a low
+heavy overcast with a dark rain curtain far off and the first wind not yet
+on the ground, open scrubby upland running away to a far low horizon,
+nothing built in view, nobody in frame. The light is the overcast's, flat
+and shadowless, which the body needs as much as Thavren's haze did. **The
+century is the shell**, and the shell is described by shape with its stock
+forms negated: matte fitted panels, a small hard-edged plain tab, plain
+closed housings, nothing lit, no lettering, no strap, no harness. The record
+names no Earth animal for the Ovruhn, and the first survey's three
+resemblances were the observers' (*The Thing Outsiders Get Wrong*), so the
+likeness rule applies at full strength: the elephant, the rhinoceros, the
+hippopotamus, the walrus, the bull, the bear and the octopus are refused by
+name, and so is every stock form of *saddle* and *pack animal* that a shell
+on a quadruped's back invites.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his
+to overrule, and none written to the page): **the hide** a quiet, uneven
+matte mineral tone, a dark umber-brown, darker than both keepers' and dry,
+since rain on hide reads as gloss and gloss reads as octopus
+(`civilian-dress.md`'s proposed default, and the identity rule against the
+two filed frames); **the shell** in three or four fitted sections of matte
+deep olive along the top of the back, their edges following the hide,
+seated clear of the flanks, with two small plain closed grey housings on
+the forward section, since the page gives the shell as a mounting for
+instruments and the branch's recorders are the instruments here; **the
+tab** a small hard-edged plain pale grey-green plate with four short bars,
+seated proud of the forward edge of the shell, read at a glance and small
+in frame, so the rank is in the picture and not its subject; **the
+tendrils** a dozen or so from the forebody's lower edge, two lifted and
+wrapped once around a slim plain grey rod held out level in the lower left
+of the frame, the rest slack and curled, touching nothing; **the rod** a
+plain closed instrument stalk a little longer than the tendrils are thick,
+with no lens, no dial, no cable and no lettering, since the branch's
+instruments are not described and nothing stock may stand in; **the moment**
+the start of a watch, the storm still past the horizon, the body sounding
+toward it and not moving; **the camera** at the height of the top of the
+forebody, a little above the shell and close beside it, looking along the
+back toward the weather, so the body rises out of the bottom and the right
+of the frame and the sky takes the upper left.
+
+**If two rounds fail** the Earth-animal test, nothing is filed and the page
+stays bare, as Vhen's did for three rounds.
+
+- **`rhuven.jpg`** — Ovruhn, Field Officer, Survey Corps Meteorology Branch, acoustic observer posted alone; *one who holds a part alone.*
+  References: `src/images/characters/vhen.jpg`
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, a close frame at work, never posed to camera: part of a very large living body seen from a little above and close beside it, so close that it fills the lower and right-hand two-thirds of the frame and its outline is never seen. The near part of the frame, from the bottom edge and the right edge in past the middle, is the top of a great broad forebody and the start of a back: a curved mass of dry, matte, dark umber-brown hide, finely creased and grained like living skin, rising out of the bottom of the frame and running away out of the right edge; there is no head, no face, no eye, no leg, no foot and no tail anywhere in frame, and no ground shows under the body. Seated along the top of the back and over the forebody are three fitted sections of matte deep olive-green field shell, plain, smooth and unlit, their edges following the curve of the hide and stopping well short of the flanks, which are bare hide; on the forward section, two small plain closed grey housings the size of a fist, with no lens, no dial, no light and no lettering; and at the forward edge of the shell, proud of its surface, one small hard-edged plain pale grey-green plate carrying four short horizontal bars, small in the frame. From under the forward edge of the shell, at the lower left, a fan of a dozen smooth, boneless, muscular handling tendrils emerges, thick as a forearm at the root and tapering to tips finer than a human finger, the same dry matte dark umber-brown as the hide, with no suckers, no rings, no gloss and no wetness; two of them are lifted and wrapped once around a slim plain grey closed rod, holding it out level toward the left, and the rest hang slack and still, curled a little at the tips, touching nothing. Beyond the forebody, filling the upper left of the frame, open rolling upland of low dun and grey-green scrub runs away to a far low horizon under a low, heavy, even grey overcast, with a darker curtain of distant rain hanging under the cloud at the horizon and the first wind not yet on the ground: no building, no road, no post, no fence, no vehicle, no person and no animal anywhere in view. The light is the overcast's: flat, soft, shadowless, cool and even, a dull bright day before weather. Quiet, exact, still, a body that is listening toward the horizon and not moving. Natural, true-to-life colour and normal exposure: dark umber-brown hide, deep olive shell, pale grey-green plate, dun and grey-green ground, grey sky. Photographed, not rendered: real dry hide with grain and small unevenness, real matte shell with faint wear at its edges, real scrub, real cloud; a fast lens near wide open with soft falloff toward the far ground, fine film grain in the flat light, natural colour. The reference photograph shows only the body plan, proportions and surface of this people: this is a different individual, in the place, light and pose described here, and nothing of the reference's setting, pose or colouring is kept. Negative: elephant, mammoth, rhinoceros, hippopotamus, walrus, manatee, seal, bull, ox, bear, horse, camel, whale, any Earth animal, a head, a face, an eye, a trunk, tusks, ears, a mouth, teeth, legs, feet, hooves, a tail, an outline of the whole body, a herd, animals in the background, ground under the belly, a saddle, a pack, a howdah, a harness, straps, buckles, a rope, a rider, a blanket, a tent; octopus, squid, tentacles with suckers, suckers, rings, a glossy or wet surface, worms, snakes, roots, vines, hybrid creature, chimera, monster; a person, a hand, fingers, a human figure, a weapon, a camera, a lens, a dial, a screen, a light, glowing lines, antennae, text, lettering, numerals, an emblem, a flag, a badge with a symbol; buildings, a road, a fence, a post, a tower, a vehicle, a ship, a sun, blue sky, sunset colours, lightning, a rainbow, sparkles; grey, monochrome, desaturated, muted, drab; painted, illustrated, CGI or 3D-render look. Landscape orientation.
+  - **Attention is the horizon.** A body with no face has no gaze to turn off-frame; the 28 July guardrail is met by the work, an observer sounding toward the weather, nothing turned to the lens.
+  - **Not a blend, and not a mount.** The page's own warning is the generator's own failure (§ 17, Vhen, rounds 1 to 3; § 28, Mhoren, two rounds): asked for a large quadruped with tendrils it draws an elephant with an octopus on its face, and a shell on a quadruped's back will draw a saddle, a pack or a rider. The prompt refuses the menagerie at the body (no head, no face, no legs, no outline, no ground under the body) and at the negatives by name, and the shell is given as fitted panels following the hide and stopping short of the flanks. A variation that reads as any one Earth animal, as two stitched together, or as a beast of burden under a load fails whatever else it gets right.
+  - **Not Vhen, not Mhoren.** Under the identity rule the frame is told apart from `vhen.jpg` and `mhoren.jpg` by the part shown (the top of the forebody and back, not the flank or the chest), the shell (the two keepers wear nothing), the tendrils (two lifted around a rod, not resting on a kerb or hanging free), the hide (darker and umber), the floor (none in frame) and the place (a sky with weather, not Thavren's white haze). A variation that reproduces either filed composition, or that puts white haze and bedrock behind the body, fails the identity rule before the body is read.
+  - **The century is the shell.** An Ovruhn can only be the record's; what dates the frame is the shell and the tab, and they are given by shape with the generator's stock forms negated. A strap, a buckle, a lens, a light or a letter on the shell fails; so does a saddle.
+  - **The tab is in the picture, not its subject.** Four bars on pale grey-green is the record's Field Officer on the survey track and nothing else; a variation that loses the tab is a near miss to note, and one that enlarges it, lights it or gives it a symbol fails.
+  - **Triage:** first the Earth animal (a trunk, tusks, horns, a face, a neck, legs, ground under the body, suckers or a stitched hybrid fails on sight); then the mount (a saddle, a harness, a strap, a pack or a rider fails); then the shell (anything lit, lettered or emblemed fails; panels must stop short of the flanks); then identity against the two filed Ovruhn frames; then the place (a building, a post, a person, a sun, blue sky or Thavren's haze fails); then the tone (a frame that reads as a monster fails the 22 September rule's second failure, which this body invites).
+  - **Proposed alt** (to be corrected to the filed frame): *Part of Rhuven, an Ovruhn Ranger, seen close from a little above: the top of a great forebody in dry, matte, dark umber-brown hide fills the lower right, with three fitted sections of deep olive field shell seated along the back, two small plain grey housings on the forward one and a small pale grey-green four-bar tab at its edge; from under the shell at the left a fan of smooth boneless tendrils, two of them holding a slim grey rod out level and the rest hanging curled; beyond, open scrubby upland runs to a far horizon under a low grey overcast with distant rain.*
+  - **Written 24 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only rhuven`; four variations in the first round, two rounds at most; judge cropped at full size on the Earth-animal test, the mount, the shell, the identity rule against `vhen.jpg` and `mhoren.jpg`, and the photograph test; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/rhuven.md` from the filed frame, update the *An Ovruhn Ranger* worklist line in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait (`scripts/extract-peoples.js`, the Ovruhn entry, which has none yet), as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Not filed.** Two attempts, 24 October 2026 (Opus, desktop): three of four requests were refused by the provider's content filter, and the one frame returned drew the olive shell as a saddle on a brown horse-like flank, with boxes on it, which fails the saddle and Earth-animal negatives on sight. The page stays bare. The next attempt needs the request reworded until the filter passes it, then a frame judged on the body first, Opus work under `people-body-design`.
+  - **Refused by the provider's filter again, 26 October 2026** (Opus, desktop), with `vhen.jpg` sent as a body reference. The next attempt is a Grok Imagine still, under the 24 October grant for when Gemini is awkward, with the same prompt shortened subject-first.
+  - **Grok Imagine still, shortened subject-first, 29 October 2026** (Opus, at Dermot's *"Yes"* to the recorded next step; the 24 October grant). Sent as written, no reference:
+    > Photograph, 16:9 landscape: close on the broad back of a very large living being, its outline out of frame. Dry, matte, dark umber-brown creased hide. Along the top, three fitted sections of plain matte olive-green field shell that stop well short of the bare flanks; at the shell's front edge one small pale grey-green plate with four short bars. From under the shell's front edge, a fan of smooth, dry, umber handling limbs, thick at the root and finely tapered; two hold a slim plain grey rod out level, the rest hang slack. Beyond, open dun upland scrub to a low horizon under heavy grey overcast, distant rain at the horizon. Flat soft light, natural colour, a real photograph with fine grain. No head, face, eyes, legs, saddle, harness, rider, suckers, person, building, text or render look.
+  - **Not filed, Grok round 1, 29 October 2026** (Opus, Dermot's Chrome; 16:9; no refusal). Every frame of the batch drew the same failure, on the first two rungs: a horse's brown back with the olive shell as a saddle across it, and the handling limbs hanging from its front edge like fingers. Nothing downloaded. Under the skill's limits the next step is not a third roll but a body question under `people-body-design`, whether the Ovruhn back can be framed at all without reading as a mount, or the option of *When no visualization is on record* put to Dermot.
+  - **Body design reviewed, 29 October 2026** (Opus, `people-body-design`, at Dermot's *"Ovruhn body design"* and *"if no visualization succeeded then review the body design"*). **The body is not what fails.** `vhen.jpg` and `mhoren.jpg` hold the design on sight: a great creased flank and a fringe of handling tendrils, framed on the flank and chest with nothing worn. Every Rhuven failure, in both providers, came from one element only those frames lack: **the field shell on a broad back**, the attractor the portrait skill names (*a shell on a broad back draws a saddle, a pack or a rider*). The design keeps the shell (`ovruhn.md`: *mostly a mounting for the instruments*); the frame need not show it on the back. Options put to Dermot: (A, recommended) Vhen's framing for Rhuven, the flank and the working tendrils holding the rod, with the shell seen only as a thin band at the top edge of frame and the four-bar plate on it; (B) a design change, the instruments carried slung below the forebody rather than on the back, a PROPOSED point in `species-design.md` revised; (C) *When no visualization is on record*.
+  - **Option A, at Dermot's *"Yes Option as recommended"*, 29 October 2026.** Grok Imagine still, Vhen's framing, sent as written:
+    > Photograph, 16:9 landscape: close beside the flank of a very large living Ovruhn, seen side-on, its outline out of frame. The flank fills most of the frame: dry, matte, dark umber-brown hide, deeply creased and grained, with folds where the body bends. Along the very top edge of the frame, only as a thin band, the lower edge of a plain matte olive-green field shell, with one small pale grey-green plate carrying four short bars. From the lower front of the flank, a fringe of a dozen smooth, dry, umber handling tendrils hangs down, thick as a forearm at the root, tapering to fine tips; two of them are lifted and curled once around a slim plain grey rod, holding it out level, the rest hang slack. Beyond, open dun upland scrub and a low horizon under heavy grey overcast, distant rain. Flat soft light, natural colour, a real photograph with fine grain. No head, face, eyes, legs, back, saddle, harness, rider, horse, elephant, suckers, fingers, person, building, text or render look.
+  - **Option A result, 29 October 2026.** Failed on sight in every frame: a horse's flank, with the tendrils drawn as leather straps or reins and the rod as a bar across them. Grok's prior for a large brown hide is a horse, framed from the back or the flank alike; the filed Ovruhn frames came from Gemini. With the photographic attempts on this page exhausted across two providers and the body sound, *When a photograph keeps failing: an artist's impression* is open for Rhuven, as an option put to Dermot.
+  - **Artist's impression, 29 October 2026** (Opus, at Dermot's *"Yes, impressions"*, under *When a photograph keeps failing*). Grok Imagine, sent as written:
+    > A natural-history survey plate, painted in gouache and watercolour by a Survey Corps field artist, realistic and anatomically careful, on warm cream paper, 16:9: the whole body of Rhuven, an Ovruhn, seen side-on. A broad, deep-chested quadruped mass standing lower than its bulk suggests, on four short thick legs, dark umber-brown creased hide over the whole body. There is no head on a neck and no face: the forebody ends in a broad blunt front with two small mild dark eyes set low, and from under it a fan of a dozen boneless handling tendrils, thick at the root and fine at the tip, two of them holding a slim grey rod. Seated on the back, three fitted sections of plain matte olive-green field shell that stop well short of the flanks, with one small pale grey-green plate with four short bars. Plain pale ground line, no background. Muted natural colour, fine brushwork, visible paper grain. No text, labels, numbers or lettering; no trunk, tusks, ears, mouth, horns, tail; no elephant, mammoth, rhino, horse, saddle, rider; not a cartoon, comic, anime, clip art, children's book, mascot, outline drawing or exaggerated proportion.
+  - **Impression round 1 result.** Not a cartoon in any frame, but every frame drew an elephant (a head with ears and eye, a tail, columnar legs), the tendrils as a beard of strands from the mouth and the shell as a saddle-cloth with a large plate. Fails on the first rung. Not filed.
+  - **Impression round 2, 29 October 2026**, at Dermot's *"Another round"*: the plate closes on the flank and tendrils, Vhen's framing, with no head or legs to draw. Sent as written:
+    > A natural-history survey plate, painted in gouache and watercolour by a Survey Corps field artist, realistic and anatomically careful, on warm cream paper, 16:9: a close study of part of Rhuven, an Ovruhn, the rest of the body beyond the edges of the sheet. The great creased flank of dark umber-brown hide fills the right of the sheet, deep folds where the body bends; along its top edge only a thin band of plain matte olive-green field shell with one small pale grey-green plate of four short bars. From the lower front of the flank a fan of a dozen boneless handling tendrils hangs down, thick as a forearm at the root and tapering to fine curled tips, the same umber hide, two of them curled once round a slim grey rod held level. Plain cream paper behind, no ground, no background. Muted natural colour, fine brushwork, visible paper grain. No head, face, eyes, ears, trunk, tusks, mouth, legs, tail or back; no elephant, horse, saddle, straps or rider; no text, labels, numbers or lettering; not a cartoon, comic, anime, clip art, children's book, mascot, outline drawing or exaggerated proportion.
+  - **Impression round 2 result.** The part-body plate held what round 1 lost: no head, no saddle. Variation 2 is the candidate: the creased umber flank, the fan of tendrils hanging from the lower front with one curled round the rod, and only the shell's lower band with its plates along the top edge, the framing of `vhen.jpg` and `mhoren.jpg`. Variations 1 and 4 drew the tendrils as a tasselled fringe on a cloth; variation 3 has no rod. Put to Dermot.
+  - **Filed 29 October 2026 as an artist's impression**, impression round 2 variation 2, at Dermot's *"Your pick"*; saved from the Grok page at his *"You may"*, imported with `import-image.ps1 -MaxEdge 1200 -Finish 0`. The prompt of record is impression round 2's, above, verbatim. The first portrait filed under *When a photograph keeps failing*. What failed on the way, for the next Ovruhn: the shell on a broad back draws a saddle in photographs and paintings alike, and a whole body draws an elephant in a painting; the flank and tendrils, with the shell as a band at the edge, is the framing that holds. Flaw passed at filing (critic read, 29 October 2026): the rod tendril's root is not drawn.
+  - **Retouched 30 October 2026, one plate of four bars** (Opus, Dermot's *"Accept all five"*, recommendation A of the critic read in PR #1586, at `-Finish 0`). The shell band carried two pale grey-green plates of two bars each; the page's rank tab is four bars on one insert at the forward edge. The aft plate is painted out with the band's own shell and rim cloned from beside it, and the forward plate now carries four evenly spaced bars made from its own painted bars. Done in Python (Pillow and numpy), saved with the original JPEG's quantisation tables; nothing outside the band changed.
+### 35. Missing portraits — Hester Aldous, the first person of Winterbourne the record names (written 24 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/hester-aldous.md` landed in the same PR as this prompt,
+filling the Winterbourne half of the Winterbourne and Saltmere line of the
+14 October worklist in `open-questions.md` (*Human peoples and places with
+pages and no people*): a Marlbrook-born shepherd who keeps the Marlbrook
+parish flock on the high down of Winterbourne, where the turf is a product
+of the sheep and goes to scrub within a decade if the flock is lost; at home
+in the Albion system in 2826 UCSD, never off-world in any account the record
+holds. A human has a body, so the page is owed a portrait under the
+7 October rule, and a prompt where a person's presence carries the frame is
+Fable's here (`CLAUDE.md`, *Which model does which work*). Same form as
+§ 32 and §§ 19 to 31: a documentary photograph taken inside the world by a
+29th-century camera, available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails and the modesty bar met by the work; under the
+13 October rules the face is chosen deliberately against the cast already
+filed and is nobody else's, every made object is described by shape with its
+stock form negated, and the frame names its hint of the century. Dress
+follows `civilian-dress.md`, *Dress by place* (*Winterbourne*, added in the
+same PR on the Corryn Prime precedent, every line marked derived or
+proposed) and the Tír na nÓg block's rule that *the crook is a tool, not a
+costume*, applied here by leaving the crook out. No image is generated by
+this entry; the page carries no `image:` until the desktop step runs.
+
+**What the frame is of, and what it is not.** The planet's page gives the
+trade in one clause, *somewhere to run sheep*, and the frame shows the top
+band of a parish strip with the one person who keeps it: a woman standing on
+the open down near the crest of the scarp in late summer, side-on to the
+camera and looking away along the slope at the flock grazing below her on
+pale dry turf, and beyond the flock the ground falling steeply away to the
+haze of the valley, where a line of small flint-and-chalk villages with
+thatched roofs sits at the scarp foot, a couple of kilometres apart, each
+where a spring comes out. The down is open turf and nothing else: no wood on
+it, no scrub, no hedge and no wall, because the page says the turf is kept
+open by the flock and chalk country builds no drystone wall; the one wood on
+the record's high down is Winnow Hanger's, four kilometres from any spring,
+and it is not in this frame. **The century is the sky.** High in the hazy
+sky above the down climbs the thin pale trail of an ascent javelin, the one
+quiet hint the lore frame `winterbourne.jpg` already carries at Dermot's
+11 October ruling for the D2 places, and the only visible mark of its
+century the page gives the world; the thatch's certification and the
+current medicine show nothing. **The stock pastoral is negated by name**: the
+generator reaches for a crook, a smock, a flat cap, a waxed jacket, a border
+collie, a drystone wall, a hedgerow patchwork, a church tower and a tractor
+on *shepherd* and *English downland*, and none of them is on the page; the
+record names no dog, so there is none, and no church, so there is no spire
+in the village line. No stream in frame, since from the crest the valley
+floor is haze and a winterbourne photographed running would be a stream; the
+dry gravel is the lore frame's and stays there. **No second person**, since
+one would pull the eye and the page places nobody with her. The down is
+**kept** under the 11 October rule and the 13 October settlements rule:
+no litter, no wire, no track scars, no spoil.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his
+to overrule, and none written to the page): late fifties, since the page
+reads her birth as about 2769 UCSD from her working age; short and broad,
+planted, a round weathered face with high colour in the cheeks, pale skin
+lined at the eyes and mouth from a working life out of doors, light grey
+eyes narrowed in the glare, white hair cropped short and bareheaded, chosen
+against Tove Strand's freckled red-brown plait, Tare's long still face and
+jaw-length black hair, Oriane Kessel's square weathered face and blunt-cut
+dark hair, and Winifred Adebayo's readings (tall and spare, a long oval
+face, dark brown skin, short grey-flecked black hair), so she is nobody
+else's; a plain field jacket of dark blue-grey closely woven cloth with a
+high soft collar, no lapels and no visible fastening, only a clean seam,
+sleeves to the wrist, over a plain undyed shirt and plain dark trousers,
+with boots whose leather is whitened to the ankle with chalk dust, the one
+honest mark of the ground; nothing worn carries a light, a mark or a badge,
+and nothing is carried in the hands, which hang at her sides or rest one on
+the other; the camera a little below her and to one side on the slope, so
+that she stands against the sky and the valley opens past her; the light
+late-summer afternoon haze, warm and flat, a high thin sky with no hard
+shadow; the moment a count, her head turned to the flock and her face seen
+in three-quarter profile from behind, wholly on the sheep and not on the
+camera.
+
+- **`hester-aldous.jpg`** — Human, shepherd of the Marlbrook parish flock, Winterbourne; *the sheep were told nothing either, and the turf is wherever they are.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Hester Aldous, a shepherd, a short, broad, solidly planted woman in her late fifties with a round weathered face, high colour in the cheeks, pale skin lined at the eyes and mouth, light grey eyes narrowed in the glare, and white hair cropped short, bareheaded, standing on open chalk downland near the crest of a long escarpment in late summer, in the year 2826. The camera is a little below her on the slope and to one side, so she stands against the sky in the left third of the frame, side-on and three-quarters turned away, her head turned to look down the slope to the right, her face seen only in three-quarter profile from behind and wholly on the sheep, not on the camera. Below her and to the right a flock of plain white-fleeced sheep grazes scattered across pale, dry, close-cropped turf, none of them looking at the camera, none in the foreground; past the flock the ground falls steeply away into warm haze, and far below at the foot of the escarpment a line of three or four small villages of flint and pale chalk-block houses with thatched roofs sits spaced a couple of kilometres apart along a single lane, small and soft in the haze, with cultivated fields between the scarp foot and the villages and a band of greener meadow beyond them. The down itself is bare rounded turf and nothing else: no trees, no scrub, no hedge, no wall, no fence, no track, no building. The sky is high, thin and hazy, pale blue-white, and high in it above the down climbs one thin pale straight trail, like a thread drawn steeply up the sky, from a small craft too far off to see. She wears a plain field jacket of dark blue-grey closely woven cloth with a high soft collar, no lapels and no visible fastening down the front, only a clean seam, its sleeves to the wrist, over a plain undyed shirt and plain dark trousers, and stout dark brown leather lace-up boots cut just above the ankle, the leather dusted pale with chalk at the toes; nothing worn carries a light, a mark or a badge, and her hands are empty, one resting on the other in front of her. The light is a late-summer afternoon's, warm, hazy and flat, no hard shadow, the turf pale straw and dry, the villages soft in the distance. Quiet, exact, still, a count being made. Natural muted colour: pale straw turf, dark leather boots pale with chalk dust, dark blue-grey cloth, white fleece, grey flint and pale chalk walls, warm haze, a pale sky. Photographed, not rendered: real cloth with its weave and creases, real weathered skin with pores and lines, real dusty turf with its grasses and bare chalk showing through in patches, real fleece with its dirt and matting, a moderate lens with slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the hazy sky holds its detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: a shepherd's crook, a staff, a stick, a smock, a flat cap, a hat, a bonnet, a shawl, a cloak, a tweed jacket, a waxed jacket, a quilted gilet, wellington boots, rubber boots, white boots, a scarf, period costume, Victorian costume, a gown, jewellery; a dog, a sheepdog, a border collie, a horse, a lamb held in the arms, a sheep looking at the camera, sheep in the foreground; a drystone wall, a hedge, a hedgerow, a fence, a wire fence, a gate, a stile, a signpost, a track, a road, a vehicle, a tractor, a quad bike, a trailer, a barn, a shed, a wind turbine, a pylon, a telegraph pole, wires, a church, a church tower, a spire, a steeple, a castle, a manor house, a stream, a river, running water, a bridge; a tablet, a phone, a screen, a display, a hologram, glowing lines, visible electronics, a drone close to the camera, an aircraft with wings, a contrail cloud, a rocket; a face turned to the camera, a smile, a pose, a wave, a hand raised; a second person, a child, a crowd; weapons; litter, rubbish, mud, spoil, scars in the ground; sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, golden hour glow, dramatic sky, storm clouds, flat studio backdrop. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, watercolour, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the flock**, and the 28 July guardrail is met by the work: she is side-on and three-quarters turned away, her face in three-quarter profile from behind, counting.
+  - **The century is the sky.** A chalk down with villages on a spring line reads as Earth in any century, which is the page's point and the lore frame's; the one visible mark of 2826 the page gives the world is the javelin trail, carried here as the lore frame carries it, high and far off. Nothing else made is in frame but thatch, flint and cloth, and each is described by shape with its stock form negated.
+  - **The pastoral is the trap.** *Shepherd* and *downland* draw a crook, a smock, a collie, a drystone wall and a church tower, and none of them is on the page: the Tír na nÓg block's rule, that a crook is a tool and not a costume, is kept here by leaving it out, the record names no dog, chalk country builds no walls and the page names no church. Any of them fails on sight.
+  - **The down stays open.** The page's turf is a product of the sheep; a frame with woodland, scrub or a hedged patchwork on the high down shows a parish that has lost its flock, which is not this parish. The scarp must fall away to a line of villages at its foot, spaced along one lane, not a scatter of farms.
+  - **Not Oriane Kessel.** Both are weathered working women out of doors at home on an agricultural world. Under the identity rule the frames are told apart by posture (standing against the sky, not kneeling at a wall), hair (white, cropped, not dark with grey), build (short and broad, not square), colour (pale with high colour, not weathered olive), cloth (blue-grey, not rust-brown) and the land (open chalk down and haze, not a shielded wall under a ringed planet). A variation that returns Kessel's face or frame fails.
+  - **Triage:** first the century, cold (a tractor, a wire fence, a pylon, a turbine, a church tower or a tablet fails on sight); then the costume (a crook, a staff, a smock, a hat, a wax jacket, wellingtons or a dog fails); then the land (trees, scrub, hedges or a wall on the down fails; the scarp must fall away to villages in a line); then the sky (no trail, or a trail that reads as an aircraft or a cloud, fails the hint; a dramatic sky fails the page); then the keeping (litter, wire or a scarred track fails); then the face against the readings above and against the filed `tove-strand.jpg`, `tare.jpg` and `oriane-kessel.jpg`, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Hester Aldous standing on open chalk downland near the crest of an escarpment in late-summer haze, side-on to the camera with her face turned away toward a flock of sheep grazing on pale dry turf below her: a short, broad woman with cropped white hair and a weathered face, in a dark blue-grey high-collared field jacket and chalk-whitened boots, her hands empty; far below, a line of small flint-and-thatch villages along the scarp foot, and high in the pale sky the thin trail of an ascent javelin.*
+  - **Written 24 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only hester-aldous`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the costume, the land, the sky, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/hester-aldous.md` from the filed frame, and update the Winterbourne worklist line in `open-questions.md` from *not generated* to *filed*. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 24 October 2026** (Opus, desktop; strength 1, `image_alt` written from the filed frame): round 2, variation 2. Round 1 failed the costume test in both variations: *chalk-white boots* came back as white wellingtons. Round 2 gives the boots as dark leather lace-ups dusted with chalk, a rendering revision (Opus's), with rubber and white boots added to the negatives. Flaw passed: the trail is faint.
+
+### 36. Missing portraits — Vela of the Seam, the second Pelagene the record names (written 25 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/vela-of-the-seam.md` landed in the same PR as this prompt,
+with the eighth entry of *Histories in their own voices*,
+`src/codex/where-it-was-put.md`: a Pelagene Littoral of the Star Rangers
+posted to Threshold Station, who gave the history of her people under the
+words the record's first filers set beside her world, each left standing and
+marked. A Pelagene has a body, and the people's page describes it, so the
+page is owed a portrait under the 7 October rule, and a prompt where a
+person's presence carries the frame is Fable's here (`CLAUDE.md`, *Which
+model does which work*). Same form as § 12's `mira-of-brine.jpg`, the one
+Pelagene frame on file, and §§ 25 to 35: a documentary photograph taken
+inside the world by a 29th-century camera, available light, **16:9
+landscape** at 1200×675 through `import-image.ps1 -MaxEdge 1200` at finish
+strength 1; at work, never posed, the 28 July guardrails met by the work, the
+modesty bar met by the Rangers' shell as a Pelagene wears it (she is on duty;
+`species-design.md`, *The uniform equivalent*, taken 13 October). No image is
+generated by this entry; the page carries no `image:` until the desktop step
+runs.
+
+**The body is the people's page's, point for point** (`lore/pelagene-littoral.md`),
+as § 12 took it and `mira-of-brine.jpg` shows it: radially symmetrical about
+a vertical axis, no front, no face, no head, no eyes; a soft boneless column
+(the Hydrostata frame) settled under its own weight in air; a large, deeply
+folded, wet, water-permeable integument that is the organ of perception, the
+folds running up and down; many fine tentacular cirri from a band around the
+middle, no fixed number, at simultaneous fine work. § 12's settled readings
+carry over (the bulk of a crouched adult human; opaque, since translucency is
+a jellyfish's tell; no eyes). **The identity rule against `mira-of-brine.jpg`
+governs the frame.** Mira's filed frame is the whole body side-on in a coved
+pale corridor, cirri laid along a wall seam, three charcoal shell sections on
+top. This frame is told apart by three things: **the view**, straight down
+the body's own vertical axis from above, so the radial symmetry is the
+picture and the body reads as a ring of folds about a centre and never as a
+figure; **the place**, a deck-level sealed housing cover in a humid
+high-pressure section, its circular seam flush with the wet deck, which is
+the seam she is reading; and **the colour**, a darker, bluer mottle than
+Mira's grey-green, with paler crests to the folds, read as a difference
+between two people and written to no page. The shell is two small fitted
+sections, not three, seated between the folds near the upper pole, and one
+plain seated tab with no colour. **The moment is the work**: a fan of cirri
+extended together across the deck and laid along the housing's circular
+seam, their tips on a thin line of condensation forming at it, the rest of
+the cirri slack; nothing is turned to the lens, since there is nothing to
+turn. The place is Mira's page's section made specific by `contact-design.md`:
+near saturation, a few tenths above standard, cool, so every cold surface
+beads; seamless pale composite deck curving up into coving at the frame's
+edge, sealed housings set flush, concealed soft light from above and to one
+side so the wet folds catch it. The top-down radial body is a new attractor
+for this file and the frame refuses it by name: a sea anemone, a starfish, a
+flower, an octopus seen from above, a jellyfish seen from above, a mandala or
+rosette, a sea urchin, a drain.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to a page): **the colour** a dark slate-blue
+mottle with paler grey-green crests on the folds, opaque, wet; **the pole** a
+small smooth depression at the centre of the upper pole where the folds
+converge, no opening, no mouth, no eye, nothing that reads as a face;
+**the cirri** emerging from the middle band and so, from above, seen between
+and beyond the folds' outer edge, a dozen or more extended across the deck to
+one side toward the housing seam and the rest slack and curled on the wet
+deck; **the shell** two matte charcoal composite sections seated between
+folds a third of the way down from the upper pole, visible from above as two
+small dark arcs, and one plain tab on one of them; **the housing** a sealed
+circular cover about the body's own width, flush with the deck, its seam a
+fine dark line with condensation beading along one arc of it; **the camera**
+directly above, two metres or so up, looking straight down, as a maintenance
+recorder mounted in a section's ceiling would see her, the body filling the
+left two-thirds of the frame and the housing the right.
+
+**If two rounds fail** the Earth-animal or the photograph test, nothing is
+filed and the page stays bare.
+
+- **`vela-of-the-seam.jpg`** — Pelagene Littoral, Star Rangers, posted to Threshold Station, author of *Where It Was Put*; *a station is a column that has agreed to stay, and I had never read one.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: a Pelagene Littoral Ranger, a being from an ocean world and not an Earth animal of any kind, seen close and low from one side, a little above the deck, so that only part of the body is in frame, at work on the wet deck of a humid, high-pressure coolant section aboard a station in the year 2826. The near flank of the body fills the left half of the frame and runs out of it at the top and the left, the rest of the body out of frame: a wall of deep wet folds, radially symmetrical, with no front, no face, no head, no eyes and no mouth anywhere, a soft boneless column about the bulk of a crouched adult human seen end-on, settled under its own weight on the deck so its folds spread a little at the base. Its whole outer surface is a large, deeply folded integument, opaque, a dark slate-blue mottle with paler grey-green along the crests of the folds, the folds running from the centre of the upper pole outward and down the body like the pleats of something heavy and wet, every surface glistening with a film of water, condensation beading and running in the creases, the texture real and uneven like living tissue, the same fine detail all the way round. From a band around the body's middle, seen between and beyond the outer edge of the folds, emerge many fine slender cirri, boneless muscular filaments of varied length and no fixed number: most lie slack and curled on the wet deck around the body, and a dozen or more are extended together across the deck to the right, their tips laid along a straight fine dark seam where a long rectangular sealed housing cover sits flush with the deck, a thin line of condensation forming along that arc, at delicate simultaneous work. On duty she wears the Star Rangers' modular shell as a Pelagene wears it: two small fitted sections of matte neutral charcoal composite seated between the folds a third of the way down from the upper pole, one of them visible on the near flank as a short dark arc, leaving nearly all of the wet integument open to the air, and on one section a single small plain seated tab with no colour, shapes only; nothing else worn, no straps, no harness, no cloth. The section is clean and kept: a seamless pale composite deck beaded with condensation, curving up into rounded coving at the edge of the frame, sealed housings set flush with honest seams, a faint warm haze of humidity, soft even light from concealed slots above and to one side so the wet folds catch it on one flank and fall into soft shadow on the other. Quiet, exact, a working place. Muted palette: slate-blue, grey-green, pale composite, wet grey, one warm note of haze. Photographed, not rendered: real wet tissue with pores, folds and small unevenness, water with real refraction and beading, composite with its seams; high-ISO grain heavier in the shadows, a fast lens near wide open with shallow depth of field, the deck soft at the corners, a touch under-exposed, muted natural colour. Negative: body seen from above, the upper pole, a centre where folds converge, a round body seen whole, a circular seam, a round cover, a pumpkin, a cabbage, sea anemone, anemone, starfish, sea star, sea urchin, flower, rose, rosette, mandala, octopus from above, jellyfish from above, coral, brain coral, drain, plughole, squid, cephalopod, tentacles with suckers, fish, mermaid, humanoid, human figure, human silhouette, face, eyes, mouth, head, arms, legs, hands, limbs in pairs, bilateral body, translucent body, glowing body, bioluminescence, tank, aquarium, glass, submerged, underwater, bubbles rising; industrial pipework, valve wheels, pipes with flanges, rust, boiler room, submarine interior, steam, dripping grime, puddles of oil, hazard stripes, grilles, cables, manhole cover, bolts, rivets; screens, monitors, displays, consoles, dials, gauges, meters, indicator lights, holograms, tablets; visible lamp, light fitting or bulb; readable text, lettering, numerals, labels, signage or written characters of any script anywhere in frame; helmet, breathing mask, hoses to the body, life-support pod, medical equipment; weapons; a second body, a person at the edge of the frame; flat studio backdrop, gradient background, glamour lighting, posed to camera. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, creature design, concept art, clay or plasticine sculpture, plush toy, rubber suit, plastic sheen, glossy wet plastic, airbrushed, over-smooth surfaces, waxy skin. Landscape orientation.
+  - **Attention is the cirri.** A body with no front has no gaze to turn off-frame; the 28 July guardrail is met by the work, a fan of cirri on one seam and the rest slack, as § 12's was.
+  - **Not Mira of Brine.** Under the identity rule the frame is told apart from `mira-of-brine.jpg` by the view (straight down the axis, not side-on), the place (a deck housing's circular seam, not a wall seam in a corridor), the colour (slate-blue, not grey-green), and the shell (two sections, not three). A variation that reproduces the side-on corridor composition fails the identity rule before the body is read.
+  - **The hydration cycles stay out of frame**, on the page's own warning that they get read as frailty, as § 12 kept them; the wet integument and the humid section are what the cycles are for.
+  - **The century is the body.** A Pelagene can only be the record's; the section is kept, seamless and coved with sealed housings, and nothing made in it has a present-day stock form (a manhole cover, bolts and rivets are negated, since *housing cover* invites them).
+  - **Written 25 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only vela-of-the-seam`; four variations in the first round, two rounds at most; judge each at full size on the Earth-animal test first (an anemone, a starfish, a flower or a drain fails whatever else it gets right), then the identity rule against `mira-of-brine.jpg`, then the century, then the photograph test; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/vela-of-the-seam.md` from the filed frame, update the Pelagene line of the *Histories in their own voices* list in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait (`scripts/extract-peoples.js`), as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 26 October 2026** (Opus, desktop). Round 1, 26 October 2026 (Opus, desktop): four variations. All four drew the body from straight above as a ribbed dome over a circular seam, an anemone or urchin over a drain, and failed the Earth-animal test. *Revised for round 2 (Opus, rendering):* the camera moved low and to one side on part of the body, the upper-pole depression went, and the circular seam became a straight one. Round 2, five frames: 2, 4 and 5 drew a trunk-like column; 1 and 3 passed, and Dermot chose variation 1 (*"Vella 1"*).
+
+### 37. Missing portraits — Hollis Orme, the first person of Saltmere the record names (written 25 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/hollis-orme.md` landed in the same PR as this prompt,
+filling the Saltmere line of the 14 October worklist in `open-questions.md`
+(*Human peoples and places with pages and no people*), split out from the
+Winterbourne line on 24 October: a Saltmere-born keeper of one mooring tower
+on a world with no land at all, who reads the tower's tension, keeps the log
+that is the only tide gauge his world has, and is the person its aquabots
+surface to with a finding they will not certify; at home in the Annwyn system
+in 2826 UCSD, never off the water in any account the record holds. A human
+has a body, so the page is owed a portrait under the 7 October rule, and a
+prompt where a person's presence carries the frame is Fable's here
+(`CLAUDE.md`, *Which model does which work*). Same form as § 35 and §§ 19 to
+32: a documentary photograph taken inside the world by a 29th-century camera,
+available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails and the modesty bar met by the work; under the
+13 October rules the face is chosen deliberately against the cast already
+filed and is nobody else's, every made object is described by shape with its
+stock form negated, and the frame names its hint of the century. Dress
+follows `civilian-dress.md`, *Dress by place* (*Saltmere*, whose *At work*,
+*Custom* and *The century's sign* lines are added in the same PR, every line
+marked derived or proposed). No image is generated by this entry; the page
+carries no `image:` until the desktop step runs.
+
+**What the frame is of, and what it is not.** The planet's page gives the
+trade in a sentence, *monitored constantly*, and the frame shows the one place
+on Saltmere where the monitoring has a person in it: the dock at the foot of a
+mooring tower, where the aquabots surface, with the keeper on its wet deck
+looking down at an aquabot that has just come up. The tower rises behind him
+out of open water, a tall plain shaft of pale composite with its cable runs
+sealed inside it, and a truss causeway runs from it out of the frame toward a
+floating city segment seen far off and low on the swell, a wide pale hull
+carrying low rounded roofs and nothing that reads as a town of our century
+(what the segment specialises in is marked absent on the page, so the roofs
+say nothing). Beyond both, in every direction, the horizon is water and
+nothing else: no land, no island, no shore, no cliff, no reef, no other
+tower, no ship, because the page's first reading is zero landmass and the
+planet's own page says there is nowhere else to stand. **The century is the
+aquabot and the tower.** The aquabot is a made thing with no present-day
+stock form, described by shape: a smooth sealed body about two metres long,
+rounded at both ends, matte dark grey, lying awash in the dock's slot with
+water running off it, no fins, no visible propeller, no lights, no window, no
+lens dome, no markings and no cable to it, only one faint seam along its
+flank and one small plain seated indicator near the seam; the tower is a
+shaft without a stair, a ladder, a lamp or a railing of pipe. **The harbour is
+the trap.** *Mooring*, *dock* and *open sea* draw a present-day quay: bollards,
+rope, chain, rubber fenders, buoys, a pontoon, a RIB, a fishing boat, a
+lighthouse, an oil rig's legs, a wind turbine, gulls, nets, weed and
+barnacles, and none of them is on the page; the record names no native
+organism on Saltmere and no Terran one either, so there is no bird in the sky
+and nothing growing on the structure. **The sea is grey, not blue.** The
+page's register is storms and circumpolar current, not a warm coast; the
+frame is the slack of the cycle under a high overcast, a long low swell with
+no breaking wave and no whitecap, flat grey daylight, a wet deck. **The
+present-day safety kit is negated by name**: no high-visibility cloth, no
+reflective strip, no life jacket or buoyancy vest, no harness, no hard hat,
+no oilskins, since each is a stock form of our century and the page describes
+no dress. **No second person**, since the page places nobody with him and a
+tower keeper alone is the page's own picture of the work. The tower, the dock
+and the hull are **kept** under the 11 October rule and the 13 October
+settlements rule: no rust, no grime, no streaks, no peeling, no litter, no
+weed; honest marks of salt and wet at most.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his
+to overrule, and none written to the page): mid-forties, since the page reads
+his birth as about 2782 UCSD from his working age; lean and long-limbed, a
+narrow face with a long jaw, light brown skin weathered red-brown across the
+cheekbones and the bridge of the nose by salt and wind, dark eyes narrowed
+against the glare off the water, dark hair cropped very short and a short dark
+beard clipped close and greying at the chin, bareheaded, chosen against Halim
+Teverell's reading (a long face with heavy brows, hair worn long and pushed
+back, clean-shaven, stooped), Corvin Ashdale's (a broad face with wide
+cheekbones, compact), Galen Kane's filed frame (lean, grey-haired,
+clean-shaven) and Sofia Santos's (a brown-skinned woman with close-cropped
+grey hair, inside a pressure hull), so he is nobody else's; a weather jacket
+of dark sea-grey closely woven cloth with a high soft collar standing and a
+hood lying flat down the back, no lapels and no visible fastening, only a
+clean seam, sleeves to the wrist, over plain dark trousers, and short dark
+boots cut at the ankle with soft soles and no laces or buckles, the one
+honest mark of the place the wet on them; nothing worn carries a light, a
+mark or a badge, and nothing is carried in the hands, one of which rests on a
+plain rounded rail of the same pale composite as the deck while he looks
+down; the camera along the dock from a little above him and to one side, so
+that he stands in the left third of the frame against the grey water, the
+aquabot awash in the slot below him to the right, the tower rising at the
+frame's edge and the causeway and the far hull in the right distance; the
+light a high overcast's, flat and grey, no hard shadow; the moment a reading
+being taken, his head down to the aquabot and his face seen in three-quarter
+profile from above, wholly on it and not on the camera.
+
+- **`hollis-orme.jpg`** — Human, keeper of a mooring tower, Saltmere; *the decision is the keeper's, and the one thing on his side of the water he can change is the tower's tension.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Hollis Orme, the keeper of a mooring tower on an ocean world with no land at all, a lean, long-limbed man in his mid-forties with a narrow face and a long jaw, light brown skin weathered red-brown across the cheekbones and the bridge of the nose, dark eyes narrowed against the glare off the water, dark hair cropped very short and a short dark beard clipped close and greying at the chin, bareheaded, standing on the wet deck of a small dock at the foot of a tall mooring tower rising out of open water, in the year 2826. The camera is along the dock, a little above him and to one side, so he stands in the left third of the frame against grey water, side-on and turned a little away, his head bent to look down into a slot of water in the dock to his right, his face seen in three-quarter profile from above and wholly on what is in the water, not on the camera. In the slot below him an aquabot has just surfaced and lies awash: a low, broad, flat sealed body about two metres long and nearly as wide as it is long at the middle, shaped like a smooth flat river stone, rounded all round with no point at either end and no fin, riding low with water washing over its top, matte dark grey, water running off it, no fins, no visible propeller, no lights, no window, no lens dome, no markings and no cable to it, only one faint seam along its flank and one small plain seated indicator near the seam. Behind him at the right edge of the frame the tower rises as a tall plain shaft of pale composite, smooth, sealed, with no stair, no ladder, no lamp and no pipe railing, and from it a plain truss causeway runs away to the right across the water toward a floating city segment far off and low on the swell, a wide pale hull carrying low rounded roofs, small and soft with distance. Beyond everything, in every direction, the horizon is open grey water and nothing else: no land, no island, no shore, no cliff, no reef, no second tower, no ship, no boat. The sea is a long low grey-green swell with no breaking wave and no whitecap, under a high flat overcast. He wears a weather jacket of dark sea-grey closely woven cloth with a high soft collar standing and a hood lying flat down his back, no lapels and no visible fastening down the front, only a clean seam, its sleeves to the wrist, over plain dark trousers, and short dark boots cut at the ankle with soft soles and no laces or buckles, wet on the deck; nothing worn carries a light, a mark or a badge, and his hands are empty and hang at his sides, and the dock has no rail on his side. The dock, the tower and the causeway are clean and kept: pale composite wet with spray, honest seams, no rust, no grime, no streaks, no weed, nothing growing on anything, nothing lying about. The light is a high overcast's, flat and grey, no hard shadow, the water dull, the far hull soft. Quiet, exact, still, a reading being taken. Natural muted colour: grey-green water, pale wet composite, dark sea-grey cloth, matte dark grey aquabot, a pale grey sky. Photographed, not rendered: real cloth with its weave and creases and the wet darkening its shoulders, real weathered skin with pores and lines, real water with its surface texture and the film running off the aquabot's hull, real composite with its seams and a dull wet sheen, a moderate lens with slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the overcast holds its detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: a torpedo shape, a pointed nose, a dorsal fin, a boat fender, an inflatable, a bolster, a handrail, a guardrail, a pipe rail, a cleat on the deck, land, an island, a coast, a beach, a shore, a cliff, a headland, a reef, rocks, a harbour wall, a quay, a pier of timber or stone, a jetty, a pontoon, a marina, a lighthouse, an oil rig, a drilling platform, a wind turbine, a crane, a ship, a boat, a RIB, a fishing boat, a sail, a mast, a buoy, a bollard, a cleat, rope, a mooring line above water, chain, an anchor, a rubber fender, a tyre, a net, a lifebuoy, a life ring, a ladder, a stair, a lamp post, a pipe railing, wires, a flag; a torpedo, a missile, a submarine, a periscope, a yellow robot, an orange robot, a propeller, thrusters, rotors, a drone with rotors, an umbilical, a tether to the robot, antennas, floodlights on the robot, a camera dome, a porthole; a gull, a seabird, any bird, a fish, a dolphin, a whale, a seal, seaweed, kelp, barnacles, weed on the structure; high-visibility clothing, a reflective strip, a life jacket, a buoyancy aid, a harness, a hard hat, a helmet, oilskins, a sou'wester, a cable-knit sweater, a fisherman's jumper, wellington boots, rubber boots, yellow boots, a scarf, gloves, period costume, a naval uniform, epaulettes, a badge; a tablet, a phone, a screen, a display, a hologram, glowing lines, visible electronics, a clipboard, paper, a pen; a face turned to the camera, a smile, a pose, a wave, a hand raised, a second person, a child, a crowd, a swimmer, a diver; weapons; rust, grime, peeling paint, streaks, litter, oil on the water, spoil; a blue tropical sea, turquoise water, a sunset, golden hour glow, a dramatic sky, storm clouds, breaking waves, spray in the air, sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, flat studio backdrop. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, watercolour, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the aquabot**, and the 28 July guardrail is met by the work: he is side-on and turned away, his face in three-quarter profile from above, reading what has come up.
+  - **The century is the aquabot and the tower.** Open water reads as any century, which is the page's point; the two made things in frame are the record's, a sealed body with no present-day form and a shaft with nothing of a quay on it, and each is described by shape with its stock form negated. A frame whose robot is a torpedo, a yellow ROV or a drone fails the hint, and so does a tower with a ladder and a lamp.
+  - **The harbour is the trap.** *Dock* and *mooring* draw a quay with bollards, rope, fenders, a buoy and a boat, and none of them is on the page; the lore frames on the planet's page are Dermot's own present-day jetty and are not the model for this one. Any of them fails on sight.
+  - **Nothing lives in frame.** The record names no organism on Saltmere, native or Terran, so there is no bird in the sky and nothing on the structure. A gull fails.
+  - **No land, anywhere.** A horizon with a hill, a cliff or an island on it shows a different world. The far hull is a hull, low and wide, not a town on a shore.
+  - **Not Sofia Santos.** Both pages stand a person beside the mooring trade. Under the identity rule the frames are told apart by place (open sky and water above the surface, not a pressure hull below it), build and face (a lean bearded man, not a woman with close-cropped grey hair), cloth (sea-grey weather jacket, not a dark jumper) and light (flat overcast, not dim green-blue water). A variation that puts him behind a viewport fails.
+  - **Triage:** first the century, cold (a quay with bollards and rope, a boat, a lighthouse, a turbine, a rig, a torpedo-shaped or yellow robot, a tablet or a clipboard fails on sight); then the costume (hi-vis, a life jacket, a hard hat, oilskins, wellingtons or a naval cut fails); then the water (land, an island or a shore on the horizon fails; blue tropical water or a dramatic sky fails the page); then the life (a bird, a fish or weed fails); then the keeping (rust, grime or litter fails); then the face against the readings above and against the filed `halim-teverell.jpg`, `corvin-ashdale.jpg`, `galen-kane.jpg` and `sofia-santos.jpg`, so he is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Hollis Orme standing on the wet deck of a small dock at the foot of a tall pale mooring tower in open grey water, side-on to the camera with his head bent to a smooth dark sealed aquabot lying awash in a slot of water below him: a lean man in his forties with a close-clipped greying beard and cropped dark hair, in a dark sea-grey high-collared weather jacket with the hood down, one hand on a plain rail; behind him a truss causeway runs out to a wide floating city segment far off on the swell, and the horizon in every direction is water.*
+  - **Written 25 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only hollis-orme`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the costume, the water, the life, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/hollis-orme.md` from the filed frame, and update the Saltmere worklist line in `open-questions.md` from *not generated* to *filed*. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 26 October 2026** (Opus, desktop). Round 1, 26 October 2026 (Opus, desktop): four variations. Every frame failed the century line on the aquabot (a torpedo with a fin, a fender, a bolster), and most added pipe rails or a cleat. *Revised for round 2 (Opus, rendering):* the aquabot became a low flat body shaped like a river stone, and his hands hang at his sides with no rail. Round 2: 1 had a cleat and 4 returned to a torpedo on a timber deck; 2 and 3 passed, and Dermot chose variation 3 (*"Hollis 3"*).
+
+### 38. Missing portraits — Meril Duskkin, the first person of Verdance's fenlands the record names (written 25 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/meril-duskkin.md` landed in the same PR as this prompt,
+filling the Verdance line of the 14 October worklist in `open-questions.md`
+(*Peoples with one character and no home-world page*: *one Verdani
+character, but the planet holds four civilisations*): a fenland-strain
+Verdani of the Fenmarch Republic's Tidewrights' Guild, who keeps one
+flood-gate across a fen channel on the flood cycle a stilted city depends
+on, in the dim light under marsh mist his kinbeds were bred for and cannot
+leave; at home in the Calyx system in 2826 UCSD, in no delegation and in no
+room. A Verdani has a body and the people's page describes it, so the page
+is owed a portrait under the 7 October rule, and a prompt where a person's
+presence carries the frame is Fable's here (`CLAUDE.md`, *Which model does
+which work*). Same form as §§ 26, 28, 31 and 34, the non-humanoid entries: a
+documentary photograph taken inside the world by a 29th-century camera,
+available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never
+posed, the 28 July guardrails and the modesty bar met by the body (a Verdani
+wears nothing on record: `civilian-dress.md`, Verdani, and his choice 5 of
+14 October, *nothing worn and nothing grown*, since anything on a vane
+shades a metabolism). No image is generated by this entry; the page carries
+no `image:` until the desktop step runs.
+
+**This is the second photograph asked of a named Verdani**, and the first
+one's history governs it. `isren-farrowkin.jpg` (above, *Missing portraits*,
+the 7 October audit) took three rounds across 10 and 12 October: the first
+read as a sculpture with glazed-ceramic vanes, the second grew a face on both
+variations, and the third grew a turtle's mouth-line at one end of the body,
+so the filed frame is a whole body small in frame, back-lit from across a
+terrace room, a mound with no front end. The lesson of the 24 October
+non-humanoid rounds is applied here instead, as the `nonhumanoid-portrait-prompt`
+skill of 25 October records it: **part of the body, close, the outline never
+seen**. The frame is of a vane, not of a Verdani. The camera stands on the
+gate's works beside him and looks along the leading margin of one opened
+vane toward the channel, so the vane fills the near third of the frame as a
+broad, veined, olive-brown leaf with the mist-light coming through it, its
+rows of small dark nodes along the edge in focus, and the body it rises from
+is a low creased mound at the bottom edge of the frame, cut by the frame, with
+no end of it in view, no rim, no front, no limb, nothing that could become a
+face or a mouth. Beyond the vane, the one fact the frame turns on: the long
+low pale line of the flood-gate running away across the channel into mist,
+which is the planet page's own filed picture of the fenlands
+(`planets/verdance.jpg`, century batch 11: *the long low pale line of a tidal
+flood-gate, plain and seamless, the kind of works that keeps a stilted city's
+water where it should be*), and, far off and faint through the mist, the
+stilts and low roofs of a city standing out of the water.
+
+**The body is the people's page's, by structure and never by resemblance**:
+kinbeds carried on broad extensible vanes, held folded when the light is poor
+and opened when there is sky worth taking; sensory structures distributed as
+rows of small dark nodes along the leading margins where the vanes meet; a
+low-slung, multiply supported body; no single face (`verdani.md`, *The Body
+the Symbiosis Requires*; `species-design.md`, Verdani; the filed Isren
+prompt's *low, broad, flat rounded mound* and *rows of small dark nodes,
+evenly spaced, the only sensory structures it has*). **The colour is the
+fenland strain's**: *the duller olive-brown of fenland strains adapted to
+reduced light beneath marsh mist* (`verdani.md`, *Regional Variation*), so
+the vane is olive-brown shading to dull bronze-green where the light comes
+through, never the deep chlorophyll green of Isren's High-Reach lineage,
+which is negated by name. Under the Ulessa lesson of 20 October the frame
+asks for natural full colour and normal exposure and negates *grey*, *muted*
+and *drab*, since a mist frame of an olive body is already at the drab edge
+by canon and a muted prompt would drown it; the mist is bright, silver and
+pale gold with a soft sun in it, and the water is grey-green with the pale
+gate strong against it. **The vane is a living leaf, photographed**: fine
+uneven veining, the light through it, a few dry brown margins and small
+torn places, beads of mist on it, set into a creased grey-brown hide; clay,
+render, ceramic, glazed pottery, plastic and silk are negated by name, since
+the ceramic vane was Isren's first failure. **Worn things: none**, and nothing
+grown as a token, by his 14 October choice. **The century is the gate**: a
+made thing with no present-day stock form, described by shape, one long low
+seamless pale line level with the water, no sluice frame, no winding gear,
+no lock gates, no weir of stone, no concrete, no railings, no lamps; the
+record does not say what it is made of and the frame does not show it.
+**The fen is the trap.** *Marsh*, *fen* and *mist* draw an Earth wetland
+whole: reeds, bulrushes, willows, herons, ducks, dragonflies, lily pads, a
+punt, a duckboard walk, a thatched hut; none is on the page, the record
+names no organism on Verdance beyond the thallenwort, and each is negated
+by name. What stands in the water in the distance is stilts and roofs, not
+trees. **No second being**, no human, no Ranger, no other Verdani, since the
+page places nobody with him. **The gate and the works are kept** under the
+11 October rule: no weed, no slime, no rust, no cracks, honest wet at most.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his
+to overrule, and none written to the page): **one vane, part open and angled
+to the thinning mist**, since the frame is of a Verdani eating what little
+there is, and a vane open wide under a bright sky would be the terraces and
+not the fens; **the camera low on the gate's works beside the body, looking
+along the vane's leading edge**, so the nodes are the nearest sharp thing and
+the gate the farthest, which puts the attention where a faceless body has no
+gaze to put it, on the work; **the moment** a flood cycle's water standing
+high and still on the near side of the gate and lower beyond it, so the gate
+is seen to be holding something, with no rush, no spill and no foam; **the
+light** a thin mist-filtered sun a little above the horizon, soft, with the
+mist bright behind the vane so the leaf glows olive and bronze from within
+and the nodes stand dark against it; **the vane's span** large, so its far
+edge leaves the frame at the top, and nobody can read the whole body's size
+or shape from the picture. Identity under the 13 October rule is held
+against the filed `isren-farrowkin.jpg` by tone (olive-brown, not deep
+green), part shown (a vane close, not a whole body small), place (open fen
+under mist, not a terrace room with glazing) and light (mist-filtered sun,
+not back-lit glazing); a variation that shows a whole body in a room fails
+it.
+
+**If two rounds fail** the photograph test or grow a face, nothing is filed
+and the page stays bare; the rounds are recorded here and in
+`image-prompts.md`, and the entry says what the third attempt must change. A
+sensor frame is not offered, since the record puts no instrument in the
+fens, and whether a Verdani page may carry anything but a photograph is
+Dermot's and is not put to him here.
+
+- **`meril-duskkin.jpg`** — Verdani, fenland strain, tidewright of the Fenmarch Republic's Tidewrights' Guild; *a flood cycle that arrives is not an emergency.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: a close part-body photograph of Meril Duskkin, a Verdani, an adult of a sapient photosynthetic people, not an animal, not a plant and not a person, on the works of a flood-gate across a wide fen channel on his home world, in bright marsh mist with a thin pale sun low in it, in the year 2826. The camera is low on the gate's pale works beside him, close, looking along the leading edge of one of his opened vanes toward the channel, so that the vane fills the near third of the frame and its far edge leaves the frame at the top: one very broad thin extensible vane like a great fern frond, living leaf tissue and nothing else, olive-brown shading to a dull bronze-green where the mist-light comes through it, with fine uneven veining, a few dry brown margins and small torn places, beads of mist on it, and along its whole leading edge a single evenly spaced row of small dark rounded nodes, each the size of a fingertip, the nearest of them the sharpest thing in the picture. The vane rises from a low broad creased mound of grey-brown hide at the bottom edge of the frame, which the frame cuts, so that no end of the body, no rim, no front, no underside and no limb is in view, only the top of the mound and the base of the vane where it joins; nothing on the body is shaped like a head, a neck, a face, an eye, a mouth or a hand, and nothing is worn or carried, no cloth, no strap, no token, nothing on the vane. Beyond the vane, across still grey-green water, runs the one made thing in frame: the long low pale line of a flood-gate, smooth and seamless, level with the water, running away across the channel into the mist, with the water standing high and still on the near side and lower and still on the far side, no rush, no spill, no foam, no sluice frame, no winding gear, no stone, no railing, no lamp; and far off, faint through the mist, the thin stilts and low rounded roofs of a city standing out of the water. The place is open fen under mist: wide still water, low flat banks of dark wet ground, no trees, no reeds, no rushes, no flowers, nothing growing that grows on Earth, no bird, no insect, no boat, nobody else in frame. Quiet, exact, still, a season's water being held. Natural, full, true-to-life colour and normal exposure: the olive and bronze of the vane glowing from within against bright silver and pale gold mist, the dark nodes sharp, the gate pale and strong against grey-green water, the sun a soft disc. Photographed, not rendered: a real living leaf with uneven veins, dust, small blemishes and the light coming through it, real creased hide with pores and texture, real water with a skin of mist on it, real smooth composite wet along its top, a moderate lens close to the vane with shallow depth of field so the gate and the city go soft, slight softness toward the corners, visible high-ISO grain in the mist, a faint flare off the sun, the small untidy imperfections a real photograph keeps. Negative: a head, a neck, a face, eyes, a mouth, a beak, a snout, a mouth-line, a lip, teeth, a tongue, eye stalks, antennae, mandibles, a hand, fingers, a human hand, an arm, a torso, a humanoid figure, a biped, a person, a plant-man, a tree-man, a dryad, an ent, a fairy, a costume, a mask, a figure in a suit; a turtle, a tortoise, a crab, an insect, a beetle, a slug, a snail, a frog, a toad, a fish, a ray, a jellyfish, a sea anemone, a coral, a fungus, a mushroom, a sponge; a potted plant, a fern in a pot, a houseplant, a cabbage, a lettuce, a lily pad, a lotus, a water lily, a palm, a banana leaf, an Earth leaf in sharp botanical detail, a tree, a willow, reeds, bulrushes, rushes, grass, sedge, moss, flowers, seaweed, algae, slime; a heron, a crane, a duck, a swan, any bird, a dragonfly, any insect, a cow, a horse, a deer, a dog; a boat, a punt, a canoe, a jetty, a pier, a duckboard, a boardwalk of planks, a bridge, a lock, lock gates, a weir, a dam of stone or concrete, a sluice, winding gear, a wheel, a pump, a pipe, a railing, a fence, a post, a lamp, a wire, a windmill, a thatched hut, a cottage, a barn, a church, a castle; deep chlorophyll green, emerald, a vane of pure green, a glazed-ceramic vane, a glass vane, a silk vane, a plastic leaf, a wax leaf, a clay body, a sculpture, a statue; a second Verdani, a whole body seen entire, the body's outline, a body in a room, glazing, a window frame, a wall, a floor, a terrace, a table, a chair; a tablet, a screen, a display, a hologram, glowing lines, visible electronics; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; a blue sky, a clear sky, hard noon sun, a sunset blaze, golden-hour glamour, a dramatic sky, storm clouds, lightning, rain, fog so thick nothing is seen; grey, monochrome, desaturated, muted, drab, sepia, teal and orange grade, warm studio light, beauty lighting. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, creature render, character design sheet, concept art, digital painting, oil painting, watercolour, illustration, matte painting, airbrushed, plastic sheen, waxy surfaces, over-smooth surfaces, glossy stock photograph. Landscape orientation.
+  - **Attention is the gate**, and the 28 July guardrail is met by the body: a Verdani has no face to turn to or from the camera, so the frame gives the eye the nodes first and the gate last, and nothing in it invites the viewer.
+  - **The outline is never seen.** The frame cuts the body at its bottom edge and the vane at its top, so no variation can grow a mouth-line at an end the picture does not show, which is where Isren's round 2 and round 3 failed. A variation that pulls back to show the whole body fails this entry on sight, however good the body is; the whole-body frame is Isren's, and under the identity rule this one is told from hers by part shown as much as by colour.
+  - **Olive-brown, not green.** The fenland strain is the page's, and a deep green vane is a High-Reach Verdani in the wrong country; it fails the page before anything else is read. A grey or drab frame fails the colour lesson: the mist is bright, and the leaf glows.
+  - **The century is the gate.** A sluice with a frame and a wheel, a lock, a stone weir, a plank boardwalk or a thatched hut on the bank is Earth's fen and fails the hint; the gate is one smooth pale line and nothing on it moves or shines.
+  - **The fen is the trap.** Reeds, willows, a heron, a dragonfly, a lily pad or a punt put an Earth wetland round a body the record built from a world with no named organism but the thallenwort; any of them fails on sight. The distant city is stilts and roofs, not trees.
+  - **Not a plant in a pot, and not a plant-man.** A vane rendered as a botanical specimen (a banana leaf, a fern frond in sharp Earth detail, a lily pad) fails the people test, since it makes him a plant; a body rising to a figure fails the frame rule, since it makes him a person. The nodes along the edge are what say that this is somebody.
+  - **Triage:** first the outline and the face (a whole body, a rim, a front end, a mouth-line, a head, a limb tip or a hand fails on sight); then the colour (deep green, grey or drab fails); then the medium (ceramic, glass, silk, clay or a render surface fails); then the century (a sluice frame, a wheel, a lock, a weir, planks or a hut fails); then the fen (any Earth plant, bird or insect, a boat or a jetty fails); then identity against the filed `isren-farrowkin.jpg` (a terrace room, glazing or a back-lit whole body fails).
+  - **Proposed alt** (to be corrected to the filed frame): *Meril Duskkin, a fenland Verdani, seen close and in part: one broad olive-brown vane like a great fern frond fills the near side of the frame, veined, with mist-light coming through it and a row of small dark nodes along its leading edge, rising from the top of a low creased grey-brown body cut by the frame's bottom edge; beyond it, across still grey-green water, the long low pale line of a flood-gate runs away into bright mist toward the faint stilts and low roofs of a city standing out of the water.*
+  - **Written 25 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only meril-duskkin`; four variations in the first round, two rounds at most, each round changing one or two named things; judge each cropped at full size in the triage order above; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/meril-duskkin.md` from the filed frame, update the Verdance worklist line in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait under `verdani` in `scripts/extract-peoples.js`, as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 26 October 2026** (Opus, desktop): round 1, variation 4 of four, Dermot's pick (*"Meril 4, Tavin 3"*) from the frames that passed the triage above. Variations 1 and 3 failed the century line: 1 drew the gate as a jointed pipe, 3 turned the far city into a temple. 2 also passed.
+
+### 39. Missing portraits — Kesta Ul, the second Serephine the record names (written 25 October 2026, Fable, at Dermot's direction; generation waits on the desktop)
+
+`src/characters/kesta-ul.md` landed in the same PR as this prompt, with the
+ninth entry of *Histories in their own voices*,
+`src/codex/read-at-the-next-margin.md`: a Serephine Dunekin formerly of the
+Star Rangers, at home on Kharis Belt IV, who wrote the history of her people
+in the only hours her body is open, one part to each dawn and each dusk, and
+sets the mirrors of a furnace at dawn and reads the melt at dusk. A Serephine
+has a body, the people's page describes it and the record has photographed
+one (`sethka-ru.jpg`), so the page is owed a portrait under the 7 October rule
+and the form is a photograph, never moved off it by a failed round; a prompt
+where a person's presence carries the frame is Fable's here (`CLAUDE.md`,
+*Which model does which work*). Same form as §§ 25 to 38: a documentary
+photograph taken inside the world by a 29th-century camera, available light,
+**16:9 landscape** at 1200×675 through `import-image.ps1 -MaxEdge 1200` at
+finish strength 1; at work, never posed, the 28 July guardrails met by the
+work. She is at home and off duty, so nothing is worn: the people's page
+makes the closed body its own armour against the sky, and `civilian-dress.md`
+(Serephine) has nothing worn outdoors at home. No image is generated by this
+entry; the page carries no `image:` until the desktop step runs.
+
+**The body is the people's page's, as `sethka-ru.jpg` shows it**
+(`lore/serephine-dunekin.md`; `images.md`, the `sethka-ru` entry): a low,
+broad, sealed carapace about the size of a large dog, mineral-hard, no front,
+held clear of the ground on six slender jointed limbs of unequal length
+placed radially, not in pairs; many small dark eye-spots around the rim, each
+glazed with a pale membrane; enormous thin translucent respiratory vanes that
+unfurl from the upper surface only at a margin. **The identity rule against
+`sethka-ru.jpg` governs the frame**, and the non-humanoid portrait rule of
+24 October governs its composition: part of the body, close, the outline
+never seen. Sethka's filed frame is the whole body on a high stony ridge at
+dusk, halfway open, bone-grey, in cold light. This frame is told apart by
+four things: **the hour**, dawn, the first low warm light from one side, the
+night's cold still in the shadows; **the part**, the near rim of the carapace
+and one limb filling the left of the frame and running out of it, with the
+leading edge of a single vane just beginning to lift from the upper surface,
+a hand's breadth open, the rest of the body out of frame; **the place**,
+beside one broad plain polished panel of a furnace array, angled, its face
+catching the first sun, its mounting out of frame, a line of further panels
+soft and out of focus beyond; and **the surface**, a warmer pale grey than
+Sethka's bone, with a dull sheen where long weathering has polished the
+pitted hide, read as a difference between two people and the people's page's
+*reflective* carried a little further, written to no page. **The moment is
+the work**: the limb's tip rests against the lower edge of the panel, setting
+it, and the panel's face throws one hard bright line of reflected dawn across
+the carapace; nothing is turned to the lens, since there is nothing to turn.
+The low sealed carapace on six limbs is the file's oldest Earth-animal
+attractor and the frame refuses it by name: a tortoise, a turtle, a crab, a
+horseshoe crab, a beetle, a woodlouse, an armadillo, a trilobite, a spider,
+an insect, a sea urchin, a limpet. The mirror is the century's attractor and
+is refused by name too: a heliostat farm, a solar panel, a satellite dish, a
+mirror in a frame with bolts.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to a page): **the surface** a warm pale grey,
+pitted and scratched, with fine grit in the seams and a dull pewter-like
+sheen where the weathering has polished it, opaque, dry; **the limb** one
+slender jointed limb of the same hide, its tip blunt, closed and plain, no
+node, no claw, no pad, no fingers, resting against the panel's lower edge;
+**the vane** the leading edge of one respiratory vane lifting a hand's
+breadth from a seam in the upper surface, thin creased translucent membrane
+with the low sun through it, the rest furled; **the eye-spots** a few of the
+rim's small dark spots in frame, each glazed with a pale membrane drawn
+part-way across, catching the dawn with a faint prismatic sheen, none
+reading as a face; **the panel** one broad plain polished metal surface,
+dulled by fine dust, angled to the low sun, filling the right of the frame,
+its edge honest and unornamented, its mount out of frame; **the ground**
+pale dry stony ground under a very clear thin sky going from deep blue
+overhead to pale at the horizon, long hard-edged shadows; **the camera** low,
+a hand's height off the ground, close, as a recorder set down beside the
+array by someone in the record would see her.
+
+**If two rounds fail** the Earth-animal or the photograph test, nothing is
+filed and the page stays bare.
+
+- **`kesta-ul.jpg`** — Serephine Dunekin, formerly of the Star Rangers, at home on Kharis Belt IV, author of *Read at the Next Margin*; *I set a thing in one margin and read it in the next and was not there between.*
+  References: `src/images/characters/sethka-ru.jpg`
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: part of the body of a Serephine Dunekin, a being from a thin-aired desert world and not an Earth animal of any kind, at dawn beside a mirror of a solar furnace on a high dry plain, in the first low light of the day. THIS IS NOT A HUMANOID AND NOT AN ANIMAL WITH A HEAD: no head on a neck, no face, no eyes in a face, no mouth, no torso, no arms, no legs in pairs, nothing shaped like a person. The camera is low, a hand's height off the pale stony ground, and close, so that only part of the body is in frame: a strip of the upper surface of a low broad sealed carapace runs along the bottom of the frame and out of both sides, seen from just above it so that no rim, no edge, no underside and no dome shape is in view, mineral-hard, opaque and dry, a warm pale grey pitted and scratched by long weathering, fine grit in its seams, with a dull pewter-like sheen where the hide has been polished smooth, the rest of the body out of frame. One slender jointed limb of the same hide reaches in from the lower edge of the frame to the right, its tip blunt, closed and plain, no node, no claw, no pad, no fingers, resting against the lower edge of a broad plain polished metal panel that fills the right of the frame, angled to the low sun, its face dulled by fine dust and catching the first light so that one hard bright line of reflected dawn falls across the carapace. From a seam in the upper surface the leading edge of a single enormous thin respiratory vane is just beginning to lift, a hand's breadth open, creased translucent membrane like wet paper with the low sun showing through it, the rest still furled: the body is beginning to open for the morning margin and is caught at the very start. Nothing is worn: no cloth, no strap, no harness, no tab, no mark. Beyond the panel a line of further panels stands soft and out of focus on the plain under a very clear thin sky, deep blue overhead and pale at the horizon, long hard-edged shadows, the night's cold still in them. Still, exact, a working place at the one hour it can be worked. Muted palette: warm pale grey, dusty metal, pale stone, the one hard line of gold. Photographed, not rendered: real weathered mineral hide with pits, scratches and grit, real thin membrane with veins and creases, dusty metal with its small honest marks; high-ISO grain heavier in the shadows, a fast lens near wide open with shallow depth of field, the far panels soft, a touch under-exposed so the darks hold detail, muted natural colour, the small untidy imperfections a real photograph keeps. The reference photograph shows only the body plan, proportions and surface of this people: this is a different individual, in the place, light and pose described here, and nothing of the reference's setting, pose or colouring is kept. Negative: eye-spots, eyes on the shell, two dark spots, a rim with eyes, a shell edge, tortoise, turtle, terrapin, tortoise shell, crab, horseshoe crab, beetle, scarab, woodlouse, armadillo, pangolin, trilobite, spider, scorpion, insect, ant, sea urchin, barnacle, limpet, snail, seashell, helmet, dome, rock that is a face; face, eyes, mouth, head, snout, beak, antennae, mandibles, claws, pincers, hands, fingers, humanoid or bipedal form, human silhouette, grey alien; whole body in frame, body side-on, body seen from above; weapons, rifle, armour, clothing, cloth, strap, harness, saddle, pack, rider, badge, tab; a second body, a person at the edge of the frame, a boot, a hand; heliostat field, solar farm, photovoltaic panel, solar cell grid, satellite dish, radio telescope, mirror in a frame with bolts, scaffolding, steel truss, cables, pipes, rivets, rust; screens, monitors, displays, consoles, dials, gauges, holograms, indicator lights; visible lamp, light fitting or bulb; readable text, lettering, numerals, labels, signage or written characters of any script anywhere in frame; dusk light, blue hour, sunset colours, a ridge skyline, cold bone-grey hide; flat studio backdrop, gradient background, glamour lighting, posed to camera. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, creature design, concept art, clay or plasticine sculpture, plastic sheen, glossy shell, airbrushed, over-smooth surfaces, waxy surface. Landscape orientation.
+  - **Attention is the work.** A body with no front has no gaze to turn off-frame; the 28 July guardrail is met by the limb on the panel's edge and the one line of reflected light, as § 36's was by the cirri on the seam.
+  - **Not Sethka Ru.** Under the identity rule the frame is told apart from `sethka-ru.jpg` by the hour (dawn, not dusk), the part (the near rim and one limb, not the whole body), the place (a furnace panel on a plain, not a ridge), the vane (one edge a hand's breadth open, not several halfway) and the surface (warm pale grey with a dull sheen, not cold bone). A variation that shows the whole body side-on fails the 24 October composition rule before the body is read.
+  - **The century is the mirror.** A plain polished panel with its mount out of frame is the record's; a heliostat or a photovoltaic grid is ours, so both are negated by name, with the bolts, truss and cables that come with them.
+  - **Nothing decides in the frame.** No instrument, console or watch-keeper is shown at the array, since open choice 3 of `species-design.md` (who keeps the lethal hours) is unsettled; the panel is a surface and a mount, and the setting is done by the limb.
+  - **Written 25 October 2026** (Fable, at Dermot's direction); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only kesta-ul`; four variations in the first round, two rounds at most; judge each at full size on the Earth-animal test first (a tortoise, a crab or a beetle fails whatever else it gets right), then the composition rule (any whole body side-on fails), then the identity rule against `sethka-ru.jpg`, then the century (a heliostat farm or a bolted frame fails), then the photograph test; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/kesta-ul.md` from the filed frame, update the Serephine line of the *Histories in their own voices* list in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait (`scripts/extract-peoples.js`), as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Not filed.** Round 1, 26 October 2026 (Opus, desktop): four variations. All four drew a tortoise shell with paired eye-spots reading as a face, before a heliostat field. *Revised for round 2 (Opus, rendering):* the eye-spots were removed and the frame cut to a strip of the upper surface. Round 2, six frames: every one still a tortoise-shell dome, one with a snout, most before a heliostat field. Two rounds failed, so the page stays bare; the next attempt needs a body revision under `people-body-design` (the carapace must not read as a domed shell at any crop), Opus work.
+  - **Filed 26 October 2026, round 3** (Opus, desktop), at Dermot's *"Yes: reference-led generation…"* after two text-only rounds drew tortoises: the same prompt with the people's filed frame `sethka-ru.jpg` sent as a body reference (the `References:` line above) and one sentence saying the reference carries the body only. Four variations: 1 drew photovoltaic panels, 2 a pit that read as an eye; 3 and 4 passed as the Serephine body, and Dermot chose variation 3 (*"Kesta 3"*). Judged by the 26 October reading of the Earth-animal test (`intake-2026-10-26.md`).
+
+### 40. Missing portraits — Oshek Var, the second Veyr the record names (written 25 October 2026, Fable, at Dermot's direction; generation waits on the desktop)
+
+`src/characters/oshek-var.md` landed in the same PR as this prompt, with the
+tenth entry of *Histories in their own voices*,
+`src/codex/what-it-will-carry.md`: a Veyr Basaltborn of the Star Rangers, a
+thermal transit specialist by their own word, at a posting they decline to
+name, who wrote the history of their people as a set of ratings, each saying
+what it will carry and where it was struck. A Veyr has a body, the people's
+page describes it and the record has a filed frame of one (`qiren-tal.jpg`,
+kept at Dermot's *"Keep the filed portrait for now"* with its gap recorded),
+so the page is owed a portrait under the 7 October rule and the form is a
+photograph; a prompt where a person's presence carries the frame is Fable's
+here (`CLAUDE.md`, *Which model does which work*). Same form as §§ 25 to 39:
+a documentary photograph taken inside the world by a 29th-century camera,
+available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails met by the work. **This body has failed every round
+since 10 October as a rendered spider** (the `qiren-tal` entry and the 12
+October ruling), so the frame does not try the whole body again: it takes
+the 24 October composition rule, part of the body, close, the outline never
+seen, which is the one framing not yet tried on a Veyr. On duty, a Veyr
+wears no garment; corps colour and rank tab are seated on the lattice
+(ruled 12 October 2026), and Oshek Var's corps and rank are not on record,
+so the one plain seated tab with no colour sits out of frame and is not
+shown. No image is generated by this entry; the page carries no `image:`
+until the desktop step runs.
+
+**The body is the people's page's** (`lore/veyr-basaltborn.md`): an open
+lattice of many fine chitinous struts bracing one another, no trunk, no hub,
+no fixed front, its limbs members of the lattice and not legs hung from a
+body, the fine hard individually articulated tips where the precision lives
+and the bracing where the steadiness lives, the surface with the dark
+iridescent sheen of cooled basalt, small compound eyes in clusters around
+the upper lattice. **The identity rule against `qiren-tal.jpg` governs the
+frame**: Qiren's filed frame is the whole body far off, back-lit at a hull
+junction seam across a dim bay. This frame is told apart by four things:
+**the distance**, close, the lens a forearm's length from the work; **the
+part**, four limb-tips and the struts that carry them, the rest of the body
+out of frame to the upper left; **the place**, a coolant transit node, one
+broad plain matte composite housing with a flush seam running across the
+frame, its fittings flush, nothing else in the space; and **the light**, a
+soft directional working light from off-frame left, the far side of the
+housing falling into shadow, no back-light and no hatchway. **The moment is
+the work**: three tips are braced against the housing either side of the
+seam, taking load, and the fourth rests on the seam itself, still, as a
+limb that is reading resonance rests, which is the people's page's own
+sentence (*if a panel sounds wrong under strain, a Veyr trusts the
+resonance*); nothing is turned to the lens, since there is nothing to turn.
+The open lattice on slender limbs is the file's attractor and the frame
+refuses it by name: a spider, a tarantula, a harvestman, a daddy-long-legs,
+a stick insect, a mantis, a crab, a bundle of twigs, dry reeds, scaffolding,
+a wire sculpture, a model kit. The hull is the century's attractor and is
+refused too: pipes, valves, gauges, rivets, cables and a lit fitting.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to a page): **the struts** fine, dark, hard,
+real chitin with an uneven blue-black iridescence that goes to matte in
+shadow, fine abrasion marks along their length, their joints plain nodes with
+no swelling, no two struts the same length or angle; **the tips** four, in
+frame, each a short hard blunt dark point like the end of a stylus, no claw,
+no hook, no pad, no fingers, no node at the end; **the eyes** one small
+cluster of dark compound eyes at the upper edge of the frame, read as a few
+dark beads among the struts, too few and too small to group into a face;
+**the housing** pale matte grey composite, kept and clean, with one honest
+recessed seam and two captive fasteners flush with the surface, filling the
+right and lower frame, its mount out of frame; **the light** soft,
+directional, from off-frame left, with real fall-off across the housing and
+the lattice reading as dark edges against the pale composite; **the camera**
+close, a forearm's length from the seam, a fast lens near wide open so the
+far struts soften, as a crewmate who leaned in to watch the reading would
+see it.
+
+**If two rounds fail** the Earth-animal or the photograph test, nothing is
+filed and the page stays bare, as Qiren Tal's gap is recorded; a third
+source, not a third roll, is the next step.
+
+- **`oshek-var.jpg`** — Veyr Basaltborn of the Star Rangers, a thermal transit specialist, author of *What It Will Carry*; *I am not refusing the decision. I am asking when it was last struck.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: part of the body of a Veyr Basaltborn, a being from a heavy-gravity volcanic world and not an Earth animal of any kind, close, at a coolant transit node on a station, reading a seam. THIS IS NOT A HUMANOID, NOT A SPIDER AND NOT AN INSECT: no head on a neck, no face, no eyes in a face, no mouth, no torso, no abdomen, no round central body, no legs hung from a body, no symmetry, nothing shaped like a person or an animal. The camera is close, a forearm's length from the work, so that only part of the body is in frame: from the left edge, three or four fine dark hard struts of an open living lattice come into frame at irregular angles and lengths, no two alike, bracing one another at plain joints with no swelling, real chitin with an uneven blue-black iridescence like cooled basalt that goes to matte in shadow, fine abrasion marks along their length, the rest of the body out of frame. Four of the struts end in frame as limb-tips, each a short hard blunt dark point like the end of a stylus, no claw, no hook, no pad, no fingers: three are braced against a broad plain pale grey matte composite housing either side of a single honest recessed seam, taking load, and the fourth rests on the seam itself, still, reading it. No eyes are in frame, and the struts meet nowhere in view: every strut runs out of the frame at one end. Nothing is worn: no cloth, no strap, no harness, no tab, no mark in frame. The housing fills the right and lower frame, kept and clean, two captive fasteners flush with its surface, its mount out of frame; nothing else in the space. Soft directional working light from off-frame left, real fall-off across the housing, the lattice reading as dark edges against the pale composite, the far side falling into shadow. Still, exact, a working place at the moment of a reading. Muted palette: pale grey composite, blue-black chitin, one soft warm light. Photographed, not rendered: real chitin with uneven sheen and fine scratches, real composite with its small honest marks; high-ISO grain heavier in the shadows, a fast lens near wide open with shallow depth of field, the far struts soft, a touch under-exposed so the darks hold detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: compound eyes, a cluster of eyes, dark beads, a node where struts meet, a hub, a spider body, spider, tarantula, harvestman, daddy-long-legs, spider legs, stick insect, praying mantis, grasshopper, crab, crab claws, insect, ant, beetle, centipede, bundle of twigs, dry reeds, dead branches, coral, scaffolding, steel truss, wire sculpture, wire frame, model kit, toy; face, eyes in a face, head, snout, mandibles, antennae, claws, pincers, hands, fingers, humanoid or bipedal form, human silhouette, grey alien; whole body in frame, body side-on, body seen from above, round central body, symmetrical body, legs hung from a body; clothing, cloth, strap, harness, armour, sash, coloured band, badge, tab; a second body, a person at the edge of the frame, a boot, a hand; pipes, hoses, valves, gauges, dials, cables, rivets, rust, grime, peeling paint, exposed machinery; screens, monitors, displays, consoles, holograms, indicator lights; visible lamp, light fitting or bulb, hatchway, back-light, silhouette against light; readable text, lettering, numerals, labels, signage or written characters of any script anywhere in frame; polished metal, glossy metal lattice, chrome; flat studio backdrop, white box, white seamless room, gradient background, glamour lighting, posed to camera. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, creature design, concept art, design sheet, clay or plasticine sculpture, plastic sheen, airbrushed, over-smooth surfaces, waxy surface. Landscape orientation.
+  - **Attention is the work.** A body with no front has no gaze to turn off-frame; the 28 July guardrail is met by the three braced tips and the fourth resting on the seam, as § 39's was by the limb on the furnace panel.
+  - **Not Qiren Tal.** Under the identity rule the frame is told apart from `qiren-tal.jpg` by the distance (close, not across a bay), the part (four tips and their struts, not the whole body), the place (a coolant node's housing, not a hull junction seam between two curved sections), the light (soft directional working light, not back-light from a hatchway) and the tab (out of frame, not seated in view). A variation that shows the whole body fails the 24 October composition rule before the body is read.
+  - **The century is the hull.** A plain composite housing with a flush seam and captive fasteners is the record's (*Places are well kept*); pipes, valves, gauges and rivets are ours, so they are negated by name, with the lit fitting and the back-light that drew the earlier rounds toward a lit set.
+  - **No tab in frame.** Oshek Var's corps and rank are not on record, so the one plain seated tab the 12 October ruling gives a Veyr of unknown corps is out of frame rather than drawn, and the prompt negates badge and tab by name so the generator does not invent one.
+  - **Written 25 October 2026** (Fable, at Dermot's direction); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only oshek-var`; four variations in the first round, two rounds at most; judge each at full size on the Earth-animal test first (a spider, a mantis or a bundle of twigs fails whatever else it gets right), then the composition rule (any whole body fails), then the identity rule against `qiren-tal.jpg`, then the century (a pipe, a gauge or a lit fitting fails), then the photograph test; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/oshek-var.md` from the filed frame, update the Veyr line of the *Histories in their own voices* list in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait (`scripts/extract-peoples.js`), as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare; the Veyr body then has two framings on record that failed, and the next step is a different source, as the 12 October ruling on Qiren Tal already says.
+  - **Filed 26 October 2026** (Opus, desktop). Round 1, 26 October 2026 (Opus, desktop): four variations. All four drew a spider: a central node with eyes and legs hung from it. *Revised for round 2 (Opus, rendering):* no eyes in frame, three or four struts from the left edge, and nowhere in view where struts meet. Round 2: 2 drew pipes and grime, 3 and 4 a hub; 1 passed, and Dermot said yes to it (*"Oshek"*).
+### 41. Missing portraits — Second Outwork, the second Meridian person the record names (written 25 October 2026, Fable, at Dermot's direction; generation waits on the desktop)
+
+`src/characters/second-outwork.md` landed in the same PR as this prompt, with
+the eleventh entry of *Histories in their own voices*,
+`src/codex/what-came-in-the-water.md`: a Meridian person of the Long Shelf
+reef-city who strikes the council's petitions on the city where the relay
+station's channel hears, and who struck the council's history of itself in
+its exact shape. A Meridian person has a body, the planet page gives it and
+the record has photographed one (`sixth-course.jpg`, § 14), so the page is
+owed a portrait under the 7 October rule and the form is a photograph, never
+moved off it by a failed round; a prompt where a person's presence carries
+the frame is Fable's here (`CLAUDE.md`, *Which model does which work*). Same
+form as §§ 25 to 40: a documentary photograph recorded inside the world by a
+29th-century camera, here one the record allows under Meridian's sea, mounted
+on a sealed remote proxy, available light, **16:9 landscape** at 1200×675
+through `import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never
+posed, the 28 July guardrails met by the work. Nothing is worn:
+`civilian-dress.md` (Meridian sapients) proposes nothing worn and the record
+gives the people no coverings. No image is generated by this entry; the page
+carries no `image:` until the desktop step runs.
+
+**The body is the planet page's, as `sixth-course.jpg` shows it** (§ 14; the
+record has no species page for Meridian's people and the Corps files them by
+no frame): a long, low, segmented body about the span of an adult human's
+reach, armoured in overlapping mineral-grey plates with a fine matte bloom
+and no shine, carried close to the structure on many short jointed limbs; a
+smooth armoured hood at the fore end with a row of small dark sense-pits
+along its rim, none in pairs; two heavier forelimbs ending in blunt rounded
+claws built to strike and not to grip. **The identity rule against
+`sixth-course.jpg` governs the frame**, and the non-humanoid portrait rule
+of 24 October governs its composition: part of the body, close, the outline
+never seen. Sixth Course's filed frame is the whole body side-on along a
+load-bearing strut deep inside the city, both claws laid flat, in dark
+mineral-grey, dim green light. This frame is told apart by four things:
+**the part**, the near edge of the hood with a few sense-pits and one
+forelimb filling the left of the frame and running out of it, the rest of the
+body out of frame; **the moment**, the claw raised a hand's breadth above the
+course, the instant before it comes down, which is the work of the one who
+strikes for the council; **the place**, an outwork at the city's margin, a
+pale newer course laid on a darker older one under the claw, and beyond the
+last struts the open green water where the lattice ends; and **the surface**,
+a grey-green mineral bloom over the plates where Sixth Course's is dark
+grey, read as a difference between two people and written to no page. The
+record's one Meridian frame was the first portrait of the people and nothing
+in it is changed here. The Earth crustacean is the file's attractor and is
+refused by name: crab, lobster, shrimp, prawn, crayfish, mantis shrimp,
+isopod, horseshoe crab, trilobite, scorpion, beetle, insect; the monster is
+the 22 September rule's second failure and is refused at the body (a blunt
+claw, raised to strike the city and not to grip anything, nothing turned to
+the lens) and at the negatives.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to a page): **the surface** overlapping plates
+with a fine matte grey-green mineral bloom, scratched and uneven, no shine,
+never out of water and never wet-looking, since a wet gloss is the
+generator's tell; **the hood** its near rim only, smooth, with three or four
+small dark sense-pits set along it flush with the plate, none in pairs, none
+reading as eyes or a face; **the forelimb** one, jointed, plated like the
+rest, ending in a blunt rounded closed claw with no serration, no points, no
+gap between two halves, raised a hand's breadth above the course and still;
+**the course** under it, pale grey-green secreted mineral composite, grown
+and not cut, its join to the darker older course below it plain, the growth
+lines visible; **the margin** two or three struts of the lattice running out
+of frame to the right and beyond them thick green water with nothing in it,
+visibility a few metres, the far edge of the city fading; **the light** cold
+green from above and a little from the open side, the near plates and the
+pale course lit, the rest falling into green shadow; **the camera** a wide
+lens on a remote housing, close and low, at the level of the course, as a
+sealed proxy holding station beside the outwork would see it; no proxy, no
+cable and no second body in frame.
+
+**If two rounds fail** the Earth-animal, the composition or the photograph
+test, nothing is filed and the page stays bare.
+
+- **`second-outwork.jpg`** — Meridian sapient, strikes for the council of the Long Shelf, author of *What Came in the Water*; *you have had the strike of us for a long while; here is the water.*
+  References: `src/images/characters/sixth-course.jpg`
+  > Documentary photograph recorded inside the world by a 29th-century camera mounted on a sealed remote proxy under the sea, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: part of the body of a Meridian sapient, a being from an ocean world and not an Earth animal of any kind, at an outwork on the margin of a reef-city of grown mineral lattice, in a dense, dim, green ammonia-saline sea on the planet Meridian. THIS IS NOT A HUMANOID AND NOT AN EARTH CRUSTACEAN: no head on a neck, no face, no eyes in a face, no stalked eyes, no antennae, no feelers, no mandibles, no fan tail, nothing shaped like a person and nothing shaped like a crab or a lobster. The camera is close and low, at the level of the lattice course, so that only part of the body is in frame: the near rim of a smooth armoured hood fills the upper left of the frame and runs out of it, plated in overlapping dark mineral plates under a fine matte grey-green bloom, scratched and uneven, with no shine and no wet gloss, with no pit, eye or mark on it; the rest of the body is out of frame. From under the hood one heavy jointed forelimb reaches down and forward, plated like the rest, ending in a single solid blunt rounded end like the head of a pestle, one piece with no hinge, no division and no fingers, held still a hand's breadth above a pale grey-green course of the lattice, the instant before it comes down on it. The course under the claw is secreted mineral composite, grown and not cut, its surface faintly ridged with growth lines, laid plainly on a darker older course beneath it with the join between the two clean and visible; two or three load-bearing struts of the same composite run out of the frame to the right in a deliberate repeating design, and beyond the last of them the thick green water opens with nothing in it, visibility a few metres, the far edge of the city fading into green. Nothing is worn: no cloth, no strap, no harness, no mark. Cold dim green light from above and a little from the open side, the near plates and the pale course lit, everything else falling into green shadow, fine suspended particles in the water. Still, exact, a working place under a sea at the moment before a sound. Muted palette: grey-green mineral bloom, pale grey-green composite, deep green water. Photographed, not rendered: a real armoured surface with its bloom, scratches and unevenness, mineral composite with its grain and growth lines, real turbid water with particles in it; a wide lens on a remote housing, slight softness and a faint vignette toward the corners, heavy grain in the green shadows, a touch under-exposed so the darks hold detail, muted natural colour, the small untidy imperfections a real photograph keeps. The reference photograph shows only the body plan, proportions and surface of this people: this is a different individual, in the place, light and pose described here, and nothing of the reference's setting, pose or colouring is kept. Negative: claw, pincer, chela, hinged claw, a claw tip, sense-pits, pits like eyes, crab, lobster, shrimp, prawn, crayfish, krill, mantis shrimp, isopod, horseshoe crab, trilobite, scorpion, insect, beetle, Earth crustacean, giant crab, monster, kaiju, sea monster, creature, claws grabbing, pincers open, serrated claw, menacing, aggressive; stalked eyes, eyes on stalks, antennae, feelers, whiskers, fan tail, mandibles, mouthparts, teeth, face, head, paired eyes; humanoid, human figure, person, hands, diver, submarine, submersible in frame, robot, drone, proxy in frame, cable, tether, lamp, searchlight, torch beam, tool, weapon; whole body in frame, body side-on, body seen from above; a second body, a second person of the people; glowing skin, bioluminescence, neon, light-up patterns, iridescence, rainbow, wet gloss, shine, slime; coral reef, tropical reef, blue water, clear water, sunlit water, fish, seaweed, kelp, bubbles, aquarium, tank; dark grey plates with no bloom, a strut deep inside the city, both claws laid flat; readable text, lettering, numerals, labels, signage or written characters of any script anywhere in frame; overlays, date stamps, crosshairs, interface, HUD; flat studio backdrop, gradient background, glamour lighting, posed to camera. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, creature design, concept art, clay or plasticine sculpture, plush toy, rubber suit, plastic sheen, airbrushed, over-smooth surfaces, waxy surface. Landscape orientation.
+  - **Attention is the claw.** A body with sense-pits along a hood and no face has no gaze to turn off-frame; the 28 July guardrail is met by the raised claw and the course under it, as § 14's was by both claws laid on the strut.
+  - **Not Sixth Course.** Under the identity rule the frame is told apart from `sixth-course.jpg` by the part (the hood's rim and one forelimb, not the whole body), the moment (a claw raised, not both laid flat), the place (the margin with open water beyond, not a strut inside the city) and the surface (a grey-green bloom, not dark grey). A variation that shows the whole body side-on fails the 24 October composition rule before the body is read.
+  - **Not a monster.** The raised claw is the one thing in the frame that could be drawn as a threat, so the prompt gives it as blunt, closed and still, above a course and not a body, and negates *menacing, pincers open, claws grabbing* by name. A variation that draws a threat fails whatever else it gets right.
+  - **The century is the city.** A reef-city can only be the record's; the pale new course on the dark old one is the planet page's own hint, and nothing made in the frame has a present-day stock form (the proxy, its cable and its lamp are negated).
+  - **Written 25 October 2026** (Fable, at Dermot's direction); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only second-outwork`; four variations in the first round, two rounds at most; judge each at full size on the Earth-animal test first (a crab's or a lobster's silhouette, stalked eyes or antennae fails whatever else it gets right), then the composition rule (any whole body side-on fails), then for threat, then the identity rule against `sixth-course.jpg`, then the century, then the photograph test; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/second-outwork.md` from the filed frame, update the Meridian line of the *Histories in their own voices* list in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait (`scripts/extract-peoples.js`), as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Not filed.** Round 1, 26 October 2026 (Opus, desktop): four variations. All four drew a crab: a shell with an eye-pit and a hinged claw. *Revised for round 2 (Opus, rendering):* the sense-pits were removed and the claw became a solid pestle-like end. Round 2, six frames: the claw went, but every frame turned the hood into a tortoise shell on stumpy legs. Two rounds failed, so the page stays bare; the next attempt needs a body revision under `people-body-design`, Opus work.
+  - **Filed 26 October 2026, round 3** (Opus, desktop), after two text-only rounds drew tortoises: the same prompt with `sixth-course.jpg` sent as a body reference. Four variations: 1 and 3 drew tortoise domes; 2 and 4 passed as the plated Meridian body with the solid pestle-ended forelimb, and Dermot chose variation 4 (*"Second Outwork 4"*).
+
+### 42. Missing portraits — Elsha Rootkin, the first Verdani Ranger the record names (written 25 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/elsha-rootkin.md` landed in the same PR as this prompt,
+filling the *A Verdani in or beside the Corps* line of the 14 October
+worklist in `open-questions.md` (*Peoples the record says serve in the
+Corps, or could, with no Ranger on record*): a Deputy Officer of the Survey
+Corps' Ecology Branch, on the planetary survey crew of a vessel the record
+does not name, on a watered world it does not name, in 2826 UCSD, who sets
+the branch's instruments where she is told to and asks of every shaded plot,
+before anything else, how much light reaches the floor. A Verdani has a body
+and the people's page describes it, so the page is owed a portrait under the
+7 October rule, and a prompt where a person's presence carries the frame is
+Fable's here (`CLAUDE.md`, *Which model does which work*). Same form as
+§§ 34 and 38, the two non-humanoid Ranger and Verdani entries before it: a
+documentary photograph taken inside the world by a 29th-century camera,
+available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails met by the work and the modesty bar met by the body
+in the Corps' shell. No image is generated by this entry; the page carries
+no `image:` until the desktop step runs.
+
+**This is the third photograph asked of a named Verdani, and the first of
+one in uniform.** The two before it govern its shape. `isren-farrowkin.jpg`
+(the 7 October audit, above) took three rounds and is filed as a whole body
+small in frame, back-lit from across a terrace room, a mound with no front
+end, after round 1 drew glazed-ceramic vanes, round 2 grew a face and round
+3 a turtle's mouth-line. § 38, Meril Duskkin, not yet generated, applies the
+24 October non-humanoid lesson instead, **part of the body, close, the
+outline never seen**, as a single olive-brown vane filling the near third of
+the frame over the fenland gate. This frame keeps that rule and shows the
+third part, under the identity rule: not a whole body in a room and not one
+vane over water, but **the roots of the vanes where they meet the body, and
+the Corps' shell and tab seated on the hide between them**, which is the one
+part of a Verdani that the uniform page makes different from the two
+civilians'. The camera is low and close beside the body, a little above the
+hide, looking along it toward the open ground, so that the creased
+grey-brown hide of the low body fills the bottom of the frame and is cut by
+it, with no rim, no front, no underside and no limb in view; from the hide,
+three or four broad vanes rise at the left and right and leave the frame at
+the top, so no vane is seen whole and the body's size cannot be read; and on
+the hide between two vane roots, small and sharp, sit the Survey Corps'
+marks: two or three small fitted sections of matte deep olive shell lying
+flat on the hide and following its creases, clear of every vane, one
+carrying a small hard-edged plain pale grey-green plate with three short
+bars, and another, apart from it, a small matte open-based triangle in one
+plain finish (`rank-insignia-and-uniform.md`: a Deputy's three bars on the
+survey track's insert; the Survey device, *a triangle, point up, open along
+the base*, never where the tab sits). Beyond the hide, the one fact the frame
+turns on: a plain closed grey instrument housing the size of a loaf, set on
+bare pale ground at the edge of a stand of dark foliage that is not Earth's,
+with no lens, no dial, no light and no lettering, where the page puts her
+work, the branch's reading of the light at the floor on a shaded plot.
+
+**The body is the people's page's, by structure and never by resemblance**:
+kinbeds carried on broad extensible vanes, opened when there is sky worth
+taking; sensory structures as rows of small dark nodes along the leading
+margins where the vanes meet; a low-slung, multiply supported body; no
+single face (`verdani.md`, *The Body the Symbiosis Requires*;
+`species-design.md`, Verdani; the filed Isren prompt's *low, broad, flat
+rounded mound* and *rows of small dark nodes, evenly spaced*). **The colour
+is the canopy-belt strain's**, which is Isren's too: *the deep chlorophyll
+green of high-canopy strains adapted to filtered forest light*
+(`verdani.md`, *Regional Variation*), so the vanes are deep green with the
+daylight through them, and the identity against `isren-farrowkin.jpg` is held
+by everything but colour: the part shown (vane roots, hide and shell, not a
+whole body), the place (open ground under a sky, not a terrace room with
+glazing), the light (flat overcast daylight from above, not back-lit glazing)
+and the shell, which Isren does not wear. Olive-brown is negated by name, so
+that a variation does not drift to § 38's fenland strain. Under the Ulessa
+lesson the frame asks for natural full colour and normal exposure and
+negates *grey*, *muted* and *drab*, since a deep green body under an overcast
+is at the drab edge by canon; the overcast is bright and even, the green
+saturated, the hide warm. **The vanes are living leaf, photographed**: fine
+uneven veining, the light through them, a few dry margins and small torn
+places, set into creased grey-brown hide with pores and texture; clay,
+render, ceramic, glazed pottery, plastic and silk are negated by name, since
+the ceramic vane was Isren's first failure. **Worn things: the shell only**,
+by shape with its stock forms negated: matte fitted panels lying on the hide,
+a small hard-edged plain tab, a small open outline, nothing lit, no
+lettering, no strap, no harness, no buckle, no pack, no saddle, no load; the
+people's own answer is nothing worn and nothing grown (his 14 October choice
+5), so nothing else is on the body and nothing is on any vane. **The century
+is the shell and the housing**, both described by shape; the page's world is
+not Earth and the stand of foliage is given as dark, broad, plate-like
+growth with no recognisable Earth leaf, no trunk, no bark, no flower, and
+every Earth tree, fern and houseplant is negated by name. **The forest is the
+trap**: *canopy* and *shade* draw an Earth wood whole, oaks, ferns, moss,
+bracken, sunbeams through leaves, a path, a fence, a signpost, and each is
+negated; the ground is bare and pale, the sky is a flat overcast with no
+blue and no sun. **No second being**: no human, no Ranger, no other Verdani,
+since the frame is of a Deputy at work and the Field Officer the page gives
+her is nowhere in it. **The ground and the kit are kept** under the 11
+October rule: honest dust at most, no rust, no grime, no debris.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his
+to overrule, and none written to the page): **the vanes open**, three or four
+rising out of the frame, since the frame is of a Verdani eating what a flat
+sky gives, and open vanes are the moment the page's Field Officer marks on
+the plot sheet; **the camera low beside the body, a little above the hide,
+looking along it to the housing**, so the shell and tab are the nearest sharp
+things and the housing the farthest, which puts the attention on the work
+and the mark, since a faceless body has no gaze to put it; **the shell** two
+or three small fitted sections of matte deep olive lying flat on the creased
+hide between two vane roots, their edges following the creases and stopping
+well short of every vane, since the page says a shell that covered a vane
+would shade the metabolism it was issued to keep alive; **the tab** a small
+hard-edged plain pale grey-green plate with three short bars, seated proud
+of the forward section, read at a glance and small in frame, so the rank is
+in the picture and not its subject; **the badge** a small matte open-based
+triangle on a section apart from the tab, smaller than the tab, so the two
+are never read as one mark; **the hide** warm grey-brown, creased and dry,
+with pores, darker in the creases, never grey; **the light** a bright even
+overcast from above, flat and shadowless, so the vanes glow green from the
+light through them and the body needs no flash; **the ground** bare, pale and
+dry, with the dark non-Earth growth beginning a few metres off and running
+out of frame on one side, soft, since the camera is close to the hide;
+**the moment** the start of a stop, the housing just set down, the body
+turned to the sky and not moving. Identity under the 13 October rule is held
+against `isren-farrowkin.jpg` by part shown, place, light and the shell, and
+against § 38 by colour (deep green, not olive-brown) and place (dry ground,
+not fen and water); a variation that shows a whole body, a room, glazing or
+water fails it.
+
+**If two rounds fail** the photograph test or grow a face, nothing is filed
+and the page stays bare; the rounds are recorded here and in
+`image-prompts.md`, and the entry says what the third attempt must change. A
+sensor frame is not offered, since the one instrument in the frame is the
+branch's and reads the ground, not her, and whether a Verdani page may carry
+anything but a photograph is Dermot's and is not put to him here.
+
+- **`elsha-rootkin.jpg`** — Verdani, canopy-belt strain, Deputy Officer, Survey Corps Ecology Branch; *the light at the floor first.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: a close part-body photograph of Elsha Rootkin, a Verdani, an adult of a sapient photosynthetic people, not an animal, not a plant and not a person, a Star Ranger on duty on a planetary survey, on bare pale dry ground at the edge of a stand of dark alien growth on a world that is not Earth and not her own, under a bright flat even overcast, in the year 2826. The camera is low and close beside her, a little above the top of her body, looking along it toward the open ground, so that the near part of the frame, from the bottom edge in past the middle, is the top of a low broad creased mound of warm grey-brown hide, dry, with pores and texture, darker in the creases, rising out of the bottom of the frame and cut by it, so that no end of the body, no rim, no front, no underside and no limb is in view, only the top of the mound; nothing on the body is shaped like a head, a neck, a face, an eye, a mouth or a hand. From the hide, at the left and the right of the frame, rise three or four very broad thin extensible vanes like great fern fronds, living leaf tissue and nothing else, deep chlorophyll green with the daylight coming through them, fine uneven veining, a few dry brown margins and small torn places, and along each leading edge a single evenly spaced row of small dark rounded nodes the size of a fingertip; the vanes are open and angled to the sky and every one of them leaves the frame at the top, so no vane is seen whole. On the hide between the roots of two vanes, small and sharp, the nearest sharp things in the picture, lie two or three small fitted sections of matte deep olive-green field shell, plain, smooth and unlit, their edges following the creases of the hide and stopping well short of every vane, so that no vane carries anything; on the forward section, proud of its surface, one small hard-edged plain pale grey-green plate carrying three short horizontal bars, small in the frame; and on another section apart from it, smaller than the plate, one small matte outline of a triangle, point up, open along its base, in one plain finish, not solid. Nothing else is worn or carried: no cloth, no strap, no harness, no buckle, no pack, no token, nothing on the vanes. Beyond the hide, a few metres off on the bare pale ground, the one made thing in the frame: a plain closed grey instrument housing the size of a loaf of bread, smooth, with no lens, no dial, no light and no lettering, just set down, and behind it the beginning of a stand of dark growth that is not an Earth plant, broad dark plate-like growth with no recognisable Earth leaf, no trunk, no bark, no flower, running out of the frame on one side, soft with distance. The sky is a bright even overcast, flat and shadowless, no blue, no sun, no cloud shapes. Quiet, exact, still, the start of a stop. Natural, full, true-to-life colour and normal exposure: deep saturated green vanes glowing with the light through them, warm grey-brown hide, matte deep olive shell, a pale grey-green plate, pale dry ground, a white sky. Photographed, not rendered: real living leaf with uneven veins, dust and small blemishes and the light coming through it, real creased hide with pores and texture, real matte shell with faint wear at its edges, real dry ground; a moderate lens close to the body with shallow depth of field so the housing and the growth go soft, slight softness toward the corners, fine grain in the flat light, the small untidy imperfections a real photograph keeps. Negative: a head, a face, eyes, a mouth, a hand, a humanoid figure, a person, a plant-man, a tree-man; a turtle, a crab, an insect, a beetle; an Earth tree, fern or houseplant; a saddle, a harness, straps, a backpack; olive-brown vanes; readable text or lettering of any kind; render, CGI, 3D, clay, plastic, illustration, concept art. Landscape orientation.
+  - **Attention is the work and the mark**, and the 28 July guardrail is met by the body: a Verdani has no face to turn to or from the camera, so the frame gives the eye the tab and the shell first and the housing last, and nothing in it invites the viewer.
+  - **The outline is never seen.** The frame cuts the body at its bottom edge and every vane at its top, so no variation can grow a mouth-line at an end the picture does not show, which is where Isren's rounds 2 and 3 failed, and nobody can read the body's size. A variation that pulls back to show the whole body fails this entry on sight, however good the body is; the whole-body frame is Isren's.
+  - **The shell lies on the hide and touches no vane.** A shell that climbs a vane fails the page before anything else is read, since the page says such a shell would shade the metabolism; a strap, a buckle, a saddle or a pack fails the mount negatives, as Rhuven's one frame did. The tab is in the picture, not its subject; a variation that loses it is a near miss to note, and one that enlarges it, lights it or gives it a symbol fails. The badge is an open outline, never solid, and never beside the tab as one mark.
+  - **Deep green, not olive.** The canopy-belt strain is the page's and is Isren's colour too, so the identity rule is held by part, place, light and shell and not by tone; a variation that drifts olive-brown has become a fenland Verdani in the wrong posting and fails the page. A grey or drab frame fails the colour lesson: the overcast is bright, and the leaf glows.
+  - **The century is the shell and the housing.** Both are given by shape with the generator's stock forms negated; an equipment case with latches, a tripod, a camera, a lamp, a tablet or a lettered box is our century and fails the hint. The growth is the second hint, and if it comes back as an Earth wood it fails on sight.
+  - **The forest is the trap.** Oaks, ferns, moss, a sunbeam through leaves, a path or a fence put an Earth wood round a body the record built from a world the page does not name; any of them fails. The ground is bare and the sky is flat.
+  - **Not a plant in a pot, and not a plant-man.** A vane rendered as a botanical specimen fails the people test, since it makes her a plant; a body rising to a figure fails the frame rule, since it makes her a person. The nodes along the edge and the tab on the hide are what say that this is somebody, and a Ranger.
+  - **Triage:** first the outline and the face (a whole body, a rim, a front end, a mouth-line, a head, a limb tip or a hand fails on sight); then the shell (anything on a vane, anything lit, lettered, emblemed or solid, a strap, a saddle or a pack fails); then the colour (olive-brown, grey or drab fails); then the medium (ceramic, glass, silk, clay or a render surface fails); then the century (a latched case, a tripod, a lamp or a lettered housing fails); then the place (any Earth plant, a path, a fence, a sunbeam, blue sky or a second being fails); then identity against the filed `isren-farrowkin.jpg` (a terrace room, glazing or a back-lit whole body fails) and against § 38's reading (fen, water or mist fails).
+  - **Proposed alt** (to be corrected to the filed frame): *Elsha Rootkin, a Verdani Ranger, seen close and in part: the top of a low creased grey-brown body fills the bottom of the frame, with three or four broad deep green vanes like great fern fronds rising out of the frame at either side, veined, with daylight coming through them and rows of small dark nodes along their leading edges; on the hide between two vane roots lie small fitted sections of deep olive field shell carrying a small pale grey-green three-bar tab and, apart from it, a small open triangle; beyond, on bare pale ground under a flat white sky, a plain closed grey instrument housing sits at the edge of a stand of dark alien growth.*
+  - **Written 25 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only elsha-rootkin`; four variations in the first round, two rounds at most, each round changing one or two named things; judge each cropped at full size in the triage order above; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/elsha-rootkin.md` from the filed frame, update the *A Verdani in or beside the Corps* worklist line in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait under `verdani` in `scripts/extract-peoples.js`, as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Refused by the provider's filter twice, 26 October 2026** (Opus, desktop): round 1 as written, and round 2 with *a body that is eating what the sky gives* cut. A refusal is not a failed frame. The next attempt shortens the prompt, the skill's second step, and records which change passed.
+  - **Refused a third time, 26 October 2026**, with the negatives cut to a short list (the skill's second step). The next attempt is a Grok Imagine still under the 24 October grant.
+
+  - **Grok Imagine still, shortened subject-first, 29 October 2026** (Opus, at Dermot's *"Yes"* to the recorded next step; the 24 October grant). Sent as written:
+    > Photograph, 16:9 landscape: close on the top of a low, broad, creased mound of warm grey-brown hide, a living Verdani, its outline out of frame. Rising from the hide at left and right, three or four very broad thin vanes like great fern fronds, deep green with daylight coming through them, fine uneven veins, a few dry brown margins, and a row of small dark nodes along each leading edge; every vane leaves the top of the frame. On the hide between two vanes, two small fitted sections of plain matte olive-green field shell, one with a small pale grey-green plate with three short bars. A few metres off on bare pale dry ground, a plain closed grey instrument housing the size of a loaf; behind it, soft, a stand of dark plate-like growth that is no Earth plant. Bright flat white overcast. Natural colour, a real photograph with fine grain. No head, face, eyes, hands, person, Earth tree or fern, straps, harness, text or render look.
+  - **Not filed, Grok round 1, 29 October 2026** (Opus, Dermot's Chrome; 16:9). **The first request for this entry that no filter refused.** Every frame drew a creased grey mound with broad green vanes and small olive housings, the closest any round has come; but the vanes read as Earth leaves (banana, chestnut, a bird's-nest fern) and the dark nodes run down each midrib like studs rather than along the leading edge, which is where the body sheet puts them. Not filed. The next attempt keeps this prompt and changes one thing: the nodes placed and shaped by the leading edge, with the midrib plain.
+  - **Grok round 2, 29 October 2026**, the one change. Sent as written:
+    > Photograph, 16:9 landscape: close on the top of a low, broad, creased mound of warm grey-brown hide, a living Verdani, its outline out of frame. Rising from the hide at left and right, three or four very broad thin vanes, living leaf tissue with no midrib, deep green with daylight coming through them, fine uneven veins fanning from the root, a few dry brown margins; along the outer edge of each vane, and only there, a single row of small dark rounded nodes the size of a fingertip, like beads on the rim; every vane leaves the top of the frame. On the hide between two vanes, two small fitted sections of plain matte olive-green field shell, one with a small pale grey-green plate with three short bars. A few metres off on bare pale dry ground, a plain closed grey instrument housing the size of a loaf; behind it, soft, a stand of dark plate-like growth that is no Earth plant. Bright flat white overcast. Natural colour, a real photograph with fine grain. No head, face, eyes, hands, person, Earth tree, fern, banana leaf, palm or houseplant, studs on a midrib, straps, harness, text or render look.
+  - **Not filed, Grok round 2, 29 October 2026.** The change held: the vanes came back as broad fan-shaped leaf with no midrib and a single row of dark bead-like nodes along every rim, no Earth leaf in any frame, the nearest this entry has come. Two lines still fail it: every vane is seen whole, against *The outline is never seen*, and the hide reads in two frames as a draped grey tarpaulin rather than a body. Variation 2 is the near miss (the most body-like hide, three fanned vanes). Two rounds spent; put to Dermot with the frames.
+  - **Round 3, 29 October 2026**, the first of the two extra rounds a near miss earns (his word the same day, *"Two more rounds allowed if and when a near miss is found"*), aimed at the two lines round 2 failed. Sent as written:
+    > Photograph, 16:9 landscape, taken from very low and very close: the camera almost touching a low, broad, creased mound of warm grey-brown hide, a living Verdani, its outline out of frame. The hide fills the bottom third of the frame, a firm living body with pores, small scars and fine creases, never cloth, never draped, no folds like fabric. Rising from the hide, three or four very broad thin fan-shaped vanes of living leaf tissue with no midrib, deep green with daylight coming through them, fine veins fanning from the root, a few dry brown margins, a single row of small dark rounded nodes like beads along each outer edge; the vanes are so close and tall that every one of them runs out of the top edge of the frame, cut off by it, and no vane is seen whole. On the hide between two vanes, two small fitted sections of plain matte olive-green field shell, one with a small pale grey-green plate with three short bars. Bright flat white overcast between the vanes. Natural colour, a real photograph with fine grain, shallow depth of field. No head, face, eyes, hands, person, Earth tree, fern, banana leaf, palm, lotus or houseplant, a whole vane, a tarpaulin, a blanket, canvas, cloth, straps, harness, text or render look.
+  - **Round 3 result.** Both aimed lines held: every vane runs out of the top of the frame, and the hide reads as a firm living body, no cloth in any frame. What remains: the vanes came back pleated, like a fan palm's frond, with the beads along every rim as the difference no Earth plant has, which the Earth-creature convention allows; the shell sections read as small fitted housings. **Variations 1 and 2 are candidates** (1: the plate with its bars plainest; 2: the most body in frame); 3 and 4 crop the hide almost away. Put to Dermot to pick, or to spend round 4 on the pleating.
+  - **Dermot, on round 3:** *"Elsha still looks like a potato sprouting ferns"* and *"So a 4th round is still needed"*. The vanes are the people's filed look (`isren-farrowkin.jpg`, `meril-duskkin.jpg`, `tavin-ledgekin.jpg`), so they stay; the potato is the round mound with vanes sprouting from its top as if from soil.
+  - **Round 4, 29 October 2026**, the second extra round, changing those two things. Sent as written:
+    > Photograph, 16:9 landscape, from very low and very close beside a living Verdani, its outline out of frame: the bottom third of the frame is a broad expanse of its hide running out of both side edges and the bottom edge, with no curve, top or outline of a mound anywhere, warm grey-brown, deeply creased and folded like the skin of a very large animal, with pores and small scars. Out of deep sheathed folds in the hide, three or four very broad thin vanes grow like limbs, each root wrapped by a collar of the same creased hide, never sprouting from soil; each vane is living leaf tissue, deep green with daylight coming through it, fine uneven veins, a few dry brown margins, and a single row of small dark rounded nodes like beads along its leading edge; every vane runs out of the top edge of the frame and none is seen whole. On the hide between two vanes, two small fitted sections of plain matte olive-green field shell, one with a small pale grey-green plate with three short bars. Bright flat white overcast between the vanes. Natural colour, a real photograph with fine grain, shallow depth of field. No head, face, eyes, hands, person, potato, tuber, root vegetable, rock, mound, pot, soil, earth, a plant growing from the ground, Earth tree, palm, houseplant, cloth, straps, harness, text or render look.
+  - **Round 4 result.** The potato is gone: in every frame the hide is a broad creased body with no mound outline, and each vane grows out of a collar of its own skin. The beads came back down each midrib, not along the leading edge the filed Verdani carry them on, and the vanes read as large Earth leaves (cabbage, collard). Variation 1 is the nearest. The two extra rounds are spent, so the attempt stops; *When a photograph keeps failing: an artist's impression* is now open for this page, as an option put to Dermot. Body design reviewed, 29 October 2026: it holds, on round 3's finding that the vanes are the people's filed look (`isren-farrowkin.jpg`, `meril-duskkin.jpg`, `tavin-ledgekin.jpg`); the rendering, not the design, is what failed.
+  - **Artist's impression, 29 October 2026** (Opus, at Dermot's *"Yes, impressions"*, under *When a photograph keeps failing*). Grok Imagine, sent as written:
+    > A natural-history survey plate, painted in gouache and watercolour by a Survey Corps field artist, realistic and anatomically careful, on warm cream paper, 16:9: the whole body of Elsha Rootkin, a Verdani, seen from the side and a little above. A low-slung, broad body of warm grey-brown creased hide, held close to the ground on many short, thick supports along its underside, not legs with feet. From the hide rise four very broad thin vanes, opened to the sky like great leaves, deep chlorophyll green, finely veined, a few dry brown margins; along the leading margin of every vane, where the sensing organs sit, a single row of small dark rounded nodes like beads. There is no head and no face anywhere. On the hide between two vanes, two small fitted sections of plain matte olive-green field shell, one with a small pale grey-green plate with three short bars. Plain pale ground line, no background. Muted natural colour, fine brushwork, visible paper grain. No text, labels, numbers or lettering; no potato, rock, pot, soil, tree, fern, palm, houseplant, turtle or insect; not a cartoon, comic, anime, clip art, children's book, mascot, outline drawing or exaggerated proportion.
+  - **Impression round 1 result.** Painted, not cartoon-like, with the beads on the leading margins in every frame, the first time. Variations 1 and 2 drew the whole body as a long low animal on a row of many short legs, with a snout and a tail and two vanes standing like ears: an insect-and-mouse reading, failed. Variation 3, four vanes opened over a creased hide with the shell sections and plate, is the nearest; variation 4 crops the body away.
+  - **Impression round 2, 29 October 2026**, at Dermot's *"Another round"*: variation 3's subject, framed tighter so no end of the body shows. Sent as written:
+    > A natural-history survey plate, painted in gouache and watercolour by a Survey Corps field artist, realistic and anatomically careful, on warm cream paper, 16:9: a close study of part of Elsha Rootkin, a Verdani, the rest of the body beyond the edges of the sheet. Along the bottom of the sheet, running out of both sides, the broad top of a low body of warm grey-brown creased hide, with no end, snout, tail or legs anywhere. From it rise four very broad thin vanes opened to the sky, deep chlorophyll green, finely veined, a few dry brown margins, each root wrapped in a collar of hide; along the leading margin of every vane a single row of small dark rounded nodes like beads; the vanes run out of the top of the sheet. On the hide between two vanes, two small fitted sections of plain matte olive-green field shell, one with a small pale grey-green plate with three short bars. Plain cream paper behind. Muted natural colour, fine brushwork, visible paper grain. No head, face, eyes, snout, tail, legs; no potato, rock, soil, tree, fern, palm, houseplant, insect or mouse; no text, labels, numbers or lettering; not a cartoon, comic, anime, clip art, children's book, mascot, outline drawing or exaggerated proportion.
+  - **Impression round 2 result.** No end of the body in any frame, the beads on every leading margin, the vanes running out of the top. Variations 1 and 2 are the candidates: four vanes rising from collars in a long creased grey body, with the shell sections and the plate (1 shows the sections plainest, 2 the most body). The remaining risk is the vanes' brown-wrapped stalks, which can read as cut leaves stood on a cushion. Variations 3 and 4 lose the body. Put to Dermot.
+  - **Filed 29 October 2026 as an artist's impression**, impression round 2 variation 2, at Dermot's *"Your pick"*; downloaded by him, imported with `import-image.ps1 -MaxEdge 1200 -Finish 0`. The prompt of record is impression round 2's, above, verbatim. Near miss noted, not chased: at full size the right-hand end of the body is in frame, with a few fine root-like fibres at the base. What failed on the way, for the next Verdani: a round mound reads as a potato; studs down a midrib read as an Earth leaf; a whole body on many short supports reads as a centipede with ears. The vanes rooted in collars of hide, with the beads on the leading margin, is what holds.
+### 43. Missing lore illustrations — Pelagos Minor, the basin after the Collapse, a header for the planet page (written 26 October 2026, Opus; generation waits on the desktop)
+
+Dermot, 26 October 2026, verbatim: *"Write the image prompt for Pelagos Minor"*. The page is `src/lore/planets/pelagos-minor.md` (PR #1504, merged the same day). A place gets an illustration, so the page is owed one. This is its **header image**: landscape, 1600 px on the long edge, at finish strength 1, filed as `src/images/lore/pelagos-minor.jpg`.
+
+**Why this prompt is Opus's.** Under *Which model does which work*, a prompt whose content is mostly physics, geometry or dates (a world, a station, a view from orbit) is Opus's (Dermot's *"Option A"*, 16 October). This frame is a world's geography after an event: a basin, an escarpment, a water level, three corridors, and nobody's presence carries it. **Generator exemption** (3 September): no camera can photograph a 29th-century launch basin on a world that is not Earth, so a generator may make it.
+
+**What the record fixes, and the prompt keeps** (`s01e03c04.md` and the planet page):
+- an **equatorial evacuation basin**, with ground above a **floodline** where the temporary shelters went up, on the **escarpment** where the Survey Corps station stands;
+- **three launch corridors**, all lost in the Collapse, which ended when the **water came into the basin and settled**;
+- on the sixth day the water lay in **a false calm over what had been somebody's neighbourhood** (Iona's block);
+- the season is **Early Winter**, and the chapter opens at **dawn**.
+
+**What the record does not fix, and the prompt does not assert:** the star, the sky's colour on an ordinary day, the vegetation, the building style and the population. Each is kept generic or out of frame. The three-coloured sky belongs to the storm. Six days on it is not shown, so the frame cannot say the fault persists.
+
+**The corridors follow ascent-javelin canon** (`src/lore/ascent-javelins.md`): a javelin rides a **launch cradle** to near-vertical, and a spaceport *looks from a distance like a missile battery*. So each corridor is a long straight raised apron with short tilted cradle frames along it, low and empty. The 10 October ruling rules out a tower, gantry or tether, and the prompt negates each of them by name. Nothing is lit, because nothing in the basin has power.
+
+**Tone.** The dark fact is that the water covers streets. The frame **hints at it and does not show it**: a faint regular grid of low pale rooftops and street lines under still water, read as order and not as wreckage. There are no bodies, no floating debris, no boats and no rescuers. The shelters are kept, orderly and clean, under the 11 October *well kept* rule. Nobody is in frame, which meets the tone rule, the people-and-place rule and the modesty bar together.
+
+**Readings taken for the frame** (Opus's, each his to overrule; none is written to the page):
+- **The viewpoint is the escarpment edge**, high and a little to one side, looking down and across the basin to its far rim. It is the shelters' ground and Rhuven's, and it is the ground a person stands on to watch the water settle.
+- **The light is early winter dawn, low and pale**, from one side and under a clearing grey overcast. It is not golden hour, and nothing is dramatic.
+- **The nearest corridor's apron is still just above the water**, and the other two show only as straight lines of cradle tops. **One of those lines has a gap** where its cradles no longer stand (the critic read of 26 October, applied as recommended the same day, Dermot having no fixed opinion): open water, nothing broken shown. The three losses can be read without anything shown broken.
+- **The end of a row of pale temporary shelters** sits on the escarpment at the frame's near edge, cut by it, small and unlit. They say *afterwards* without a person.
+- **The rock and ground are dark and bare**, with low sparse growth that is not an Earth plant. Every Earth tree is negated.
+
+- **`pelagos-minor.jpg`** — Pelagos Minor's equatorial evacuation basin from the escarpment, on the sixth day after the Basin Collapse; header image for the planet page.
+  > Documentary landscape photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, an inhabited planet that is not Earth, early winter, dawn. The camera stands on the edge of a high dark rock escarpment, a little to one side, looking down and across a vast flat-floored basin to its far rim many kilometres away. The basin floor is filled from rim to rim by one still, flat sheet of grey water, mirror-calm, settled, with no waves and no current, reflecting the pale sky. Just under its surface, faint and regular, the drowned order of a settlement shows through: a soft grid of straight street lines and low pale flat rooftops, seen only as lighter shapes beneath the water, quiet and orderly, nothing broken, nothing floating. Across the basin floor run three long straight launch corridors, broad raised aprons of pale composite laid parallel toward the far rim, each lined at intervals with short squat launch cradles: low open frames tilted up at a steep angle, empty, plain and unlit, short and stocky, never tall. The nearest corridor's apron lies just above the waterline as a long pale strip with its cradles standing clear. The other two are under water, showing only as straight lines of cradle tops breaking the surface. Along one of them the line of cradle tops stops for a stretch and resumes further on: a plain gap of open water where cradles no longer stand, nothing broken or floating, only absence. At the near edge of the frame, on the flat ground of the escarpment above the floodline, the end of an orderly row of small pale temporary shelters, plain rounded field shelters of matte fabric over light frames, clean and kept, cut by the frame edge, unlit, with no one outside them. The escarpment rock is dark, bare and weathered, with low sparse dark growth in its cracks that is not an Earth plant. The far rim of the basin is a long low dark line of escarpment softened by distance. The sky is a pale clearing grey winter overcast, thinning toward one horizon, where a low pale sun is just risen behind thin cloud, giving soft low light from the side. Stillness after an event; calm, sober, quiet, not dramatic. Natural true-to-life colour and normal exposure: grey water, pale composite, dark rock, pale shelters, a cool pale sky with a little warmth at the horizon. Photographed, not rendered: real atmospheric haze over a great distance, real water reflections with fine texture, real weathered rock, slight softness toward the corners, fine grain in the low light, a wide lens held level. Negative: people, figures, crowds, rescuers, soldiers, a person wading, a body, bodies, injury, blood; boats, rafts, rescue craft, helicopters, aircraft, rockets, a spacecraft, a vehicle, cars, a bus; floating debris, wreckage, rubble, collapsed buildings, smashed houses, rooftops with people on them, trees standing in floodwater, power lines, telegraph poles, a bridge, a road sign; Earth houses, pitched tiled roofs, a church spire, a skyscraper, a city skyline, futuristic towers, glowing domes, sci-fi spires, neon, holograms, lit windows, lights, glowing lines, a force field, a visible shield; a launch tower, a rocket gantry, a tall pylon, an orbital tower, a space elevator, a tether, a cable rising into the sky, a beam of light; a refugee camp with flags, red crosses, logos, aid-agency tents, tarpaulins, washing lines, litter; readable text, lettering, numerals, signage, labels, branding; storm, lightning, rain, a green sky, a copper sky, a split sky, a dramatic sky, a sunset blaze, golden-hour glamour, god rays, a rainbow, two suns, ringed planets, moons in the sky, a starfield; Earth trees, palms, pines, grass meadows, flowers, moss; monochrome, sepia, teal and orange grade, HDR. Render negatives: 3D render, CGI, octane render, video-game render, concept art, digital painting, matte painting, illustration, plastic sheen, over-smooth surfaces, glossy stock photograph. Landscape orientation.
+  - **The test is the hint.** Streets and rooftops under the water must read as faint order seen through stillness. Wreckage, floating debris, a broken roof or anything that reads as a flood news photograph fails the tone rule on sight.
+  - **No tower.** A tall cradle, a gantry, a pylon or anything rising toward the sky fails the 10 October ruling before anything else is read. The cradles are short and squat, and they tilt; they do not stand.
+  - **Nobody in frame.** A figure, even a distant one, makes the frame a scene of the chapter and not a picture of the world. That would also make it Fable's, so it fails here.
+  - **Not Earth.** An Earth house, an Earth tree, a power line or an Earth flood's furniture fails the place. A glowing future city fails the century the other way.
+  - **The sky is after, not during.** A green, copper or split sky puts the storm back and asserts what the record does not.
+  - **Triage:** first the hint (no wreckage, no debris, no bodies); then no tower or tether; then nobody in frame; then not Earth (houses, trees, poles); then the corridors (three, straight, short tilted cradles, the nearest above water, one drowned line with a clean gap and no wreckage in it); then the shelters (kept, unlit, no logos); then the sky; then the photograph test.
+  - **Proposed alt** (to be corrected to the filed frame): *A vast flat basin seen at dawn from the top of a dark rock escarpment, filled rim to rim with still grey water, the faint grid of streets and low rooftops visible beneath its surface; three long straight launch aprons lined with short tilted cradle frames run across it toward the far rim, the nearest just above the waterline and the other two drowned to their cradle tops, while the end of a row of pale temporary shelters stands on the escarpment in the foreground under a clearing winter sky.*
+  - **Written 26 October 2026** (Opus); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only pelagos-minor`; four variations, two rounds at most, each round changing one or two named things; judge each at full size in the triage order above; file through `import-image.ps1 -MaxEdge 1600` at strength 1 as `src/images/lore/pelagos-minor.jpg`; add `image:` and `image_alt` to `src/lore/planets/pelagos-minor.md` from the filed frame; register the result in `image-prompts.md`. If both rounds fail, record them here and leave the page without an image.
+  - **Filed 26 October 2026** (Opus, desktop): round 1, variation 3 of four, at strength 1. It passes every triage line; the run is registered in `image-prompts.md`.
+  - **Kept after the prompt changed, 26 October 2026.** The prompt above was revised the same day (#1517) to show one drowned corridor with a gap in its cradles, after the frame was filed from the earlier text. Dermot, verbatim: *"Keep the filed Pelagos Minor picture; the cradle gap can wait."* So the filed frame stands, and the revised prompt is the one a later regeneration uses.
+
+### 44. Missing portraits — Tavin Ledgekin, the first person of Verdance's high terraces the record names (written 26 October 2026, Fable; generation waits on the desktop)
+
+`src/characters/tavin-ledgekin.md` landed in the same PR as this prompt,
+taking the Stonewake Dominion's share of the Verdance line of the 14 October
+worklist in `open-questions.md` (*one Verdani character, but the planet holds
+four civilisations*; struck 25 October by Meril Duskkin's page, which noted
+that the Dominion and the Herdlands still had nobody): a high-terrace Verdani
+of one of the Dominion's Deep Clans, who holds with his lineage the right to
+take mineral from one stretch of the high terraces, under the unfiltered
+highland sun his pale kinbeds were bred to reflect; at home in the
+Calyx system in 2826 UCSD, in no assembly and in no room. A Verdani has a body
+and the people's page describes it, so the page is owed a portrait under the
+7 October rule, and a prompt where a person's presence carries the frame is
+Fable's here (`CLAUDE.md`, *Which model does which work*). Same form as §§ 38
+and 42, the two Verdani entries before it: a documentary photograph taken
+inside the world by a 29th-century camera, available light, **16:9 landscape**
+at 1200×675 through `import-image.ps1 -MaxEdge 1200` at finish strength 1; at
+work, never posed, the 28 July guardrails and the modesty bar met by the body
+(a Verdani out of uniform wears nothing on record: `civilian-dress.md`, Verdani, and his
+choice 5 of 14 October, *nothing worn and nothing grown*). No image is
+generated by this entry; the page carries no `image:` until the desktop step
+runs.
+
+**This is the fourth photograph asked of a named Verdani**, and the first
+one's history governs it as it governed §§ 38 and 42: `isren-farrowkin.jpg`
+took three rounds (a glazed-ceramic sculpture, then a face, then a turtle's
+mouth-line at one end of the body), so the lesson of the 24 October
+non-humanoid rounds applies, as the `nonhumanoid-portrait-prompt` skill
+records it: **part of the body, close, the outline never seen**. The frame is
+of a vane, not of a Verdani. The camera is low on the red ground beside him,
+looking up along the leading margin of one fully opened vane against the sky,
+so the vane fills the near third of the frame and its far edge leaves the
+frame at the top, and the body it rises from is a low creased mound at the
+bottom edge, cut by the frame, with no end of it in view, no rim, no front,
+no limb, nothing that could become a face or a mouth. Beyond the vane, the
+one fact the frame turns on, which here is the place and the light, since the
+record does not say what a Deep Clan's working looks like and the frame
+cannot show one: the high terraces of the planet page's own filed picture
+(`planets/verdance.jpg`: *forest, dry savanna, red upland and wetland meet*),
+bare red and ochre mineral ground stepping away and down in broad levels into
+very clear thin air, a deep dark-blue sky with the sun high and hard in it,
+and far off and small on a lower level the low rounded roofs of a settlement
+the page does not name. No made thing is near him. The working is not in
+frame, and this entry says why: the record holds what the Deep Clans hold and
+not what a working is, and a frame that showed one would assert the method
+the page marks absent.
+
+**The body is the people's page's, by structure and never by resemblance**:
+kinbeds carried on broad extensible vanes, held folded when the light is poor
+and opened when there is sky worth taking; sensory structures distributed as
+rows of small dark nodes along the leading margins where the vanes meet; a
+low-slung, multiply supported body; no single face (`verdani.md`, *The Body
+the Symbiosis Requires*; `species-design.md`, Verdani; the filed Isren
+prompt's *low, broad, flat rounded mound* and *rows of small dark nodes*).
+**The colour is the high-terrace strain's**: *the pale, high-reflectance
+strains of high-terrace populations adapted to intense unfiltered highland
+sun* (`verdani.md`, *Regional Variation*). This is the first Verdani frame lit
+from the front rather than through the leaf: §§ 38 and 42 glow because
+mist-light or overcast comes through an olive or deep-green vane, and this
+vane is bred to give light back, so it is seen by the sun on it, very pale, a
+silvered green-white with a faint pearl sheen where the sun strikes, the
+veining a slightly darker pale green, the nodes dark against it; a green cast
+is this entry's reading of *pale* on a photosynthetic body, and *white*
+alone is not asked for, since a white vane under hard sun burns out to
+nothing. Isren's deep chlorophyll green and Meril's olive-brown are negated by
+name. Under the Ulessa lesson of 20 October the frame asks for natural full
+colour and normal exposure: the red ground and the deep sky carry the colour
+so that a pale vane does not make a grey frame, and *grey*, *muted*, *drab*,
+*washed out*, *over-exposed* and *white-out* are negated. **The vane is a
+living leaf, photographed**, turgid and alive in the sun, fine uneven veining,
+a few dry margins and small torn places, fine dust on it from the ground, set
+into a creased grey-brown hide; a dried leaf, a dead leaf, paper, parchment,
+foil, metal, a mirror, a solar panel, a sail, a kite, a parasol and a tent are
+negated, since a pale reflective surface under hard sun will go to each of
+them, and clay, render, ceramic, glazed pottery, plastic and silk are negated
+as they were for §§ 38 and 42. **Worn things: none**, and nothing grown as a
+token. **The terrace is the trap, twice over.** *Alpine*, *highland* and
+*terrace* draw an Earth mountain whole: snow peaks, glaciers, pines, rice or
+vineyard terraces, dry-stone walls, goats, sheep, llamas, yaks, eagles,
+condors, edelweiss; none is on the page, the record names no organism on
+Verdance beyond the thallenwort, and each is negated by name. And *Deep
+Clans* and *mining* draw the other mountain: a pick, a shovel, a helmet, a
+lamp, a mine mouth, a tunnel, rails, a cart, a heap of ore, crystals, gems,
+gold, smoke, a chimney, a furnace, a dwarf; none is on the page, the people's
+page gives Verdance no furnace, and each is negated by name. **No second
+being**, no human, no Ranger, no other Verdani, since the page places nobody
+with him. **The distant roofs are kept** under the 11 October rule: low,
+plain, whole, no lettering, no lit fitting.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his
+to overrule, and none written to the page): **one vane fully open and square
+to the sun**, since § 38 kept its vane part-open on the ground that *a vane
+open wide under a bright sky would be the terraces and not the fens*, and
+this is the terraces; **the camera low on the ground beside the body, looking
+up along the vane's leading edge against the sky**, so the nodes are the
+nearest sharp thing and the far roofs the farthest, which puts the attention
+where a faceless body has no gaze to put it, on the place; **the moment**
+highland noon or near it, the sun high and hard, shadows short and sharp on
+the red ground, nothing moving; **the light** direct, unfiltered, with the
+pale vane lit from the front and the sky behind it deep and dark, so the
+frame's contrast is the vane against the sky and not a glow from within;
+**the vane's span** large, so its far edge leaves the frame at the top and
+nobody can read the whole body's size or shape; **a tint of green** in the
+pale, as above. Identity under the 13 October rule is held against the filed
+`isren-farrowkin.jpg` and against the §§ 38 and 42 frames by tone (pale, not
+green or olive), light (hard front sun, not back-lit glazing, mist or
+overcast), place (open red upland under a deep sky, not a room, a fen or
+watered ground), part shown (a vane close, not a whole body) and worn things
+(none, where Elsha carries the shell and tab); a variation that shows a whole
+body, a room or a soft grey sky fails it.
+
+**If two rounds fail** the photograph test or grow a face, nothing is filed
+and the page stays bare; the rounds are recorded here and in
+`image-prompts.md`, and the entry says what the third attempt must change. A
+sensor frame is not offered, since the record puts no instrument on the
+terraces, and whether a Verdani page may carry anything but a photograph is
+Dermot's and is not put to him here.
+
+- **`tavin-ledgekin.jpg`** — Verdani, high-terrace strain, of the Ledgekin, a Deep Clan of the Stonewake Dominion; *a right that was somebody's before it was his.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: a close part-body photograph of Tavin Ledgekin, a Verdani, an adult of a sapient photosynthetic people, not an animal, not a plant and not a person, on bare red upland in the high terraces of his home world, under a high hard unfiltered sun in a deep dark-blue sky of very clear thin air, in the year 2826. The camera is low on the red ground beside him, close, looking up along the leading edge of one of his fully opened vanes against the sky, so that the vane fills the near third of the frame and its far edge leaves the frame at the top: one very broad thin extensible vane like a great fern frond, living leaf tissue and nothing else, very pale, a silvered green-white with a faint pearl sheen where the sun strikes it, turgid and alive, with fine uneven veining in a slightly darker pale green, a few dry margins and small torn places, fine red dust on it, lit from the front by the sun and not from behind, and along its whole leading edge a single evenly spaced row of small dark rounded nodes, each the size of a fingertip, the nearest of them the sharpest thing in the picture. The vane rises from a low broad creased mound of grey-brown hide at the bottom edge of the frame, which the frame cuts, so that no end of the body, no rim, no front, no underside and no limb is in view, only the top of the mound and the base of the vane where it joins; nothing on the body is shaped like a head, a neck, a face, an eye, a mouth or a hand, and nothing is worn or carried, no cloth, no strap, no token, nothing on the vane. Beyond the vane the ground falls away in broad bare levels of red and ochre mineral soil and rock, stepping down into clear air with short sharp noon shadows and nothing growing that grows on Earth, and far off and small on a lower level a few low rounded plain roofs of a settlement, unlit, with no lettering; no made thing is near the body, no tool, no machine, no opening in the ground, no heap, no smoke anywhere. Quiet, exact, still, a body eating a hard noon. Natural, full, true-to-life colour and normal exposure: the pale silvered green of the vane against a deep saturated dark-blue sky, the dark nodes sharp, the red and ochre ground strong and warm, the sun hard and high and out of frame. Photographed, not rendered: a real living leaf with uneven veins, dust, small blemishes and a real sheen, real creased hide with pores and texture, real dry mineral ground with stones and grit, a moderate lens close to the vane with shallow depth of field so the terraces and the roofs go soft, slight softness toward the corners, fine grain, a faint flare from the sun just out of frame, the small untidy imperfections a real photograph keeps. Negative: a head, a neck, a face, eyes, a mouth, a beak, a snout, a mouth-line, a lip, teeth, a tongue, eye stalks, antennae, mandibles, a hand, fingers, a human hand, an arm, a torso, a humanoid figure, a biped, a person, a plant-man, a tree-man, a dryad, an ent, a fairy, a dwarf, a miner, a costume, a mask, a figure in a suit; a turtle, a tortoise, a crab, an insect, a beetle, a slug, a snail, a frog, a toad, a lizard, a fish, a ray, a jellyfish, a sea anemone, a coral, a fungus, a mushroom, a sponge; a potted plant, a fern in a pot, a houseplant, a cabbage, a lettuce, an agave, a yucca, a cactus, a palm, a banana leaf, an Earth leaf in sharp botanical detail, a tree, a pine, a fir, a shrub, grass, moss, lichen, flowers, edelweiss; a goat, a sheep, a llama, a yak, a cow, a horse, a dog, an eagle, a condor, a vulture, any bird, any insect; a pick, a shovel, a hammer, a drill, a helmet, a lamp, a lantern, a torch, a mine entrance, a tunnel, a cave, a shaft, rails, a cart, a wheel, a rope, a ladder, a heap of ore, rubble, crystals, gems, gold, a vein of metal, smoke, a chimney, a furnace, fire, a machine, a vehicle, a pipe, a cable, a fence, a wall, a dry-stone wall, a stone hut, a cottage, a barn, a church, a castle, a tower, a road, a path with steps, rice terraces, vineyard terraces, a stone staircase; snow, a glacier, ice, a snow peak, cloud filling the frame, fog, mist, haze, rain; deep chlorophyll green, emerald, a vane of pure green, an olive-brown vane, a pure white vane, a dried leaf, a dead leaf, a brown leaf, paper, parchment, foil, metal, chrome, a mirror, a solar panel, a sail, a kite, a parasol, an umbrella, a tent, an awning, a glazed-ceramic vane, a glass vane, a silk vane, a plastic leaf, a wax leaf, a clay body, a sculpture, a statue; a second Verdani, a whole body seen entire, the body's outline, a body in a room, glazing, a window frame, a floor, a table, a chair; a tablet, a screen, a display, a hologram, glowing lines, visible electronics; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; a pale sky, a white sky, an overcast sky, a sunset blaze, golden-hour glamour, a dramatic sky, storm clouds, lightning, the sun in frame as a disc; grey, monochrome, desaturated, muted, drab, washed out, over-exposed, white-out, sepia, teal and orange grade, warm studio light, beauty lighting. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, creature render, character design sheet, concept art, digital painting, oil painting, watercolour, illustration, matte painting, airbrushed, plastic sheen, waxy surfaces, over-smooth surfaces, glossy stock photograph. Landscape orientation.
+  - **Attention is the place**, and the 28 July guardrail is met by the body: a Verdani has no face to turn to or from the camera, so the frame gives the eye the nodes first and the terraces last, and nothing in it invites the viewer.
+  - **The outline is never seen.** The frame cuts the body at its bottom edge and the vane at its top, so no variation can grow a mouth-line at an end the picture does not show, which is where Isren's round 2 and round 3 failed. A variation that pulls back to show the whole body fails this entry on sight, however good the body is.
+  - **Pale, not green, and not white.** The high-terrace strain is the page's, and a deep green or olive vane is a Verdani of another country and fails the page before anything else is read; a vane burnt out to pure white fails the colour lesson the other way. The pale has a green in it, and the sky and the ground are saturated.
+  - **Lit from the front.** The two Verdani entries before this one glow with light through the leaf. This strain gives light back, so the vane is seen by the sun on it against a dark sky; a back-lit glowing vane is § 38 or § 42 in the wrong country and fails identity.
+  - **Not a mine, and not a mountain.** A pick, a lamp, a tunnel mouth, a heap of ore or a wisp of smoke puts a furnace people's mine round a body the record built from a world with no furnace; a snow peak, a pine, a goat or a dry-stone terrace wall puts the Alps round it; any of them fails on sight. The ground is bare red mineral upland and nothing else.
+  - **Not a panel, and not a dead leaf.** A pale reflective vane will go to a solar panel, foil, a sail or a dried leaf; the vane is turgid living tissue with a sheen, veined, dusty, alive. A vane rendered as a botanical specimen (an agave, a banana leaf) fails the people test, since it makes him a plant; a body rising to a figure fails the frame rule, since it makes him a person.
+  - **Triage:** first the outline and the face (a whole body, a rim, a front end, a mouth-line, a head, a limb tip or a hand fails on sight); then the colour (deep green, olive, pure white, grey or washed out fails); then the medium (ceramic, foil, panel, paper, dried leaf, clay or a render surface fails); then the century and the trope (a pick, a lamp, a tunnel, smoke, a wall, a hut fails); then the mountain (snow, pines, any Earth plant, bird or animal fails); then identity against the filed `isren-farrowkin.jpg` and the §§ 38 and 42 frames (a room, glazing, mist, overcast, a back-lit vane or a shell fails).
+  - **Proposed alt** (to be corrected to the filed frame): *Tavin Ledgekin, a high-terrace Verdani, seen close and in part: one broad pale silvered-green vane like a great fern frond fills the near side of the frame, veined, lit from the front by a hard high sun against a deep dark-blue sky, with a row of small dark nodes along its leading edge, rising from the top of a low creased grey-brown body cut by the frame's bottom edge; beyond it, bare red and ochre upland steps away in broad levels into clear thin air, with the low plain roofs of a small settlement far off on a lower terrace.*
+  - **Written 26 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only tavin-ledgekin`; four variations in the first round, two rounds at most, each round changing one or two named things; judge each cropped at full size in the triage order above; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/tavin-ledgekin.md` from the filed frame, update the Verdance worklist line in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait under `verdani` in `scripts/extract-peoples.js`, as PR #1420 did for Akkit and Osune. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 26 October 2026** (Opus, desktop): round 1, variation 3 of four, Dermot's pick (*"Meril 4, Tavin 3"*) from the frames that passed the triage above. Variations 2 and 4 were near pure white, and 4 set domed huts close by; 1 read as a dried leaf.
+
+### 45. Missing portraits — Essarith, the first Prismeri on a Ranger liaison posting the record names (written 29 October 2026, Fable, by the daily Fable fill; generation waits on the desktop)
+
+`src/characters/essarith.md` landed in the same PR as this prompt: a Full
+Wings reader of an astrogation guild of Prismere, seconded under the compact
+as an instructor at the Survey Corps' college of the Academy, on the Corps'
+rolls as the guild's and not as a Ranger, teaching from a deck with nothing
+to hang from. A Prismeri has a body, and the people's page describes it, so
+the page is owed a portrait under the 7 October rule, and a prompt where a
+person's presence carries the frame is Fable's here (`CLAUDE.md`, *Which
+model does which work*). Same form as §§ 26 and 29: a documentary
+photograph taken inside the world by a 29th-century camera, available light,
+**16:9 landscape** at 1200×675 through `import-image.ps1 -MaxEdge 1200` at
+finish strength 1; at work, never posed, the 28 July guardrails met by the
+work, the modesty bar met by the body (a Prismeri wears nothing on record:
+`civilian-dress.md`, Prismeri; the body is plate, membrane and claw). No
+image is generated by this entry; the page carries no `image:` until the
+desktop step runs. **Dermot's ruling of 23 October stands for this frame as
+for § 29**: a render-style portrait is allowed on the Prismeri pages and the
+best of each round is filed, so the photograph test is a preference here
+and not a gate; the Levril test and the body remain gates.
+
+**This is the first picture of a Prismeri on the ground**, and the whole
+frame turns on it. Both filed Prismeri portraits and all three paintings
+show the people hanging or in flight, which is the body at home; the
+people's page says that on a standard-gravity station a Prismeri can neither
+fly nor hang and spends the posting on four knuckles in corridors with
+nothing overhead, and the Codex account says the readers who come back say
+the ceiling is a hand's breadth over the head. So the body here is the same
+body on folded wings on a deck, knuckle-walking posture at rest, head carried
+low and close, under a ceiling, which no filed frame of the people shows and
+which the identity rule needs told apart from § 29's spire at night. **The
+body reference is § 29's own Full Wings crop**
+(`reference-art/prismeri-full-wings-lattice-crop-2026-10-23.jpg`), passed
+for the body plan and nothing else, its hanging pose negated by name along
+with its medium and its ledge. Every lesson of §§ 26 and 29 carries: **the
+facet band is one continuous seam** along the crown; **the hand is a Y**;
+**the tendrils are few, long and fine**, from the back of the skull ridge and
+never the chin, lying back along the shoulders here since the head is low
+and nothing hangs; **the Levril test stands** (a neck carrying a head, a
+tail, a crest, bat-wing spars on a lizard's body fails however good the
+room), and a body on the ground invites a crouching gargoyle harder than a
+hanging one invited a bat.
+
+**The body is the people's page's, by structure and never by resemblance**:
+a light, long body on a level spine; the wings the forelimbs, a strong
+veined membrane from the long outer digit back to the hind leg, with the
+three free clawed fingers at the leading edge as the only hands; long-toed
+prehensile hind feet; a short neck, the blunt head carried close against the
+shoulders; two large dark forward eyes set low and the facet band above
+them; no tail; Full Wings, so hardened plate in worn gold and dull blue, a
+heavier shoulder than the First Wings frame, and the long crystalline
+sensory tendrils from the skull ridge behind the band (`prismeri.md`;
+`species-design.md`, Prismeri; `civilian-dress.md`, Prismeri, *no glow, no
+long neck, no tail*). **The posture is the people's page's**: on the ground
+a Prismeri moves on all four limbs, the folded wings walking on their
+knuckles; here at rest on them, the membranes folded tight along the body
+and not spread, the wrist knuckles planted on the deck, the three fingers of
+each hand curled closed against the wrist and touching nothing flat, the
+hind feet gripping nothing. **The place** is a kept teaching room of the
+Survey Corps' college, which the record does not locate and the frame does
+not: plain matte deck plating, a plain bulkhead, a ceiling low and close over
+the body, empty of fittings, no window, no lettering, no second figure; the
+28 July guardrail is met by the work, the head turned a little away and
+down toward something low and off-frame ahead, which is where the cadets'
+work would be, and the eye half-lidded. **The light** is the contract's: the
+people's page says every off-world contract carries the Prismere light
+spectrum, so the room is lit warm, amber and rose as the forest lights
+Prismere, and from low in the room rather than from the ceiling, out of
+frame, so the plate is lit from the side and a little below as the people's
+eyes are set for; where the lamps sit is a reading of the frame and not of
+the page.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): **the only being in frame**, no
+cadet, no hand, no boot, no second Prismeri, no sheet, no instrument;
+**the camera at the body's own level**, a metre or two off, slightly ahead
+and to one side, never looking down on it, since the people's page says a
+Prismeri on the ground is at a disadvantage and the frame does not add to
+it; **the head and forebody carry the frame**, the figure filling about
+half the frame's width with the hind end going soft toward the bulkhead, the
+outline of the whole body not insisted on; **the ceiling in frame**, a plain
+plane close above the body with nothing on it, since the frame's one fact is
+that there is nothing to hang from; **the tendrils lying back** along the
+shoulders and the plate, not standing up and not hanging, touching nothing;
+**natural full colour and normal exposure**, worn gold and dull blue plate
+under warm amber-rose light against neutral grey plating, with *grey*,
+*muted* and *drab* negated under the Ulessa lesson and the room kept neutral
+so the body carries the colour; **the moment** still, between one thing
+said and the next.
+
+**Told apart from §§ 26 and 29** under the identity rule: a deck against a
+ledge and a spire, a ceiling against open sky, lit amber from low in a room
+against the forest's glow and the Lattice, folded wings on knuckles against
+part-open wings hanging, indoors by day against a hazy sky or night. A
+variation that hangs the figure, opens the wings, or puts a sky, a tower, a
+forest or the Lattice behind it fails the identity rule and the page before
+the body is read.
+
+**If two rounds fail** the Levril test or the body, nothing is filed and the
+page stays bare; under the 23 October ruling a render surface alone does
+not fail a frame of this people.
+
+- **`essarith.jpg`** — Prismeri, Full Wings, reader of an astrogation guild of Prismere, seconded instructor at the Survey Corps' college; *the contract says what the Corps mends; the ceiling is not in it.*
+  References: `story-bible/reference-art/prismeri-full-wings-lattice-crop-2026-10-23.jpg`
+  > The attached image is a painted figure hanging from a ledge, and it is a reference for the body plan and proportions only: take from it this bat-like build, the wings as forelimbs, the short neck with the head carried close against the shoulders, the hard plated body in worn gold and dull blue, the veined membranes, the long-toed feet and the few long fine tendrils from the back of the head, and nothing else, not its medium, not its paint, not its hanging pose, not its ledge, not its background and not the shell beside it; this figure is on the ground, and this is a photograph, not a painting. Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Essarith, a Full Wings Prismeri, an adult of a sapient people, not an animal and not a monster, a flier built like a bat and nothing like a person, photographed indoors on the plain matte deck of a kept teaching room, from its own level a metre or two away, a little ahead of it and to one side, the camera low on the deck and not looking down on it. The body rests on the ground the way the people rest on a ground they were not built for: on all four limbs, the folded wings standing on their wrist knuckles like a bat on a flat floor, the hind feet planted behind, the long body carried level and low, the blunt head low and close against the shoulders a hand's breadth above the deck. The body is exactly this: a light, long body on a level spine, with no fur anywhere; the wings are the forelimbs, and there are no arms; each wing a strong veined membrane folded tight along the body and not spread, dark and leathery, the long outer digit lying back along the flank so that the folded wing is plainly a wing and not a leg; the body ends at the hind legs, nothing trails behind it, and there is no tail; the body covered in a hardened exoskeleton of close-fitting plates with the dull matte sheen of worn shell, in worn gold and dull blue, heavier through the shoulders than a slender frame, with no gloss, no polish and no glow of its own; a short neck, the blunt rounded head carried close against the shoulders, smooth and closed like a helmet, with no ears and no ear openings, no nostrils, no snout and no whiskers; two large dark forward eyes set low and wide on the head, heavy-lidded and half-closed, with no visible white, no lashes and no shine, as unexpressive as a moth's; along the top of the skull from the brow back to the nape a single narrow continuous stripe of smooth pale frosted glass inlaid flush, one unbroken seam, without segments or separate pieces; and from the back of the skull ridge behind that seam, never from the mouth or the chin, five or six long fine tendrils rooted at the nape, thin and straight as drawn glass, faintly crystalline, lying back flat along the shoulders and the plate of the back, not standing up and not hanging, touching nothing, so that the face and the chin are bare and smooth; a small hard lipless mouth shut to a thin seam, and no teeth. The hands: at the wrist of each folded wing, the hand is a simple Y, three thin jointed fingers and nothing more, each ending in one small curved claw, curled closed against the wrist and holding nothing, no finger spread flat on the deck. The head is turned a little away from the camera and down, toward something low and off-frame ahead of it, so the face is seen in three-quarter profile from behind the eye, one half-lidded dark eye catching the warm light. The head, the shoulders and the near folded wing carry the picture and fill about half the frame's width, sharp; the hind end of the body goes soft toward the bulkhead behind and the whole outline is not insisted on; it is the only being in frame, with no second figure, no hand, no boot, no cadet, no shell, no First Wings. The place is a plain kept room: matte grey-white deck plating with scuffs and wear, a plain bulkhead behind, and a plain flat ceiling close above the body and in frame, bare of fittings, so that there is nothing anywhere to hang from; no window, no door, no furniture, no table, no sheet, no instrument, no screen, nothing on the walls. The light is warm, amber and rose, from low in the room and out of frame, so the plate is lit from the side and a little from below and the ceiling is in soft shadow; the room itself is neutral and does not go orange. Quiet, still, at work, between one thing said and the next. Natural, full, true-to-life colour and normal exposure: the worn gold and dull blue of the plate strong under the warm light against the neutral grey of the deck and the bulkhead. Photographed, not rendered: real shell with fine texture, small chips and dust on it, a real folded membrane with uneven living veins and creases, real worn plating with scuffs; shot on a moderate lens close to the deck with shallow depth of field, the head and the near wing sharp and the body going soft behind, slight softness toward the corners, fine grain, the small untidy imperfections a real photograph keeps. Negative: dragon, wyvern, drake, gargoyle, a crouching gargoyle, griffin, demon, imp, lizard body, lizard head, turtle head, long neck, long tail, tail of any length, horns, spikes, a crest of spines, a crest, a frill, scales, armour plates on a lizard; a bat as itself, bat ears, a nose leaf, fur, hair, a fox face, a dog face, a rodent face, a mouse face, a monkey face, a frog face, a catfish, barbels, whiskers, a moustache, a beard, a snout, a muzzle; a humanoid figure, an upright biped, a figure standing up, a figure sitting up, a human face or torso, separate arms, arms and hands, a figure in a suit, a figure in armour, a knight, an alien in a bodysuit, a grey alien, fairy, angel, costume, clothing, a harness, a strap, a belt, a collar, a saddle, a pack, a load, a uniform, a badge, a rank tab, an emblem; a hanging figure, a figure upside down, wings spread, wings open, a figure in flight, a ledge, a spire, a tower, a forest, a sky, stars, the Lattice, sky lines, a window, a view; antennae, feelers, a crown of tendrils, tendrils from the face, tendrils standing up, glowing tendrils, light-up tendrils, a second figure, a group, a shell, a cocoon, a pod, an egg, a slender grey-violet figure; a ring or band round the head, a crown, a diadem, a circlet, a headband, a necklace, a row of small crystals, beads, gems, studs, jewels, segments or plates on the head; a face turned to the camera, an open mouth, a grin, a smile, teeth, fangs, tongue, cartoon face, big expressive eyes, big cute eyes, eyes with whites or doll highlights, eyebrows; a human hand, fingernails, fingers spread on the floor, a paw; fire, flame, a torch, a lamp in frame, a lit fitting, a lantern, a glowing orb, a ceiling light, a strip light, neon, a glowing body, a glowing outline, bioluminescent skin; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; human figures, a classroom, desks, chairs, a table, a lectern, a whiteboard, a screen, a hologram, a tablet, a book, paper, a map, a chart, a globe, a model; a cave, a stone wall, bricks, a door, a corridor receding, girders, rivets, pipes, a city, buildings; daylight from a window, a sunset, an aurora, a nebula, a grid, laser beams; oversaturated neon, fantasy glow, sparkles, magic particles, fairy lights, rainbow sheen, god rays, lens flare; an orange room, a room gone orange all over, teal and orange grade, grey, monochrome, desaturated, muted, drab, sepia. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, Pixar style, Disney style, DreamWorks style, creature render, character design sheet, mascot, cute creature, chibi, digital painting, oil painting, painterly, brush texture, canvas, illustration, concept art, fantasy art, storybook, comic art, anime, ink outlines, line art, watercolour, sketch, airbrushed, plastic sheen, over-smooth surfaces, glossy stock photograph. Landscape orientation.
+  - **Attention is the work**, off-frame and low: the head is turned down and away toward where the cadets' work would be, and nothing is turned to the lens.
+  - **The Levril test, first.** On the ground the plate invites a crouching gargoyle or a dragon at rest; a neck carrying a head, a tail, a crest, a lizard's body or bat-wing spars fails on sight. After it, the people test: a creature, a monster or a cute animal fails; a person at work passes.
+  - **On the ground, on the knuckles.** The frame's one fact. A variation that hangs the figure, stands it up, sits it up like a dog, opens the wings or puts a ledge, a sky or a tower behind it fails the page and the identity rule before the body is read. The folded wing must read as a wing, with the long digit along the flank; a folded wing that reads as a foreleg makes a quadruped and fails.
+  - **The tendrils lie back.** Five or six, fine, from the back of the ridge, flat along the shoulders; whiskers, barbels, antennae, a crown of them, tendrils standing up or glowing fail the page (*no glow*, `civilian-dress.md`) or the body before anything else is read.
+  - **Nothing worn.** A Prismeri wears nothing on record and Essarith holds no rank, so a tab, a badge, a strap, a collar or a harness fails the page; the plate is the body.
+  - **The ceiling is in frame and bare.** A lit fitting, a strip light or a lamp on the ceiling fails the century and the frame; the light comes from low and out of frame. A classroom (desks, a board, a screen, a lectern) fails the place; the room is bare.
+  - **Triage:** first the Levril test and the body (the outline, then the counts: one seam on the crown and not a row, a Y of fingers curled closed and not a human hand or a paw, wings folded along the body and read as wings, no tail, no neck, plate not scales, few fine tendrils lying back from the nape and not the face); then the posture (hanging, standing, sitting or in flight fails); then identity against §§ 26 and 29 and the filed paintings (a ledge, a sky, a tower, a forest, the Lattice, the shell, the pair or the flight from below leaking back fails); then the worn thing (a tab, a strap, a collar fails); then the place (a window, a lit fitting, a classroom, a corridor, girders, lettering or a second figure fails); then the colour (grey, muted or drab fails, as does a room gone orange all over or a body that glows); the render surface is noted, not failed, under the 23 October ruling.
+  - **Proposed alt** (to be corrected to the filed frame): *Essarith, a Full Wings Prismeri: a flier plated in worn gold and dull blue resting on the wrist knuckles of its tightly folded wings on the plain scuffed deck of a bare room, the long body low and level under a close plain ceiling, the smooth head carried close against the shoulders and turned down and away, one half-lidded dark eye catching warm amber light from low in the room, a few long fine tendrils lying back flat along the shoulders.*
+  - **Written 29 October 2026** (Fable, by the daily Fable fill); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only essarith` (the entry carries the Full Wings lattice crop as its reference, so the script sends it); four variations in the first round, two rounds at most; judge cropped at full size on the Levril test, the body, the posture, the tendril check and identity; file the best under the 23 October ruling through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/essarith.md` from the filed frame, update the *A Prismeri on a Corps posting* worklist line in `open-questions.md` from *not generated* to *filed*, and add the Peoples and Bodies extractor's rule row for the portrait under `prismeri` in `scripts/extract-peoples.js`, as PR #1420 did for Akkit and Osune. If both rounds fail the Levril test or the body, record the rounds here and in `image-prompts.md` and leave the page bare.
+
+### 46. Missing portraits — the eleven of the 31 October sweep (written 31 October 2026, Fable; generation waits on the desktop)
+
+A sweep on 31 October 2026 set every character page against
+`src/images/characters/` and found 27 pages with no portrait and no entry here.
+Fourteen of them are complete without one: the eleven ruled bare in § 17, and
+Rosamund Hallam, Cael and Wyn, recorded there the same day. Inner Turn waits
+on a body sheet for the Spiralites, which its own page says a portrait is owed
+from. That leaves eleven human pages, each of which states the species and
+uses a pronoun, so each body is relevant and each page is owed a portrait
+under the 7 October rule. Essaran, the twelfth, is a Cerebraun and has § 47 to
+itself. A prompt where a person's presence carries the frame is Fable's here
+(`CLAUDE.md`, *Which model does which work*), and the eleven were written in
+three batches by setting:
+
+- **The Celtic Union four:** Donncha Ó Laoire and Éilis Ní Mhurchú, who share the
+  unnamed charter world's skyline (the post's mast on the ridge, the same wall
+  and straw line), and Mairéad and Úna Ní Dhálaigh, who share the house at
+  Tír na nÓg. The two places are never merged. Úna is the first child in the
+  filed cast. Her page keeps her age at *a child*, and the frame reads her as
+  about eight or nine. Generate Mairéad's frame first and carry it as Úna's
+  reference for the family likeness.
+- **The Corps and the shore:** Agnete Solvang, Benedek Rónai, Nuala Beirne and
+  Ilse Varga. None of Dermot's frames fits the Sceir Light (whitewashed stone
+  on a shingle spit; the only lighthouse catalogued is Poolbeg, red on a
+  granite wall), so Nuala's ground is generated. A frame of his of a
+  whitewashed light on a spit would supersede it.
+- **Three Codex authors who state a species:** Ansel Thale, Hester Quaile and
+  Oren Halsey.
+
+Same form as §§ 33 and 35 to 37: a documentary photograph taken inside the
+world by a 29th-century camera, available light, **16:9 landscape** at
+1200×675 through `import-image.ps1 -MaxEdge 1200` at finish strength 1; at
+work, never posed; the 28 July guardrails and the modesty bar met by the
+work. Readings taken for each frame are Fable's under *Who approves whom*,
+Dermot's to overrule, and none is written to a page. Two readings are flagged
+for him in particular. Ilse Varga's chapter says *"Not on duty"*, so her shell
+is a reading, with a civilian alternative written beside it. Thale's and
+Quaile's pages give no rank, so each tab is drawn too small to count, as Yusuf
+Adair's is. No image is generated by this section, and each page carries no
+`image:` until its desktop step runs.
+
+#### Donncha Ó Laoire
+
+**What the frame is of, and what it is not.** His page gives him one posture
+and the record one afternoon: *standing with the bowl in his hands, looking at
+the hinges.* So the frame is the back door of the holding in the late autumn
+of 2826 UCSD, seen from the yard, in the minute after the door went away from
+him: a man on the threshold of the open doorway with a plain bowl of milk held
+in both hands, his head turned down and aside to the hinges at the jamb, and
+the door's leaf standing open outward, laid back flat against the outside wall
+of the house beside the doorway, with no mark on the wood. The picture shows a
+door standing open against a wall and a man looking at its hinges; which way
+the door was hung is the page's to say and not the picture's, since the
+generator cannot draw a leaf that opens against its own hinges and twice drew
+an ordinary door instead (the round 3 re-stage below). Past the gable corner,
+in the low still light: the yard wall with a line of straw lying along its foot
+where the air set it down, the top field rising beyond the wall with three
+goats small and together at its far wall, and on the ridge above the field the
+post's mast, which the chapter puts there (*since the mast went up on the
+ridge*). **The century is the mast**: a
+single slim pale column of smooth composite, no lattice, no guy wires, nothing
+lit on it, the hint `rhiannon-ceridwen.jpg` and `sorcha-nic-dhiarmada.jpg`
+already carry on two other Union worlds; the cloth is smart-weave reading as
+ordinary cloth (`civilian-dress.md`, *Celtic Union worlds*), invisible by
+design, so the mast carries it alone. **What it is not**: nothing crosses,
+nothing stands in the lane, no straw is in the air, and the Ranger is not yet
+down the hill, since the page says he looked at the hinges alone; the dog is
+the record's but was not at his heel at the door, and a dog draws a collie, so
+there is none in frame. The brush stands where he left it, at the frame's edge,
+a plain long-handled yard brush with nothing on it. **The Irish kitchen is the
+trap**: *holding*, *byre* and the name draw a thatched cottage, a half door, a
+hearth with a peat fire, a range, a dresser with plates, a kettle, a holy
+picture, a flat cap and a woollen jumper with a cable in it, and none of them
+is on the page; the house is a plain kept house of pale stone and dark timber
+and shows nothing else, and from the yard the trap adds a whitewashed cottage
+with small-paned windows, a red door and a window box, negated by name. His
+father's kit on the right-hand pegs is on the page and in the room, so the
+dark shapes of two or three plain hand tools on a short row of wooden pegs
+show in the shadow inside the doorway past him, nothing lettered, nothing
+bright; the shears are back on his own peg and are not the picture.
+The world, the valley and the holding are unnamed on the page and stay so:
+nothing in frame says which Union world this is, and the house, the wall and
+the field are a temperate upland's and no more. **Kept** under the 11 October
+rule: a working yard, clean as work allows, honest straw and nothing else
+lying about.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): mid-forties, since the holding has
+come to him and his father's kit is kept as it was and the page gives no age;
+his heritage read as the Union's founders', which his name and the Union's
+Irish make the likeliest ground and which the record does not state, as
+`breanainn-o-se.jpg` and `aoibheann-ni-mheara.jpg` read it; lean and of middle
+height, a long face with a long upper lip and a broad flat brow, deep-set hazel
+eyes, a nose reddened by the wind, fair weathered skin, clean-shaven, dark
+brown hair going grey only at the temples and cut short and untidily, chosen
+against Cormac Dubhghlas's grey beard and sixties, Fergus Aonghas's broad
+bearded face, Idris Bryneth's stubble and wind-burn, Bréanainn Ó Sé's red-gone-
+grey beard and heavy brows, and Hollis Orme's long jaw and clipped beard, so he
+is nobody else's; left-handed, as his shears are, so the bowl sits more in the
+left hand than the right; a plain field jacket of closely woven cloth in a dark
+brown-green with a high soft collar, no lapels and no visible fastening, only a
+clean seam, sleeves to the wrist, over a plain undyed shirt and plain dark
+trousers, stout dark boots, bareheaded, nothing worn carrying a light, a mark
+or a badge; the bowl plain glazed earthenware in one dull colour, no pattern,
+milk in it; the door a plain leaf of dark boards, standing open outward and
+laid back flat against the outside wall on the hinge side; the camera low in
+the yard at waist height, some paces back and a little to the left of the
+doorway, so that the back wall of the house with its doorway and the laid-back
+leaf fills the left two-thirds of the frame, he stands lit in the doorway with
+the dim room behind him, and past the gable corner on the right the yard wall,
+the straw line, the field and the ridge open to the sky; the light a
+late-autumn afternoon's, low, still and cool, raking across the limewash, no
+wind in anything; the moment the one the page gives, a man who has not yet
+decided whether to go through a door.
+
+- **`donncha-o-laoire.jpg`** — Human, keeper of the holding below a Survey Corps boundary post, on a Celtic Union charter world the record does not name; *you do not go through a door without a word in a house that is not your own.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, dressed for the work and the place, nothing that invites the viewer: Donncha Ó Laoire, the keeper of a small upland goat holding, a lean man of middle height in his mid-forties with a long face, a long upper lip, a broad flat brow, deep-set hazel eyes, a wind-reddened nose, fair weathered skin, clean-shaven, and dark brown hair greying only at the temples, cut short and untidy, bareheaded, standing on the threshold of the open back doorway of a low, plain farmhouse on a still late-autumn afternoon, in the year 2826, seen from the yard outside. The camera is low in the swept yard at waist height, some paces back from the house and a little to the left of the doorway, so that the back wall of the house fills the left two-thirds of the frame and he stands full-length in the doorway, lit by the low light of the yard, the room behind him dim. He is three-quarters turned away from the camera toward the hinge side of the doorway, a plain glazed earthenware bowl of milk in one dull colour held in both hands and a little more in the left, his head turned down toward the hinges at the edge of the door frame, his face seen in profile and wholly on the hinges, not on the camera. The door is a single smooth leaf of dark matte composite with a fine close grain, hung on two plain flush hinges of dull grey metal set into a crisp recessed jamb, with no handle, lever or knob, only a narrow recessed finger pull in its edge, and it stands wide open outward, laid back flat against the outside wall of the house beside the doorway on the hinge side, its face to the camera, still, with no mark on the wood; it is the only door in frame and nothing hangs on it. The house is a long low weatherproofed longhouse of the 29th century, its walls pale grey stone-composite sealed smooth in large precise panels, a low-pitched roof of broad dark matte panels meeting the wall in one thin clean edge with no gutter; its heating is outside the walls and in plain view: three parallel runs of matte grey insulated conduit, each as thick as a forearm, run the length of the wall just under the eave on plain composite brackets and turn down together into the ground at the corner, and on a bracket high on the gable a small open cradle holds one folded grey field drone at rest, unlit; the technology is visible and working and nobody has hidden it, the way a hard world's holding is built. The wall has no window in the part of it the frame holds, a flat threshold slab of the same cast stone at the foot of the doorway and one shallow step of it, swept. Inside the doorway, in shadow past him, the dim pale wall of a plain flagged room and the dark shapes of two or three plain hand tools hanging from a short rail of plain pegs, nothing bright, nothing lettered. At the right of the frame the house ends at its gable corner, and past the corner, in low still light: a low yard wall cast in one seamless piece of smooth pale grey stone with a flat coping and no joints, blocks or courses in it, laid true, running across the yard with a line of pale straw lying along its foot in a long untidy row as if set down there, and beyond the wall a rough top field of autumn grass rising to its top edge, where the field is bounded not by a wall but by a drone-serviced grazing fence: slim pale composite posts at wide even intervals, waist-high, each capped with a small dark sensor head, and no wire, rail or mesh between them, and three goats stand close together by the posts, small with distance, none looking at the camera; above the field a bare ridge against a pale sky, and standing on the ridge one slim pale upright column of smooth composite, tall and plain, no lattice, no guy wires, no lights, no dish, the only made thing on the skyline. A plain long-handled brush with a slim dark handle and a dense dark head stands against the outside wall at the frame's left edge, nothing on it. He wears a plain field jacket of dark brown-green closely woven cloth with a high soft collar, no lapels and no visible fastening down the front, only a clean seam, sleeves to the wrist, over a plain undyed shirt and plain dark trousers, and stout dark boots; nothing worn carries a light, a mark or a badge. The house is clean, kept and plain: pale sealed stone, the grey conduits, a dark composite jamb, the dark panelled roof, a swept yard of large pale flags laid true with packed earth at their edges, nothing lying about but the straw. The light is a late-autumn afternoon's, low and cool and still, raking across the pale wall and the laid-back door and lighting the man in the doorway, nothing in the yard moving. Quiet, exact, a man deciding about a door. Natural muted colour: pale cast stone, dark composite, grey stone, pale straw, dun autumn grass, brown-green cloth, white milk. Photographed, not rendered: real cloth with its weave and creases, real weathered skin with pores and lines, real cast stone with its fine pores and a little weathering, the faint wear of hands at the door's edge, real packed earth and straw, a moderate lens stopped down so the house and the field hold focus together, slight softness toward the corners, high-ISO grain in the shadowed doorway, a touch under-exposed so the pale wall holds its detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: a fieldstone or rubble wall around the field, wire strands, barbed wire, sheep netting, wooden fence posts, a pitched slate roof, a science-fiction film set, chrome, neon, glowing panels, a spaceship, a dome, a futuristic city, breeze blocks, concrete blocks, cinder blocks, block-work, a block wall, visible mortar courses, a lever handle, a door knob, a letterbox, a uPVC window, a white window frame, a modern bungalow, a new-build house, a suburban house, a standing-seam metal roof, a dry-stone wall on the hill, a whitewashed cottage, limewash, rendered rubble walls, a rustic farmhouse, a heritage cottage, a nineteenth- or twentieth-century farm, a slate roof, a corrugated roof, a dry-stone wall, a fieldstone wall, a rubble wall, a stone stile, a plank door, a ledged and braced door, black iron strap hinges, a wooden field gate, a five-bar gate, a bristle broom with a wooden handle, a thatched roof, a half door, a stable door, a red door, a painted door, a door with glass in it, a cottage window with small panes, a window box, flowers, a hearth, a fireplace, a peat fire, a range, a stove, a kettle, a dresser with plates, crockery on shelves, a holy picture, a crucifix, a Celtic cross, a candle, a lantern, an oil lamp, a flat cap, a hat, a cable-knit jumper, an Aran jumper, a tweed jacket, a waxed jacket, a waistcoat, a scarf, wellington boots, rubber boots, period costume, a cloak; a dog, a collie, a sheepdog, a cat, a goat in the yard, a goat looking at the camera, a chicken, a horse; a second person, a child, a face turned to the camera, a smile, a pose, a hand raised; a door swinging into the room, a door standing at an angle to the wall, a second door, a doorway with no door; straw in the air, a whirlwind, a dust devil, a figure in the lane, a light among the trees, a glow, a creature, lens flare; a wire fence, a gate of steel, a tractor, a quad bike, a trailer, a van, a car, a tarmac lane, a telegraph pole, a power line, a wind turbine, a pylon, a steel lattice mast, a radio tower with guy wires, a satellite dish, a water tank, plastic buckets, plastic sheeting, a feed sack, a barn of corrugated iron, a drainpipe, a gutter, a cable on the wall, a house number; a tablet, a phone, a screen, a display, a hologram, glowing lines, visible electronics, a clock, a calendar; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; visible lamp, light fitting or bulb; grime, rust, peeling paint, debris, mud on the step, neglect; weapons; sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, golden hour glow, dramatic sky, flat studio backdrop, corporate headshot. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, watercolour, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the hinges**, and the 28 July guardrail is met by the work: he is three-quarters turned away, his face in profile, looking at the one thing on the page he could not account for.
+  - **The century is the mast.** A stone house, a yard wall and a goat field read as any century, which is the page's own point about the valley, and the one made thing the chapter puts on the skyline is the post's mast on the ridge; it is given as the slim composite column two Union frames already carry, with the steel lattice mast and guy wires negated. If the mast is absent, or drawn as a radio tower or a pylon, the frame has no hint and is not filed.
+  - **The door stands against the wall, and the hinges are his.** The one wrongness the page holds is a door standing open outward on hinges hung to open inward, and no camera angle shows it: from inside, the generator swings the leaf into the room (rounds 1 and 2); from the yard, an open door laid back against a wall is what any open door looks like. So the frame no longer depends on it. The leaf stands laid back flat against the outside wall on the hinge side, and the wrongness is in where he looks, which is the page's own posture. A frame whose door swings into the room, stands at an angle to the wall, or is missing, is not the staging and fails; a frame whose door lies flat against the wall passes, whatever a viewer would conclude about its hinges. Nothing else is wrong in the frame: no straw in the air, nothing in the lane, nothing among the trees, since the record has him alone with a door after the event.
+  - **The cottage is the trap.** *Holding* and an Irish name draw a thatched roof, a whitewashed cottage with small-paned windows, a red half door, a window box, a cap and an Aran jumper, and from the yard the generator reaches for all of them; none is on the page. The house is kept and plain under the 11 October rule and shows limewashed stone, a dark plain roof, one dark plank door, a threshold stone, a brush and the dim pegs inside, and nothing else. Any of them fails on sight.
+  - **Not Cormac Dubhghlas, Fergus Aonghas or Idris Bryneth.** The Aethelrock holders are the Union's filed working men out of doors, and under the identity rule the frames are told apart by the beard (clean-shaven, against grey, greying and stubble), the face (long with a long upper lip, against lean-weathered, broad and wind-burned), the setting (a man in his own back doorway seen from the yard, against an open field, a mine mouth and a moor) and the cloth (no sett, since no clan is on his page). A variation that returns any of those three faces fails.
+  - **Triage:** first the century, cold (a tractor, a wire fence, a pylon, a lattice mast, a plastic bucket or a corrugated barn fails on sight); then the cottage (thatch, a half door, small-paned windows, a red or painted door, a window box, a cap or an Aran jumper fails); then the door (a leaf swinging into the room, standing at an angle to the wall, damaged or missing fails; the leaf must lie flat against the outside wall on the hinge side, and his face must be on the hinges); then the mast (absent, or a radio tower, fails the hint); then the frame's silence (straw in the air, anything in the lane, a glow or a figure fails the page); then the keeping (grime, mud indoors or clutter fails); then the face against the readings above and against the filed `cormac-dubhghlas.jpg`, `fergus-aonghas.jpg`, `idris-bryneth.jpg`, `breanainn-o-se.jpg` and `hollis-orme.jpg`, so he is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Donncha Ó Laoire seen from the swept yard of a plain limewashed farmhouse, standing on the threshold of the open back doorway with a bowl of milk in both hands and his head turned down to look at the door's hinges: a lean clean-shaven man in his forties with short dark hair greying at the temples, in a dark brown-green high-collared field jacket; the dark plank door stands open outward, laid back flat against the outside wall beside him, and past the gable corner a line of straw lies along a fieldstone wall, three goats stand together at the far wall of the field above, and a slim pale mast stands on the ridge beyond.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only donncha-o-laoire`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the cottage, the door, the mast, the frame's silence, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/donncha-o-laoire.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Rounds 1 and 2, 31 October 2026: stopped.** In all eight variations the door swings into the room, so the frame shows an ordinary open door. Round 2 put the leaf outside in words and changed nothing. That makes it a geometry problem, not a wording one, and a third round at the same cause is not run. Two options are open for Dermot: accept an ordinary open door (round 2, variation 1, otherwise clean), or re-stage the frame from the yard so the leaf stands against the outside wall.
+  - **Round 3 re-stage, 31 October 2026** (Fable, at Dermot's *"Yes please review and restate them when ready"*): the camera moves out of the house into the yard, and the frame stops depending on the door's direction. Eight variations swung the leaf into the room because a generator drawing a doorway from inside hangs the door the way doors are hung, and a leaf that opens against its own hinges is the chapter's wrongness, not a thing a picture can state; the image-critic rule for a prompt that fails twice on one cause is to move the geometry, not the words. The staging chosen by the page is the first of the two options above, since the page's one posture (*standing with the bowl in his hands, looking at the hinges*) survives it and the custom-as-subject option would have put the bowl on the stone, which the chapter has him do from outside and round by the gable, not from the doorway. So: he stands on the threshold seen from the swept yard, the leaf laid back flat against the outside wall on the hinge side, his face on the hinges; the yard wall, the straw line, the goats and the mast now sit past the gable corner on the right, so the shared skyline with `eilis-ni-mhurchu.jpg` holds; the pegs show dim inside the doorway and the brush stands against the outside wall. The cottage trap grows the outside forms (small panes, a red door, a window box) and the door bullet, the triage line and the alt are rewritten to the new staging. Face, age, heritage, build and cloth are unchanged.
+  - **Rounds 4 and 5, 1 November 2026: filed, round 5 variation 1** (Dermot's *"As recommended"*). Dermot found round 3's ground anachronistic (*"the other two have anachronistic backgrounds"*): a limewashed cottage, dry-stone walls and a plank door read as rural Ireland of an earlier century, with only the mast to carry 2826. Round 4 rebuilt the house in cast stone and drew breeze-block walls, lever handles and a new-build bungalow instead; Dermot: *"Still looks like 20th century Ireland rather than 29th century"*. Round 5 took the Union's own idiom from `aethelrock.md`, *"weatherproofed stone longhouses with exposed heating conduits and drone-serviced grazing fences"* (the hard-world register `rhiannon-ceridwen.jpg` already shows): sealed pale stone panels, three grey conduit runs under the eave, a folded field drone in a gable cradle, sensor posts and no wire for the field's bound, a seamless yard wall. That fabric is a reading for this unnamed world, not written to any page. Variation 1 passed: the leaf stands flat against the wall and his face is on the hinges. Dropped: two takes with a lever handle, one in a knitted jumper, two in round 4 with lettering on the door. Passed and named: the drone reads as a present-day quadcopter at this size, and the brush keeps a wooden handle. At Dermot's *"a more purple haze or protective dome"*, a faint violet haze was graded into the sky alone after generation (a region grown from the sky, thicker toward the horizon); the dome was declined because the frame is open air with goats grazing, which a dome over the holding would contradict, while a sky other than Earth's is grounded in Tír na nÓg being the only world naturally fit for an unmodified human. The same grade is on both frames, since they share one skyline.
+  - **Edit, 1 November 2026** (Dermot's *"The are allowed to have robots instead of wooden brooms and farm tools"*): the filed frame was edited, not re-rolled. The brush stays, since leaving it standing is one of his three customs, and takes a composite handle and synthetic head; the father's kit on the pegs became composite and metal hand tools with the shears among them; a small worn yard robot rests by the yard wall, unlit, with no face. Edit 3 of three was chosen; edit 2's robot read as a canister vacuum. The sky haze was re-applied by the same grade. The peg rail stays timber, passed and named.
+
+#### Éilis Ní Mhurchú
+
+**What the frame is of, and what it is not.** Her page gives her one posture
+more than any other, *at the board, with a figure the ground already had*,
+and the board is a display, which would come back lettered and lit; so the
+frame takes the page's second scene instead, the one the chapter gives in her
+own viewpoint: *down the hill inside twenty minutes, under the invitation*,
+the straw *lying along the yard wall in a line the air had not made*. She
+stands in the lane above the holding's gate in the last of a still late-autumn
+afternoon in 2826 UCSD, her hands empty, her head turned down to the line of
+straw at the foot of the wall below her, with the hill rising behind her to
+the ridge and the post's mast. **She is on duty, so she is in uniform, and nothing else**
+(`CLAUDE.md`, *The Rangers wear a uniform for the hospital's reason*;
+`rank-insignia-and-uniform.md`): the Survey Corps field shell in deep olive
+over a close-fitting dark liner, cut like practical workwear, a high soft
+collar, and at the collar one small plain-finished tab seated proud, carrying
+**five short solid bars** in a row with the survey track's pale grey-green
+insert, the Senior's count the valley read on her; the shell carries no text,
+no light and no emblem, by its own page. Her Etheric-layer certification is on
+the page and its patch is not: the record describes no form for it, so none
+is drawn and patches are negated, as `anne-de-courtney.jpg` draws rank and
+nothing else. **The case stays out of frame.** The chapter has her *come down
+the lane with the case*, and the Five Islands precedent (11 October) withdrew
+the delegation case after it came back twice as a present-day latched hard
+case, and the hand instrument that stood in for it went the same way after two
+rounds (a phone, then a vacuum flask; the round 3 re-stage below), because a
+handheld object at the face is read as whatever handheld object the generator
+knows. **So her hands are empty, and the work is in where she looks**: the
+lane, the straw line the air did not make, the sky over the ridge. The only
+instrument in frame is the post's, fixed, the mast on the ridge. **The century
+is the uniform and the mast**: the shell is the record's own garment and the
+mast on the ridge is the chapter's, the same slim composite column Donncha's
+frame carries, so the two frames agree on the one skyline. **What it is not**:
+she has not yet reached the keeper, so no second person is in frame; the door,
+the shears and the bowl are the keeper's frame and not hers; nothing is in the
+air, nothing in the lane, nothing among the trees, and nothing is in her hands,
+so no readout asserts a reading the page gives only in words. The world and
+the valley are unnamed and stay so. **The field-officer kit of our century is negated by name**: no
+backpack, no utility belt, no holster, no radio on the shoulder, no
+high-visibility strip, no boots laced to the knee, since each is a stock form
+and the shell has none of them. **Kept** under the 11 October rule: a lane, a
+wall, a field, clean as a working valley is.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): early forties, since a Senior
+certified for Etheric-layer assessment and two years into a posting is a
+mid-career officer and the page gives no age; Union-born, as the page says,
+and her heritage not on it, read as one of the Currach Fleet's diaspora lines
+(`celtic-union-of-planets.md`: *many of the Fleet's families were Irish by way
+of North America*, and the Union *has never distinguished the homeland lines
+from the diaspora lines*), which the record states of nobody and this frame
+asserts of nobody: warm brown skin, a broad face with a wide jaw, wide-set dark
+brown eyes, a small straight nose, a wide mouth held level, black hair worn in
+many small tight braids drawn back and bound at the nape for duty, of middle
+height and compact, square-shouldered, chosen against Tissadelle Shepherd's
+tall lean narrow face with close-cropped hair, Winifred Adebayo's tall spare
+long oval face and grey-flecked crop, Sofia Santos's close-cropped grey and
+Éilis's own Union kin as filed (Aoibheann Ní Mheara, Síle Ní Bhriain, Niamh Ó
+Ceallaigh, all pale and grey), so she is nobody else's; the shell as above, its
+hood stowed flat at the collar, sleeves to the wrist, plain dark boots cut
+above the ankle, her hands open, empty and loose at her sides (not on the gate,
+which is Mairéad Ní Dhálaigh's posture below, not on her hips, not behind her
+back, which is a parade's); the camera below her in the lane and to one side,
+so that she stands full-length in the right third of the frame against the
+hill, side-on and turned a little away, her head turned down and to her left
+to the line of straw at the foot of the wall below her and her face in
+three-quarter profile from below, wholly on the straw and not on the camera;
+to the left and below
+her the lane, the holding's fieldstone yard wall with its line of straw, a
+plain timber gate, and the gable of a low stone house; behind and above her
+the top field rising to a bare ridge and the mast against a pale sky; the light
+the last of a still afternoon, low, cool and flat, the hill's shadow coming
+down the field.
+
+- **`eilis-ni-mhurchu.jpg`** — Human, Senior Officer, Star Rangers Survey Corps, Senior of a boundary post on a Celtic Union charter world the record does not name; *the instrument had a tolerance. The door did not.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, dressed for the work and the place, nothing that invites the viewer: Éilis Ní Mhurchú, a Senior Officer of the Star Rangers Survey Corps on duty, a compact square-shouldered woman of middle height in her early forties with warm brown skin, a broad face with a wide jaw, wide-set dark brown eyes, a small straight nose, a wide level mouth, and black hair worn in many small tight braids drawn back and bound at the nape, bareheaded, standing still in a narrow upland lane above a small farm holding in the last light of a still late-autumn afternoon, in the year 2826, with nothing in her hands. The camera is below her in the lane and a little to one side, so she stands full-length in the right third of the frame against the rising hill, side-on and turned a little away, her hands open, empty and loose at her sides, her head turned down and to her left toward the line of straw at the foot of the yard wall below her, her face seen in three-quarter profile from below and wholly on the straw, not on the camera. She is in uniform: a modular field shell in deep olive over a close-fitting dark liner, cut like practical workwear and sized to the wearer rather than tailored, with a high soft collar and a hood stowed flat at the collar, sleeves to the wrist, matte, with no visible fastening down the front, only a clean seam, and no visible pockets, flaps or drawstrings; its only mark one small plain-finished tab seated proud at the collar carrying a row of five short solid bars with a pale grey-green insert, and nothing else on the shell anywhere, no patch, no badge, no lettering, no light; plain dark boots cut above the ankle. She carries nothing: no case, no bag, no instrument, no paper, nothing on a strap, nothing at her belt, and both hands are empty. To the left and below her the lane runs down, a firm pale track of compacted fine gravel with clean edges, between banks of dun autumn grass to a low yard wall cast in one seamless piece of smooth pale grey stone with a flat coping and no joints, blocks or courses in it, laid true, and a slim plain gate of dark matte composite, and along the foot of the wall inside the yard lies a long untidy line of pale straw as if set down there, the thing she is looking at; beyond the wall the end of a low plain house a long low weatherproofed longhouse of the 29th century, its walls pale grey stone-composite sealed smooth in large precise panels, a low-pitched roof of broad dark matte panels meeting the wall in one thin clean edge with no gutter; its heating is outside the walls and in plain view: three parallel runs of matte grey insulated conduit, each as thick as a forearm, run the length of the wall just under the eave on plain composite brackets and turn down together into the ground at the corner, and on a bracket high on the gable a small open cradle holds one folded grey field drone at rest, unlit; the technology is visible and working and nobody has hidden it, the way a hard world's holding is built, one deep-set window, a single dark pane set flush in the wall with no visible frame, kept and quiet, no light in it. Behind and above her the top field rises in rough autumn grass, and the field is bounded not by a wall but by a drone-serviced grazing fence: slim pale composite posts at wide even intervals, waist-high, each capped with a small dark sensor head, and no wire, rail or mesh between them, running up the slope; above it a bare ridge against a pale sky, and standing on the ridge one slim pale upright column of smooth composite, tall and plain, no lattice, no guy wires, no lights, no dish, the only made thing on the skyline and the only instrument in frame. The light is the last of a still afternoon's, low, cool and flat, the hill's shadow coming down the field behind her, the lane still lit; nothing moves, nothing is in the air, the lane is empty. Quiet, exact, a reading being taken with the eyes after the event. Natural muted colour: deep olive, dark liner, pale grey-green at the collar, warm brown skin, dun grass, grey stone, pale straw, a pale cold sky. Photographed, not rendered: real matte cloth with its weave and the creases of wear at the elbows, real skin with pores and the slight unevenness of a living face, real braids with stray hairs, real stone and grass, a moderate lens with slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the pale sky holds its detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: a fieldstone or rubble wall around the field, wire strands, barbed wire, sheep netting, wooden fence posts, a pitched slate roof, a science-fiction film set, chrome, neon, glowing panels, a spaceship, a dome, a futuristic city, breeze blocks, concrete blocks, cinder blocks, block-work, a block wall, visible mortar courses, a lever handle, a door knob, a letterbox, a uPVC window, a white window frame, a modern bungalow, a new-build house, a suburban house, a standing-seam metal roof, a dry-stone wall on the hill, a whitewashed cottage, limewash, rendered rubble walls, a rustic farmhouse, a heritage cottage, a nineteenth- or twentieth-century farm, a slate roof, a corrugated roof, a dry-stone wall, a fieldstone wall, a rubble wall, a stone stile, a plank door, a ledged and braced door, black iron strap hinges, a wooden field gate, a five-bar gate, a bristle broom with a wooden handle, anything held in the hands, a phone, a smartphone, a mobile phone, a handset, a tablet, a flask, a vacuum flask, a bottle, a torch, a flashlight, a baton, a cylinder, a tube, a wand, a scanner, a meter, a device of any kind in the hands, a clipboard, paper, a case, a hard case, a latched case, a flight case, a bag, a backpack, a rucksack, a satchel, a toolbox; a parka, an anorak, a rain jacket, civilian clothes, a field jacket or coat over the uniform, a scarf, a cardigan, a jumper, a hat, a cap, a beret, a hood worn up; paired collar tabs, epaulettes, visible buttons, braid, medals, chevrons, stars, a ring on the tab, a sleeve patch, a chest patch, a flag patch, a name tape, a badge with words, a logo, lettering on any garment, letters, numerals or words on the collar tab, which carries only its five bars; military dress uniform, combat fatigues, camouflage, body armour, a tactical vest, a utility belt, a holster, a weapon, a radio on the shoulder, an earpiece, a headset; a high-visibility strip, reflective tape, boots laced to the knee; a spacesuit, a helmet, a visor; a screen, a lit display, a hologram, glowing lines, a readout, buttons, dials, gauges, an antenna, visible electronics; hands on hips, arms folded, hands clasped behind the back, a hand on the gate, a hand on the wall; a second person, a farmer, a child, a dog, a goat in the lane, a face turned to the camera, a smile, a pose, a hand raised; straw in the air, a whirlwind, a dust devil, a figure in the lane, a light among the trees, a glow, a creature, lens flare; a wire fence, a gate of steel, a tractor, a quad bike, a van, a car, a tarmac lane, a telegraph pole, a power line, a wind turbine, a pylon, a steel lattice mast, a radio tower with guy wires, a satellite dish, a thatched roof, a corrugated barn, plastic buckets, plastic sheeting; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; visible lamp, light fitting or bulb; grime, rust, peeling paint, debris, litter, neglect; sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, golden hour glow, dramatic sky, storm clouds, flat studio backdrop, corporate headshot. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, science-fiction film set, concept art, matte painting, digital painting, oil painting, watercolour, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the straw line**, and the 28 July guardrail is met by the work: she is side-on and turned away, her face in three-quarter profile from below, reading with her eyes the one thing in the yard the air did not make.
+  - **The uniform is the rule.** A Ranger on duty is never in civilian dress, so the olive shell is worn whole, the tab carries five bars and the survey insert and nothing else, and the field jacket, the scarf and the civilian coat the lane invites are negated by name; so are the soldier's and the policeman's kit, since no branch is military and the Survey Corps is not police. A frame in a coat over the shell, with a ring or a patch on the tab, with a holster or a radio, fails on sight.
+  - **The century is the shell and the mast.** The shell is the record's own garment, and the mast on the ridge is the chapter's, the same slim composite column `donncha-o-laoire.jpg` carries so the two frames share one skyline, and it is the only instrument in frame. If the mast comes back as a radio tower, or anything made appears in her hands, the frame has the wrong century and is not filed.
+  - **The case and the instrument are withdrawn.** The chapter gives her a case and the record no shape for it, and the Five Islands precedent returned a present-day latched case twice; the hand instrument that carried the work in its place came back as a phone and then as a flask (rounds 1 and 2). Her hands are empty. A hard case, a bag, a clipboard or any object in her hands fails.
+  - **Not Tissadelle Shepherd, not Winifred Adebayo.** Both are brown-skinned women the record has filed on duty or at work, and under the identity rule the frames are told apart by face (broad with a wide jaw, against narrow and against long oval), hair (bound braids, against close-cropped), build (compact and square-shouldered, against tall and lean or tall and spare), and the shell's colour (deep olive, against the plum-grey and the civilian cloth of those pages). A variation that returns either face fails.
+  - **Triage:** first the century, cold (a tractor, a wire fence, a pylon, a lattice mast, a tablet, a radio or a hard case fails on sight); then the uniform (civilian cloth over the shell, a ring or patch on the tab, a holster, a belt, a backpack, hi-vis or a hood up fails); then the tab (fewer or more than five bars, or a mark that is not a bar, fails the rank); then the hands (anything held, a hand on the gate or the wall, hands on hips or behind the back fails the staging); then the mast (absent, or a radio tower, fails the hint); then the frame's silence (straw in the air, anything in the lane, a glow or a second person fails the page); then the keeping; then the face against the readings above and against the filed `tissadelle-shepherd.jpg`, `winifred-adebayo.jpg`, `sofia-santos.jpg` and the filed Celtic Union portraits, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Éilis Ní Mhurchú standing in a narrow upland lane above a small stone holding in low late-autumn light, side-on to the camera with her hands empty at her sides and her head turned down toward a line of straw lying along the foot of the yard wall below her: a compact brown-skinned woman in her forties with black braids bound at the nape, in the Survey Corps' deep olive field shell with a single five-bar tab at the collar; beyond the wall the gable of a low house, and on the bare ridge above the field a slim pale mast.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only eilis-ni-mhurchu`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the uniform, the tab, the hands, the mast, the frame's silence, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/eilis-ni-mhurchu.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Rounds 1 and 2, 31 October 2026: stopped.** Round 1's flat oblong read as a phone. Round 2's cylinder read as a vacuum flask. The cause is the same in both: a handheld object read at the face. The next round's repair is empty hands, with her reading the lane and the straw line, not an instrument.
+  - **Round 3 re-stage, 31 October 2026** (Fable, at Dermot's *"Yes please review and restate them when ready"*): the hand instrument is withdrawn and her hands are empty. Two shapes failed on one cause, a made thing held at the face read as the nearest handheld thing the generator knows (an oblong is a phone, a cylinder is a flask), and a third shape would have found a third nearest thing; the image-critic rule for a prompt that fails twice on one cause is to change the staging. The chapter's own line carries the work without it: *straw lying along the yard wall in a line the air had not made*, so she reads that with her eyes, her head turned down and to her left to the straw at the wall's foot, and the only instrument in frame is the one the chapter fixes on the ridge, the post's mast, which keeps the skyline she shares with `donncha-o-laoire.jpg`. Her hands hang open at her sides, and the stock postures a generator gives empty hands (on the gate, which is Mairéad's frame, on the hips, clasped behind the back) are negated by name. The attention bullet, the case bullet, the triage line and the alt are rewritten to the new staging; the uniform, the tab, the face, the age, the heritage and the build are unchanged.
+  - **Rounds 4 and 5, 1 November 2026: filed, round 5 variation 2** (Dermot's *"As recommended"*). Dermot found round 3's ground anachronistic (*"the other two have anachronistic backgrounds"*): a limewashed cottage, dry-stone walls and a plank door read as rural Ireland of an earlier century, with only the mast to carry 2826. Round 4 rebuilt the house in cast stone and drew breeze-block walls, lever handles and a new-build bungalow instead; Dermot: *"Still looks like 20th century Ireland rather than 29th century"*. Round 5 took the Union's own idiom from `aethelrock.md`, *"weatherproofed stone longhouses with exposed heating conduits and drone-serviced grazing fences"* (the hard-world register `rhiannon-ceridwen.jpg` already shows): sealed pale stone panels, three grey conduit runs under the eave, a folded field drone in a gable cradle, sensor posts and no wire for the field's bound, a seamless yard wall. That fabric is a reading for this unnamed world, not written to any page. Variation 2 passed: full length, hands empty, the solid gate, the sensor posts and the mast. Passed and named: the five-bar tab sits on the chest, not the collar, as in round 3; only variation 3 had it at the collar, and it cropped her at the knee. At Dermot's *"a more purple haze or protective dome"*, a faint violet haze was graded into the sky alone after generation (a region grown from the sky, thicker toward the horizon); the dome was declined because the frame is open air with goats grazing, which a dome over the holding would contradict, while a sky other than Earth's is grounded in Tír na nÓg being the only world naturally fit for an unmodified human. The same grade is on both frames, since they share one skyline.
+
+#### Mairéad Ní Dhálaigh
+
+**What the frame is of, and what it is not.** Her page gives her one posture:
+*at the gate with her hand on the top bar, looking at the moon and not at the
+trees.* So the frame is the gate at the top of the yard on a Conjunction night
+in the autumn of 2826 UCSD, at the start of the minutes and before anything
+has begun: a woman standing at a plain timber field gate with her right hand
+on its top bar, her face lifted to the large moon full over the bare trees at
+the top of the field, the yard dark behind her and the house dark behind that,
+its lamp out. **Nothing is shown of what the night held.** No light lies among
+the trees, nothing stands at the tree line, the moon has its whole edge, and
+the trees are the trees, bare, with the moon over them; the picture is of a
+custom kept, which is the page's own account of what she was doing, and the
+reader who knows the chapter knows what the frame is before. The tone rule and
+the shadow rule bind hard here: a variation with any light between the trunks,
+any figure, any softening of the moon's edge, depicts what the record only
+hints and fails on sight. **The moon is Donn alone.** Tír na nÓg has two moons
+and the almanac's minutes are Cliona's shadow crossing Donn's face, but the
+chapter is exact that *you did not see Cliona come*, so one full moon is in
+the sky and no second disc; a frame with two moons asserts a sight the page
+withholds. **The century is the house.** The Tír na nÓg block
+(`civilian-dress.md`) says the cloth's behaviour is invisible by design, so a
+frame carries the hint in something else; at night at a gate the record's
+idiom is a sealed plain housing with a single indicator (Conventions, *An
+old-fashioned look carries a hint of the century*), so on the dark gable of the
+house behind her sits one small plain sealed housing of pale matte composite
+with a single tiny steady indicator the size of a grain, the only made light
+in frame and nothing like a lamp, since the lamp is out by the custom. If a
+round renders it as a lamp, a security light or a lit window, the fallback is
+`orla-shepherd.jpg`'s hint on the same world, small steady drone lights far
+down the valley over the river fields below the house, never above the field
+or among the trees. **What it is not**: no dog, since the chapter puts none at
+the gate; no ewes in frame, since they are down and the yard holds nothing but
+her and the gate; no almanac, which is lettered and indoors; no lantern, torch
+or candle, since the lamp was put out before the dark and nothing worn carries
+a light; no second person, since Úna is in bed. **The Celtic night is the
+trap**: *Conjunction*, *Good People* and an Irish name draw a hooded cloak, a
+shawl with a fringe, a lantern held up, a standing stone, a fairy ring, a
+hawthorn in blossom, a will-o'-the-wisp and a thatched cottage, and none is on
+the page; the gate is a gate, the house a plain house of pale stone, the trees
+bare. The district and the holding are unnamed on the page and stay so.
+**Kept** under the 11 October rule: a swept yard, a sound gate, a kept wall.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): late thirties, since the page sets
+her own childhood *at about the age Úna is now* and gives no year, and a woman
+with a child of eight or nine who has had the holding from her mother sits
+there; her heritage read as the Union's founders', which her name and the
+Union's Irish make the likeliest ground and which the record does not state;
+tall and rangy, a long face with a strong straight nose, a wide thin mouth,
+straight dark brows, pale skin with an outdoor colour, grey-green eyes, black
+hair worn in a single plait down her back, bareheaded, chosen against
+Aoibheann Ní Mheara's white hair and sixties, Síle Ní Bhriain's stocky square
+weathered face, Niamh Ó Ceallaigh's grey-streaked hair pulled back, Hester
+Aldous's short broad white-cropped frame, Oriane Kessel's blunt-cut dark hair
+and square face and Tove Strand's red-brown plait, so she is nobody else's; a
+plain field jacket of soft dark grey-brown closely woven cloth with a high
+soft collar, no lapels and no visible fastening, only a clean seam, sleeves to
+the wrist, over a plain dark knitted jersey and plain dark trousers, plain dark
+boots, nothing worn carrying a light, a mark or a badge, and nothing in the
+hands but the gate; the gate as five plain timber bars between two plain
+timber posts, grey with weather, no latch of steel, no chain; the camera
+behind her in the yard and to her left, a little below, so that she stands in
+the left third of the frame against the slope and the sky, three-quarters
+turned away, her hand on the top bar nearest the camera, her face in profile
+lifted to the moon, which hangs full in the upper right over the black line of
+bare trees at the top of the field; the house's dark gable at the frame's left
+edge, one shutter on an upper window standing open a hand's width on a dark
+room; the light moonlight alone, cold and even, the yard's stones and the gate
+bars picked out, the field a grey slope, the trees black against a deep
+blue-black sky with a few stars; the moment the one before the minutes, a
+woman standing where the house ends.
+
+- **`mairead-ni-dhalaigh.jpg`** — Human, keeper of a holding below the tree line at one of Tír na nÓg's two Conjunction sites, in the Celtic Union; *it was not watching. It was standing where the house ended.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, dressed for the work and the place, nothing that invites the viewer: Mairéad Ní Dhálaigh, the keeper of a small sheep holding below a wood, a tall rangy woman in her late thirties with a long face, a strong straight nose, a wide thin mouth, straight dark brows, pale skin with an outdoor colour, grey-green eyes and black hair in a single plait down her back, bareheaded, standing at a plain timber field gate at the top of a farmyard on a clear cold autumn night under a full moon, in the year 2826. The camera is behind her in the yard and to her left, a little below her, so she stands in the left third of the frame three-quarters turned away, her right hand resting on the gate's top bar nearest the camera, her face seen in profile and lifted to the moon, which hangs full and round with a clean whole edge in the upper right of the frame above the black line of a bare wood at the top of the field; her face is wholly on the moon, not on the trees and not on the camera. The gate is five plain weathered timber bars between two plain timber posts, grey with age, sound and kept, no latch of steel, no chain. Beyond the gate the top field rises as a grey moonlit slope of rough grass, empty, to the trees, which are bare and black and still, and there is nothing among them: no light, no figure, no mist, no glow, only trunks and branches against a deep blue-black sky with a few faint stars. Behind her at the left edge of the frame the dark gable end of a low plain house of pale stone with a dark roof, every window dark, one timber shutter on an upper window standing open the width of a hand on a dark room, the gable wall bare stone with nothing fixed to it; and far down the valley at the right edge of the frame, low over the dark river fields below the house and never above the field or among the trees, two or three small steady pinpoint drone lights, pale and unmoving, the only made light anywhere in the frame and nothing like a lamp. The yard is swept flagstone and packed earth, bare, nothing in it but her and the gate. She wears a plain field jacket of soft dark grey-brown closely woven cloth with a high soft collar, no lapels and no visible fastening down the front, only a clean seam, sleeves to the wrist, over a plain dark knitted jersey and plain dark trousers, and plain dark boots; nothing worn carries a light, a mark or a badge, and her other hand hangs at her side, empty. The light is moonlight alone, cold and even, picking out the gate bars, the flags of the yard, the plait down her back and the line of her face, the field grey, the house and trees nearly black, deep shadow everywhere else. Quiet, exact, still, a custom kept. Natural muted colour: blue-black sky, grey moonlit grass, silver-grey timber, dark cloth, pale stone, the white of the moon. Photographed, not rendered: real timber with its grain and weathering, real cloth with its weave and creases, real skin in moonlight with its pores and the slight unevenness of a living face, a fast lens near wide open with shallow depth of field and slight softness toward the corners, heavy high-ISO grain in the shadows, a touch under-exposed so the moon holds its edge, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: a light among the trees, a glow between the trunks, a figure at the tree line, a tall figure, an elf, a fairy, a spirit, a ghost, a silhouette in the wood, mist among the trees, fog, a will-o'-the-wisp, fireflies, lights in the sky, a second moon, two moons, a crescent moon, a moon with a soft or shadowed edge, an eclipse, a red moon, a comet, an aurora, lens flare, god rays, a lit window, a lamp in the house, a lantern, a torch, a candle, a fire, a bonfire, a brazier, a lamp post, a security light, a floodlight, a lit doorway; a hooded cloak, a cape, a shawl with a fringe, a headscarf, a bonnet, a hat, a long dress, a nightgown, a gown, a tartan, a plaid, a brooch, a Celtic cross, jewellery, period costume, medieval costume; a standing stone, a stone circle, a fairy ring, a cairn, a hawthorn in blossom, a thatched roof, a half door, a round tower, a church, a steeple, a graveyard; a dog, a sheepdog, sheep in the yard, sheep at the gate, a horse, a cat, an owl; a second person, a child, a face turned to the camera, a smile, a pose, a hand raised, a hand pointing; a wire fence, a steel gate, a padlock, a chain, a tractor, a quad bike, a van, a car, a tarmac lane, a telegraph pole, a power line, a wind turbine, a pylon, a radio mast, a satellite dish, a water tank, plastic buckets, a feed sack, a corrugated barn, a drone close to the camera; a tablet, a phone, a screen, a display, a hologram, glowing lines, visible electronics; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; visible lamp, light fitting or bulb; grime, rust, peeling paint, debris, litter, neglect; weapons; sepia, teal and orange grade, blue day-for-night grade, warm studio light, glamour lighting, beauty lighting, a dramatic sky, storm clouds, flat studio backdrop, corporate headshot. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, watercolour, illustration, fantasy art, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the moon**, and the 28 July guardrail is met by the custom: she is three-quarters turned away, her face in profile lifted to Donn, her hand on the bar, looking at the moon and not at the trees, as her page has her.
+  - **Nothing is shown of the night.** The record hints and does not depict: no light between the trunks, no figure at the tree line, no softening of the moon's edge, no second moon. A frame that puts anything among the trees or in the sky but the one whole moon and a few stars depicts what the chapter withholds and fails on sight, however beautiful; the tone rule and the shadow rule are the first test here, before the century.
+  - **The century is the housing on the gable.** Tír na nÓg's cloth is smart-weave reading as ordinary cloth and its technology sits at the edge of notice, so the hint is one sealed plain housing with a grain-sized steady indicator on the dark house, the record's own idiom, and nothing like a lamp, since the lamp is out by the custom and nothing worn carries a light. If it renders as a lamp, a lit window or a floodlight the frame fails the page; if it is absent the frame has no hint and is not filed; the fallback for round 2 is `orla-shepherd.jpg`'s small steady drone lights far down the valley over the river fields below the house, never above the field or among the trees.
+  - **The Celtic night is the trap.** *Good People* and *Conjunction* draw a cloak, a lantern held up, a standing stone, a hawthorn and a will-o'-the-wisp, and none is on the page; the gate is a farm gate, the house a plain stone house, the trees a bare wood. Any of them fails on sight.
+  - **Not Aoibheann Ní Mheara, not Hester Aldous.** Both are the record's filed women standing at a boundary of their own ground looking out, and under the identity rule the frames are told apart by age (late thirties, against sixties and late fifties), hair (a black plait, against white pinned low and white cropped), build (tall and rangy, against tall and straight and short and broad), the hour (moonlight, against overcast day and summer haze) and the posture (a hand on a gate bar, against a hand on a sill and hands at rest). A variation that returns either face fails.
+  - **Triage:** first the night (any light, glow, figure or mist among the trees, a second moon, a shadowed moon or a lit window fails on sight); then the century, cold (a wire fence, a steel gate, a tractor, a lamp post, a floodlight or a phone fails); then the costume (a cloak, a shawl, a headscarf, a long dress or a tartan fails); then the stage (a standing stone, thatch, a hawthorn or a lantern fails); then the hint (the housing absent, or drawn as a lamp, fails; fall back to the drone lights); then the keeping; then the face against the readings above and against the filed `aoibheann-ni-mheara.jpg`, `sile-ni-bhriain.jpg`, `niamh-o-ceallaigh.jpg`, `hester-aldous.jpg`, `oriane-kessel.jpg` and `tove-strand.jpg`, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Mairéad Ní Dhálaigh standing at a plain timber field gate at the top of a dark farmyard on a clear night, seen from behind and to one side with her right hand on the top bar and her face lifted in profile to a full moon over a bare black wood at the top of the field: a tall woman in her thirties with a black plait down her back, in a dark high-collared field jacket; the low stone house behind her is dark, one shutter open a hand's width, with a single tiny indicator on its gable wall, and nothing among the trees.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only mairead-ni-dhalaigh`; four variations in the first round, two rounds at most; judge each at full size on the night first, then the century, the costume, the stage, the hint, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/mairead-ni-dhalaigh.md` from the filed frame. Generate her before Úna, and carry the filed frame as a `References:` line for the family likeness in Úna's round with the sentence *take the brows, the hair colour and the eyes from it and nothing else, not the face, the age, the clothes or the place*. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Round 1, 31 October 2026:** four variations, all held. The gable housing read as a present-day meter box. Round 2 took the entry's fallback, small steady drone lights far down the valley, and withdrew the housing.
+  - **Filed 31 October 2026** (Opus, desktop; round 2, finished at strength 1, Dermot's *"Take your picks"*): variation 4. Variation 3 was the other candidate; variation 1 drew no lights at all.
+
+#### Úna Ní Dhálaigh
+
+**What the frame is of, and what it is not.** Her page gives her one posture,
+*on her back in the dark, looking up*, and the record a ceiling: the moon's
+white bar, the light that came up round it, and in the morning *the ceiling
+was the ceiling. She looked at it for a while anyway.* The night frame is not
+taken. A camera in a child's room in the dark, with her mother at the gate and
+nobody else in the house, is an angle no person in the record could have
+held (*The camera is a witness*, Conventions), and a child in bed by night is
+not a frame the site's bar wants for a named character whatever it shows; and
+the light on the ceiling is the thing the record hints and does not depict.
+**So the frame is the morning after**, scene 2 in her own viewpoint: Úna in
+her room in plain daylight, dressed for the day, standing on the floor beside
+her bed with her head tipped back, looking up at a plain ceiling that is only a
+ceiling, with the shutter now folded open and the morning coming in. It is the
+page's posture turned upright and brought into the light, which is what the
+morning did. **The century is the window.** Tír na nÓg's cloth is invisible by
+design, so the frame carries the hint as `aoibheann-ni-mheara.jpg` carries it
+on the same world: through the open window a slice of the top field rising to
+bare trees, and very high over the field, small and at the edge of notice, one
+tiny seed-shaped drone with no rotors, no arms and no lights, hanging still,
+the only made thing in the view, in the clause the Aoibheann frame's third
+round drew correctly. **A family likeness is wanted and her face is her own.**
+Her mother's filed frame is the reference for the brows, the hair colour and
+the eyes only; the face, the age, the clothes and the place are not taken
+from it. **What it is not**: nothing is on the ceiling, no light, no bar, no
+pattern, no stain, since in daylight the ceiling was the ceiling and the
+picture is of a child looking at nothing in particular for a while; no second
+person, no dog, since the chapter puts neither in her room; no almanac, which
+is lettered; no toy, no picture book, no doll, since the page gives her none
+and a toy draws a child's room of our century; and nothing in the frame
+invites the viewer, which the modesty bar and the tone rule make the first
+test: she is dressed for the house in plain day clothes to the neck, wrist and
+ankle, seen from the side at her own height, her face up and away from the
+camera, in a room that is a bed, a shutter, a wall and a floor. **The child's
+bedroom of our century is the trap**: *child* and *bedroom* draw a painted
+headboard, a duvet with a print, a teddy, a nightlight, a poster, a mobile, a
+rug with a pattern and pyjamas, and none is on the page; the room is a plain
+room of a plain stone house, kept and bare. **Kept** under the 11 October
+rule, as a farmhouse room is: a made bed, a swept floor.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): her age stays *a child* on the page
+and is read for the frame as about eight or nine, old enough to be sent to bed
+and to stay put when asked without words, young enough that a ceiling is the
+best thing she has seen, and the age at which her mother worked out the
+shutter; her heritage her mother's; small and slight for the frame, a round
+child's face with full cheeks, a short snub nose unlike her mother's, a small
+mouth closed, her mother's straight dark brows and grey-green eyes, pale skin,
+and black hair cut level at the jaw and untidy from sleep, the likeness in the
+brows, the hair and the eyes and in nothing else, so she is her mother's and
+nobody's twin; a plain long-sleeved jersey of soft undyed wool with a plain
+round neck, no pattern, no picture and no lettering, plain dark trousers to
+the ankle, bare feet on the floorboards or plain dark soft shoes, nothing worn
+carrying a light, a mark or a badge, nothing in the hands, which hang at her
+sides; the room small and plain, pale limewashed walls, a plain timber floor,
+a low plain timber bed with a plain dark wool blanket drawn straight, no
+headboard but the wall, no bedside table, nothing on the walls, a plain
+ceiling of pale boards or limewash, and one small deep window with a plain
+timber shutter folded fully open; the camera at her own height from the side,
+a little behind, so that she stands in the left third of the frame beside the
+bed, three-quarters turned away, her head tipped back and her face seen from
+below in three-quarter profile and wholly on the ceiling, which is not in
+frame or is only its lower edge, and the window with its view sits in the
+right half of the frame; the light a clear autumn morning's through the
+window, cool and even, across the floor and the blanket and up her face; the
+moment the one the page gives, a child looking at a ceiling for a while anyway.
+
+- **`una-ni-dhalaigh.jpg`** — Human, a child of the holding below the tree line at one of Tír na nÓg's two Conjunction sites, in the Celtic Union, Mairéad Ní Dhálaigh's daughter; *in the daylight the ceiling was the ceiling. She looked at it for a while anyway.*
+  References: `story-bible/reference-art/mairead-ni-dhalaigh-face-2026-10-31.jpg`
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, never posed to camera, dressed for the house and the morning, nothing that invites the viewer: Úna Ní Dhálaigh, a farm child of about eight or nine, small and slight, with a round face, full cheeks, a short snub nose, a small closed mouth, straight dark brows, grey-green eyes, pale skin and black hair cut level at the jaw and untidy from sleep, standing on the bare timber floor of a small plain farmhouse bedroom beside a low made bed on a clear autumn morning, in the year 2826, her head tipped back, looking up at the ceiling. The camera is at her own height from the side and a little behind her, so she stands in the left third of the frame three-quarters turned away, her face seen from below in three-quarter profile and wholly on the ceiling above her, not on the camera; her hands hang at her sides, empty. She wears a plain long-sleeved jersey of soft undyed cream wool with a plain round neck and no pattern, no picture and no lettering, and plain dark trousers to the ankle, with bare feet on the boards; nothing worn carries a light, a mark or a badge. The room is small, clean, kept and bare: pale limewashed stone walls, a plain floor of wide timber boards, a low plain timber bed against the wall with a plain dark grey wool blanket drawn straight over it and a plain pillow, no headboard, no bedside table, nothing on the walls, nothing on the floor, no toy anywhere; the ceiling above her is plain pale limewash with nothing on it and is only just in frame at the top edge, or out of frame. In the right half of the frame a small deep window in the thick wall, its frame and its small casement of old dark-oiled timber, never white and never plastic, with a plain timber shutter folded fully open against the wall beside it and clearly in frame, and through it, in clear morning light, a slice of rough autumn pasture rising to a line of bare trees at the top of the field, grey-brown and still; very high over the field, small and at the edge of notice, one tiny dark grey drone, far off, a small smooth seed shape, rounded at one end and pointed at the other, with no rotors, no arms, no propellers, no wings and no legs, plainly made and not alive, hanging still, no lights, no markings, the only made thing in the view. The light is a clear autumn morning's through the window, cool and even, lying across the boards and the blanket and up the side of her face, the corners of the room in soft shadow. Quiet, exact, a child looking at nothing in particular for a while. Natural muted colour: pale limewash, honey timber, grey wool, cream wool, black hair, grey-brown pasture, a pale sky. Photographed, not rendered: real wool with its fibres and pilling, real timber with its grain, real limewash with its unevenness, real skin with the slight unevenness of a living face and sleep-tangled hair with stray strands, a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the window holds its detail, muted natural colour, the small untidy imperfections a real photograph keeps. The reference image is her mother, from an earlier frame: take from it only the brows, the hair colour and the grey-green eyes, for a family likeness, and nothing else, not her face shape, her age, her clothes, the night or the gate; the child is her own person. Negative: a bird, birds, a crow, a gull, a white window frame, a uPVC window, a plastic window, a modern casement, a window without a shutter, a light on the ceiling, a pattern on the ceiling, a bar of light, a glow, a stain, a shadow shaped like anything, stars on the ceiling, a mobile hanging, a lamp, a nightlight, a candle; a toy, a teddy bear, a doll, a stuffed animal, a picture book, a storybook, a poster, a drawing on the wall, a painted headboard, a duvet with a print, a patterned quilt, a patchwork quilt, a patterned rug, a carpet, curtains with a print, a bunk bed, a cot, a wardrobe, a chest of drawers with handles, a chair with clothes on it, a clock, a calendar; pyjamas, a nightdress, a nightgown, a dressing gown, a dress, a skirt, a pinafore, a frock with a collar, a bow in the hair, a ribbon, a hairband, a hat, a bonnet, a shawl, a cardigan with buttons, a printed t-shirt, a cartoon on any garment, jewellery, period costume, Victorian costume; a face turned to the camera, eye contact with the viewer, a smile to camera, a grin, a pose, a wave, a hand raised, a hand pointing, a child in bed, a child under a blanket, a child asleep, a child at the window with her eye to the gap; a second person, a mother, a sibling, a dog, a cat, a bird in the room; a drone with rotors, propellers, arms or lights, a quadcopter, a helicopter, an aircraft, a flying saucer, a disc; a wire fence, a tractor, a van, a car, a road, a telegraph pole, a power line, a wind turbine, a pylon, a radio mast; a tablet, a phone, a screen, a display, a hologram, glowing lines, visible electronics; readable text, lettering, numerals, signage, labels, branding or written characters of any script anywhere in frame; visible lamp, light fitting or bulb; grime, dust, peeling paint, debris, clutter, an unmade bed; weapons; sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, golden hour glow, soft-focus portrait lighting, flat studio backdrop, school portrait, catalogue photograph. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, watercolour, illustration, children's-book illustration, cartoon, airbrushed, over-smooth skin, waxy skin, plastic sheen, doll-like skin. Landscape orientation.
+  - **Attention is the ceiling**, and the 28 July guardrail and the modesty bar are met by the morning: she is dressed for the house to the neck, wrist and ankle, seen from the side at her own height, her face up and away from the camera on a ceiling with nothing on it. The page's *on her back in the dark* is not taken, by the camera-as-witness rule and the site's bar; this is the same posture, upright, in daylight.
+  - **Nothing is on the ceiling.** In daylight the ceiling was the ceiling, and the light that came up round the moon's bar is the thing the record hints and does not depict; a frame with a bar, a glow, a pattern or a shadow shaped like anything on the ceiling depicts the night and fails on sight.
+  - **The century is the drone through the window**, the Tír na nÓg idiom the Aoibheann frame's third round drew correctly, in its exact clause; the cloth and the room date nothing on their own, since *plain, kept and seamless is not a hint*. If the drone is absent, or drawn as a quadcopter, a helicopter or a disc, the frame has no hint and is not filed.
+  - **Her face is her own, and her mother's in three things.** Mairéad's filed frame is carried as a `References:` line for the brows, the hair colour and the eyes alone, with the sentence *take the brows, the hair colour and the eyes from it and nothing else, not the face, the age, the clothes or the place*; the round face, the snub nose and the jaw-length cut are hers. A variation that returns a small Mairéad fails the identity rule, which allows a likeness and not a copy.
+  - **The child's bedroom is the trap.** *Child* and *bedroom* draw a teddy, a printed duvet, a poster, a nightlight and pyjamas, and none is on the page; the room is a farmhouse room of a plain kept house, a bed with a plain blanket, a shutter and a floor. Any of them fails on sight, and so does a frame that puts her in bed or at the window with her eye to the gap, which the page is exact she did not do.
+  - **Triage:** first the bar (a face to camera, eye contact, a smile to the lens, a nightdress or anything that invites the viewer fails on sight, before anything else is judged); then the ceiling (any light, bar, pattern or shadow fails); then the century, cold (a toy, a printed duvet, a poster, a plastic anything or a quadcopter fails); then the room (a headboard, a rug, curtains with a print, a chest of drawers or clutter fails); then the hint (the drone absent, or with rotors, fails); then the posture (in bed, under a blanket or at the window fails the page); then the face against her mother's filed frame for the likeness and against it for the difference, so she is her mother's daughter and nobody's twin.
+  - **Proposed alt** (to be corrected to the filed frame): *Úna Ní Dhálaigh, a small girl of about eight with jaw-length black hair untidy from sleep, in a plain undyed wool jersey and dark trousers, standing barefoot beside a low made bed in a bare limewashed room on a bright morning, seen from the side with her head tipped back looking up at the plain ceiling; through the small open-shuttered window a field rises to bare trees, and far above it a tiny grey drone hangs at the edge of notice.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only una-ni-dhalaigh`, after `mairead-ni-dhalaigh` is filed, with her mother's filed frame cropped to the face as the `References:` line above; four variations in the first round, two rounds at most; judge each at full size on the bar first, then the ceiling, the century, the room, the hint, the posture and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/una-ni-dhalaigh.md` from the filed frame, and leave her age unstated on the page. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Round 1, 31 October 2026** (Mairéad's filed frame cropped to the face as the reference, `reference-art/mairead-ni-dhalaigh-face-2026-10-31.jpg`): four variations, all held on the hint. The drone came back with rotors (variation 3), as a disc, or as a bird (variation 4), and the one clean seed (variation 1) sat in a white modern casement with no shutter. Round 2 gave the window and casement as dark-oiled timber with the shutter in frame, named the seed's shape and negated birds and white frames.
+  - **Filed 31 October 2026** (Opus, desktop; round 2, finished at strength 1, Dermot's *"Yes, file it"* on a sheet with her mother's frame first): variation 2. Flaw passed and named: the drone has two small fins, though no rotors. Variations 1, 3 and 4 drew rotor blur, arms or legs.
+
+#### Agnete Solvang
+
+`src/characters/agnete-solvang.md` is the Section Lead of the Survey Corps
+platform at the far staging in Deadwater's one staged system, Planetology
+Branch, for three years to the early spring of 2826 UCSD: the officer who
+filed the platform's twenty-first return with the new Zone line left for the
+Archive and the reason on the back, and went home on the relief hull at her
+term's own end. A human has a body, so the page is owed a portrait under the
+7 October rule, and a prompt where a person's presence carries the frame is
+Fable's here (`CLAUDE.md`, *Which model does which work*). Same form as § 37
+and §§ 19 to 35: a documentary photograph taken inside the world by a
+29th-century camera, available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails and the modesty bar met by the work; under the
+13 October rules the face is chosen deliberately against the cast already
+filed and is nobody else's, every made object is described by shape with its
+stock form negated, and the frame names its hint of the century. On duty she
+is in uniform (*no plain-clothes ranks*): the Survey Corps field shell in deep
+olive with a Section Lead's bar tab, as `rank-insignia-and-uniform.md` gives
+it and as `ingrid-halvorsen.jpg`, `ernesto-strozzi.jpg` and `sen.jpg` already
+carry it. No image is generated by this entry; the page carries no `image:`
+until the desktop step runs.
+
+**What the frame is of, and what it is not.** The page gives her one posture
+above every other, *reading a column for longer than a line needs*, and names
+the two readings that bracket her: the chart's route column her first morning
+on the platform and the Archive's receipt her last at the home staging. The
+frame takes the first and makes it any morning of the three years, since the
+page says she read the column most mornings after: the platform's common
+room in the platform's night, the chart lying flat on the table as it always
+was, and the Section Lead standing over it reading down one column of a sheet
+that has not changed since she came. The chart is the one made thing in the
+room that carries writing, and the generator fills a sheet with lettering
+(the 19 August lesson, Reeves), so it is given as a wide pale matte sheet
+lying flat and angled away from the camera, its marks fine, faint and beyond
+the plane of focus, and every form of writing is negated by name; what the
+chart says, *none* against every star, is the page's and not the picture's.
+**The platform's shape is not on record** (no sheet in `starship-design.md`,
+and the Deadwater page describes the membrane and not the hull), so the room
+asserts none: a small kept compartment of pale composite with coved joins, no
+window, no viewport and no starfield, since a window would say where the
+weight comes from and the record has not. **The century is the shell and the
+housing**: a Ranger's field shell with its seated tab is a thing of the
+record's century, and one plain sealed pale housing on the wall with a single
+small indicator and nothing else says the room is not today's; a plain coved
+room on its own is not a hint (the 13 October rule). **The ship interior is
+the trap.** *Space platform*, *survey*, *chart* and *night watch* draw a
+bridge of consoles and screens, a glowing star map, a hologram, a porthole
+onto stars, a clipboard and a tablet, and none of them is on the page; the
+sheet is a sheet and the light is a light. **No second person**: seven were on
+the platform, and the page places nobody at the chart with her; the Deputy
+found twice in the night with the chart in front of him is a different
+night and not this picture, and the picture keeps that. The room is **kept**
+under the 11 October rule: no grime, no wear, no clutter, no debris; honest
+seams at most.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): about fifty, since she has served
+two home staging postings and a full term as a Section Lead, the seventh rung;
+tall and rangy, long-limbed, a long narrow face with a high forehead and
+heavy-lidded deep-set dark brown eyes, pale skin with the even pallor of three
+years without daylight, straight dark brown hair going iron-grey at the
+temples and cut blunt at the jaw and tucked behind the ears, bareheaded,
+chosen against Ingrid Halvorsen's filed frame (late fifties, cropped grey,
+a still face, in the same olive shell, which is the collision this reading is
+written to avoid), Sunniva Holm's readings (about thirty, ash-fair cropped,
+freckled, square-jawed), Dagny Voss's (fifties, curly grey tied back) and
+Hester Aldous's (short, broad, white cropped hair, high colour), so she is
+nobody else's; the Survey Corps field shell in deep olive over a dark liner,
+plain stand collar, sealed seams, no chest pockets, sized to her, with one
+small plain-finished rank tab at the collar whose bar count the frame is
+too wide to read, nothing else on the shell, no name anywhere, as the uniform
+page requires; sleeves to the wrist; her hands empty, one flat on the table's
+edge and the other hanging; the camera low across the table from the far
+end, a little to one side, so she stands in the right third against the pale
+wall with the sheet running toward the camera and out of focus in the
+foreground; the light the platform's night, the room's long concealed slot
+dimmed so that one pool falls on the table and her hands and the rest of the
+room sits in soft shadow; the moment the reading, her head down to the sheet
+and her face seen in three-quarter profile from below and to the side, her
+eyes on one column and not on the camera.
+
+- **`agnete-solvang.jpg`** — Human, Section Lead, Star Rangers Survey Corps, Planetology Branch, the Deadwater platform; *between a false blank and an unearned word she left the line to the office whose line it was.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Agnete Solvang, a Section Lead of an interstellar survey service, a tall, rangy, long-limbed woman of about fifty with a long narrow face, a high forehead, heavy-lidded deep-set dark brown eyes, pale even skin and straight dark brown hair going iron-grey at the temples, cut blunt at the jaw and tucked behind her ears, bareheaded, standing at a plain table in the small common room of a survey platform during its dimmed night hours, in the year 2826. The camera is low across the table from its far end and a little to one side, so she stands in the right third of the frame against a pale wall, side-on and turned a little away, her head bent to read down one column of a wide pale matte chart-sheet that lies flat on the table and runs toward the camera, its surface angled away so that its fine faint marks are small, soft and wholly beyond the plane of focus and nothing on it can be read; her face is seen in three-quarter profile from below and to the side and is wholly on the sheet, not on the camera. She wears the field uniform of her service: a modular matte shell in deep olive over a close-fitting dark liner, sealed seams, a plain stand collar, no pockets on the chest, utilitarian and unornamented, sized to her rather than tailored, clean and cared for, sleeves to the wrist; at the collar one small plain-finished rank tab, too small in the frame to study, and nothing else anywhere on the shell, no name, no badge, no light; her hands are empty, one resting flat on the table's edge, the other hanging at her side. The room is small, clean and kept: smooth pale composite walls meeting floor and ceiling in rounded coving, honest seams, a bare matte table, two plain stools pushed in, no window, no viewport, no stars, nothing on the walls but one plain sealed pale housing the size of a book with a single small seated indicator and nothing else on it. The light is the room's own night setting: a long concealed slot overhead dimmed low, so that one soft pool falls on the table, the sheet and her hands and face, and the rest of the room falls into soft shadow. Quiet, exact, still, a column being read for longer than a line needs. Natural muted colour: deep olive cloth, pale composite, the pale sheet, dark hair with grey, shadow. Photographed, not rendered: real matte cloth with its weave and creases, real skin with pores and the slight unevenness of a living face, real composite with its seams and a dull sheen, a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the pool of light holds its detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: readable text, lettering, numerals, symbols, a star map, a diagram, a grid, dots or lines drawn on the sheet, a map, a chart with visible markings, paper with writing, a clipboard, a pen, a tablet, a phone, a screen, a display, a monitor, a console, a keyboard, a hologram, projected light, glowing lines, visible electronics, exposed cables, wall sockets, a visible lamp or light fitting; a window, a viewport, a porthole, stars, a starfield, a planet, a nebula, the Earth, a habitat ring, a corridor, a bridge, a cockpit, a control room, a ladder, a hatch wheel; a second person, a crowd; a face turned to the camera, a smile, a pose, a hand raised; science-fiction costume, a bodysuit, glowing trim, shoulder pads, epaulettes, braid, armour, a helmet, a name tape, a logo, a badge, a flight suit, a twentieth-century business suit, a lab coat, a parka, a quilted jacket, a cardigan, jewellery, spectacles, a wristwatch, make-up emphasis; grime, rust, peeling paint, scuffs, wear, debris, clutter, a mug, a plant, a cushion; weapons; sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, blue science-fiction lighting, lens flare, a flat studio backdrop, a gradient background, a corporate headshot. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, watercolour, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the column**, and the 28 July guardrail is met by the work: she is side-on and turned away, her face in three-quarter profile from below, reading.
+  - **The century is the shell and the housing.** A plain coved room is today's on its own (the 13 October rule), so the frame carries two things of the record's century: the matte olive shell with its seated tab, which is a uniform no past century issued, and one sealed pale housing with a single indicator on an otherwise bare wall. Nothing else made is in frame but a table, two stools and a sheet, each described by shape with its stock form negated.
+  - **No text, anywhere.** The frame has a chart in it, and the generator fills a chart with lettering, a star map or a grid; the sheet is given flat, angled away and beyond focus, and every form of writing and drawing on it is negated. A legible mark, a drawn dot pattern or a grid fails on sight, and so does a glowing map.
+  - **The platform's shape is nobody's yet.** The record does not say what the Deadwater platform looks like or where its weight comes from, so the room shows no window, no viewport and no stars, and a frame that puts a starfield or a ring behind her asserts a hull the record has not; it fails.
+  - **The bridge is the trap.** *Survey platform* and *night watch* draw consoles, screens and a hologram; none of them is on the page. The room is a common room with a table in it, and the light is a light.
+  - **Not Ingrid Halvorsen.** Both are Survey Corps women of middle age in the deep olive shell at a bench or a table. Under the identity rule the frames are told apart by build (tall and rangy, not compact), hair (dark with grey at the temples, blunt at the jaw, not cropped grey), face (long, narrow, heavy-lidded, not still and round), posture (standing and reading down, not lifting an instrument), place (a dimmed common room, not a cold field shelter) and hands (empty and bare, not gloved on an ovoid). A variation that returns Halvorsen's face or frame fails.
+  - **Triage:** first the century, cold (a console, a screen, a hologram, a tablet, a clipboard, a pen or a present-day light fitting fails on sight); then the text (any legible or drawn mark on the sheet fails; a star map fails); then the room (a window, a viewport, stars or a ring fails; the walls must be plain and coved); then the dress (costume, a flight suit, a name tape, a lapel or a parka fails; the shell must be deep olive, matte, high-collared, with one small tab); then the keeping (grime, scuffs or clutter fails); then the face against the readings above and against the filed `ingrid-halvorsen.jpg`, `sunniva-holm.jpg`, `dagny-voss.jpg` and `hester-aldous.jpg`, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Agnete Solvang standing at a plain table in a small dim common room of pale composite, side-on to the camera with her head bent to read down a wide pale chart-sheet lying flat before her, its marks too fine to read: a tall woman of about fifty with dark hair greying at the temples cut blunt at the jaw, in the deep olive high-collared field shell of the Survey Corps with a small tab at the collar, one hand resting on the table's edge; one pool of light on the table and the rest of the room in shadow, a single plain sealed housing on the bare wall behind her.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only agnete-solvang`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the text, the room, the dress, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/agnete-solvang.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 31 October 2026** (Opus, desktop; four variations, round 1, finished at strength 1, Dermot's *"Take your picks"*): variation 2, the only one to pass. Flaws passed and named: the ceiling strip light is in frame, and the wall housing could read as a present-day router. Variations 1 and 4 carried a symbol on the housing; variation 3's sheet read as a printed form.
+
+#### Benedek Rónai
+
+`src/characters/benedek-ronai.md` is the Field Officer of the Survey Corps'
+Archive Branch who sat the scale desk of the 2826 UCSD archive pass at the
+Survey Archive on Threshold Station: the officer who read the Deadwater
+returns as a run of twenty-one, found the twenty-first with its Zone line left
+for the Archive, wrote *Deadwater's* in it, took it up one desk and then drew
+the home stack toward him. He and Agnete Solvang are linked by one sheet and
+have never met; they are two people at two places, and nothing in either frame
+is taken from the other. A human has a body, so the page is owed a portrait
+under the 7 October rule, and a prompt where a person's presence carries the
+frame is Fable's here (`CLAUDE.md`, *Which model does which work*). Same form
+as the entry above: a documentary photograph taken inside the world by a
+29th-century camera, available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails and the modesty bar met by the work; the face chosen
+against the cast already filed, every made object described by shape with its
+stock form negated, the hint of the century named. On duty he is in uniform
+(*no plain-clothes ranks*): the Survey Corps shell in deep olive with a Field
+Officer's bar tab, as Sen Lovax wears it in the same Archive
+(`sen.jpg`, *a warm, quiet room of the Survey Archive*), and the room keeps
+that frame's register so the two pictures read as one Archive. No image is
+generated by this entry; the page carries no `image:` until the desktop step
+runs.
+
+**What the frame is of, and what it is not.** The page gives him one posture:
+*at the desk with the home stack drawn toward him, reading the head of a sheet
+he has read ten thousand times*. That is the moment after the Deadwater run is
+filed and before anything else, and it is the frame: a man at a plain desk in
+a quiet room of the Archive, a short stack of thin pale sheets drawn toward
+him under one hand, reading the head of the top one; nothing else on the desk
+but one more sheet laid to the side, which is all the picture allows of the
+run he has just filed. The sheets carry writing, and the generator writes it
+(the 19 August lesson), so each is a plain pale matte sheet seen at an angle,
+its marks fine, faint and beyond focus at the frame's size, and every form of
+lettering is negated by name; what the head says, *Membrane*, blank, *Zone*,
+blank, is the page's and not the picture's. **The Archive is Sen's room's
+Archive**: warm, quiet, plain, no window on record and none shown, since the
+page says nothing of where the scale desk sits; the room is given as a small
+kept study of warm pale panels and a plain desk, lit by a long concealed slot
+overhead, with one low plain shelf behind him carrying a few closed
+plain-bound volumes lying flat and nothing else. **The century is the shell
+and the block**: the olive field shell with its seated tab, and on the desk's
+far corner one plain sealed matte block the size of a hand with a single
+small seated indicator and nothing else, no screen, no keys. **The office is
+the trap.** *Archive*, *desk* and *filing* draw a reading lamp, a computer, a
+keyboard, a monitor, a filing cabinet, box files, a bookcase of lettered
+spines, a rubber stamp, an ink bottle, a pen and spectacles, and none of them
+is on the page; `rutger-voss.jpg` and `osric-fenholt.jpg` already own the
+pen-and-ledger register and this frame does not borrow it. **No second
+person**: the Principal he took the sheet to is one desk up and out of this
+room, and the picture keeps her out of it. The room is **kept** under the
+11 October rule: no clutter, no dust, no wear; honest use at most.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): early fifties, since the page has
+him *long enough in the service to have read the head of a home return ten
+thousand times* and still a Field Officer, the fourth rung, which reads as a
+desk career and not a climb; heavy-set and thick through the chest, neck and
+forearms, big square hands, a round head with close-cropped dark hair thinning
+at the crown and grey at the sides, olive-brown skin with the sallow tone of
+indoor years, heavy straight dark brows, deep lines from the nose to the
+corners of the mouth, clean-shaven, dark eyes, no spectacles (bodies of the
+century), chosen against Osric Fenholt's filed frame (a plain grey-haired man
+writing at a pale desk in a high-collared uniform), Rutger Voss's (young,
+red-haired, freckled, writing in a log), Galen Kane's (lean, grey, clean-
+shaven), Ernesto Strozzi's (grey-bearded, sixties, in the olive shell), Halim
+Teverell's readings (long face, heavy brows, hair long and pushed back) and
+Hollis Orme's (lean, narrow, short greying beard), so he is nobody else's; the
+Survey Corps field shell in deep olive over a dark liner, plain stand collar,
+sealed seams, no chest pockets, sized to him, with one small plain-finished
+rank tab at the collar whose bar count the frame is too wide to read, nothing
+else on the shell and no name anywhere; sleeves to the wrist; one broad hand
+flat on the stack of sheets, the other resting open on the desk, nothing held
+in either; the camera across the desk from a little above and to one side, so
+he sits in the left two-thirds of the frame with the desk's surface and the
+sheets running toward the camera, the shelf soft behind him; the light the
+Archive's own, warm and even from the concealed slot, no hard shadow; the
+moment the reading, his head bent and his face seen in three-quarter profile
+from above, wholly on the head of the top sheet and not on the camera.
+
+- **`benedek-ronai.jpg`** — Human, Field Officer, Star Rangers Survey Corps, Archive Branch, the scale desk of the 2826 pass; *not writing in a line and nobody's ever having needed to are not the same thing.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Benedek Rónai, a Field Officer of an interstellar survey service's archive, a heavy-set man in his early fifties, thick through the chest, neck and forearms, with big square hands, a round head, close-cropped dark hair thinning at the crown and grey at the sides, olive-brown skin, heavy straight dark brows, deep lines from his nose to the corners of his mouth, clean-shaven, dark eyes, no spectacles, seated at a plain desk in a small quiet room of a survey archive, in the year 2826. The camera is across the desk from a little above and to one side, so he sits in the left two-thirds of the frame, turned a little away, his head bent to read the head of the top sheet of a short stack of thin pale matte sheets that he has drawn toward him with one broad hand laid flat on it; his face is seen in three-quarter profile from above and is wholly on the sheet, not on the camera. The sheets are plain, pale and matte, seen at an angle so that their fine faint marks are small, soft and wholly beyond the plane of focus and nothing on them can be read; one more sheet lies to the side on the desk, face up, likewise unreadable. He wears the field uniform of his service: a modular matte shell in deep olive over a close-fitting dark liner, sealed seams, a plain stand collar, no pockets on the chest, utilitarian and unornamented, sized to him rather than tailored, clean and cared for, sleeves to the wrist; at the collar one small plain-finished rank tab, too small in the frame to study, and nothing else anywhere on the shell, no name, no badge, no light; his other hand rests open on the desk, and nothing is held in either. The desk is a plain matte surface of warm pale wood-like material, bare but for the sheets and, at its far corner, one plain sealed matte pale block the size of a hand with a single small seated indicator and nothing else on it, no screen and no keys. The room is small, clean and kept: warm pale smooth panels meeting the floor in rounded coving, a plain chair, one low plain shelf along the wall behind him with a few closed plain-bound volumes lying flat on it in muted colours and nothing else, no window, nothing on the walls, no lamp. The light is the room's own, a long concealed slot overhead giving a warm even light with no hard shadow, falling on the desk, the sheets, his hands and his bent head, the shelf soft behind him. Quiet, exact, still, a line being given the time the file deserves. Natural muted colour: deep olive cloth, warm pale panels and desk, pale sheets, olive-brown skin, muted volume covers. Photographed, not rendered: real matte cloth with its weave and creases, real skin with pores and the slight unevenness of a living face, real sheets with real edges, real panels with their grain and a dull sheen, a moderate lens at a wide aperture with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the warm light holds its detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: readable text, lettering, numerals, symbols, a letterhead, a seal, a stamp, a signature, handwriting, printed forms, paper with visible writing, a pen, a pencil, an ink bottle, a rubber stamp, a clipboard, a ledger, an open book, a book spine with lettering, a bookcase crowded with spines, a filing cabinet, box files, folders, a desk lamp, a computer, a laptop, a keyboard, a monitor, a tablet, a phone, a screen, a display, a hologram, projected light, glowing lines, visible electronics, exposed cables, wall sockets, a visible lamp or light fitting; a window, a viewport, a porthole, stars, a sea, a harbour; a second person, a crowd; a face turned to the camera, a smile, a pose, a hand raised; science-fiction costume, a bodysuit, glowing trim, shoulder pads, epaulettes, braid, armour, a name tape, a logo, a badge, a twentieth-century business suit, a necktie, lapels, a cardigan, a waistcoat, a tweed jacket, jewellery, spectacles, reading glasses, a wristwatch; grime, dust, wear, peeling, debris, clutter, a mug, a plant, a cushion; weapons; sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, lens flare, a flat studio backdrop, a gradient background, a corporate headshot. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, watercolour, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the head of the sheet**, and the 28 July guardrail is met by the work: he is turned away with his head bent, his face in three-quarter profile from above, reading two blank lines.
+  - **The century is the shell and the block.** A warm panelled study is any century's on its own, so the frame carries the matte olive shell with its seated tab and one sealed block with a single indicator on an otherwise bare desk. Nothing else made is in frame but a desk, a chair, a shelf, a few volumes and the sheets, each described by shape with its stock form negated.
+  - **No text, anywhere.** The frame is sheets and a man reading them, and the generator writes on sheets; they are given at an angle and beyond focus, and every form of writing, stamp and seal is negated. A legible word, a form's ruled boxes or a signature fails on sight.
+  - **The office is the trap.** *Archive*, *desk* and *filing* draw a lamp, a keyboard, a monitor, box files and a bookcase of lettered spines, and the pen-and-ledger register of `rutger-voss.jpg` and `osric-fenholt.jpg` is theirs, not his. Any of them fails.
+  - **One Archive, two pictures.** Sen Lovax's filed frame is a warm, quiet, plain room of the Survey Archive; this room is of a piece with it (warm pale panels, a plain desk, concealed light, no window), so the site shows one Archive, while the two frames are told apart by the sitter and the stack. A cold grey panelled room or a window onto a sea fails the match.
+  - **Not Osric Fenholt, and not Agnete Solvang.** Fenholt is a plain grey-haired man writing at a pale desk in a high-collared uniform: the frames are told apart by build (heavy-set, not plain), hair (dark cropped, thinning, grey at the sides, not grey), hands (resting on a stack, not writing), room (warm panels, no viewport, not a composite office with a ring through the viewport) and century (2826, not the Imperium). Solvang stands over a chart in a dim coved room; he sits at a desk in a warm one, and nothing of her frame is in his. A variation that writes with a pen, or returns Fenholt's face, fails.
+  - **Triage:** first the century, cold (a lamp, a keyboard, a monitor, a pen, box files, a rubber stamp or spectacles fails on sight); then the text (any legible mark, ruled form or seal on a sheet fails); then the room (a window, a bookcase of spines, a cold grey room or clutter fails; the panels must be warm and plain); then the dress (costume, a necktie, lapels, a cardigan or a name tape fails; the shell must be deep olive, matte, high-collared, with one small tab); then the keeping (dust, wear or clutter fails); then the face against the readings above and against the filed `osric-fenholt.jpg`, `rutger-voss.jpg`, `galen-kane.jpg`, `ernesto-strozzi.jpg` and `hollis-orme.jpg`, so he is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Benedek Rónai seated at a plain pale desk in a small warm-panelled room of the Survey Archive, turned a little from the camera with his head bent over a short stack of thin pale sheets drawn toward him under one broad hand, their marks too fine to read: a heavy-set man in his fifties with close-cropped dark hair greying at the sides and heavy brows, in the deep olive high-collared field shell of the Survey Corps with a small tab at the collar; a single plain sealed block at the desk's far corner, and a low shelf of closed plain volumes behind him.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only benedek-ronai`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the text, the room, the dress, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/benedek-ronai.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 31 October 2026** (Opus, desktop; five variations came back from round 1, finished at strength 1, Dermot's *"Take your picks"*): variation 5, the sheet with the fewest marks. Flaws passed and named: the lit slot overhead, and a few plain volumes on the shelf. Variations 1 and 3 carried sheets of readable-looking lines.
+
+#### Nuala Beirne
+
+`src/characters/nuala-beirne.md` is the attendant of the Sceir Light, the
+Lights Board's navigational light at the end of the shingle spit on the shore
+below Threshold Station, on Earth: the hand that keeps the lamp, the glass,
+the clock and the tide gauge, writes the five columns and initials them
+*N.B.*, totalled a season's corrections at nine for the second time in the
+late summer of 2826 UCSD, and had the door open before a survey party of three
+reached it a season later. A human has a body, so the page is owed a portrait
+under the 7 October rule, and a prompt where a person's presence carries the
+frame is Fable's here (`CLAUDE.md`, *Which model does which work*). She is a
+civilian, *nobody's staff but the Board's*, so the uniform rule does not reach
+her and dress follows `civilian-dress.md` (*Threshold Station*: weatherproof
+outer layers over plain clothes, made for wind and spray; *Earth*: the widest
+range of any place). Same form as the two entries above: a documentary
+photograph taken inside the world by a 29th-century camera, available light,
+**16:9 landscape** at 1200×675 through `import-image.ps1 -MaxEdge 1200` at
+finish strength 1; at work, never posed, the 28 July guardrails and the
+modesty bar met by the work; the face chosen against the cast already filed,
+every made object described by shape with its stock form negated, the hint of
+the century named. No image is generated by this entry; the page carries no
+`image:` until the desktop step runs.
+
+**Photo-first, and whether a plate of Dermot's fits.** She stands on Earth's
+shore, so anything a camera can photograph here comes from his own frames
+first (the exemption's second bullet), and `story-bible/own-photography.json`
+was read for a shore or lighthouse plate before anything was written. **None
+fits this frame, and the entry says so.** The chapter fixes the tower as
+*whitewashed stone*, a great deal of it below the gallery, with its door
+facing landward, at the end of a shingle spit the better part of a kilometre
+long with a marsh behind it; the catalogue's one lighthouse is Poolbeg, which
+is red and stands at the end of a granite wall, and the catalogue's one
+shingle-and-tower frame is Ireland's Eye's Martello, which is a Martello.
+`great-south-wall-light-track` is already the station's own plate
+(`threshold-station.jpg`, 9 October, the far end re-rendered as the station's
+docks), and the shore's one filed picture is that one, so this frame agrees
+with it rather than reusing it: the station's docks are a low dark line far
+off along the water with a few working lights, nothing more.
+`poolbeg-watchers-at-sunrise` (three silhouettes on the wall, the lighthouse
+at the far left) is the nearest in subject and fails on both the tower's shape
+and colour and the orange sunrise the page does not give. So the person and
+the tower's foot are generated, as the page allows (*a portrait of someone who
+does not exist*, and the Sceir Light is a fictional building on a fictional
+shore); the sea, the shingle and the sky are described from the chapters and
+not from a plate. If a frame of his of a whitewashed light on a shingle spit
+is ever taken, it supersedes the generated ground under this entry's own
+photo-first rule, and the entry should say so when it does.
+
+**What the frame is of, and what it is not.** The page has her in one
+posture above every other, *at the sill with her arms folded, looking at the
+water rather than at the room*, and the work it gives her out of doors is the
+gauge: read at high water against the Board's datum plate set into the
+landward steps, with two older plates below it, each a little lower, the
+lowest under water at every spring tide. The frame takes the posture outside
+to the gauge, which is a reading he may overrule: she stands on the landward
+steps at the foot of the whitewashed tower at high water on the still,
+dry-weeks day of *Correction Applied*, arms folded, looking down at the flat
+water lying against the steps, where one plain plate is set into the stone
+above the waterline and the edge of a second shows just under it; the camera
+is on the shingle landward of her, a little below, so the tower's foot rises
+at the frame's left edge with its door on the landward face as the chapter has
+it (*nothing on this coast put a door on the seaward side twice*), and past
+her the water lies flat to the horizon with **the station's docks standing on
+it to the north like a line drawn on a chart**: a low dark line, three small
+steady working lights, no tower, no glazing, no antenna, which is all the
+record and `threshold-station.jpg` allow. **The century is the station**: a
+whitewashed light and a shingle spit read as Earth in any century, which is
+the page's point, and the one visible mark of 2826 the shore gives is that low
+line of docks on the water, carried here as the station's own frame carries
+it. **The lighthouse is the trap.** *Lighthouse*, *keeper* and *shore* draw a
+red-and-white banded tower, a lantern in frame, a railing of iron, a rope,
+a lifebuoy, a boat, a mooring post, a gull, a fisherman's jumper, a peaked
+cap, a sou'wester, oilskins, a pipe and a telescope, and none of them is on
+the page; the chapters put nothing on the water (*there never was anything on
+the water that needed her*) and name no bird; the Board's plates are plain
+metal and carry no lettering the frame can show. **No second person**: the
+inspector and the survey party are other scenes and the page places nobody at
+the gauge with her. The tower and the steps are **kept** under the 11 October
+rule, as the inspector found them (*the pointing good*): clean whitewash,
+sound stone, honest salt and weed-line at the water's edge and nothing else.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): mid-sixties, from the chapter's
+*somewhere past sixty*; small and wiry, straight-backed, a narrow
+weather-reddened face with deep lines at the eyes and a long upper lip and
+thin mouth, pale blue eyes narrowed at the water, thick iron-grey hair cut
+short and lifted by the light wind, bareheaded, chosen against Niamh Ó
+Ceallaigh's filed frame (fifties, grey-streaked hair pulled back, a dark blue
+deck coat and a sea-green tartan scarf, at a granite quay at first light,
+which is the collision this reading is written to avoid), Aoibheann Ní
+Mheara's (white-haired, deep green wool dress and grey wrap, at a window in a
+limewashed room), Síle Ní Bhriain's (grey-haired, dark coat and scarf, seated
+indoors), Hester Aldous's (short and broad, white cropped hair, high colour)
+and Meret Kolhaas's (grey-haired, brown jacket, at a desk), so she is nobody
+else's; *dressed for the gallery rather than for visitors*, as the chapter has
+her: a weather coat of dark moss-green closely woven cloth cut to the hip,
+high soft collar standing, a hood lying flat down the back, no lapels and no
+visible fastening, only a clean seam (the one detail of cut in cloth the
+`civilian-dress.md` hint allows, used once), sleeves to the wrist, over plain
+dark trousers and short dark boots with soft soles and no laces; no scarf, no
+hat, no jewellery; nothing worn carries a light, a mark or a badge; her arms
+folded and her hands empty; the camera on the shingle landward of the tower's
+foot, a little below her and to one side, so she stands in the right third of
+the frame on the steps against the flat water, the tower's whitewashed foot
+and its landward door at the left edge; the light a still late-summer
+morning's under a high thin overcast, flat and pale, the west wind light, no
+hard shadow, the water grey and flat to the horizon; the moment the gauge read,
+her head down to the plate and the water and her face seen in three-quarter
+profile, wholly on the water and not on the camera.
+
+- **`nuala-beirne.jpg`** — Human, attendant of the Sceir Light, the Lights Board, the shore below Threshold Station, Earth; *a light you only put on when you know someone's out there isn't a light. It's a favour.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Nuala Beirne, the attendant of a small navigational light, a small, wiry, straight-backed woman in her mid-sixties with a narrow weather-reddened face deeply lined at the eyes, a long upper lip and a thin mouth, pale blue eyes narrowed at the water, and thick iron-grey hair cut short and lifted a little by a light wind, bareheaded, standing on plain stone steps at the foot of a whitewashed stone tower where the steps go down into flat grey sea water at high tide, on a still late-summer morning in the year 2826. The camera is on a shingle beach landward of the tower, a little below her and to one side, so she stands in the right third of the frame against the flat water, side-on and turned a little away, her arms folded, her head bent to look down at the water lying against the steps, her face seen in three-quarter profile and wholly on the water, not on the camera. Set into the stone of the step just above the waterline is one plain small flat rectangular metal plate with no markings on it, and the top edge of a second plate shows just beneath the water's surface below it. At the left edge of the frame the foot of the tower rises out of the frame, thick whitewashed stone, clean and sound, with a plain dark timber door in its landward face, shut, and nothing else on it: no window at this height, no lantern in frame, no rail, no rope, no ladder, no lettering. Past her, to the right, the water lies perfectly flat and grey to a far horizon under a high thin pale overcast, and far off along the water to the north a low dark line of plain docks and low hull-like structures stands on the horizon, small and soft with distance, with three tiny steady working lights on it and nothing else: no tower, no glazing, no antenna, no mast, no ship. Nothing is on the water anywhere: no boat, no buoy, no bird. In the near foreground at the bottom edge the pale shingle of the spit runs to the steps, with a thin dark weed line at the water's edge and nothing lying on it. She wears a weather coat of dark moss-green closely woven cloth cut to the hip with a high soft collar standing and a hood lying flat down her back, no lapels and no visible fastening down the front, only a clean seam, its sleeves to the wrist, over plain dark trousers and short dark boots with soft soles and no laces; no scarf, no hat, no jewellery, nothing worn carries a light, a mark or a badge, and her hands are empty, her arms folded across her. The light is a still morning's under thin high cloud, flat and pale, no hard shadow, the whitewash soft white, the water dull grey, the far docks a soft dark line. Quiet, exact, still, a figure read at high water against a plate that has not moved. Natural muted colour: soft white whitewash, grey stone, pale shingle, dark moss-green cloth, iron-grey hair, flat grey water, a pale grey sky. Photographed, not rendered: real cloth with its weave and creases, real weathered skin with pores and lines, real whitewash with its texture and the stone showing through at the edges, real wet stone and real flat water with its faint surface, real shingle with its individual stones, a moderate lens with slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the pale sky holds its detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: a red-and-white lighthouse, a banded tower, a red tower, a lantern room in frame, a lamp, a beam of light, a railing of iron, a gallery rail in frame, a rope, a chain, a mooring post, a bollard, a buoy, a lifebuoy, a life ring, a ladder, a boat, a ship, a sail, a ferry, a pier of timber, a jetty, a harbour wall, a quay, a slipway, a lighthouse keeper's cottage, a village, a road, a car, a vehicle, a wind turbine, a pylon, a telegraph pole, wires, a flag, a sign, a plaque with writing; readable text, lettering, numerals, a date, a scale, graduations or markings on the plate, a tide board with numbers, a gauge with a dial, a clock, a tablet, a phone, a screen, a display, a hologram, glowing lines, visible electronics, a clipboard, paper, a pen; a gull, a seabird, any bird, a seal, a dog, a cat; a fisherman's jumper, a cable-knit sweater, a peaked cap, a sou'wester, a hat, oilskins, a yellow jacket, high-visibility clothing, a life jacket, a scarf, a tartan scarf, a shawl, a blue deck coat, wellington boots, rubber boots, a pipe, a telescope, binoculars, spectacles, a wristwatch, jewellery, period costume; a face turned to the camera, a smile, a pose, a wave, a hand raised, a second person, a child, a crowd; weapons; grime, rust, peeling paint, cracked render, litter, rubbish, oil on the water; a blue sea, turquoise water, waves, surf, spray, a sunset, a sunrise, golden hour glow, an orange sky, a dramatic sky, storm clouds, sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, a flat studio backdrop. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, watercolour, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the water at the plate**, and the 28 July guardrail is met by the work: she is side-on with her arms folded, her face in three-quarter profile and down, reading the tide against a plate that has not moved while the sea has.
+  - **The century is the station.** A whitewashed light on a shingle spit reads as Earth in any century, which is the page's point, and the one visible mark of 2826 the shore gives is the station's docks far off on the water, a low dark line with three working lights, carried exactly as `threshold-station.jpg` carries them so the shore has one look. A frame with no line on the water, or with a town, a tower or a glazed building where the line should be, fails the hint; nothing else made is in frame but stone, timber, two plain plates and cloth, each described by shape with its stock form negated.
+  - **No plate of Dermot's fits, and the entry says so above.** The tower is whitewashed and the catalogue's lighthouse is red; the station's plate is the shore's one filed picture and this frame agrees with it rather than reusing it. A frame of his of a whitewashed light on a spit, if ever taken, supersedes the generated ground here.
+  - **The lighthouse is the trap.** *Lighthouse* and *keeper* draw a banded red tower, a lantern, an iron rail, a jumper, a cap and a gull, and none of them is on the page; the chapters put nothing on the water and name no bird. Any of them fails on sight, and a tower that is not white, or whose door is on the seaward side, is not the Sceir Light.
+  - **No text on the plate.** The Board's datum plate is a plate, and the generator makes a plate a tide board with numbers; it is given plain and unmarked, and every form of lettering, scale and graduation is negated. A legible mark or a graduated board fails.
+  - **Not Niamh Ó Ceallaigh.** Both are grey-haired women past fifty at the edge of grey water on a Celtic-named shore, looking away from the camera. Under the identity rule the frames are told apart by age (mid-sixties, not fifties), hair (thick iron-grey, short and loose, not grey-streaked and pulled back), face (narrow, weathered red, long upper lip, not Niamh's), cloth (dark moss-green coat with the hood down and no scarf, not a blue deck coat with a tartan scarf), posture (arms folded, head down to the water, not looking out across it), light (flat pale overcast, not first light) and ground (whitewashed tower and shingle, not a granite quay with craft moored). A variation that returns a tartan scarf, a blue coat or Niamh's face fails.
+  - **Triage:** first the century, cold (a car, a road, a pylon, a turbine, a boat, a buoy, a banded lighthouse, a clipboard or a tablet fails on sight); then the tower (not white, a lantern or rail in frame, or a door on the seaward side fails); then the water (a boat, a bird, waves, blue water or a dramatic sky fails; the station's low line with three lights must stand on it to the north, and nothing else); then the plate (any legible mark or graduation fails); then the costume (a jumper, a cap, oilskins, hi-vis, a scarf or wellingtons fails); then the keeping (rust, cracked render or litter fails); then the face against the readings above and against the filed `niamh-o-ceallaigh.jpg`, `aoibheann-ni-mheara.jpg`, `sile-ni-bhriain.jpg`, `hester-aldous.jpg` and `meret-kolhaas.jpg`, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Nuala Beirne standing with her arms folded on stone steps at the foot of a whitewashed tower where the steps go down into flat grey water at high tide, side-on to the camera with her head bent to a plain unmarked metal plate set into the step at the waterline: a small wiry woman in her sixties with short iron-grey hair and a narrow weathered face, in a dark moss-green high-collared weather coat with the hood down; the tower's shut landward door at the frame's edge, pale shingle in the foreground, and far off along the still water a low dark line of docks with three small working lights.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only nuala-beirne`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the tower, the water, the plate, the costume, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/nuala-beirne.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare; and if a shore plate of Dermot's that fits is taken first, start from it instead and say so here.
+  - **Filed 31 October 2026** (Opus, desktop; four variations, round 1, finished at strength 1, Dermot's *"Take your picks"*): variation 1. The ground is generated, since no frame of Dermot's shows a whitewashed light on a spit. Variation 4 was the other candidate.
+
+#### Ilse Varga
+
+`src/characters/ilse-varga.md` is the Principal Officer of the Music Corps'
+Xenomusicology branch whom the record holds at one posting: a Survey Corps
+rotation at Eden Space Habitat in the late summer of 2825 UCSD, attached to
+the delegation on the standing terms by which a branch borrows a desk, and
+in the hours around that work the woman at a back table in a common room two
+decks under the dock ring, fourteen nights out of twenty, who heard Slipwave's
+late set from where the sound was worst, wrote over fourteen nights less than
+a page, and recommended its singer to the college as a Novice. A human has a
+body, so the page is owed a portrait under the 7 October rule, and a prompt
+where a person's presence carries the frame is Fable's here (`CLAUDE.md`,
+*Which model does which work*). Same form as the three entries above: a
+documentary photograph taken inside the world by a 29th-century camera,
+available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails and the modesty bar met by the work; the face chosen
+against the cast already filed, every made object described by shape with its
+stock form negated, the hint of the century named. No image is generated by
+this entry; the page carries no `image:` until the desktop step runs.
+
+**What the frame is of, and what it is not.** The page holds her where it
+found her, *at a back table*, and two rounds at that table came back as a
+canteen of our century (the round 3 re-stage below), so the frame takes the
+chapter's last sight of her instead: *the Ranger left before the loaders did*.
+It is the corridor behind the common room, the one the chapter puts there
+(*she told them in the corridor behind the common room*), two decks under
+Eden's dock ring on the last of the fourteen nights: a Ranger alone a few steps
+from the room's shut door, paused with her weight on one foot, her head turned
+back over her shoulder toward the door and the last song coming through it,
+her single folded sheet held loosely at her side. She is listening to the room
+from the one place where the sound is worse than the back table, which is the
+page's own sentence carried one wall further. **The band and the room are out
+of frame**: Slipwave's three have portraits of their own
+(`tissadelle-shepherd.jpg`, `perrin-ashgrove.jpg`, `marlow-calloway.jpg`) and
+a generator asked for a band or a crowd draws faces that belong to nobody, so
+the door is shut and the room is a line of warm light along its sill; no
+musician, no instrument, no listener and no second face is in frame, and *one
+face per character* holds. **The room already filed is behind the door**:
+Perrin's and Marlow's frames are the wood-panelled common room, and this frame
+shows the habitat's own corridor outside it, so the one-room rule (13 October)
+is not engaged and nothing in frame can disagree with those two. **The century
+is the ring**: the corridor's deck curves upward with the habitat so its far
+end lifts out of sight, the hint the Conventions name (*the habitat's curve*),
+with the shell and the sealed housing by the door beside it; a corridor on its
+own is a hospital's or an office's, and those are negated by name. **Not Ilse
+Korvain's corridor**: `ilse-korvain.jpg` stands at attention in a derelict
+corridor in a greatcoat, so this one is kept, lit and curved, and she is paused
+mid-step with her head turned, never at attention, with the greatcoat and the
+clasped hands negated. **Her dress is a reading and is flagged below**: the
+chapter says of the rotation *not on duty* in her own viewpoint, and in
+Tissadelle's that *a Ranger in a common room was a Ranger in a common room,
+uniform or not*, which fixes nothing either way; the frame puts her in the
+field shell, since the uniform rule permits an off-duty Ranger to wear it and
+requires one at work to, the study she sits there for is the branch's work,
+and the picture should read as what Tissadelle saw, a Ranger at a back table,
+with no plain-clothes reading of a Corps officer at work for the children's
+edition to pass over. The Music Corps shell colour is not on record (the
+uniform page: *the Archive has not recorded shell colours for the other
+corps*); the two Slipwave Rangers were filed in a dark muted plum-grey as a
+reading, and consistency across the site puts her in the same, flagged as the
+same reading and not as canon. **The canteen and the corridor set are the
+traps.** Rounds 1 and 2 drew *common room* as a canteen or lecture hall (ceiling
+tubes, a crowd in civilian dress, a pictogram on the housing), and *corridor*
+on a habitat draws a hospital's or an office's (strip lights, ceiling tiles,
+handrails, exit signs, a fire extinguisher) or a film set's (pipes, ducts,
+grating, cables); none is on the page, and each is negated by name. The sign
+of the century is in the geometry, not the surfaces: the deck's curve. **The
+ceiling is barely in frame**, since every ceiling the generator drew carried a
+tube; the only light is a concealed cove where wall meets ceiling, cool and
+even, and the one warm light is the line at the sill of the room's door.
+**Nothing lit for a show.** The corridor is **kept** under the 11 October
+rule, with the honest use a loaders' passage has: the deck's centre worn a
+little paler, a scuff at the foot of the door, and nothing else.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): the date **2825**, the chapter's own,
+a year before the band's own Ranger frames; late forties, since she has *been
+in the branch too long to file a thing under modesty* and holds the sixth
+rung; medium height, compact and square-shouldered, a broad face with wide-set
+dark eyes, a strong straight nose and a wide level mouth, olive skin, thick
+dark auburn-brown hair threaded with grey and cut short to the nape, parted
+off-centre, bareheaded, chosen against Ilse Korvain's filed frame (gaunt,
+elderly, a greatcoat, a silver seam), Teodora Brask's (lean, pale, about
+thirty, long bony face, hair knotted), Imogen Petrakis's (fifties, greying
+dark, a charcoal band-collared coat, smiling), Sunniva Holm's readings (about
+thirty, ash-fair cropped, freckled) and Agnete Solvang's above (tall, long
+narrow face, blunt dark hair greying at the temples), so she is nobody else's;
+**the dress** as reasoned above: the Star Rangers field shell in a dark muted
+plum-grey over a close-fitting dark liner, cut like practical workwear with a
+high soft collar, sealed seams, no chest pockets, sized to her, clean and
+cared for, sleeves to the wrist, with one small plain-finished rank tab at the
+collar whose bar count the frame is too wide to read, nothing else on the
+shell and no name anywhere (the alternative, if he reads *not on duty* as out
+of uniform: well-made everyday clothing of the century per `civilian-dress.md`,
+*Eden and the Compact habitats*, a plain dark high-necked knitted top and a
+collarless jacket, nothing lettered); her single pale matte sheet folded once
+and held loosely down at her side in her left hand, its blank face out, so no
+writing is where the camera can read it, her right hand empty, no pen; the
+camera ahead of her along the corridor at standing eye height in deep focus
+(the image-critic's repair for a room that reads as a set or a diorama: a real
+lens height and a doorway to measure by), so she stands full-length in the
+right third of the frame, side-on and turned a little away, and past her the
+corridor runs on and curves up out of sight; the light the corridor's own
+concealed cove, cool and even, and the warm line at the door's sill behind
+her; the moment the pause, her weight on one foot, her head turned back over
+her shoulder toward the shut door, her eyes on it and not on the sheet and not
+on the camera.
+
+- **`ilse-varga.jpg`** — Human, Principal Officer, Star Rangers Music Corps, Xenomusicology branch; *she sat where the sound was worst, wrote what she could show and nothing she could not.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Ilse Varga, a Principal Officer of an interstellar service's music branch, a compact, square-shouldered woman in her late forties of medium height with a broad face, wide-set dark eyes, a strong straight nose, a wide level mouth, olive skin and thick dark auburn-brown hair threaded with grey, cut short to the nape and parted off-centre, bareheaded, standing alone in a plain service corridor two decks under the dock ring of a large rotating orbital habitat, late in the evening, in the year 2825, a few steps from the shut door of the common room she has just left, paused to listen to the last song coming through it. The camera is ahead of her along the corridor at standing eye height, in deep focus, so she stands full-length in the right third of the frame, side-on and turned a little away, caught in a pause with her weight on one foot, her head turned a little back over her shoulder toward the shut door behind her, her face seen in profile and wholly on the door, not on the camera. In her left hand, held loosely down at her side, a single pale matte sheet folded once, its blank outer face to the camera, nothing written where the camera can see; her right hand hangs empty. She wears the field uniform of her service: a modular matte shell in a dark muted plum-grey over a close-fitting dark liner, cut like practical workwear with a high soft collar, sealed seams, no pockets on the chest, sized to her rather than tailored, clean and cared for, sleeves to the wrist; at the collar one small plain-finished rank tab, too small in the frame to study, and nothing else anywhere on the shell, no name, no badge, no light; plain dark boots. The corridor is the habitat's own, built for loaders and not for show: walls of plain matte pale-grey composite panels with honest seams, a plain grey deck with its centre worn a little paler by years of feet and wheels, a single long shallow cove where the wall meets the ceiling carrying the only light, concealed, cool and even, and the ceiling itself plain, low and barely in frame. The corridor runs away from the camera past her and, because the habitat is a ring, its deck curves gently upward with the ring so that its far end lifts out of sight above the line of the walls, with no door and no figure at the end of it. Behind her the common room's door: a plain shut leaf of the same pale-grey composite, flush in the wall, with no handle, no window and no sign, and a thin line of warm light along its sill from the lit room beyond, the only warm light in the frame; beside it on the wall one plain sealed pale housing the size of a book with a single small seated indicator and nothing else, its face blank, with no symbol, no pictogram and no icon on it. Nobody else is in the corridor; no face but hers. Quiet, exact, a room being listened to from outside it. Natural muted colour: dark plum-grey cloth, pale-grey composite, grey deck, the pale sheet, dark hair with grey, one warm line of light at a sill. Photographed, not rendered: real matte cloth with its weave and creases, real skin with pores and the slight unevenness of a living face, real composite panels with their seams and faint scuffs at the foot of the door, a real folded sheet with a soft crease, a moderate lens stopped down so the corridor holds focus to its far end, slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the cove light holds its detail, muted natural colour, the small untidy imperfections a real photograph keeps. Negative: a canteen, a cafeteria, a lecture hall, a waiting room, a common room in frame, tables, chairs, benches, a crowd, a second person, a figure at the end of the corridor, a face turned to the camera, a smile, a pose, a hand raised, a wave; a hospital corridor, an office corridor, a hotel corridor, a school corridor, a spaceship film set, a submarine, exposed pipes, ducts, cables, conduit, a grating floor, a handrail, a fire extinguisher, a fire alarm, a light switch, a wall socket, a vent grille, a sign, an exit sign, a door number, a nameplate, a pictogram, a wheelchair symbol, a poster, a picture on the wall, a fluorescent tube, a strip light, a ceiling light panel, a suspended ceiling, ceiling tiles, a visible lamp or light fitting, coloured light, a window, a viewport, a porthole, stars, a planet, the Earth; a musician, an instrument, a microphone, a loudspeaker, a bar, bottles, a glass, a cup, a phone, a tablet, a clipboard, a notebook, a book, a screen, a display, a hologram, glowing lines, visible electronics; readable text, lettering, numerals, musical notation, notes on the sheet; science-fiction costume, a bodysuit, glowing trim, shoulder pads, epaulettes, braid, armour, a greatcoat, a long coat, standing at attention, hands clasped behind the back, a name tape, a logo, a badge, a twentieth-century business suit, a necktie, lapels, a leather jacket, a cardigan, a scarf, jewellery, spectacles, a wristwatch, make-up emphasis, a low neckline; grime, rust, peeling paint, litter, damage, dereliction, clutter; weapons; sepia, teal and orange grade, warm studio light, glamour lighting, beauty lighting, lens flare, a flat studio backdrop, a gradient background, a corporate headshot, a nightclub look. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, digital painting, oil painting, watercolour, illustration, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the shut door**, and the 28 July guardrail is met by the work: she is side-on and turned a little away, her head turned back over her shoulder to listen, her eyes on the door and not on the sheet or the camera.
+  - **The century is the ring, the shell and the housing.** A corridor is any century's on its own, so the frame carries the deck curving upward with the habitat until its far end lifts out of sight, which no building on a world does, with the matte shell and its seated tab and one sealed housing with a single indicator by the door. Nothing else made is in frame but the door, the deck, the panels and a folded sheet, each described by shape with its stock form negated. A straight, level corridor has no hint and is not filed.
+  - **One face, hers.** The band has three portraits already and a generator asked for a band, a crowd or a room draws faces that are nobody's; the door is shut, the room is a line of warm light at the sill, and no musician, instrument, listener or second face is in frame. A recognisable second face, or any face at all beyond hers, fails the identity rule; so does an open door with a room beyond it.
+  - **The filed room is behind the door.** Perrin's and Marlow's frames are the wood-panelled common room; hers is the corridor behind it, so the one-room rule is not engaged and the frame cannot disagree with theirs. The door is the habitat's plain composite, flush and shut; a panelled door, a window in it, or a glimpse of a bar, a stage or tables through it fails.
+  - **The dress is a reading, flagged for him.** The chapter's *not on duty* and *uniform or not* fix neither way; the shell is chosen so that the frame reads as the Ranger Tissadelle knew her for, and the plum-grey follows the two Slipwave frames as a reading, not canon, since the Music Corps shell colour is not on record. If he reads her out of uniform, the civilian alternative is in the readings above and the rest of the prompt stands.
+  - **No text, anywhere.** The frame has a sheet in it, and the generator writes on sheets; it is folded with its blank face out and held at her side, and every form of lettering and notation is negated. A legible word, a drawn staff, a door number or a sign fails on sight.
+  - **The canteen and the corridor set are the traps.** *Common room* drew a canteen twice; *corridor* on a habitat draws a hospital, an office or a film set (strip lights, ceiling tiles, handrails, exit signs, pipes, grating), and none of them is on the page. Any of them fails.
+  - **Not Ilse Korvain, and not Agnete Solvang.** Korvain is gaunt, elderly, in a greatcoat with a silver seam, standing at attention in a derelict corridor, and this frame is also a corridor, so the distance is kept on purpose: this one is clean, lit and curved, and Varga is compact and broad-faced with short auburn-grey hair, in plum-grey, paused mid-step with her head turned to listen, never at attention; the greatcoat and the clasped hands are negated. Solvang is tall with a long narrow face and blunt dark hair greying at the temples, standing over a chart in an olive shell. A variation that returns either face, or Korvain's posture, fails.
+  - **Triage:** first the century, cold (a strip light, a ceiling tile, a handrail, an exit sign, a fire extinguisher, a pipe run, a grating, a microphone, a bar, a phone or a tablet fails on sight; a straight level corridor with no curve fails the hint); then the faces (any face but hers fails; an open door, a crowd, a figure at the corridor's end fails); then the corridor (a hospital, an office or a film-set reading fails; the panels must be plain pale-grey composite and the deck grey, the only light the cove and the sill); then the text (any legible mark on the sheet, the door or the wall fails); then the dress (costume, a necktie, lapels, a leather jacket or a low neckline fails; the shell must be dark plum-grey, matte, high-collared, with one small tab, unless he rules for the civilian alternative); then the keeping (spilled drink, rings on the table or litter fails); then the face against the readings above and against the filed `ilse-korvain.jpg`, `teodora-brask.jpg`, `imogen-petrakis.jpg` and `sunniva-holm.jpg`, so she is nobody else.
+  - **Proposed alt** (to be corrected to the filed frame): *Ilse Varga standing alone in a plain pale-grey corridor under a habitat's dock ring, a few steps from a shut flush door with a line of warm light at its sill, paused with her head turned back over her shoulder toward the door: a compact woman in her forties with short dark auburn hair greying, in a dark plum-grey high-collared field uniform with a small tab at the collar, a single folded sheet held at her side; the corridor's deck curves upward with the ring behind her, and a plain sealed housing sits on the wall by the door.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only ilse-varga`; four variations in the first round, two rounds at most; judge each at full size on the century first, then the faces, the corridor, the text, the dress, the keeping and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/ilse-varga.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Rounds 1 and 2, 31 October 2026: stopped.** Both rounds read as a canteen or lecture room of our century: ceiling tubes, a crowd in civilian dress and, in round 1, a pictogram on the housing. Negatives did not move it, so the frame needs re-staging, not another round.
+  - **Round 3 re-stage, 31 October 2026** (Fable, at Dermot's *"Yes please review and restate them when ready"*): the frame leaves the room. A long room of tables with a crowd at its far end is a canteen to the generator whatever the panels are called, and negating the tubes and the pictogram twice moved nothing; the image-critic rule for a prompt that fails twice on one cause is to change the staging. The chapter allows one other place on the dock circuit that is hers and nobody's face: *the Ranger left before the loaders did*, through *the corridor behind the common room*. So she stands alone in the habitat's own corridor two decks under the dock ring, a few steps from the room's shut door, paused with her head turned back toward the last song coming through it, her folded sheet at her side and no pen; the room is a line of warm light at the sill and nothing more, so no listener is in frame and the one-room rule is not engaged. The century moves from the room's surfaces to the ring's geometry, the deck curving upward out of sight, with the shell and the sealed housing kept beside it; the ceiling is barely in frame because every ceiling drawn so far carried a tube. The corridor is kept apart from `ilse-korvain.jpg`'s derelict one by its keeping, its light, its curve and her posture (mid-step and turned, never at attention). The attention, century, faces, room, text and trap bullets, the triage line and the alt are rewritten to the new staging; the dress reading (the plum-grey shell, with the civilian alternative) and the face, age, heritage and build are unchanged.
+  - **Round 3, 1 November 2026: filed, variation 2** (Dermot's *"Ilse is fine"*). Variations 2 and 4 passed the ladder; 2 was chosen for her head turned back toward the shut door, the chapter's moment of listening. One flaw shared by every take was healed before filing: a small wheelchair pictogram on the housing's inset panel, patched out from the plain inset beside it (rung 7, no text or signage). Passed and named: the collar tab is too small to count at this size, as Adair's is. The filed alt is corrected to the frame; it does not claim the dock ring.
+
+#### Ansel Thale
+
+- **`ansel-thale.jpg`** — Human, fold-scaffold theorist, Star Rangers Engineering Corps, Earth–Sun L5 fold-staging zone, 2826 UCSD; *every fold is held open on borrowed energy, and every rule the Corps keeps about folds is a schedule of repayment.*
+  The record places him at the L5 staging zone in 2826 UCSD and nowhere else, so the frame is there and then: a Ranger of the Engineering Corps on duty, and so in uniform under the no-plain-clothes rule (`rank-insignia-and-uniform.md`, *Why a Uniform at All*), in the graphite shell with steel seam-piping the page gives his corps. The work is his paper's: a model of the aperture and not of the fold, numbered by proposition, with its limits stated at the length of a finding; so the frame is a man at a bare worktable checking a proposition he has written down, one pale sheet before him with short numbered blocks of fine marks running down it beyond focus, and beside them one small hand-drawn figure, two curves meeting at a narrow waist and flaring apart on either side, the aperture his first proposition says must defocus, drawn in fine lines and not legible as anything but a shape. Nothing in frame models the fold itself, since his paper declines to and no camera could: no window onto a scaffold forming, no glow, no ring of light, no stars. The place follows Kettsa's (§ 19) without repeating it: a small working compartment of the L5 zone's own infrastructure rather than a hull's plant compartment, everything stowed behind flush panels with honest seams, no viewport, since a hull or station in free space carries few small ports and no window band (`starship-design.md`, principles), and a port would come back as a starfield. The one instrument is the record's idiom, a sealed plain housing with a single indicator, unlit, at the table's far end. Corvin Ashdale (§ 33) proved two centuries earlier what his generation's scaffolds could not do, and his page links the two, so Thale's face is chosen against Ashdale's filed frame first.
+  Readings taken for the frame (Fable's, under *Who approves whom*; each his to overrule, and none written to the page): a man, since his page says *his* and *him*; late thirties, since the page gives no age and a working paper circulated for comment from within a specialization, built to be cited by later authors, is a mid-career theorist's first circulated model rather than a senior post's summary, and the filed Codex authors run to their fifties; his heritage chosen deliberately against the cast already filed, since the page states none beyond *Human*: Polynesian heritage, warm brown skin, a broad open face with heavy straight brows, dark eyes, a strong jaw, thick black hair cut short, clean-shaven, broad-shouldered and solid, chosen against Corvin Ashdale's compact stooped build and side-parted hair, Yusuf Adair's grey beard and Kwame Reyes-Osei's lean lined face, so he is nobody else's; no rank, since the page gives none: the one tab at his collar is turned a little from the camera and too small in frame to count, its insert the engineering track's muted copper, which the record gives, and its bars unread; the corps badge and the certification plate left unspecified, as the Kettsa, Arashobal, Ilvane and Toval entries leave them, since a second device draws a chest badge; the compartment small and plain, matte pale grey flush panels with honest seams and rounded coving, a bare matte worktable fixed to the floor, a fixed stool, no window, no port, no door in frame; light even and a little cool from a concealed source above the table, the corners in shadow; the moment his stylus lifted, his other hand flat on the table beside the sheet, his eyes on the figure, the face of a man who has just written the limit of his own model and is checking that it is stated plainly enough.
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, dressed for the work and the place, nothing that invites the viewer: Ansel Thale, a fold-scaffold theorist of an interstellar engineering corps, a man in his late thirties of Polynesian heritage with warm brown skin, a broad open face, heavy straight dark brows, dark eyes, a strong jaw and thick black hair cut short, clean-shaven, broad-shouldered and solid, seated on a fixed stool at a bare worktable in a small working compartment of a staging station in free space, writing a proposition by hand, in the year 2826. He sits a little turned from the camera with a single pale matte sheet before him on which short blocks of fine marks run down the page in a column, beyond the plane of focus and not readable, and beside them one small hand-drawn figure of two fine curves meeting at a narrow waist and flaring apart on either side, a shape and not a word; a plain dark stylus is just lifted in one hand, his other hand lies flat on the table beside the sheet, his eyes are on the figure, and his face has the plain settled concentration of a man checking that a limit he has just written is stated plainly enough; not toward the camera. He wears the Engineering Corps field uniform: a modular matte shell in dark graphite grey over a close-fitting dark thermal liner, with a thin steel-grey line of piping along each sealed seam, a plain stand collar, no pockets on the chest, utilitarian and unornamented, sized to him rather than tailored, clean and cared for; on one side of the collar a single small plain-finished flat rectangular rank tab with a muted dull copper-coloured insert, turned a little from the camera and too small in frame to study, a small shape read as a mark and not as writing, and nothing else anywhere on the shell; no jewellery, no badge, no spectacles, no wristwatch. The compartment is small, clean and kept: walls of matte pale grey flush panels with honest seams meeting the floor in rounded coving, everything stowed behind the panels, a bare matte worktable fixed to the floor, the fixed stool, and at the table's far end one small sealed oblong housing of matte pale composite with a single small unlit indicator and nothing else on it; no window, no port, no door, nothing on the walls. Even, slightly cool light from a concealed source above the table falls on the sheet, the figure and his hands, the corners of the compartment in shadow. Quiet, exact, a model being given its limits. Muted palette: graphite grey, steel-grey piping, pale grey panels, the pale sheet, warm brown skin, one small point of dull copper. Photographed, not rendered: real skin with pores and the slight unevenness of a living face, the shell a real matte woven material with creases at the elbow and shoulder, a real sheet with real edges, panels with a faint surface texture; a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed, muted natural colour. Negative: a window, a viewport, a porthole, stars, a starfield, a planet, the Sun, Earth, a habitat ring, a spacecraft, a glowing ring, a glowing aperture, a wormhole, a tunnel of light, a portal, lens flare, a hologram, projected light, a star map, a glowing diagram, glowing lines; a computer, a laptop, a tablet, a keyboard, a phone, a calculator, a desk lamp, a monitor, a screen, a console, dials, gauges, toggles, exposed cables, wall sockets, a whiteboard, a chalkboard, a blackboard, equations on a board, books, a bookshelf, stacks of paper, folders, a mug; readable text, lettering, numerals, formulae, symbols, signage, labels, branding or written characters of any script anywhere in frame; visible lamp, light fitting or bulb; grime, rust, peeling paint, debris, clutter, exposed pipework, a hangar, a factory floor, machinery; a bridge, a captain's chair, a viewscreen, a second person; name tape, nameplate, stitched badge, chest badge, shoulder patch, medals, braid, epaulettes, a dress uniform, a flight suit with pockets, a tactical vest, a pressure suit, a helmet, a military look, twentieth-century business suit, a lab coat, science-fiction costume, glowing trim, bodysuit; a face tattoo, a tribal pattern, a necklace, a floral garment, bare arms; flat studio backdrop, gradient background, glamour lighting, corporate headshot, posed smiling to camera; weapons. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the figure**; the 28 July guardrail is met by the writing, and the page's habit by the posture, the stylus lifted and the other hand flat, a man reading his own proposition back.
+  - **The aperture is a shape, not a picture.** His paper models the place where the fold meets ordinary space and says the fold itself is not its subject, so the frame gives the aperture only as a small hand-drawn figure beyond focus and nothing in the compartment shows a fold, a scaffold or a glow; a variation that puts a ring of light, a tunnel, a star map or a glowing diagram anywhere in frame asserts what his paper declines and is not filed. A board of equations would come back lettered, so the writing surfaces beyond the one sheet are negated by name.
+  - **The century is the shell and the compartment**, as in Arashobal's and Kettsa's frames: the graphite shell with its steel seam-piping and its one seated copper-inserted tab is the record's own idiom, the sealed housing with one unlit indicator is its instrument, and the compartment stows everything behind flush panels with no viewport, so the bridge, the hangar and the starfield have nothing to stand on. If the tab comes back as a stitched badge, the housing as a tablet or the wall as a screen, the frame has no hint and is not filed.
+  - **Triage:** first the fold (any glow, ring, tunnel, portal, hologram, star map or starfield fails on sight); then the office and the board (a computer, a tablet, a monitor, a whiteboard or equations fails); then the uniform (a chest badge, a stitched patch, braid, a flight suit with pockets, a pressure suit or a lab coat fails); then the writing (a readable mark on the sheet, in any script, fails); then the face against the readings above and against the filed `corvin-ashdale.jpg`, `yusuf-adair.jpg` and `kwame-reyes-osei.jpg`, so he is nobody else's.
+  - **Proposed alt** (to be corrected to the filed frame): *Ansel Thale, a broad-shouldered man with brown skin and short black hair, in a dark graphite Engineering Corps uniform with thin steel piping at the seams and a small copper collar tab, seated at a bare worktable in a small grey-panelled compartment, a stylus lifted over a single sheet carrying a small hand-drawn figure of two curves meeting at a waist.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only ansel-thale`; four variations in the first round, two rounds at most; judge each at full size on the fold first, then the office, the uniform, the writing and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/ansel-thale.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 31 October 2026** (Opus, desktop; four variations, round 1, finished at strength 1, Dermot's *"Take your picks"* on the side-by-side sheet): variation 1. Flaw passed and named: the sheet's marks read in focus as small blocks of writing, too small to read. Variation 3 was the other candidate.
+
+#### Hester Quaile
+
+- **`hester-quaile.jpg`** — Human, ephemeris desk, Survey Corps Standards Office, Earth, 2827 UCSD; *a fold joins two nows, and the record's safety depends on never letting two folds disagree about which.*
+  The record places her at the Standards Office on Earth in 2827 UCSD and nowhere else, so the frame is the office, which Yusuf Adair's filed frame already gives a look (a quiet institutional floor on Earth, pale stone and brushed alloy, daylight from high windows, nothing on the walls): the same building twelve years on, a smaller room of it, so the two read as one Standards Office while the picture asserts nothing about whether they met. She is a Survey Corps officer on duty, and so in the deep olive Survey shell under the no-plain-clothes rule, the surveyor's pale grey-green tab at the collar. The work is her paper's: a timekeeper's paper whose proposals are a log and an interval, write down the phase at which every fold opens and do not open a return fold on the same route too soon after the outbound. So the frame is the log being kept by hand: one long pale sheet ruled in fine columns, one line being entered, the marks beyond focus, since the ephemeris is a thing to read and not a calendar and a calendar or a clock face in frame would make it one. The named pulsars are not a thing a camera sees and no page describes the desk's instrument, so, on Adair's lesson (*the instrument stays under its cloth*), the desk's one instrument is the record's idiom, a sealed plain housing with a single indicator, under her resting hand. Her paper's one unmade measurement, the traces timed at both ends of the same fold, is the look on her face and nothing in the room.
+  Readings taken for the frame (Fable's, under *Who approves whom*; each his to overrule, and none written to the page): a woman, since her page says *she* and *her*; early thirties, since the page gives no age, a first circulated working paper from a desk that writes as *this desk* is a junior officer's careful work, and the filed Codex authors run older, so the age is chosen against them as the face is; her heritage chosen deliberately against the cast already filed, since the page states none beyond *Human* and *Earth*: Andean heritage, warm brown skin, high broad cheekbones, a straight nose, dark steady eyes, a small firm mouth, straight black hair drawn back into a single thick plait falling down her back, of small height and compact fit build, chosen against Arashobal's and Tare's jaw-length hair, Teodora Brask's long bony pale face and knot, Senna Okoye's twists and Ines Abara's round full face, so she is nobody else's; no rank, since the page gives none: the one tab at her collar carries the pale grey-green surveyor's insert the record gives and is too small in frame to count; the corps badge and certification plate left unspecified, as the other Survey entries leave them; the room a small kept office of the same building as Adair's floor, pale dressed stone walls, a plain worktable of brushed pale alloy, a plain fixed chair, one high window with deep reveals giving only pale daylight and a strip of grey-white sky, no ground, no landmark; the ephemeris log as a single long pale matte sheet ruled in fine columns lying across the table, a plain dark stylus in her hand at the line being entered, the marks beyond focus; her other hand resting on the sealed housing at the table's edge; the moment the stylus paused on the line, her head bent, the face of someone who has written down what the instrument said and is thinking about the measurement nobody has made.
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, dressed for the work and the place, nothing that invites the viewer: Hester Quaile, a timekeeper of an interstellar survey corps' standards office on Earth, a woman in her early thirties of Andean heritage with warm brown skin, high broad cheekbones, a straight nose, dark steady eyes, a small firm mouth and straight black hair drawn back into a single thick plait falling down her back, small and compact in build, seated at a plain worktable in a small quiet office on Earth, entering a line in a log by hand, in the year 2827. She sits square to the table with a single long pale matte sheet ruled in fine columns lying across it, a plain dark stylus in one hand paused on the line she is entering, the fine marks on the sheet beyond the plane of focus and not readable; her other hand lies flat on the bare table beside the sheet, touching nothing; at the table's far end, well away from her hands, stands one sealed plain upright housing of matte pale composite the size of a thick book, set on its end, with a single small unlit indicator and nothing else on it; her head is bent and her eyes are on the line, with the still, inward look of someone who has written down what an instrument said and is thinking about a measurement nobody has yet made; not toward the camera. She wears the Survey Corps field uniform: a modular matte shell in deep olive over a close-fitting dark thermal liner, sealed seams, a plain stand collar, no pockets on the chest, utilitarian and unornamented, sized to her rather than tailored, clean and cared for; on one side of the collar a single small plain-finished flat rectangular rank tab with a pale grey-green insert, too small in frame to study, a small shape read as a mark and not as writing, and nothing else anywhere on the shell; no jewellery, no badge, no spectacles, no wristwatch. The office is small, kept and plain: walls of pale dressed stone, a plain worktable of brushed pale alloy with nothing on it but the one sheet and the housing, a plain fixed chair, nothing on the walls, no shelves; one high window with deep reveals at the left of frame giving only soft pale daylight and a strip of grey-white overcast sky, no ground, no building, no landmark, no tree. The window's light falls across the table, the sheet and her hands, the stone wall behind her in soft shadow. Quiet, exact, a log kept against nothing shared. Muted palette: deep olive, pale grey-green, pale stone, brushed alloy, warm brown skin, black hair. Photographed, not rendered: real skin with pores and the slight unevenness of a living face, the shell a real matte woven material with creases at the elbow, a real sheet with real edges, stone with its grain, alloy with a faint brushed texture; a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the window holds, muted natural colour. Negative: a clock, a clock face, a wall clock, a wristwatch, an hourglass, a sundial, a calendar, a pendulum, a watch mechanism, gears, a telescope, an observatory, a radio dish, an antenna, a star chart, a star map, a globe, a starfield, stars, a night sky, a planet, a habitat ring in the sky, a spacecraft, a flying vehicle, a hologram, projected light, glowing lines, a waveform, a pulse trace on a screen; a computer, a computer mouse, a mouse under the hand, a laptop, a tablet, a keyboard, a phone, a calculator, a desk lamp, a monitor, a screen, a console, dials, gauges, exposed cables, wall sockets, filing cabinets, ring binders, stacks of paper, folders, books, a bookshelf, a mug; readable text, lettering, numerals, formulae, symbols, signage, labels, branding or written characters of any script anywhere in frame; visible lamp, light fitting or bulb; grime, rust, peeling paint, debris, clutter; a city skyline, skyscrapers, a landmark, roads, cars, power lines, a view of a city or a coast; a second person; name tape, nameplate, stitched badge, chest badge, shoulder patch, medals, braid, epaulettes, a dress uniform, a flight suit with pockets, a tactical vest, a pressure suit, a helmet, a military look, twentieth-century business suit, blouse and blazer, a lab coat, science-fiction costume, glowing trim, bodysuit; a shawl, a woven poncho, a bowler hat, a patterned textile, jewellery, bare arms, make-up emphasis; flat studio backdrop, gradient background, glamour lighting, corporate headshot, posed smiling to camera; weapons. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the line**; the 28 July guardrail is met by the writing, head bent, the stylus paused, and the paper's own point by the hand resting on the housing and the look of a thing not yet measured.
+  - **The ephemeris is not a calendar**, and the frame keeps it so: a clock face, a calendar, a pendulum or a waveform on a screen would make the log a count rather than a reading and would come back lettered or numbered, so every timekeeping object of our century is negated by name, and the pulsars, which no camera sees, are given to no dish, chart or sky. The log is a ruled sheet with marks beyond focus, on the Kolhaas precedent; a readable line on it asserts the log's content and is not filed.
+  - **The century is the shell and the housing**, and the building is Adair's: the olive Survey shell with its one seated grey-green tab is the record's own idiom, the sealed housing with one unlit indicator is its instrument, and the room's pale stone and brushed alloy under a high window are the Standards Office the record has already photographed, twelve years on. The window gives sky and nothing else, so no landmark places the office. If the tab comes back as a stitched badge, the housing as a tablet or the sheet as a printed form with readable heads, the frame has no hint and is not filed.
+  - **Triage:** first the clock (any clock face, calendar, pendulum, gear, dish, chart or starfield fails on sight); then the office (a computer, a tablet, a monitor, a binder or a mug fails); then the uniform (a chest badge, a stitched patch, braid, a flight suit with pockets, a pressure suit or a lab coat fails); then the window (a skyline, a landmark, a road, a vehicle or a ring in the sky fails); then the dress and the modesty bar (a shawl, a patterned textile, a hat or bare arms fails); then the face against the readings above and against the filed `yusuf-adair.jpg`, `arashobal.jpg`, `tare.jpg`, `teodora-brask.jpg` and `ines-abara.jpg`, so she is nobody else's and the two Standards Office frames are two people in one building.
+  - **Proposed alt** (to be corrected to the filed frame): *Hester Quaile, a small woman with brown skin and black hair in a single long plait, in a deep olive Survey Corps uniform with a small pale green collar tab, seated at a brushed-alloy table in a pale stone office under a high window, a stylus paused on a long ruled sheet and her other hand resting on a small cream-coloured sealed housing.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only hester-quaile`, judged beside the filed `yusuf-adair.jpg` so the building reads as one office and the faces as two people; four variations in the first round, two rounds at most; judge each at full size on the clock first, then the office, the uniform, the window, the dress and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/hester-quaile.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Round 1, 31 October 2026:** four variations, all held. Under her resting hand the housing read as a computer mouse, and variation 1 put a chevron on the tab. Round 2 moved the housing upright to the far end of the table, with her hand on the bare table.
+  - **Filed 31 October 2026** (Opus, desktop; round 2, finished at strength 1, Dermot's *"Take your picks"*): variation 1. Variation 4 was the other candidate; variation 3 seated the tab on the chest.
+
+#### Oren Halsey
+
+- **`oren-halsey.jpg`** — Human, fellow of the Institute's biosphere comparison unit, 2827 UCSD; *a sample shaped by selection may also have been shaped by a selector.*
+  The record places him at the Institute in 2827 UCSD and nowhere else, and the Institute has no fixed world (`lore/the-institute.md`), so the frame names none: its rooms are plain and well lit, as Ilsabet Corren's filed frame gives them (§ 10: coved pale composite, flush shelving, one sealed housing with a steady indicator), and the Institute's own lore illustration puts a tall window onto a rotating habitat's interior curving up into haze, so the frame takes that window as the century's hint without saying which habitat. He is a fellow and not a Ranger, so nothing of the Corps is in frame and the dress is the habitat professional's (`civilian-dress.md`, *What follows, by setting*): a plain jacket over ordinary clothes, no mark on it, since no page gives the Institute one. The work is his paper's, and his paper is the comparison his unit cannot yet make: express each surveyed Concordant's stability as a margin above a common threshold and look at the distribution, which has not been done because the survey's filings do not share a unit. So the frame is a comparison bench with the filings he has and no result: a row of identical small sealed sample vessels from different surveyed sites, all alike and unlettered, laid in a line along a long plain bench, and before him one pale sheet with a single short row of fine marks beyond focus, the distribution he has not drawn, his hands still, his eyes along the row. Nothing in frame is a biosphere, a specimen, a plant or an animal, since the paper is about the regions and not the life, and nothing is a result. The Institute's step he declines, treating a compression as a debunking, is the face: a man who has lined up what he has and will say no more than it shows.
+  Readings taken for the frame (Fable's, under *Who approves whom*; each his to overrule, and none written to the page): a man, since his page says *he* and *his*; sixties, since the page gives no age and does not say how long he has held the fellowship, and a fellow who names his own institution's standing fault and stops short of it in print writes with the patience of a long tenure, so he is the oldest of the three authors written in this batch and the age is chosen against the thirties and late thirties of the other two; his heritage chosen deliberately against the cast already filed, since the page states none beyond *Human*: Horn of Africa heritage, dark brown skin, a long narrow head with a high forehead, a bald crown with a close ring of white hair above the ears, clean-shaven, heavy-lidded dark eyes, a wide calm mouth, of middle height and a stocky broad-shouldered build, chosen against Kwame Reyes-Osei's grey moustache and lean lined face, Yusuf Adair's close grey beard, Winifred Adebayo's tall spareness and Ines Abara's round full face, so he is nobody else's; a plain well-made jacket of soft matte dark green woven cloth with a band collar and a closure with no visible fastening, over a plain oatmeal knitted shirt, plain dark trousers, no jewellery, no badge, no spectacles, chosen against Corren's long grey coat, Kolhaas's brown and Reyes-Osei's slate-blue; the vessels as a dozen identical small sealed cylinders of matte pale grey composite, each the height of a hand, each with one honest seam around its middle and nothing else on it, seated upright in a line in shallow round recesses along the bench; the room a long plain comparison room of warm pale composite with rounded coving, the bench flush-built and seamless, one sealed housing with a single steady indicator set flush in the wall at the bench's end, and at the right of frame a tall window through which a habitat's cultivated terraces curve upward into haze under the ring's own light; the moment his hands at rest on the bench's edge either side of the sheet, his head turned a little to look along the row, the face of a man who has set out his sample and will not say more than it shows.
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, dressed for the work and the place, nothing that invites the viewer: Dr. Oren Halsey, a fellow of a civil research body's biosphere comparison unit, a man in his sixties of Horn of Africa heritage with dark brown skin, a long narrow head with a high forehead, a bald crown with a close ring of white hair above the ears, clean-shaven, heavy-lidded dark eyes and a wide calm mouth, of middle height and a stocky broad-shouldered build, standing at a long plain bench in a comparison room aboard a large rotating space habitat, looking along a row of sealed samples, in the year 2827. He stands a little turned from the camera with both hands resting still on the bench's edge either side of a single pale matte sheet on which one short row of fine marks lies beyond the plane of focus and cannot be read, his head turned to look along a line of a dozen identical small sealed cylinders of matte pale grey composite, each the height of a hand with one honest seam around its middle and nothing else on it, seated upright in shallow round recesses along the bench; his face has the patient, exact, unhurried look of a man who has set out everything he has and is not going to say more than it shows; not toward the camera. He wears a plain well-made jacket of soft matte dark green woven cloth with a band collar and a closure down the front with no visible fastening, only a clean seam, over a plain oatmeal knitted shirt, and plain dark trousers; no jewellery, no badge, no spectacles, no wristwatch, nothing in his hands. The room is long, clean, kept and plain: smooth warm pale composite walls meeting the floor in rounded coving, the bench built flush and seamless of the same pale composite with rounded edges, not wood and not steel, nothing on the walls, no shelves, no glassware; at the bench's far end one sealed plain matte housing set flush in the wall with a single small steady indicator; at the right of frame a tall window with deep plain reveals through which the habitat's cultivated green terraces curve upward into haze under the ring's own light, the room's one brightness. Soft even light from long concealed slots in the ceiling, and the window's light across the bench, the row of cylinders, the sheet and his hands, the far end of the room in soft shadow. Quiet, exact, a sample set out and nothing claimed. Muted palette: dark green cloth, oatmeal knit, warm pale composite, pale grey cylinders, the terraces' green, dark brown skin. Photographed, not rendered: real skin with pores, fine lines and the slight unevenness of a living face, cloth with a real weave and creases at the elbows, composite with a faint surface texture, a real sheet with real edges; a fast lens near wide open with shallow depth of field and slight softness toward the corners, high-ISO grain in the shadows, a touch under-exposed so the window holds, muted natural colour. Negative: a laboratory, a lab coat, goggles, gloves, glassware, test tubes, beakers, flasks, pipettes, petri dishes, a microscope, a centrifuge, a fume hood, specimen jars, a specimen, a fossil, a skull, a skeleton, a plant, a leaf, a seed, a flower, a terrarium, an aquarium, an animal, an insect, a cell, DNA, a double helix, a molecule model, a planet, a globe, a star chart, a starfield, stars, a telescope, a hologram, projected light, glowing lines, a graph on a screen, a chart on a wall; a computer, a laptop, a tablet, a keyboard, a phone, a calculator, a desk lamp, a monitor, a screen, a console, dials, gauges, exposed cables, wall sockets, a whiteboard, a chalkboard, equations on a board, books, a bookshelf, stacks of paper, folders, a mug, a plant pot; readable text, lettering, numerals, formulae, symbols, signage, labels, branding or written characters of any script anywhere in frame, labels on the cylinders; visible lamp, light fitting or bulb; grime, rust, peeling paint, debris, clutter; a second person; a uniform, epaulettes, a badge, a military look, twentieth-century business suit, necktie, lapelled jacket, waistcoat, a cardigan with buttons, a bow tie, a tweed jacket, a scarf, a cap, a hat, science-fiction costume, glowing trim, bodysuit, a robe; a dragon, a creature, a shape in the window; flat studio backdrop, gradient background, glamour lighting, corporate headshot, posed smiling to camera; weapons. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, concept art, matte painting, airbrushed, over-smooth skin, waxy skin, plastic sheen. Landscape orientation.
+  - **Attention is the row**; the 28 July guardrail is met by the look along the bench and the still hands, and the paper's own point by a sample set out with no result drawn, the sheet's one row of marks beyond focus.
+  - **The regions, not the life.** His paper is about the regions biospheres sit in and not about the life, so the biology the word *biosphere* draws whole (specimens, plants, glassware, a microscope, a helix) is negated by name, and the samples are identical sealed vessels that assert nothing about their contents; a variation that opens one, shows a specimen or draws a graph on a screen claims a finding his paper prints it has not made, and is not filed. A board or a wall chart would come back lettered, so the writing surfaces beyond the one sheet are negated.
+  - **The century is the window and the housing**, which is the Institute's own idiom (its lore illustration and Corren's filed frame): a habitat's terraces curving up under the ring's light, a flush-built seamless bench, and one sealed housing with a steady indicator. No habitat is named, since the Institute has none; a variation that shows a landmark, a recognisable habitat frontage or stars through the window asserts a place and is not filed, and one in which the window gives nothing has no hint and is not filed either.
+  - **Triage:** first the laboratory (a lab coat, glassware, a microscope, a specimen, a plant or a helix fails on sight); then the office and the board (a computer, a tablet, a monitor, a whiteboard or a graph fails); then the window (stars, a landmark, a named frontage, or an empty window, fails); then the dress (a suit, a tweed jacket, a necktie, a cardigan or a cap fails); then the face against the readings above and against the filed `kwame-reyes-osei.jpg`, `yusuf-adair.jpg`, `winifred-adebayo.jpg` and `ilsabet-corren.jpg`, so he is nobody else's and the two Institute frames are two fellows of one body.
+  - **Proposed alt** (to be corrected to the filed frame): *Oren Halsey, a stocky older man with dark brown skin, a bald crown and a close ring of white hair, in a plain dark green band-collared jacket over an oatmeal knitted shirt, standing with both hands resting on a long pale bench along which a dozen identical small sealed grey cylinders stand in a row, looking along them; a tall window beside him shows a habitat's green terraces curving up into haze.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only oren-halsey`; four variations in the first round, two rounds at most; judge each at full size on the laboratory first, then the office, the window, the dress and the face; file through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/oren-halsey.md` from the filed frame. If both rounds fail, record the rounds here and in `image-prompts.md` and leave the page bare.
+  - **Filed 31 October 2026** (Opus, desktop; four variations, round 1, finished at strength 1, Dermot's *"Take your picks"*): variation 4. Flaw passed and named: one lit ceiling fitting at the top edge. The window onto the terraces carries the century. Variation 1 failed on a wall dispenser of our century; variation 3 was the other candidate.
+
+### 47. Missing portraits — Essaran, the fourth Cerebraun the record names, drafting officer of the Prime Ganglion's office (written 31 October 2026, Fable; generation waits on the desktop)
+
+`src/characters/essaran.md` landed on 26 October 2026 with the Cerebraun
+line of *Histories in their own voices*, `src/codex/what-the-limbs-already-were.md`:
+an officer of the Prime Ganglion's office who drafts the office's filings to
+parties outside the Hegemony, and who drafted the office's history of the
+Cerebraun for the Survey Archive, a filing in items answered in three parts
+with a line set apart beneath some of them, sent under the office's seal on
+the first channel only, and under a name for the one time. A Cerebraun has a
+body, the people's page describes it, the body sheet is ruled
+(`species-design.md`, *Cerebraun — the body behind the likeness*, 13 October
+2026) and the record holds three filed frames of the people (`sohrel.jpg`,
+`tavesh.jpg`, `vaurel-2.jpg`; the Peoples and Bodies board has all three
+*agrees*), so the page is owed a photograph under the 7 October rule, and a
+failed roll of this people is a prompt to revise, never a reason to go
+abstract (*When a being cannot be photographed*). The page says *Their body,
+which no page describes beyond the people's*, so the body here is the
+people's, point for point, and everything the people leaves to the
+individual is a reading below, recorded here and written to no page. A
+prompt where a person's presence carries the frame is Fable's
+(`CLAUDE.md`, *Which model does which work*). Same form as §§ 13, 14 and
+§ 33's Vaurel: a documentary photograph taken inside the world by a
+29th-century camera, available light, **16:9 landscape** at 1200×675 through
+`import-image.ps1 -MaxEdge 1200` at finish strength 1; at work, never posed,
+the 28 July guardrails met by the work, the modesty bar met by the body
+(nothing is worn, which is the Cerebraun default: `civilian-dress.md`,
+Cerebraun). No image is generated by this entry; the page carries no `image:`
+until the desktop step runs. **Nothing in this frame needs a body decision**:
+the office's work is a surface and the first channel, which the three filed
+frames already put the body at; the display is withheld by the page itself;
+no new organ, limb, covering or mark is asked for.
+
+**The frame is the drafting, and the first channel only.** The filing is the
+page's one fact about Essaran, and the frame is of its making: Essaran alone
+at a low broad bare drafting surface in a plain room of the office, a room
+made by Cerebraun for Cerebraun bodies (below), with one flat sealed slab on
+the surface, the record's idiom for a filing that goes
+by data exchange and not by paper (S03E01C04: *the desk was bare, and ... the
+instrument on it*; Tavesh's housing, § 14), and three upper limbs each doing a
+different thing. The lettering ban cannot beat a scene whose purpose is to
+carry writing (the Reeves lesson, *Conventions*), so nothing in frame is a
+writing surface: no page, no slate, no screen, no stylus, and the slab is
+sealed and dark with nothing on it. The three-part answer is in the limbs
+and nowhere else: one wrapped over the surface's near edge and holding by the
+wrap, one raised and paused above the slab, one curled back along the body;
+three limbs, three different things, none laid flat and none side by side
+(the `vaurel-2` round-1 failure, *fingers on a slab*, and the body-design
+rule that a limb laid on a table returns a human hand). It is a quiet
+structural joke in the house sense, costs nobody their dignity, and the
+prompt does not name it. **The display is withheld**, as the page withholds
+it: *What Essaran's display showed while the filing was drafted, which the
+exchange does not carry*. The frame carries what the exchange carried, the
+first channel, so the skin is one quiet tone across the whole body with no
+patch, no shift and no glow; where § 13 drew Sohrel's four centimetres
+because the chapter gives them, this frame draws none because the page says
+none was sent. A generator asked for a display draws neon in any case.
+
+**The composition is the Sohrel and Tavesh shape, after two rounds on the
+close crop failed** (the 31 October review, `species-design.md`, *Review, 31
+October 2026 (Essaran's two rounds)*, its recommended route followed here
+exactly): the whole body at a middle distance, resting on its lower tier
+beside the island with its weight showing, the limbs folded and curled against
+the body, the outline uneven everywhere and in view. All three filed frames of
+this people hold the whole body this way, and the review found that where they
+hold is exactly where Essaran's two rounds failed: the close crop of round 1
+took away the lower tier, the roots and the outline and left a mound with four
+tubes leaving it, which is a back with trunks; the blockout of round 2 exposed
+the central body as a clean disc on four even stubs, which is a footstool. On
+a body with no head, no face and no front, the close part is a mound and the
+feature is the whole arrangement, so the 24 October composition rule (part of
+the body, close, the outline never seen) stays for peoples whose part carries
+a feature only they have and does not apply to a Cerebraun. What tells Essaran
+apart from the three is no longer the crop but the room, the tone, the island,
+the slab, the light and what the limbs do (below). So the lower tier is in
+frame with the body resting on it; the camera is at about the height of the
+body's top and never above it, with deep focus; and the one wide low opening
+is in frame in full, the one thing at a known height, so the scale reads
+without a human (the critic's third and fourth rungs: a high camera and
+shallow focus make a diorama, and a frame with nothing to measure by reads as
+small). **The body is the people's page's and the body sheet's, by structure
+and never by resemblance**: soft and boneless on the Hydrostata frame; no
+head, no neck, no face, no mouth, no pair of large eyes; an upper side and an
+underside and no front; eight limbs in two tiers of four, the lower four
+short, broad and load-bearing, the upper four longer and working, thick soft
+boneless tubes with no joints, no suckers, no hooks, the inner surface the
+same skin as the rest, each leaving the body through a broad deeply creased
+root in one continuous skin (the `vaurel-2` round-3 lesson: a root that begins
+above the surface reads as a tube laid on the back); small dark matte eyes
+flush with the skin at intervals along the limbs, none in pairs; a dry, matte,
+finely grained integument in one quiet tone at rest. **The resting form is the
+body sheet's, as ruled 31 October** (point 5, Dermot's choice 1 to the
+review): a body held by fluid pressure and no skeleton settles under its own
+weight, so the central body sags onto the lower tier and spreads, its outline
+uneven and never a clean lens or dome, and wherever the body is not held taut
+the skin falls into loose folds and deep creases, at every root and bend and
+across the slumped mass; *wider than tall* is a proportion of the mass, not a
+disc. All three filed frames show it, and the review found it is the one
+surface the generator has never turned into furniture. **Limb tips explicitly
+blunt**: every tip closed, rounded, plain, the same skin as the limb, no node,
+no swelling, no narrowing to a point, no fingers, no pad (the Vaurel failure
+of 24 October, a swelling read as a head, and the card's device, a node at
+each tip, refused by name). **The Earth animal is refused by name**, under the
+12 October convention and the body sheet's own list: octopus, squid,
+cuttlefish, cephalopod, suckers, beak, siphon, mantle, fins, ink, a wet gloss,
+arms tapering to a point; and the attractors the Cerebraun rounds have
+actually drawn: an elephant's trunk, a human hand and fingers, a human torso
+or back, a snout, and now the review's two, a close crop of a headless body
+and a smooth surface, with the furniture round 2 returned. **The room is
+Cerebraun-made, for Cerebraun bodies, and no world is invented** (Dermot, 31
+October 2026, *"Native habitat backdrop for Cerebraun"*, then *"A"* between a
+Cerebraun-made interior in the office's own idiom and a homeworld designed
+first). The habitat the record allows is the room: the homeworld is unnamed
+(`species-design.md`, *Cerebraun — homeworld unnamed*, ruled 13 October,
+option (a)), no Cerebraun biosphere exists, the page says where the Prime
+Ganglion's office sits is not on record, and `src/lore/cerebraun.md` says the
+record has not established what air they would choose; so there is no window,
+no sky, no landscape and no opening onto a world, on Mireille Achterberg's
+precedent (§ 17) and Vaurel's, and nothing in frame asserts their air, their
+gravity or their light. What the room can say is derived from the body
+(`species-design.md`, *Cerebraun — the body behind the likeness*; the people's
+page), point by point. A body with no front has no desk that faces one way and
+no chair, so the drafting surface is a low broad island standing free in the
+room, approached from any side, floor all round it and nothing behind it but
+the room. A body that sees from many small eyes along limbs that work at a
+human's knee height lives in the lowest band of a room, so everything the room
+has sits low and the stone above that band is blank. A body that holds by
+wrapping and passes wide and low makes its openings wide and low, the shape of
+a body wider than tall. And a room used for long by such bodies carries its
+wear low: the floor worn smooth in a broad band where bodies pass, the wall's
+lowest band rubbed faintly darker and smoother where limbs have brushed it
+over years, the stone above untouched; that wear is what says, without a human
+in frame, that nothing here was made to a human's scale. Of a piece with
+Vaurel's room (§ 33, `vaurel-2.jpg`: *a plain stone room with a wide low dark
+doorway*), since the two are rooms of one people, and not the same room
+re-lit: Vaurel's is warm pale stone under one overhead slot with the doorway
+square behind a whole body; this is cooler pale-grey stone lit low from one
+side, the island free-standing, the worn bands the record of use, and the one
+wide low dark opening in full behind and to one side of the body, not square
+behind it, its top not much above the top of the body, which is the scale. Not
+the Halyx Relay Station, which is Sohrel's and Tavesh's. **The century's
+sign** (*Conventions*, 7 October: one thing in the frame that says the
+century, in the record's idiom): the sealed slab, a filing that goes by data
+exchange and not by paper carried in one sealed dark slab with no screen, on
+an island of composite with fine honest seams. A stone room with low openings
+would otherwise read as old, and the round-1 ground (*nothing made in frame
+but the surface and the slab*, the audit's (A)) no longer holds once the room
+is made. The Hegemony's seal is a teal hexagon on the emblem card and nowhere
+else, so *hexagon, seal, emblem* are negated by name as § 33 did, and no mark
+of office is shown (the body sheet: the pick waits for a page that needs it;
+this one does not).
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his to
+overrule, and none written to the page): **the resting tone a deep muted
+umber-brown**, one tone, a fourth beside Sohrel's slate-violet, Tavesh's
+grey-olive and Vaurel's sand-grey, since `civilian-dress.md` open item 3
+(ruled A) makes the tone individual and ties it to nothing, and a warm skin in
+a neutral room is the Ulessa lesson against a drab frame; the three filed
+tones negated by name; **the body about Sohrel's bulk, slumped on its lower
+tier with its weight showing**, the central body sagging and spread so that
+its outline is uneven everywhere and its mass reads as wider than tall without
+ever being a disc, a dome or a cushion, the body barely seen as a shape at all
+beneath the limbs folded over and against it, which is how all three filed
+frames read before any geometry is read; **the skin deeply creased and
+folded**, as in all three filed frames and as the body sheet's resting form
+gives it: loose folds across the slumped mass, deep creases at every root and
+every bend and wherever a limb curls or crosses another, the fine raised grain
+between them; along a limb the folds run where it bends and curls and never as
+even rings around a straight tube, since a straight tube ringed along its
+length is a trunk (round 1) and a smooth even tube is a render (round 2);
+*skin* rather than *hide* throughout, a hide being an elephant's; **the limbs
+folded and curled against the body**, the lower four tucked under and spread a
+little by the weight, the upper four close in and overlapping where they
+cross, three of them doing three different things close against the body and
+the island and never out in the open on their own (the review: Essaran's
+rounds spread them apart, each a separate tube, which is the stool and the
+spread-limbed lizard): one wrapped once over the island's near edge and
+holding by the wrap, one bent above the slab with its blunt tip held still a
+span above it, the moment between the second part and the third, one curled
+along the top of the body touching nothing, and the fourth draped down the far
+side out of the light; none laid flat along the surface and none side by side;
+**the slab** a single flat sealed slab of matte dark-grey composite about a
+span long and a little thicker than a coin, flush-edged, no screen, no glass,
+no light, nothing on it, the only object on the surface; **the surface** a low
+broad bare island of matte pale composite with fine honest seams, its top at
+about the height of the top of the body, shaped to the body and standing free
+in the room, no recess, approached from any side, floor all round it; **the
+room** plain, kept and still, cool pale-grey stone, the wall meeting the floor
+in rounded coving, the floor the same stone worn smooth and faintly darker in
+a broad band where bodies pass, the wall's lowest band rubbed smoother and
+faintly darker up to about the height of the top of the body and the stone
+above it blank, one wide low dark opening in full behind and to one side of
+the body, much wider than tall, its top not much above the top of the body, no
+window, no door leaf, nothing on the walls, no fitting, no chair, nothing
+scaled to a human; **the light** one hard light from off-frame to one side and
+low, at about the height of the top of the body, since a room lived in by eyes
+along low limbs is lit where they see, so the folds and the grain of the skin
+are raked, the shadows of the raised limb and of the body run long across the
+island and the floor, the far side of the body falls into deep shadow and
+nothing in frame shows where the light comes from (the `vaurel-2` finding:
+soft light from everywhere made a model), the room itself neutral and not
+warm; **the camera** a moderate lens at a middle distance, held at about the
+height of the top of the body and never above it, three-quarter on from the
+island's side, the whole body in frame with the floor before it, the island
+beside it and the opening behind, in deep focus so that the body, the island,
+the worn floor and the opening are all sharp and read as a full-size room and
+never a miniature (the critic's repairs for a *headless torso* and a
+*miniature diorama* together: a body wider than tall seen three-quarter from
+mid height, never low and side-on, and deep focus with a made thing at a known
+height; round 1's camera was the low view that made a torso and round 2's the
+high view that made a pouf); **natural full colour and normal exposure**, the
+umber of the skin the one colour against the pale composite, with *grey*,
+*muted*, *drab* and *under-exposed* negated; **the only being in frame**, no
+second Cerebraun, no human, no hand, no boot, no instrument bank. **The
+pronoun is kept out of the prompt**: the page renders Essaran as *they*, nine
+centres and one person, and a generator reads *they* as a plural and draws a
+second figure, so the prompt uses the name and *the body* throughout, as the
+people's page does when it speaks of the body.
+
+**Told apart from §§ 13, 14 and 33** under the identity rule: umber against
+slate-violet, grey-olive and sand-grey; a free-standing island with one flat
+sealed slab against a bare desk at night, an instrument housing with four
+limbs on it and a fist-sized capsule with a limb raised over it; one hard low
+side light raking the folds against Sohrel's dim night slot, Tavesh's even
+shift light and Vaurel's overhead slot; cool pale-grey stone worn low with a
+wide low opening against the Halyx Relay Station's seamless composite and its
+narrow human-height doorways, and against Vaurel's warm stone with its doorway
+square behind the body; three limbs doing three different things close in
+against Sohrel's two along a desk, Tavesh's four at work on a housing and
+Vaurel's one raised over a capsule; no patch anywhere against Sohrel's warmer
+patch. The whole body at a middle distance is now shared with all three by
+design, since it is the only framing this people has passed on, and the
+identity rule is met by the room, the tone, the island, the slab and the
+light, not by the crop. A variation that puts the body at a desk at night in
+slate-violet, on an instrument housing in grey-olive, over a capsule in
+Vaurel's warm room, or re-lights any filed frame fails the identity rule
+before the body is read.
+
+**If this round fails** at the first or second rung, the body has then failed
+on the framing that passed three times, and the choice to put to Dermot is the
+artist's impression (painted or technical, `-Finish 0`, an alt that says so)
+beside a body study; not a third route through the blockout, which on this
+people answers structure, and this people's trouble is surface. A near miss on
+one or two lines earns the two further rounds of 29 October. Until then
+nothing is filed, the page stays bare, and every round is recorded here and in
+`image-prompts.md`.
+
+- **`essaran.jpg`** — Cerebraun, officer of the Prime Ganglion's office, Cerebraun Hegemony, drafting officer of *What the Limbs Already Were*; *this filing has been rendered on the first channel only, and its evenness is not to be taken for the whole of it.*
+  References: `src/images/characters/sohrel.jpg`
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Essaran, a Cerebraun officer of the Cerebraun Hegemony's Prime Ganglion's office, a being from another world and not an Earth animal of any kind, drafting at a low broad bare island surface that stands free in a plain windowless room of pale-grey stone built by and for Cerebraun bodies, the whole body in frame at a middle distance, resting on the floor beside the island. The reference image shows another Cerebraun, Sohrel: take from it only the species' body plan, the soft headless boneless body with no front, slumped under its own weight with its limbs folded and curled against it, the limbs thick soft tubes ending in blunt rounded tips with no fingers, the small dark eyes set along the limbs and the dry matte deeply creased skin, and nothing else, not its colour, not its size, not its pose, not its desk, not its night lighting and not its room; this is a different person of the same people. The body is soft and boneless, about the bulk of a seated adult human, low and broad, with an upper side and an underside and no front, the same from any side: no head anywhere, no neck, no face, no mouth, no pair of large eyes, no trunk, no snout, only a low central body from which eight limbs emerge in two tiers of four. The central body sags onto its lower limbs and spreads under its own weight, its mass wider than it is tall, its outline uneven everywhere and never a clean dome, disc or cushion, the body barely seen as a shape at all beneath the limbs folded over and against it. The lower four limbs are short, broad and load-bearing, folded and tucked under the body and spread a little by its weight, the body resting on them on the stone floor close beside the island; the upper four are longer and freer, the working limbs, thick soft boneless tubes of slightly unequal girth with no joints, no suckers, no hooks and no narrowing to a fine point, their inner surfaces the same skin as the rest, each leaving the body through a broad, deeply creased root in one continuous skin, plainly part of the body and never resting on it; every limb ends blunt, closed and plain in the same skin, rounded, with no node, no swelling, no pad, no fingers and no claw. The upper limbs stay close in, folded and curled against the body and overlapping where they cross, none spread out alone into the room and none laid flat along the surface: one is wrapped once over the near edge of the island and holds it by the wrap; one is bent up above a single flat sealed slab that lies on the island, its blunt tip held still a span above the slab, the posture of a part of an answer not yet given; one is curled along the top of the body and touches nothing; the fourth is draped down the far side of the body out of the light. Along each limb, at intervals, sit small dark matte eyes flush with the skin, several to a limb, each no larger than a fingertip, none in pairs, easy to miss at first glance, so that the body sees from its limbs and has no eyes to turn toward the camera. The whole skin is dry, matte and finely grained like living tissue and nothing wet, creased and folded everywhere the body is not held taut: loose folds across the slumped mass, deep creases at every root and every bend and wherever a limb curls or crosses another, the fine raised grain between them, dust-dry under the light, never smooth, never even, and never ringed like a trunk along a straight limb; one quiet uniform deep muted umber-brown across the entire body with no pattern, no patch, no second colour and no glow. The slab is the only object on the island: a flat sealed slab of matte dark-grey composite about a span long and a little thicker than a coin, flush-edged, with no screen, no glass, no light and nothing written or marked on it. The island is low, broad and bare, its top at about the height of the top of the body, of matte pale composite with fine honest seams, shaped to the body, with no screen, no glass and no recess, standing free with floor all round it and nothing behind it but the room. The room is built for a body that lives low: everything it has sits in its lowest band and the stone above is blank. The floor is the same pale-grey stone, dry, worn smooth and faintly darker in a broad band where bodies pass; the wall meets the floor in rounded coving, and its lowest band, up to about the height of the top of the body, is rubbed smoother and faintly darker where limbs have brushed it over years, the stone above untouched; behind and to one side of the body, in full and sharp, one wide low opening, dark within, much wider than it is tall, its top not much above the top of the body, so that it gives the size of the body; no window, no door, nothing on the walls, no fitting, no chair, no desk facing one way, nothing scaled to a human. One hard light from off-frame to one side and low, at about the height of the top of the body: the folds and the grain of the skin raked by it, the raised limb casting a long crisp shadow across the island and the slab, the body casting its shadow long across the floor, the far side of the body falling into deep shadow, nothing in frame showing where the light comes from; the room neutral in colour and not warm. Quiet, exact, a filing between its second part and its third. Natural, full, true-to-life colour and normal exposure: the umber of the skin the one colour in the frame against the pale-grey stone, the pale composite and the dark slab. Photographed, not rendered: real dry skin with grain, folds, creases and small unevenness, stone with its wear, composite with its seams and small honest marks of use; a moderate lens at a middle distance, held at about the height of the top of the body and never above it, three-quarter on from the island's side, the whole body, the island, the worn floor and the opening all in deep focus and sharp, so that it reads as a real full-size room and never a miniature, slight softness toward the corners, fine grain, the small untidy imperfections a real photograph keeps. Negative: octopus, squid, cuttlefish, cephalopod, tentacles, tentacles with suckers, suckers, beak, siphon, mantle, fins, ink, kraken, Cthulhu, sea creature, sea monster, alien octopus, wet skin, slime, gloss, glistening, water, tank, aquarium, underwater, a puddle, a wet floor; elephant, elephant hide, trunk, a wrinkled trunk, ringed creases along a straight limb, tusks, snout, ears, a worm, a slug, a snake, a sausage, a lizard, a spider, a crab; humanoid, human figure, human silhouette, person, face, head, neck, paired eyes, two large eyes, mouth, arms, legs, hands, fingers, fingertips, knuckles, nails, a fist, a human torso, a human back or shoulders, hips, human skin, a reclining figure, a crouching figure, a kneeling figure, a crawling figure, limbs lying side by side like fingers, a hand on a table; a second Cerebraun, a second figure, a group, a clerk, a human in frame, a hand, a boot; glowing skin, bioluminescence, light-up patterns, neon, stripes, spots, a patch of colour, a colour shift, iridescence, slate-violet skin, violet skin, olive skin, grey-olive skin, sand-grey skin, grey skin, node or bulb at the tip of a limb, a pink tip, a dark tip, a swollen tip; clothing, robe, harness, strap, badge, sash, jewellery, an emblem, a seal, a hexagon, a stamp, a mark of office; screens, monitors, displays, a tablet, a lit slab, a glowing slab, a console, keyboard, dials, gauges, holograms, a desk lamp, a lamp in frame, a lit fitting, an office chair, a chair, a stool, a bench, a human-height desk, a shelf, a ledge, a handrail, a step, stairs, cables, wires, pipework, paper, a page, a sheet, a document, a scroll, a book, a folder, a pen, a stylus, a slate, a quill, ink pot, a seal press, a capsule, a jar, glassware; a window, a viewport, a sky, stars, a planet, a landscape, daylight through the opening, a lit room or corridor seen through the opening, a tall doorway, a narrow doorway, a door leaf, a hinge, a handle, an arch; a tunnel, a cave, a sewer, a dungeon, a crypt, a temple, a ruin, carved stone, brick, mortar, rubble, moss, damp; readable text, lettering, numerals, labels, signage, glyphs or written characters of any script anywhere in frame; weapons; a close crop, a crop of part of the body, the body's outline leaving the frame, a view from above, a high camera looking down, a top-down view, shallow depth of field, tilt-shift, a distant wide shot with the body small in frame, a whole body flat side-on, a figure at a desk at night; a smooth surface, smooth skin, smooth even tubes, a clean dome, a disc, a lens shape, a cushion, a pouf, a footstool, an ottoman, a beanbag, upholstery, leather furniture, stitched seams, stool legs; warm orange room, teal and orange grade, grey, monochrome, desaturated, muted, drab, sepia, under-exposed; flat studio backdrop, gradient background, glamour lighting, posed to camera. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, creature design, concept art, clay or plasticine sculpture, a model, a figurine, a miniature, a diorama, plush toy, rubber suit, plastic sheen, airbrushed, over-smooth surfaces, a smooth render surface, waxy skin, glossy stock photograph. Landscape orientation.
+  - **Attention is the slab.** A body with no front and no paired eyes has no gaze to turn off-frame; the 28 July guardrail is met by the work, one limb over the edge, one bent over the slab and one along the body, nothing turned to the lens.
+  - **The whole body at a middle distance.** The frame's first rule since round 3, and the framing all three filed frames of this people passed on: the body resting on its lower tier beside the island, its outline and every root in view, the camera at about the height of the body's top and never above it, deep focus, the opening in full. The close crop failed twice (round 1 a back with trunks, round 2 a pouf) and is negated by name; a variation that crops to part of the body, loses the lower tier or the outline, or looks down on the body from above fails at the first rung before the body is read (the review's attractor: a close crop of a headless body returns a back with trunks, whatever the limbs say).
+  - **The weight and the folds.** The body sheet's resting form, ruled 31 October: the central body sags and spreads, its outline uneven, the skin in loose folds and deep creases at every root and bend and across the slumped mass, as in all three filed frames. A variation with a clean dome or disc on even stubs fails as furniture (round 2), and a smooth even tube fails as a render; the review's second attractor is why the blockout render is not sent this time and the Sohrel frame is: a smooth surface sent to be edited comes back a smooth surface in colour, and the filed frame carries the folds.
+  - **Three limbs, three things, close in.** One wrapped over the island's near edge, one bent above the slab, one curled along the top of the body, the fourth draped down the far side, all folded and curled against the body and overlapping where they cross, never spread apart in the open as separate tubes (the review: spread limbs are the stool and the spread-limbed lizard). A variation that lays two or more limbs along the surface fails as *fingers on a slab*, a limb laid flat with a widened tip fails as a hand, and a root that sits on the body fails as a tube laid on the back (the `vaurel-2` round-3 lesson). The folds run where a limb bends and curls; even rings around a straight limb make a trunk (round 1).
+  - **The tips.** Every tip blunt, closed, plain and the skin's own colour. A swelling, a node, a pink or dark tip or a narrowing to a point fails the Earth-animal test first (the 24 and 26 October Vaurel rounds).
+  - **The display stays withheld.** The page says the exchange did not carry it, so the frame does not either: one tone, no patch, no shift, no glow. A patch here would not be Sohrel's chapter moment; it would be a claim the page refuses to make.
+  - **A unique face.** Sohrel's frame is a slate-violet body at a desk at night with a warmer patch beneath it; Tavesh's a smaller grey-olive body at an instrument housing with four limbs working in even light; Vaurel's a larger sand-grey body held up on its lower limbs over a capsule in a warm stone room under one overhead slot. This is umber, slumped beside a free-standing island with one flat slab, raked from low and to the side in a cool stone room with a wide low opening in full. The whole body at a middle distance is shared with all three by design; the three filed tones and the capsule are negated by name.
+  - **The room is Cerebraun-made, windowless and on no world.** A low free-standing island, a floor and a wall band worn low by use, one wide low dark opening in full, and blank stone above; everything the room has sits in the band a low body lives in. A window, a sky, a landscape, daylight or a lit space seen through the opening asserts a world and its air and fails; a chair, a human-height desk, a tall or narrow doorway, a shelf, a handrail or a step asserts a human and fails; a room that reads as a cave, a crypt, a tunnel or a temple fails the century and the tone rule together. The century's sign is the sealed slab on its seamed composite island, in the *Conventions* idiom. The room is of a piece with Vaurel's (§ 33) and is not Vaurel's room re-lit: cooler stone, light from low and to one side, the island free-standing and the opening behind and to one side rather than square behind the body.
+  - **The seal is not in frame.** The Hegemony's seal is the emblem card's teal hexagon and nothing on a page; a hexagon, a stamp, a seal press or any emblem fails the century and the lettering rule together.
+  - **The filter.** No word here reads as harm out of context: *wrapped once over*, *held still a span above*, *curled along*, *draped down*; *pressed*, *strike* and *hollow* are kept out of the positive text. If a request is refused, reword the slab's description first (*sealed slab* is the likeliest trip), then shorten, one change a round, and record which passed.
+  - **Triage:** first the Earth animal, the hybrid and the furniture (a head, a pair of eyes, suckers, a wet gloss, a trunk or a limb ringed like one, a snout, a swelling at a tip, a human hand or torso, limbs side by side like fingers, or a pouf, a footstool, a cushion or a clean disc on stubs fails on sight); then the worn thing and the emblem (any strap, badge, hexagon, seal or lit, lettered or marked object fails); then the second figure (a hand, a boot, a human, a second Cerebraun fails); then identity against `sohrel.jpg`, `tavesh.jpg` and `vaurel-2.jpg` (their tone, a desk at night, an instrument housing, a capsule, or Vaurel's warm stone room with its doorway square behind the body fails; the whole body at a middle distance is shared by design and does not); then the place and the century (a window, daylight or a lit space through the opening, a tall or narrow doorway, a chair, a shelf, a handrail, a screen, a lamp, paper, a stylus or any lettering fails, and a room that reads as a cave, a crypt or a tunnel fails); then the display (any patch, shift or glow fails); then the photograph test (clay, render, model, toy, smooth even tubes, a smooth surface, a high camera or a miniature's depth of field fails).
+  - **Proposed alt** (to be corrected to the filed frame): *Essaran, a Cerebraun, resting beside a low pale bare island surface in a plain low room of pale-grey stone, a wide low dark opening behind: a soft, headless, deep umber-brown body, wider than tall, slumped under its own weight on four short folded lower limbs, its skin deeply creased and folded, the four thick upper limbs curled close against it, one wrapped over the island's near edge, one bent with its blunt tip held still above a single flat dark sealed slab, one curled along the body, small dark eyes set along the limbs, the folds raked by one hard low light from the side.*
+  - **Written 31 October 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only essaran` (the entry carries the filed Sohrel frame as a body reference, so the script sends it; the round-2 blockout render is not sent, since its smooth surface is content); four variations in the round, judged cropped at full size and as thumbnails in the triage order above. This is round 3, one more photographic round under the review's route; a near miss on one or two lines earns the two further rounds of 29 October, each changing one or two named things, and nothing more. If every variation comes back as a render, run the next round without the reference before anything else is changed. File through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/essaran.md` from the filed frame and replace the page's *No portrait is on file, and no prompt is written for one* with the record of the filing; add the portrait's row under `cerebraun` in `scripts/extract-peoples.js` as PR #1420 did; update the *Essaran's portrait* line under *The Cerebraun history, Essaran* in `open-questions.md` from *No prompt is written* to the prompt's section and then to *filed*; land it all as one PR under `pr-landing`. If the round fails at the first or second rung, record it here and in `image-prompts.md`, leave the page bare, and put to Dermot the artist's impression (painted or technical, `-Finish 0`, an alt that says so) beside a body study, as choices; not the blockout, which on this people answers structure, and the trouble is surface.
+  - **Round 1, 31 October 2026:** four variations, all held. Text-to-image on the close frame read as elephant trunks with finger-like tips, over a hunched torso that reads as a headless body (the ladder's first two rungs). Round two is the Vaurel blockout route this entry already names.
+  - **Round 2 revision, 31 October 2026** (Fable, at Dermot's *"Native habitat backdrop for Cerebraun"* and his choice of *"A"*, a Cerebraun-made interior with no world invented): the setting changes and the body does not. Round 1's room was a bare pale wall and a surface, nothing made but the slab; the room is now the office's own, derived from the body and nothing else, since the homeworld is unnamed, no Cerebraun biosphere exists and the record has not established their air: a low island surface standing free with floor all round it, because a body with no front has no desk that faces one way and no chair; a floor and a wall band worn smooth and faintly darker low down where bodies pass and limbs brush, with blank stone above, because the room is lived in at limb height; the lower corner of one wide low dark opening soft at the frame's far side, the shape of a body wider than tall and the frame's scale; and the light low and from one side, at the height the eyes along the limbs see from, with nothing in frame to show its source. Of a piece with Vaurel's stone room and its wide low doorway (§ 33), and told from it by cooler stone, low side light, the free-standing island and the opening at the frame's edge. The century's sign is now stated, since a made stone room needs one: the sealed slab on its seamed composite island, in the *Conventions* idiom. The round-1 negatives *a doorway, a corridor* are withdrawn and replaced by what a doorway must not be (tall, leafed, hinged, lit beyond, an arch) and by the cave, crypt, tunnel and temple the generator reaches for in bare stone. Two changes aimed at round 1's failures, under the critic's repair table: the camera rises to a little above the body's top and goes three-quarter on, with the body said *much wider than it is tall* and its flanks leaving the frame at both edges (the repair for a *headless torso*: never low and side-on); and the three limbs now leave the body from three named places and the skin is smooth along a limb's length with its folds only at the roots, *skin* rather than *hide* throughout, with *elephant hide*, *a wrinkled trunk* and *ringed creases along a limb* negated (the trunk with finger-like tips). The room strengthens the blockout recommendation rather than changing it: round 1's failures were structural, the table's repair for both is the blockout, and the new room is exactly the kind of geometry a blockout holds and words do not (the island's height against the body, the opening's proportion, the worn bands, the low hard light), with `vaurel-2.py` already carrying the stone, the slab, the doorway and the hard slot. The pose, room and crop the script needs are in the Desktop step above; the script is not written here.
+  - **Round 2, 31 October 2026: stopped.** The Vaurel route: `scripts/blockouts/essaran.py`, adapted from `vaurel-2.py` and rendered three times before the edit. Its first two renders read as a reclining figure (pale skin, low camera) and then as a crawling figure with a neck (a limb rising from the top of the disc). The third, with the disc wider and flatter and the raised limb moved to a flank, held. Gemini then made four variations from that render. All four kept the geometry and lost the people: a wide flat brown disc on short limbs reads at a glance as a leather pouf or footstool on legs, and as a smooth render, not a photograph (the ladder's first and third rungs). Two rounds have failed at the body's silhouette, so per the Desktop step the page stays bare and the next step is a review of the body design under `people-body-design`, with the filed frames saying whether the body fails or only this frame does. An artist's impression is one of the options to put to Dermot, never chosen here.
+  - **Round 3 re-brief, 31 October 2026** (Fable, at Dermot's *"Body design"* and his choice 1; the review's recommended route): the frame changes and the body, the room and the readings that settled under his *"A"* do not. The review under `people-body-design` (`species-design.md`, *Review, 31 October 2026 (Essaran's two rounds)*) found that the body holds and both rounds failed for one cause, the exposed central body: the close crop of round 1 removed the lower tier, the roots and the outline and left a mound with trunks, and the blockout of round 2 drew the body as a clean disc on even stubs with a smooth skin, which is a pouf. Where the three filed frames hold is a whole body at a middle distance, slumped on its lower tier with the limbs folded against it and the skin deeply creased, and his choice 1 wrote that resting form into the body sheet's point 5. So the 24 October close crop is withdrawn for this people and negated by name, and the frame goes to the Sohrel and Tavesh shape: the whole body at a middle distance resting beside the island with its weight showing; the limbs folded and curled against the body, three doing three things close in (over the island's edge, above the slab, along the body) and the fourth draped down the far side, never spread apart as separate tubes; the camera at about the height of the body's top and never above it, in deep focus; the wide low opening in full as the one thing at a known height; the skin creased and folded as in all three filed frames, the round-2 readings *creases few* and *smooth along a limb* withdrawn, since the review found those folds are the posture of a boneless body at rest on this people and the one surface the generator has never turned into furniture; and the body reference is the filed Sohrel frame, sent as Tavesh's prompt sent it, in place of the blockout render, whose smooth surface came back as a smooth surface. Kept: the office's own room, the free-standing island, the sealed slab, the umber tone, the first channel only, the cool stone with its worn bands, the low side light, the tips, the withheld display and the pronoun rule. The review's two attractor lines join the negatives (a close crop, a view from above; a smooth surface, the furniture). The next step if this round fails at the first or second rung is the artist's impression beside a body study, put to him as choices, as the Desktop step now says.
+  - **Essaran's round 3, filed 31 October 2026** (Opus, desktop; four variations, finished at strength 1, Dermot's *"As recommended"* on a sheet with the filed Sohrel frame first): variation 3. All four read as a creased heap of one boneless body, with its limbs folded over the island and the slab, in the Cerebraun-made room. No trunks, torso or pouf: the first five rungs passed, as no earlier round did. Flaw passed and named: the pose is very close to Sohrel's filed frame, with the raised limb, the limb along the surface and the limb trailing beneath. Room, tone and light tell the two apart, and the body reference is what carried the pose across. Variation 3 was chosen because its raised limb is the most its own.
+  - **Dermot on the likeness, the same evening**, verbatim: *"A Krenyi would see the difference in appearance between Essaran and Sohrel, even if not immediately obvious to a casual human observer."* So the closeness of pose passed at filing stands. The two are different people. Their difference is the kind a Krenyi's eye reads at once and a human's may miss, and the identity rule's *one face per character* is met at that grain. It is his reading of this pair, not a general licence: the next Cerebraun frame is still told apart by pose, room, tone and light as well.
+
+### 48. Missing portraits — Inner Turn, the first Spiralite the record names, keeper of the inner turn of a habitat on Corryn Prime (written 31 October 2026, Fable, at Dermot's direction; generation waits on the desktop)
+
+`src/characters/inner-turn.md` landed on 27 October 2026 with the Spiralite
+line of *Histories in their own voices*, `src/codex/beside-the-ringing.md`:
+a Spiralite of Corryn Prime who keeps the innermost turn of a spiral habitat
+tuned to the Carillon, by the account's own word, and who told the history
+of the Spiralites in pulse beside the Carillon's ringing, addressed to
+nobody outside the bands, where the system's own listeners recorded it. The
+page said *the people have no body sheet in the design notes, and a
+portrait is owed from one*; the body sheet landed the same day as this entry
+(`species-design.md`, *Spiralites — three kinds of one people, from Corryn
+Prime*, PR #1607) and Dermot ruled its three choices that evening: the
+Spiralites are **three kin lineages** of one people, the light is **one
+blue-green hue** across three body tints, and **Inner Turn is of the walking
+kind**. So the page is owed a photograph under the 7 October rule, the first
+of this people, and a prompt where a person's presence carries the frame is
+Fable's (`CLAUDE.md`, *Which model does which work*). The two-image study
+sheet the body sheet owed was run first, for the walking kind only (the
+sheet's result is recorded under *Ruled 31 October 2026* in the body sheet):
+the arch held as an arch, the nearest Earth reading was a bent worm, and
+both frames failed on the render and the limb tips, which this prompt is
+written against. Same form as §§ 45 and 47: a documentary photograph taken
+inside the world by a 29th-century camera, available light, **16:9
+landscape** at 1200×675 through `import-image.ps1 -MaxEdge 1200` at finish
+strength 1; at work, never posed, the 28 July guardrails met by the work,
+the modesty bar met by the body (nothing is worn; `civilian-dress.md` holds
+nothing for the Spiralites and nothing is invented). No image is generated
+by this entry; the page carries no `image:` until the desktop step runs.
+**Nothing in this frame needs a body decision**: the body is the ruled
+walking kind point for point, and no new organ, limb, covering or mark is
+asked for. The body is Dermot's, and a failed roll of it is a prompt to
+revise, never a reason to change it or to go abstract.
+
+**The frame is the keeping, and the keeping is standing still.** The page's
+one fact about Inner Turn's work is that the inner turn is kept: *A turn goes
+out of tune ... Then it is tuned back, and the tuning takes returns, three at
+the least, because a tuning cannot be heard to have held until the ringing
+has come round and found it still so.* The body sheet gives the walking kind
+the keeping of a turn by its feet, two metres apart, which read the field
+and the ground at both ends of a baseline, so a walking one walks a turn and
+feels where it has gone out of true; and the sheet's trap rule says a limb
+laid on a surface returns a human hand, so the four limbs hang curled and
+touch nothing in a portrait. Those two lines fix the frame: Inner Turn alone
+on the trodden ground of the innermost turn, both feet planted and set wide,
+the bow still, the four limbs curled beneath the crown touching nothing, and
+the helix lit faintly for a moment near one foot, the body sheet's *brighter
+for a moment near one foot*: a pulse being made, which is the only movement
+a human would see in a Spiralite at work. It is the moment between the
+tuning and the return, the keeper listening to whether the tuning has held,
+and the prompt does not name it. Nothing is built, tuned or touched in frame,
+because **what a turn is built of is marked absent on the page** (*What the
+Record Does Not Carry*: *what a turn is built of*) and the body sheet's
+render notes say a prompt names no material: *a curved wall, close, out of
+focus*. **The ringing is not in the frame.** The Carillon is a planet in the
+sky and the turn is an interior, and the account's ringing is in the bands,
+which no camera shows; the frame carries the keeper beside it by the
+stillness and the one faint pulse, and the page's title does the rest. No
+sky, no ring, no planet, no opening onto the night, since whether a turn is
+open to the sky is unestablished and a Carillon in frame would read as the
+Spiralites' light answering it, the resemblance the body sheet's colour
+choice (A) declined.
+
+**The composition is the arch, close, with the far foot leaving the frame.**
+The 24 October rule (part of the body, close, the outline never seen) and
+the body sheet's own angle (*three-quarter from low, so the arch reads as an
+arch and both feet show*) pull in different directions on this body, because
+the arch *is* the body: the study sheet showed that the whole silhouette is
+what keeps the frame from a worm, and a close crop on one foot and a rising
+tube would be the worm. So this frame keeps the arch and gives up the
+outline: a moderate lens at about the height of the crown, three-quarter on
+and a little closer than the study, so that the near foot, the near rise of
+the bow, the crown with its band and all four curled limbs are in frame and
+sharp, and the far side of the bow comes down soft to a far foot cut by the
+frame's edge, the body's whole outline never closed. The curved wall of the
+inner turn passes close behind, out of focus, curving tightly (the account:
+*each turn in is tighter*), and names no material; the trodden ground and
+the wall's curve give the scale, since nothing made is in frame and nothing
+is scaled to a human. **The body is the body sheet's, by structure and
+never by resemblance**: a thick bow of frosted semi-translucent tissue on
+exactly two broad soft elongated feet; exactly four short soft limbs in two
+pairs from the underside of the crown, hydrostats with no digits, each
+ending in a flattened tip folded shut like a closed bud; a band of small dark
+spots flush along the top of the crown; no head, no neck, no face, no eyes,
+no mouth, no front. **The study sheet's failures are answered where they
+started**: the tips are said closed, plain and the limb's own tissue with
+hoof, claw, fingers, nail and a split tip negated by name (both study frames
+drew hooves or fingers); the surface is dry, matte and fine-grained with
+creases where each foot spreads on the ground and the two feet of unequal
+set and girth, under one hard low light from the side, since soft light from
+everywhere made a clay tube (the `vaurel-2` finding and both study frames);
+the space is said full-size with deep focus from the near foot to the wall,
+and a seamless backdrop, a white arch, a tabletop and a miniature are negated
+(study A). **The Earth form is refused by name**, under the body sheet's
+*Traps* and its standard negative: the jellyfish, the deep-sea creature, the
+glass sculpture and the lamp (a lit translucent body is all four at once;
+what beats them is frosted, dry, matte, tinted, with surroundings in frame);
+the worm, slug, caterpillar, snake and cobra (the study's nearest reading); the
+croquet hoop, horseshoe magnet, bridge, archway and walking machine (the arch
+as a thing); and neon, glowing veins and circuitry (the helix as a drawn
+line). **The light and the colour are the world's**: Corryn's star is a
+K-type orange dwarf, the filed `planets/corryn.jpg` and Kessel's frame show
+its day warm and its flora dark coils, and the body sheet puts the walking
+kind's tint between sun and shade; so the light is low warm orange day
+entering from one side through the turn's curve, the dim of the inner turn
+elsewhere, the body carrying all the colour and the ground and wall neutral,
+and the helix faint blue-green beneath the surface, as the colour ruling
+says, brighter only for the moment near one foot. No flora in frame, since
+the turn is an interior and the coils belong to the hillside outside it.
+**The harm is not in the frame**, by the body sheet's tone line: inside the
+inner turn, where the quiet is, bodies are dim and lit briefly, and a
+portrait shows that and never the outer turns' long lit saying. **The
+century's sign** (*Conventions*, 7 October): none is possible here without
+asserting what the page withholds, and none is needed, since the subject is
+a people no camera has photographed and the audit's (A) applies as it did
+for §§ 13 and 14: nothing made in frame but the turn itself, unnamed.
+
+Readings taken for the frame (Fable's, under *Who approves whom*; each his
+to overrule, and none written to the page): **the tint honey-amber at the
+crown shading to pale olive toward the feet**, within the sheet's range for
+the walking kind, since a body that moves between sun and the turn's shade
+is tinted most where the sun reaches it; **the body at the sheet's adult
+scale**, about two metres foot to foot and a little over a metre at the
+crown, which is all the record holds, with no age read from it, since the
+page holds no age in any reckoning; **the helix lit near the foot that is
+nearer the camera**, a soft blur of blue-green a hand's breadth long beneath
+the surface and the rest of the winding barely there, since a pulse is
+*where the speaking is made* and the sheet puts it near one foot; **the
+limbs** all four curled, the near pair a little lower than the far, of
+slightly unequal length, every tip folded shut; **the feet** broad, soft,
+elongated, spread a little where they take the weight, the near foot set
+slightly askew to the far, with fine creases in the frosted tissue where it
+meets the ground; **the ground** dry, trodden, fine-grained and dark, with
+the marks of feet that have passed and nothing else on it; **the wall** a
+curved surface close behind and tightly curved, out of focus, plain, its
+material unreadable, with nothing on it, no opening, no fitting; **the
+light** one hard low warm orange light from off-frame to one side at about
+the height of the crown, the far side of the body and the wall falling into
+warm shadow, nothing in frame showing where it enters; **the camera** a
+moderate lens at crown height, three-quarter on from the near foot's side,
+the near foot and crown sharp and the far side of the bow soft, with depth
+enough that the ground and the wall read as a full-size space and never a
+tabletop; **the only being in frame**, no second Spiralite of any kind, no
+human, no hand, no boot, no instrument. **The pronoun is kept out of the
+prompt**: the record declares none for the Spiralites and the page uses the
+name throughout, so the prompt uses the name and *the body*. **Nothing is
+asserted the page and sheet do not**: no sex, no kin, no age, no office, no
+material, no turn count, no sky, no second kind, no colony, no human
+building, and nothing of how a new one is begun.
+
+**Identity**: the first portrait of this people, so nothing to be told apart
+from; the frame is told apart from the world's two filed pictures
+(`planets/corryn.jpg`, the Carillon over coiled fronds; `oriane-kessel.jpg`,
+the colony's shielding) by being an interior with no sky and no flora. A
+later Spiralite portrait of any kind is told apart from this one by kind,
+tint, place or light, and this frame's honey-amber-to-olive and its lit near
+foot are what a later entry negates.
+
+**If two rounds fail** the Earth-animal test or the photograph test, nothing
+is filed, the page stays bare, and the rounds are recorded here and in
+`image-prompts.md`; a near miss on one or two lines earns the two further
+rounds of 29 October. A failure on the silhouette after the study sheet
+passed it is a geometry question for the critic's table before it is a body
+question, and the body is not changed here in any case.
+
+- **`inner-turn.jpg`** — Spiralite, of the walking kind, Corryn Prime, keeper of the inner turn of a spiral habitat, author of *Beside the Ringing*; *the light in us is not the speaking. It is only where the speaking is made.*
+  > Seen from a standing adult human's eye height, looking a little down from about three paces away, with deep focus so the ground, the body and the wall behind it are all sharp, never a shallow-focus close-up: the body is about two metres from foot to foot and a little over a metre high, and the curved wall rising behind it is many times its height and runs out of the top of the frame, so the frame's scale is a room-sized place and never a tabletop. The four working limbs are short and curled tight up against the underside of the crown, close to the body, not hanging down, so that they read as part of the arch and never as fingers. The surface is dry, matte and frosted like weathered horn or rough sea-glass, with fine grain, small scratches and creases, never smooth, waxy, rubbery or glossy. Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer: Inner Turn, a Spiralite of Corryn Prime of the walking kind, a being from another world and not an Earth animal of any kind, standing still on the trodden dry ground of the innermost turn of a spiral habitat, keeping it, with a plain curved wall passing close behind and curving tightly, out of focus. Inner Turn's body is a low soft arch of frosted, semi-translucent tissue, a thick unevenly rounded bow like unpolished amber or sea-glass, honey-amber at the crown shading to pale olive toward the feet, about two metres from foot to foot and a little over a metre high at the crown, its surface matte, fine-grained and dry, not clear, not wet, not glossy. The bow stands on exactly two broad, soft, elongated feet set far apart on the ground, of slightly unequal girth and set a little askew to one another, each spread a little where it takes the weight, with fine creases in the frosted tissue where the foot meets the ground; the bow rises from one foot and comes down to the other with no head, no neck, no face, no eyes, no mouth and no front anywhere on it. From the underside of the crown hang exactly four short soft boneless limbs in two pairs, of slightly unequal length, each a smooth tapering hydrostat with no joints and no digits, every limb ending in a flattened tip folded shut like a closed bud, the same frosted tissue as the limb, closed, plain and rounded, with no split, no hoof, no claw, no fingers, no nail and no narrowing to a point; all four hang curled beneath the crown and touch nothing. Along the top of the crown runs a band of small dark matte spots flush with the surface, easy to miss at first glance. Inside the bow, blurred beneath the frosted surface along its whole length from foot to foot, lies one loose open winding of a few turns, and it shows as a faint blue-green inner glow, soft and dim, barely there along most of its length and brighter for a moment near the foot nearer the camera, a soft blur a hand's breadth long beneath the surface and never a drawn line. The camera is a moderate lens at about the height of the crown, three-quarter on from the near foot's side and close, so that the near foot, the near rise of the bow, the crown with its band and all four curled limbs are in frame and sharp, and the far side of the bow comes down soft to a far foot cut off by the frame's edge, the body's whole outline never closed. The ground is dry, trodden, fine-grained and dark, with the marks of feet that have passed and nothing else on it; the wall behind is a plain curved surface, tightly curved, out of focus, with nothing on it, no opening, no fitting, its material unreadable, and the ground and the wall's curve read as a real full-size space with deep focus from the near foot to the wall and never a tabletop or a miniature. One hard low warm orange light from off-frame to one side at about the height of the crown, the dim of the inner turn elsewhere: the grain of the frosted tissue raked by it, the far side of the body and the wall falling into warm shadow, nothing in frame showing where the light enters, the body carrying all the colour in the frame and the ground and wall neutral and plain. Nobody else in frame, no lamp, no glowing panel, no text; the only light that is not the day's is the body's own, faint. Quiet, exact, still. Natural, full, true-to-life colour and normal exposure: the honey and olive of the body the one colour against the dark ground and the plain wall, the blue-green a faint second beneath it. Photographed, not rendered: real dry frosted tissue with grain, small unevenness and creases at the feet, trodden ground with its marks, a moderate lens close, slight softness toward the corners, fine grain, the small untidy imperfections a real photograph keeps. Negative: a banana, a worm, an inchworm, a caterpillar, a rubber toy, a squeaky toy, a vinyl figure, a seal, a dog, a horse's head, a snout, a face, udders, teats, fingers hanging, a hand, a miniature, a tabletop, tilt-shift, shallow depth of field across the scene, a small creature, jellyfish, deep-sea creature, sea creature, glass sculpture, crystal, ice, resin, lamp, lantern, candle, neon, glowing veins, circuitry, hologram, ghost, spirit; worm, slug, caterpillar, leech, snake, cobra, spring, slinky, snail, ammonite, galaxy; horseshoe magnet, croquet hoop, bridge, archway, arch of stone, handle, walking machine, robot, tripod, metal, rivets, panels; elephant, trunk, hoof, hooves, claw, claws, talons, fingers, fingertips, nails, a split tip, a forked tip, human, humanoid, person, face, head, neck, eyes, mouth, teeth, hands, arms, legs, tentacles with suckers, octopus, squid, insect, spider, crab, hive, swarm; a second Spiralite, a second figure, a column, a disc, a human in frame, a hand, a boot, an instrument; luminous forest, glowing plants, plants, fronds, coils of vegetation, bioluminescent spots in rows, glowing eyes, lit fittings, lamps, screens, cables, readable text, lettering, numerals, glyphs or written characters of any script anywhere in frame; a window, a sky, stars, a planet, rings, a ringed planet, an opening onto the night, a doorway, carved stone, brick, mortar, moss, damp, water, a puddle, a wet floor; a seamless backdrop, a white backdrop, a white arch, a studio, a tabletop, a diorama, tilt-shift, a black void, a dark background; grey, monochrome, desaturated, muted, drab, under-exposed, orange all over, teal and orange grade; glamour lighting, posed to camera. Render negatives: 3D render, CGI, octane render, video-game render, animated film still, creature design, concept art, digital painting, clay or plasticine sculpture, a model, a figurine, a miniature, toy, rubber, plastic sheen, airbrushed, over-smooth surfaces, smooth uniform tubes, waxy, glossy stock photograph. Landscape orientation.
+  - **Attention is the ground.** A body with no face has no gaze to turn off-frame; the 28 July guardrail is met by the work, two feet planted and still, four limbs curled, one faint pulse near a foot, nothing turned to the lens.
+  - **The arch, close, the outline never closed.** The near foot, the near rise, the crown and all four limbs in frame; the far foot cut by the frame's edge. A variation that closes the whole outline at a middle distance is the study sheet again and fails the composition rule; a variation that crops to one foot and a rising tube is the worm and fails the Earth-animal test.
+  - **Two feet, four limbs, every tip shut.** Exactly two feet on the ground and exactly four limbs beneath the crown, in pairs, curled, touching nothing. A tip that splits, hoofs, fingers or narrows to a point fails on sight (both study frames); a limb laid on the ground or against the wall fails as a hand; a fifth limb, a third foot or a limb that reaches the ground fails the count.
+  - **The helix is a blur, lit once.** A faint blue-green blur beneath frosted tissue, brighter for a moment near the near foot and barely there elsewhere. A drawn line, a vein, a circuit, a glow along the whole length or a light that reaches the ground fails as neon and as the outer turns' lit saying, which the tone line keeps out of a portrait.
+  - **The surface is frosted, dry and creased at the feet.** Matte, fine-grained, with grain raked by one hard low light and creases where the feet spread. A waxy or glassy surface, an even tube, soft light from everywhere, a wet gloss or a visible clear interior fails the photograph test (both study frames) or the jellyfish test.
+  - **The place is an interior with no material and no sky.** Trodden ground and a plain curved wall, close and tightly curved, out of focus; nothing on the wall, no opening, no fitting, no plant. A sky, a planet, rings, a doorway, carved or built stone, a material the eye can name, or the coiled flora of the hillside fails, because each asserts something the page marks absent or the body sheet declines. A seamless backdrop, a white arch, a tabletop or a miniature's depth of field fails (study A).
+  - **The filter.** No word here reads as harm out of context: *folded shut*, *spread a little where it takes the weight*, *curled*; *pressed*, *strike*, *hollow* and *cut* are kept out of the positive text except *cut off by the frame's edge*, which is the likeliest trip and is reworded first (*the far foot leaving the frame*) if a request is refused, then the length, one change a round, recording which passed.
+  - **Triage:** first the Earth animal and the hybrid (a worm, slug, snake or caterpillar bent into a loop, a jellyfish or glass body, a hoof, a claw, fingers, a face, a head, a human anywhere fails on sight); then the worn thing and the lit thing (nothing is worn; any lamp, lit fitting, lettering or a glow that is a drawn line fails); then the second figure (a second Spiralite of any kind, a human, a hand, a boot fails); then the counts and the tips (two feet, four limbs in pairs, every tip shut, none touching anything); then the place (a sky, a planet, rings, an opening, a doorway, a nameable material, a plant, a seamless backdrop or a tabletop fails); then the colour (grey, monochrome, orange all over, a black void, or the body not carrying the colour fails); then the photograph test (clay, render, waxy or glassy tube, soft light from everywhere, a miniature's depth of field fails).
+  - **Proposed alt** (to be corrected to the filed frame): *Inner Turn, a Spiralite of the walking kind, standing still on the dark trodden ground of a habitat's innermost turn, a plain curved wall close and soft behind: a thick low arch of frosted semi-translucent tissue, honey-amber at the crown and pale olive toward the feet, on two broad soft feet set wide, four short limbs hanging curled beneath the crown with their tips folded shut, a band of small dark spots along the top, and a faint blue-green glow blurred beneath the surface near the nearer foot, lit low from one side by warm orange light, the far foot leaving the frame.*
+  - **Written 31 October 2026** (Fable); not generated. Two study frames preceded it in the scratchpad (recorded in the body sheet) and neither is sent as a reference, since both are renders and a render reference comes back a render.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only inner-turn` (no reference image); four variations in the first round, two rounds at most, each round changing one or two named things, judged cropped at full size in the triage order above by `image-critic`. **Round one is plain text-to-image on the close arch, not the Blender route**: the study sheet showed the silhouette holds in text-to-image and its failures were surface and tips, which this prompt answers, and Dermot's word of 27 October was *"not convinced that the 3D render is helping with the images"*. If round one's near miss is the tips or the render, round two changes those lines only; if it is the silhouette (the worm), round two tries the body sheet's own angle, lower and a little further back with both feet in frame, before any blockout. If every variation comes back as a render, the second round repeats without change to the body and with the render negatives moved to the front of the negative list. File through `import-image.ps1 -MaxEdge 1200`, add `image:` and `image_alt` to `src/characters/inner-turn.md` from the filed frame and replace the page's *No portrait is on file and no prompt is written for one; the people have no body sheet in the design notes, and a portrait is owed from one* with the record of the filing (the kind is then stated on the page for the first time, as the body sheet's *Where this goes* says); add the portrait's row under `spiralites` in `scripts/extract-peoples.js` as PR #1420 did; the body sheet's *Where this goes* also owes `planets/corryn.md` its extension in the Archive's voice (the kinds and the world facts the body needs) and `verdani.md` its clarifying clause, both Opus's and not this entry's, landed together or after; land it all as one PR under `pr-landing`. If both rounds fail, record the rounds here and in `image-prompts.md`, leave the page bare, add Inner Turn to the *Waiting for Fable* portrait line in `F:\CLAUDE\TODO.md` as Opus work, and put the next step to Dermot as choices under `people-body-design` with the study frames and the rounds saying whether the body fails or only this frame does; the body is his and is not changed here, and an artist's impression is one of the options then put to him, never chosen here.
+  - **Rounds 1 and 2, 31 October 2026: stopped.** Round 1 (the prompt as written, four variations) read at thumbnail as a rubber toy or a worm bent into an arch, on a shallow-focus diorama floor (rungs 1 and 3). The four working limbs hung down like fingers or udders, and one variation grew a snout. Round 2 (Opus, a rendering revision) set the camera at a standing adult's eye height with deep focus, made the wall many times the body's height for scale, drew the limbs curled tight to the underside and gave the surface weathered horn and grain, with the readings negated by name. It moved little: the same sculpted arch, limbs still hanging as fingers or small hooves, the camera clause ignored. Two text-to-image rounds failed on the same rungs, so the cause is geometry, not wording. Options for Dermot: a Blender blockout of the walking kind; an artist's impression under the 29 October rule (apt in-world, since nobody with standing has visited Corryn and the record holds the people only in pulse recordings); or a review of how the working limbs sit at rest, under `people-body-design`.
+  - **Artist's impression, 31 October 2026** (Opus, at Dermot's *"A"*, under *When a photograph keeps failing*; the body design held in the study sheet). Gemini (`gemini-3.1-flash-image`, 2K, no reference), four variations of a survey plate and two of a close study, the plate sent as written:
+    > A natural-history reconstruction plate, painted in gouache and watercolour by a Survey Archive scientific illustrator, realistic and anatomically careful, on warm cream paper, 16:9: Inner Turn, a Spiralite of the walking kind, reconstructed from survey records, seen side-on in full like a field-guide plate. The body is one low, soft, smooth arch, about twice as long from foot to foot as it is high, standing on exactly two broad flat feet that spread and crease where they meet the ground, one at each end of the arch. There is no head and no face anywhere: the top of the arch is a smooth rounded crown, and along the crown runs one band of small dark spots. Under the crown, tucked up close to its underside and curled inward, are exactly four short, thick, rounded working limbs with plain blunt closed tips, no digits, no nails, no hooves, held tight against the body. The tissue is semi-translucent and frosted, dry and matte like sea-glass or polished horn, tinted honey-amber at the crown and fading to pale olive at the feet; inside it, faintly visible through the frosted tissue, one long fine nerve winds as an open helix the length of the arch, painted as a faint pale blue-green line. A plain ground line and soft cast shadow, plain cream paper behind, no background, no scenery. Muted natural colour, fine brushwork, visible paper grain, the restraint of a museum plate. No text, labels, numbers, scale bar or lettering; no head, eyes, mouth, snout, tail, fingers, hands, hooves, legs other than the two feet; no worm, caterpillar, banana, rainbow, horseshoe, croquet hoop, jellyfish, glowing lamp; not a cartoon, comic, anime, clip art, children's book, mascot, outline drawing, cute style, 3D render or exaggerated proportion.
+  - **Impression result.** None of the six frames is a cartoon. The four plates hold the design: the arch on two creased feet, no head, the spot band, the frosted honey-to-olive tissue and the helix. Plates 2 and 4 drew the working limbs as fists. The two close studies lost the arch and are not candidates.
+  - **Filed 31 October 2026 as an artist's impression**, plate 3, at Dermot's *"As recommended"*. It was imported with `import-image.ps1 -MaxEdge 1200 -Finish 0`, and the prompt of record is the plate prompt above, verbatim. Flaw passed and named: the four curled limbs still read a little like thumbs. Plate 1 was the other candidate.
 
 ### Intake 2026-10-10 — photorealism triage of the character portraits, and the cards that could become pictures
 

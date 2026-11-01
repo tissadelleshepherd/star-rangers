@@ -142,11 +142,19 @@ beside.
 | Cirrane | 1 (S01E00C08) | 0 |
 | Ilenne | 1 (S01E00C08) | 0 |
 | Trígrian | 0 | 0 |
+| Thavren | 1 (S01E03C04, its people in Rhuven's block; added 31 October 2026) | 0 |
+| Meridian | 4 (S03E01 C01–C04, the Halyx Relay Station; the Long Shelf by its channel) | 0 |
 
 The four worlds at one chapter are all named in the same assembly scene, so
 they are ordered as the direction listed them. Trígrian has no chapter, and it
 is kept because its page already holds the record's most complete grassland
-web and its most famous likeness.
+web and its most famous likeness. Thavren's row was added on 31 October 2026,
+when its section was written: its one chapter is set on Pelagos Minor and
+names the world by comparison, and the count is at that date.
+Meridian was added on 31 October 2026, when
+its people got a body section in `species-design.md` and the sweep found this
+file carried the world only in the closing table; its four chapters are all
+set on the relay station, and the sea is reached only by its channel.
 
 ---
 
@@ -869,6 +877,440 @@ Nothing; Trígrian's page already holds the record's most complete web.
 
 ---
 
+## Thavren
+
+Written 31 October 2026 on Fable, at Dermot's *"Yes, all four"* to handing the
+owed Thavren and Ovruhn sheets to Fable, under the 31 October rule in
+`CLAUDE.md`, *When Fable may extend canon lore on its own*. Thavren has a
+world page of its own since 24 October (`src/lore/planets/thavren.md`), which
+says it *"adds nothing"* to the people's entry and the two chorus accounts;
+this section is built from those four pages and the one chapter with an
+Ovruhn in it, and it writes nothing to any of them. The row Thavren held in
+*The rest, in one table* is retired by this section.
+
+**Where the chapter is.** `src/seasons/s01/e03/s01e03c04.md` (*The Order of
+Evacuation*) carries the record's first Ovruhn viewpoint, Rhuven's, but it is
+set on **Pelagos Minor**, not Thavren: the station on the escarpment above
+the equatorial basin. Thavren enters the chapter once, by comparison (*"On
+Thavren a crowd under a sky like that one would have been one sound, and the
+sound would have settled itself"*). So the chapter names the people and the
+world and is set on neither, and it needs nothing from Thavren's ecology: no
+meal, no creature, no season. This section exists because the world now has a
+page and a chapter that reaches for it, not because a scene is owed a web.
+
+### What the record says
+
+- *"Thavren is a heavy world under an atmosphere deep enough to be a landscape
+  in its own right. At altitude a permanent photochemical haze roofs it, and
+  no season thins the haze. It does not make the world dark. Thavren's days
+  are bright, but the light arrives scattered from everywhere, shadowless and
+  sourceless, and nothing can be seen sharply past a stone's throw."*
+  (`src/lore/planets/thavren.md`, *Air and Haze*)
+- *"The same air carries sound fast, far and precisely, and the ground carries
+  it too."* The under-song *"travels for tens of kilometres through Thavren's
+  dense air and patient bedrock."* (same)
+- *"The air also burns willingly. The Ovruhn had fire early and cheap, and
+  they heard it before they had it, since a burning thing on Thavren is heard
+  from a long way off."* (same; the chorus's account of the fire heard before
+  anyone had lit one is Mhoren's, `src/codex/the-quiet-has-no-far-side.md`,
+  *The fire, heard*, valid for its keeper)
+- *"The deep air will lift a body, and buoyant craft are almost free on
+  Thavren."* (same, *Above the Roof*)
+- *"Any other life on Thavren: no page names a Thavren creature or plant, and
+  the record's only line on the subject is that nothing alive is acoustically
+  quiet."* (same, *What the Record Does Not Hold*; the line itself is
+  `src/lore/ovruhn.md`, *Seeing With the Returned Sound*)
+- Not held, by the page's own list: the star, the system, *"its mass and
+  surface gravity beyond heavy, the length of its day and year, its moons, and
+  whether it has seas. The chemistry of the air and of the haze."*
+- The Ovruhn body the world made: *"a broad, deep-chested quadruped mass,
+  standing lower than its bulk suggests"*; *"the hide of the flanks is the
+  ear"*; eyes *"near-sighted and unhurried"*; the far sense *"fails altogether
+  where its medium does — thin air starves it"* (`src/lore/ovruhn.md`).
+- Ovruhn stand in a shelter deck's air beside humans for two nights, in a
+  shell with the hood and visor stowed (S01E03C04; `src/characters/rhuven.md`,
+  *The Uniform*). So an Ovruhn tolerates human-breathable air, at least for a
+  posting.
+
+What the record leaves unstated is the whole of the web: what Thavren's life
+lives on, what eats it, and what returns it. The table's old *owes* line was
+*the base under permanent overcast; a creature read by sound*, and both are
+answered below as far as the pages allow, and no further.
+
+### What it derives
+
+- **The air holds an oxidant at a working pressure** (derived, real
+  chemistry). Air that *burns willingly* is air with free oxidant enough to
+  sustain a flame, and a dense air with free oxidant is, on this file's own
+  first rule, the signature of light-driven producers running for a very long
+  time: no abiotic process keeps an atmosphere that oxidising. Whether the
+  oxidant is oxygen the page does not say; an Ovruhn's two nights on a human
+  shelter deck make oxygen the natural reading, and the record has not fixed
+  it (the chemistry of the air is on the page's not-held list, and stays
+  there).
+- **The energy base is starlight, taken diffuse** (derived from the oxidant
+  and the page's light). Thavren's producers live under a sky that is bright
+  and has no sun in it. Light arrives from every direction at once, so there
+  is no shadow to compete for and no direction to lean toward; a producer
+  that presents surface to the whole sky does as well as one angled to any
+  part of it. What the haze costs is intensity, not hours: the roof takes a
+  share of the light before it is scattered, so productivity per area is
+  below that of a clear-skied world at the same star, and nothing on the
+  surface ever sees the star. Real physics, applied to the page; the fraction
+  is **not established**.
+- **A second input falls from the roof** (derived, real chemistry; its size
+  not established). A photochemical haze is ultraviolet light building complex
+  molecules in an upper atmosphere, and what it builds falls. That is the base
+  Cirrane's whole web runs on. On Thavren it is a slow rain of made organic
+  matter onto a surface that already has producers of its own, so it is a
+  supplement to the base, never the base. The record says nothing of it, and
+  how much of Thavren's food comes down from the roof rather than up from the
+  ground is not established.
+- **Sound is the medium of the whole web, not only of the people** (derived
+  from *nothing alive is acoustically quiet* and from the air). On Earth most
+  of what life does to find, avoid and signal to other life it does by sight
+  and smell, with sound a third channel. On Thavren sight ends at a stone's
+  throw and sound carries for tens of kilometres through air and ground, so
+  the far channel of every Thavren animal is hearing, and every Thavren
+  animal is audible to every other within its range. Two consequences, each
+  derived: **concealment by silence is unavailable to anything alive**, since
+  the body's own working is heard, so what hides on Thavren hides by
+  stillness, by distance or by being too much trouble to take, and never by
+  being unseen; and **the sound spectrum is the world's scarce resource the
+  way daylight hours are Earth's**, so Thavren's life would partition it by
+  band and by hour as Earth's partitions the light. The Ovruhn under-song
+  sits *below most species' hearing* (`ovruhn.md`): the record's one Thavren
+  animal already keeps to a band of its own.
+- **Fire is a feature of the landscape, and the web is fire-adapted**
+  (derived from *the air burns willingly* and the fire heard before it was
+  lit). An atmosphere that burns willingly makes any accumulation of dry
+  producer a fuel load, and the chorus's oldest part is a fire nobody lit,
+  heard from far off. So natural fire exists on Thavren and recurs; and a
+  biosphere under recurrent fire is one whose producers return from the root
+  or the ground after burning, and whose dead do not lie long. Fire is one of
+  Thavren's recyclers. The ignition is **not established**: the page names
+  no weather and no lightning, and this file adds neither.
+- **Rot runs fast where fire does not reach** (derived, real ecology). A dense,
+  bright, oxidising air is a fast air for decomposition wherever it is wet
+  enough. Whether Thavren is wet, and whether it has seas, is not held; so
+  the balance between fire and rot as the world's recyclers is not
+  established, and only this is: nothing dead on Thavren stays whole for
+  long, since the two recyclers between them cover the dry ground and the
+  wet.
+- **The dense air carries bodies, and the people used it** (derived from
+  *buoyant craft are almost free*). Lift that is nearly free for a craft is
+  nearly free for a living thing of the right build, so life in the deep air
+  is cheaper on Thavren than on Earth, and the haze above is a bright,
+  shadowless, food-bearing layer with nothing to see in it and everything to
+  hear. The Ovruhn, who are heavy walkers, did not take that road themselves;
+  that something on Thavren did is a reading, not a fact, and is kept to
+  *Proposed*.
+- **What kills a large animal.** **Not established.** The page gives the
+  world as *heavy* and the people as standing *lower than its bulk suggests*,
+  which is what a heavy world does to a large walker; it gives fire heard
+  from far off; it gives no weather, no sea, no hunter and no cold. This file
+  does not supply one. On the Ilenne pattern the first ecological question is
+  the one the body answers most, and here the body has already been written
+  from the people's page: it answers the air, not a killer. The gap stays
+  marked, and a chapter that needs a death on Thavren fixes it.
+
+### Proposed
+
+Each is a reading that fits, his to overrule. Two roles and one rule; no
+creature is named, since nothing in the chapter or on any page calls for one,
+and a name proposed for its own sake is the fungus forest this file warns of.
+
+- **Sky-takers** (proposed, a role and not a species). The producers of
+  Thavren's ground: low, broad, dense stands that take light from the whole
+  sky and so have no leaf angled anywhere, no canopy and no shade beneath
+  them, standing even rather than tall because height buys nothing under a
+  light with no direction. They return from the root after a fire. If a frame
+  or a chapter ever needs Thavren's ground cover, this is what it is, and it
+  is drawn as a mat or a bank rather than as a wood.
+- **Roof-fall** (proposed, the record's second input). The slow rain of
+  organic matter the haze makes, taken where it lands by the sky-takers'
+  surfaces and by whatever grazes them. It is proposed only as a thing a
+  Thavren Ovruhn would know the smell of; nothing lives on it alone.
+- **A Thavren creature is described by its sound first** (proposed as the
+  file's rule for the world). The table's owed item was *a creature read by
+  sound*, and the reading is this: the record's account of any Thavren animal
+  gives what it sounds like, how far it is heard, which band it keeps and how
+  it goes quiet, before it gives a shape, because that is the order in which
+  the Ovruhn know it and the order in which they have told the record
+  anything. Shape comes last and small, from the near-sighted eyes. An image
+  prompt for such a creature starts from a heavy world and a low, broad mass,
+  as the people's does, and from the sound the record gives it, never from an
+  Earth plan; the species sheet's negatives (`species-design.md`, *Ovruhn*)
+  carry over whole.
+- **The air above the ground is a habitat the Ovruhn did not take**
+  (proposed, a reading of *buoyant craft are almost free*). Whether anything
+  alive floats or flies in Thavren's deep air is not held. If a chapter ever
+  looks up through the haze from Thavren's ground, the natural answer is that
+  there is something to hear up there, heard and never seen; that answer is
+  marked here as proposed and no organism is given for it.
+
+### Traps
+
+- **The fog forest.** Permanent haze, bright and wet, imports the Earth cloud
+  forest whole: mossed trunks, drip, epiphytes, a canopy lost in white. The
+  haze on Thavren is at altitude and the ground is a heavy world's; the
+  producers are low and even and have no canopy to lose.
+- **The hothouse.** A heavy world under a permanent photochemical roof with an
+  air that burns is also the recipe for Venus, and a reader who knows it will
+  reach for acid, crushing pressure and a ground nothing could stand on. The
+  Ovruhn stand on it, and stood on a human shelter deck for two nights.
+  Thavren's heaviness is a walker's problem, not a furnace.
+- **Echolocation as an Earth animal.** *Sonar* brings the bat, the dolphin
+  and the whale with it, and the first survey's three animal-words were
+  exactly this move (`ovruhn.md`, *The Thing Outsiders Get Wrong*). Any
+  Thavren animal that sounds its way is a Thavren animal, and the negative
+  for any picture of one names the bat, the dolphin and the whale beside the
+  elephant that the people's own frames keep drawing.
+- **The elephant on its savannah.** A heavy world, a low broad mass and a dry
+  burning plain assemble the African grassland without anyone asking for it.
+  Thavren has no sun in its sky, no horizon to see and no herd in sight; its
+  plain is heard, not seen, and a picture of it is mostly white.
+- **An ecology that explains the Ovruhn.** The people's page already derives
+  the body from the air and the haze and stops there. This file must not
+  supply a predator the under-song evolved to warn of, a prey the sounding
+  sense evolved to find, or a disaster the chorus evolved to remember. Each
+  would be a mechanism the page does not give and a remedy for a question the
+  page keeps open, and the 31 October rule's third test refuses both.
+- **A Thavren year.** The page keeps no reckoning the desk could convert and
+  gives no day or year; this file proposes no season, no cycle and no
+  calendar for the world's life. Thavren's life has a weather and a fire it
+  hears coming, and that is the whole of its time on record.
+
+### What a page would need
+
+Nothing yet. No chapter is set on Thavren, and the one that names it needs
+nothing from the ground. If a chapter ever stands on Thavren, the smallest
+extension is one sentence on `planets/thavren.md`'s *Air and Haze*, that the
+world's life is heard before it is seen as everything on Thavren is, and one
+on its *What the Record Does Not Hold*, moving *any other life* from wholly
+absent to *heard and not described*; both are extensions of what stands. The
+roles above enter the record, if ever, in an Ovruhn's own voice, as a smell
+or a sound a chorus keeps, and never as a survey's list.
+## Meridian
+
+Added 31 October 2026 on Fable, at Dermot's *"Yes, all four"* to handing the
+owed gaps to Fable, beside the people's body section in `species-design.md`
+(*Meridian sapients — a body from the Long Shelf*). Under `CLAUDE.md`, *When
+Fable may extend canon lore on its own*: derived from the planet page, the
+Sentinel's, the Long Shelf's own account and the two filed frames; adding to
+them and moving nothing; closing no shadow, since the Sentinel and the beds
+stay where the record keeps them; and written to read as already true. The
+markings are this file's: **derived**, **proposed**, **not established**.
+
+### What the record says
+
+- *"A thick, halogen-heavy atmosphere and ammonia-saline ocean chemistry
+  that no unshielded human tissue survives more than a few unprotected
+  breaths of."* (`src/lore/planets/meridian.md`)
+- *"A genuine biosphere world — a stable, self-sustaining native ecology rich
+  enough to need no life-support engineering at all."* (same)
+- *"Its shallow seas host one of the densest concentrations of complex
+  native life so far surveyed: armored, segmented invertebrate life
+  dominates every visible niche, from filter-feeding reef-builders the size
+  of a closed fist to apex hunters that mass several tonnes and patrol the
+  continental shelf margins in coordinated hunting groups. The chemistry that
+  kills a human unprotected is, for Meridian's native biosphere, simply the
+  water everyone breathes."* (same)
+- The people *"build in secreted mineral composite"*, *"dense, load-bearing
+  lattice structures that read, to outside eyes, as natural growths"*; their
+  *"reef-cities"* stand on the shelf, with *"an inhabited outwork"* at the
+  *"shelf-margin"* where the settlers' enclave was to be sited. (same)
+- *"Hegemony extraction interests focus on Meridian's deep-shelf mineral
+  beds — the same chemistry that makes the ocean lethal to unprotected humans
+  also concentrates several rare compounds Hegemony fabrication industries
+  value highly."* (same)
+- The cover: *"a sickly green ammonia-saline ocean world disc"*; from the
+  Sentinel's plain, *"a small pale green world low above the horizon"*
+  (`planets/sentinel.md`, `image_alt`). Both filed portraits: dim green light
+  from above, thick water full of fine suspended particles, visibility a few
+  metres (`images.md` §§ 14, 41).
+- *"Meridian's dense, chemically hostile seas are a temperate homeland — for
+  Meridian's own armored people."* (`src/lore/habitable-for-whom.md`)
+- In the Long Shelf's own voice: *"the sea above the sea"* for everything
+  above the water; the two surveys *"filed … as weather. [The channel offers
+  also: as the sea.]"*; the beds *"have a sound"*, and *"the working has a
+  sound in the lattice, which comes up through the low courses"*; *"We have
+  put slower questions to the sea than this one, and had the answer in a
+  later course"*; and of time, *"We do not say how long a course takes,
+  because the sea does not say, and we have asked … We have not got [a
+  year]."* (`src/codex/what-came-in-the-water.md`, valid for its author)
+
+What the record leaves unstated is what this file's table named: **the base**,
+**the recyclers**, and **what the reef-builders eat**. Also unstated: what the
+people eat, and whether the world has a season.
+
+### What it derives
+
+- **The base is light, taken in the top of a shallow sea** (derived, real
+  physics on the page). The page puts the densest life in *shallow seas*
+  and gives a thick atmosphere and a turbid water column; both frames show
+  light from above, dim and green at the city's depth. Light reaches the top
+  metres of a shallow sea even under a thick sky, and a sea whose life is
+  densest where it is shallow is a sea whose food is made near the surface
+  and falls. The green is the signature: a producer pigment, or the suspended
+  matter it lives among, in the water everyone breathes. Nothing in the
+  record says what the producer is; this file names it below and leaves its
+  chemistry alone.
+- **The oxidant need not be oxygen, and the page suggests it is not** (a
+  reading, proposed). A *halogen-heavy* air over a chloride sea is what a
+  light-driven producer that releases halogen instead of oxygen would leave
+  behind, as Earth's producers left oxygen. Real chemistry allows it; the
+  page fixes nothing, and no page needs it. It is noted because it is the
+  one thing that would make *the water everyone breathes* a single fact
+  about the whole web and not only about the people.
+- **Nitrogen is not what limits; mineral is** (derived, with the limit
+  proposed). An ammonia-saline sea is a sea with its nitrogen already in
+  solution. What the page says the biosphere is built of is armour and
+  composite: fist-sized reef-builders, *armored* life in *every visible
+  niche*, cities of *secreted mineral composite*. So the scarce thing, the
+  one a producer and a builder compete for, is dissolved mineral, and the
+  shelf is where it is richest: the shallow water over the beds, stirred
+  against the margin. That is why the life is on the shelf, why the
+  reef-builders are there, and why the cities are. **Not established, and
+  this file does not supply it:** what the working of the deep beds does to
+  the shelf's mineral economy. The record gives the council's objection as
+  the sound of the working in the lattice and nothing else, and the dispute
+  stays exactly as the page and the codex hold it.
+- **What kills a large animal is the shelf margin** (derived). The hunters
+  mass several tonnes and hunt in groups along the margin; on the shelf
+  behind it anything their size has nothing to fear from them but the
+  current. A people of a human's span live inside a lattice whose gaps admit
+  them and refuse a several-tonne hunter. So the city is a refuge first and
+  an instrument second, and an outwork at the margin is the one place a
+  Meridian person is in the hunters' water, which is where the settlers'
+  anchor survey began and where Second Outwork strikes.
+- **The pyramid is tall, and the hunters say so** (derived, the pyramid
+  rule). Several-tonne hunters in coordinated groups are an apex that costs a
+  great deal to feed. A tenth at each level means a shelf thick with large
+  prey beneath them, and a base richer than most worlds in this file. That
+  fits the page's *one of the densest concentrations of complex native life
+  so far surveyed*, and it means the middle of the web, the large armoured
+  feeders the hunters hunt, is well populated and unnamed.
+- **The recyclers work in two registers, because the dead are two
+  things** (derived). A plated body leaves a soft part and a mineral part.
+  The soft part is eaten, as everywhere; the mineral part does not rot, and
+  in a sea whose limit is mineral it is the richest thing a dead animal
+  leaves. So whatever builds in mineral on Meridian, reef-builder or people,
+  is a recycler of armour by trade: the dead are taken back into the shelf
+  as structure. The codex's *the low courses … carry everything* is the
+  people's own reading of this, and the Archive holds it as theirs.
+- **The deep is dark and the shelf is not** (derived). Beyond the margin
+  the shelf falls away and light fails; the page gives nothing below the
+  margin but the beds, and the people's own account never goes there (*what
+  is under the lowest course* is on their list of things not asked). The
+  deep's life, if any, is **not established**, and this section stays on
+  the shelf.
+- **Whether the world has a season the record does not say, and the people
+  count no year** (derived, from the codex). The Long Shelf keeps no year
+  and says why: the sea does not give one. A people on a world with a strong
+  tilt season, or a light cycle their water felt, would have had one
+  offered. So this file proposes no season for Meridian and marks the
+  world's tilt, its orbit and its tides **not established**. The Sentinel is
+  a planet of the same system and raises no tide here.
+
+### Proposed
+
+A minimal web, with two new names. The record's own words (*reef-builders*,
+*apex hunters*) are kept as the survey's. Each point is proposed.
+
+- **Water-green** (proposed). The producer: a light-fixing film of fine
+  particles suspended in the top of the shallow sea, carried on the current,
+  thickest in the metres under the surface and thinning with depth, so that
+  the city's courses stand in its shade and the water at an outwork is a
+  little brighter than inside. It is what makes the sea green from orbit and
+  the light green below. It is not a plant and not a weed; nothing of it is
+  rooted, and nothing of it is drawn.
+- **The reef-builders** (the record's word, kept). Fist-sized filterers of
+  the water-green, fixed to the shelf and to each other in mineral they lay
+  down; the shelf's own reef is theirs. What they eat is the water-green and
+  what falls from it. Whether their mineral is the people's composite is
+  **not established**, and this file holds the question where the codex
+  left it; `species-design.md`'s *Living with other life* proposes
+  co-building if a page ever needs it, and this web is the same either way.
+- **The shelf feeders** (unnamed; a chapter's to name). The large armoured
+  grazers and filterers of the open shelf that the hunters hunt: the middle
+  of the pyramid, numerous and slow, built as the people are built, low and
+  plated, and nobody's kin. They are the reason a hunting group can be
+  several tonnes apiece.
+- **The apex hunters** (the record's phrase, kept). Several tonnes, in
+  coordinated groups, along the margin. Nothing more is given, and this file
+  gives nothing more: a hunter described is a monster drawn.
+- **Shelf-sifters** (proposed). The recyclers of the soft dead: small
+  crawling life of the shelf floor that strips what a plated body leaves and
+  carries it back into the water-green's reach. The mineral part they leave,
+  and the reef-builders take.
+- **The people's food** (proposed; a chapter's to fix). The city stands in
+  the water-green's shade and in the current, and a lattice is a filter as
+  well as an instrument: what the current brings is caught on the courses,
+  and the people take it there. So the people are best read as grazers of
+  the lattice's own growth, feeding from the courses they stand on, from an
+  underside no frame shows. It is why a city built where the current runs
+  through it is also a city fed, and why a person who lets go of the
+  lattice has let go of more than the listening. Nothing on any page says
+  so, and the organ stays **not established** (`species-design.md`, the
+  body, point 7).
+- **The people's own words** (proposed reading, never the record's).
+  *Weather* and *the sea* for what arrives and does not answer; *the sea
+  above the sea* for air and orbit; *a course* for time. These are the Long
+  Shelf's and valid for its author. This ecology happens to fit them, since a
+  people fed, sheltered and heard by one structure would reckon by what that
+  structure bears, and the record states the fit as a fit and no further.
+
+### Traps
+
+- **The coral reef.** The word *reef* imports blue water, sunlight, fish,
+  weed and colour. Meridian's reef is grey-green mineral in dim green turbid
+  water, and nothing in it swims past the lens. A prompt for any Meridian
+  life negates *coral reef, tropical reef, blue water, fish, seaweed, kelp*.
+- **The Earth crustacean, for every niche.** *Armored, segmented* draws a
+  crab, a lobster, an isopod or a trilobite at every size, from the
+  reef-builder to the hunter. Every creature is built from the medium (dense
+  water, a mineral limit, a current, dim light) and negates the nearest
+  Earth animal by name; the people's own standard negative in
+  `species-design.md` is the start of each.
+- **The sea monster.** The hunters are the 22 September rule's worse
+  failure waiting to happen. They are never described, never drawn and
+  never met; what a chapter has of them is the margin's reputation, which is
+  why the city is where it is.
+- **The poisoned sea.** The deep beds are worked and the council objects,
+  and the obvious ecology is a dying shelf and a polluting Hegemony. The
+  record gives neither: the objection is to a sound, the arrangement is
+  *durable rather than settled*, and no page makes the Hegemony a villain.
+  This file supplies no harm to the web from the beds and no reason for the
+  objection the record does not hold.
+- **An organism behind the Sentinel.** The parallel between the pulse and
+  claw-percussion is on the record and unresolved, and nothing in this web
+  may account for it: no creature of the shelf strikes in a pattern that
+  returns changed, and no reef-builder lays a lattice that pulses. The
+  question is reserved to the Prime Ganglion's office and has not been put
+  (CLAUDE.md, *mark the absence; do not explain it*).
+- **The drowned city.** A grown lattice under a dim sea reads as a ruin.
+  The city is at work, its newest course plainly laid on an older, and
+  nothing in the water is a wreck.
+- **The second Earth-like web.** A light-driven base, a filterer, a grazer,
+  a hunter and a scavenger is Earth's shape of a web, and the shape is all
+  that is shared: the solvent, the oxidant, the limit and every body are
+  Meridian's. Tír na nÓg stays the singular exception.
+
+### What a page would need
+
+If a chapter ever calls for it, one clarification on `planets/meridian.md`'s
+*A Biosphere, Not a Wasteland*: that the shallow seas' life runs on light
+taken near the surface, in a water column the producers themselves colour
+green; that the shelf margin is the hunters' water and the reef-cities stand
+on the shelf behind it; and that mineral, not nitrogen, is what the
+biosphere is short of. That is enough to make a current, a meal or a death
+legible. The people's food would go in a chapter in their voice, in the
+water, or on the species page the body section proposes, never in the
+Archive's own voice first. Nothing is changed in `src/` by this section.
+
+---
+
 ## The rest, in one table
 
 What each page gives an ecology, and what it owes if a chapter ever calls for
@@ -877,13 +1319,12 @@ this file's reading, and every item in it is not established.
 
 | World (page) | What the page gives | What it owes |
 | --- | --- | --- |
-| Meridian (`planets/meridian.md`) | Dense, chemically hostile shallow seas; armoured, segmented life from *"filter-feeding reef-builders the size of a closed fist"* to multi-tonne apex hunters *"in coordinated hunting groups"* | The base (light in shallow seas, presumably); the recyclers; what the reef-builders eat |
+| Meridian (`planets/meridian.md`) | Dense, chemically hostile shallow seas; armoured, segmented life from *"filter-feeding reef-builders the size of a closed fist"* to multi-tonne apex hunters *"in coordinated hunting groups"* | Its own section above since 31 October 2026: the base (light, near the surface), the recyclers (shelf-sifters and the mineral builders) and the reef-builders' food (the water-green) are proposed there |
 | Corryn Prime (`planets/corryn.md`) | *"Spiral-form flora growing in mathematical progressions, an adaptation to the system's electromagnetic fields"* | Any fauna; the base; nothing proposed while the colony case is open (`species-design.md`) |
 | Nerath (`pelagene-littoral.md`) | Stratified non-water fluids; *"nothing on Nerath ever stays where it was put"* | Everything; the base most likely sits at the layer interfaces |
 | Veyr-3 (`veyr-basaltborn.md`) | Heavy gravity, active basalt, mineral aerosol, micro-shock | The base; `species-design.md` proposes a living plumb that filters settling dust |
 | Kharis Belt IV (`serephine-dunekin.md`) | Two lethal extremes a day; thin air; buried thermal mass | The base; `species-design.md` proposes co-sheltering *fellow waiters* |
 | Sardain (`ilveth.md`) | A non-water solvent; life *"in geothermal provinces where the biosphere itself has always crowded"* | The base is very likely geothermal chemistry, as on Fliade but colder |
-| Thavren (`ovruhn.md`) | Dense air, a sky that never clears; *"nothing alive is acoustically quiet"* | The base under permanent overcast; a creature read by sound |
 | Aspenar (`planets/aspenar.md`) | *"No native biosphere"* | Nothing |
 | Winterbourne (`planets/winterbourne.md`) | Native biosphere *"marine"*; the downs bare rock before the founders; turf *"a product of the sheep"* | Nothing: a whole imported web on bare rock, already described |
 | Aethelrock (`planets/aethelrock.md`) | Native life *"in its seas and on its rock, a mosslike cover on the granite"*; *"the land fed nobody before landfall"* | Nothing pressing |
