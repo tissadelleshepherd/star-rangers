@@ -1,4 +1,5 @@
 const path = require("path");
+const { platesFor, resolvePlates } = require("./lib/plates");
 const { DateTime } = require("luxon");
 const pluginNavigation = require("@11ty/eleventy-navigation");
 const { createMarkdownRenderer, povTierVisible } = require("./lib/markdown-containers");
@@ -21,6 +22,7 @@ const {
   isContentIncluded
 } = require("./lib/classify-content");
 const { threadForSeason, DEFAULT_REFERENCE_DOMAIN } = require("./lib/storyline-threads");
+const { findMeanwhile, pickArchiveOption } = require("./lib/reading-options");
 const { statusKey } = require("./lib/status-key");
 const { byTitle, groupCharacters, groupLore, groupTimeline } = require("./lib/index-grouping");
 const { findArchiveBacklinks } = require("./lib/archive-backlinks");
@@ -203,6 +205,17 @@ module.exports = function(eleventyConfig) {
     heroDir: path.join(__dirname, "src", "images", "hero")
   });
   eleventyConfig.addGlobalData("edition", getEdition());
+  // The Plates page's selection for this edition (lib/plates.js): whether the
+  // page and its nav link exist at all, and the resolved plates themselves.
+  eleventyConfig.addGlobalData("platesListed", platesFor(getEdition().id).length > 0);
+  // No selection, no page: an ignored template is never rendered, which a
+  // `permalink: false` page still is (and base.njk cannot read a false url).
+  if (!platesFor(getEdition().id).length) eleventyConfig.ignores.add("src/plates/**");
+  eleventyConfig.addFilter("editionPlates", (editionId, lore, characters, codex) =>
+    resolvePlates(platesFor(editionId), { lore, characters, codex }, (rel) =>
+      isPlaceholderImage(path.join(__dirname, "src", "images", rel))
+    )
+  );
   // The <title> of a placeholder page follows the edition's own notice when
   // it carries one (src/_includes/excluded.njk renders the same string as
   // its heading), so the tab and the page agree on a plain-register domain.
@@ -499,6 +512,12 @@ module.exports = function(eleventyConfig) {
       url: `/star-rangers${entry.url}`,
     }));
   });
+
+  // "Other ways on": at the end of an episode, an episode of another thread
+  // opening at the same moment, and one Archive entry, beside the Next link.
+  // Derived, navigation only; see lib/reading-options.js.
+  eleventyConfig.addFilter("meanwhileIn", (chapters, id) => findMeanwhile(chapters, id, threadForSeason));
+  eleventyConfig.addFilter("archiveOption", (companions) => pickArchiveOption(companions));
 
   eleventyConfig.addFilter("previousChapterIn", (chapters, id) => {
     const index = (chapters || []).findIndex((c) => c.data.id === id);

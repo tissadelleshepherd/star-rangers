@@ -832,6 +832,39 @@ a:focus {
   color: var(--color-text-muted);
 }
 
+/* --- "Other ways on" (the options beside Next at the end of an episode) ---
+   Navigation only: another thread at the same moment, and one Archive entry
+   (lib/reading-options.js). */
+.reading-options {
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  max-width: var(--max-prose);
+}
+.reading-options__heading {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  color: var(--color-text);
+}
+.reading-options__list {
+  list-style: none;
+  margin-top: var(--spacing-md);
+  padding: 0;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.reading-options__list li + li {
+  margin-top: var(--spacing-xs);
+}
+.reading-options__kind {
+  margin-left: var(--spacing-sm);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
 /* --- "From the Archive" (the entries that accompany a chapter) ---
    The Archive beside the narrative: the entries for what the chapter meets,
    each with its own one-line account (lib/archive-companions.js; Dermot's
@@ -1418,6 +1451,13 @@ a:focus {
   font-style: italic;
   margin-left: auto;
 }
+/* A chapter's year and season, for an episode listed out of chronological order. */
+.chapter-list__when {
+  flex-basis: 100%;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
 /* The chapter's own one-paragraph summary (front-matter `description`),
    shown where a reader chooses a chapter and nowhere on the chapter itself
    (2026-10-02): the summary belongs before the choice, not beside the prose. */
@@ -1969,6 +2009,45 @@ a:focus {
    the strip sits between the season's intro and its chapter list, and reads
    as a small cast line rather than a gallery - a name and a standing under
    each frame, nothing else. */
+/* The Plates page (src/plates/index.njk, lib/plates.js): a selection of
+   pictures per edition, each opening its own page. Same card as the season
+   portrait strip, wider. */
+.plates {
+  list-style: none;
+  margin: var(--spacing-lg) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--spacing-lg);
+}
+.plates__item {
+  margin: 0;
+}
+.plates__link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+.plates__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+}
+.plates__title {
+  display: block;
+  margin-top: var(--spacing-xs);
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  color: var(--color-accent);
+}
+.plates__link:hover .plates__title,
+.plates__link:focus-visible .plates__title {
+  text-decoration: underline;
+}
+
 .season-portraits {
   margin: var(--spacing-xl) 0;
   padding-top: var(--spacing-lg);

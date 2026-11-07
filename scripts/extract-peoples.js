@@ -273,7 +273,7 @@ const PEOPLES = [
     pageBody: ["src/lore/meridian-sapients.md", "the most advanced of the world's native crustacean lines"],
     portraits: {
       "second-outwork": { note: "Filed 26 October 2026 (round 3, sixth-course.jpg as body reference; his pick); briefed from the planet page, as Sixth Course was." },
-      "sixth-course": { note: "Briefed from the planet page alone, since the record has no species page for Meridian's people." },
+      "sixth-course": { note: "Briefed from the planet page alone, since the record then had no species page for Meridian's people (it has one since 31 October 2026)." },
     },
   },
   {
@@ -283,6 +283,17 @@ const PEOPLES = [
     portraits: {
       "inner-turn": { note: "Filed 31 October 2026 as an artist's impression (survey plate 3, his pick), after two photographic rounds failed; the walking kind." },
     },
+  },
+  {
+    id: "the-convened", name: "The Convened", page: "src/lore/the-convened.md", places: null, species: ["Convened"],
+    frame: null,
+    design: {
+      heading: "The Convened — a body from Aphel", scope: "body sheet",
+      date: { text: "2 November 2026", quote: "The Convened — a body from Aphel (2 November 2026" },
+      body: "a broad, low dome, an upturned bowl", colour: "ochre and russet, the slits near black",
+    },
+    pageBody: ["src/lore/the-convened.md", "It is a heavy, low, domed animal about the size of a boulder"],
+    portraits: {},
   },
   {
     id: "doreth", name: "Doreth", page: "src/lore/planets/aspenar.md", places: null, species: ["Doreth"],

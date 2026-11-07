@@ -4,6 +4,7 @@ title: "Cirrane"
 category: "Locations"
 tags: [cirrane, ollune, vantine-system, gas-giant, federation-of-sentient-beings, locations]
 description: "A gas giant in the Vantine System and the only Federation member world with no surface — home to the Ollune, and named by a survey catalogue rather than by anyone who lives there."
+plain: "Cirrane has no surface, and the Ollune who live on it have no name for it. It is a gas giant in the Vantine System; its people have a name only for Freyari, the band of habitable air that is the whole world to anyone born inside its overcast. Its bands of air move at different speeds, so a shoal far off in the same band is unreachable while one a few kilometres above is a regular trading partner. The Long Eye, a permanent storm, is the one fixed point to steer by. The Federation found the Ollune when a signal logged as weather proved to be a language."
 image: "planets/cirrane.jpg"
 image_alt: "Inside the atmosphere of a gas giant, looking along a layer of air: a pale overcast deck above, a brown cloud deck far below, a row of curling shear billows where two bands slide past each other, and veils of haze drifting down through the light, with no ground, horizon or solid thing anywhere"
 galaxy: "Milky Way"
@@ -12,6 +13,13 @@ locationType: "Gas Giant"
 ---
 
 The Ollune have no name for Cirrane. Not a disputed one, not several — none. A world is a thing you can stand off from and look at, and no one born inside a permanent overcast, with no ground beneath and no clear sky above, has ever been in a position to see one. *Cirrane* is a Federation survey catalogue entry. The people who live there were told what they live in, and have taken the news with reasonable grace.
+
+<video controls preload="none" poster="/star-rangers/video/cirrane-poster.jpg" style="width:100%;max-width:40rem;display:block;margin:1.5rem 0;background:#000">
+  <source src="/star-rangers/video/cirrane.mp4" type="video/mp4">
+  Your browser does not support the video element. <a href="/star-rangers/video/cirrane.mp4">Download the clip</a>.
+</video>
+
+*Ten seconds from a Federation survey probe's camera, carried in the temperate shell and looking along the shear between two bands.*
 
 What they do have a name for is **Freyari**, and it is not a name for the planet. Freyari is the band of habitable air wrapped around it — the whole of the world as anyone born inside it encounters the world. Ollune translators are firm that the two words do not denote the same object, in a way Federation cartography has never quite accommodated: Cirrane is a body some tens of thousands of kilometres deep, of which all but a sliver is irrelevant to every living thing on it, and Freyari is the sliver. In ordinary Ollune usage the word also does duty for *everywhere*.
 

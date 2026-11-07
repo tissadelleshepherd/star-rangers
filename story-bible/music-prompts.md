@@ -177,7 +177,7 @@ Three anchors, all of them already canon, none invented for the music:
 
 ### Shared preamble
 
-Paste ahead of any edition prompt below.
+Paste ahead of any edition prompt below except Undercover Pets and the Told.
 
 > Instrumental. A low sustained rotational hum under everything, like a
 > habitat's structure heard through a wall. Slow harmonic movement, long held
@@ -199,7 +199,8 @@ Paste ahead of any edition prompt below.
 ### Using these in an app with short fields
 
 `MyTunes`, Suno, Udio and the rest all take **short fields, not paragraphs**, and
-they weight the front of a box heavily. So every brief below is split into six
+they weight the front of a box heavily. MyTunes' description box holds 200
+characters and silently cuts the rest, so a one-box line for it stays under that. So every brief below is split into six
 lines, each one short enough to paste into a field on a phone:
 
 | Field | What goes in it |
@@ -225,6 +226,41 @@ Two habits worth keeping whatever the tool:
 - **Keep the seed and the take number.** Every entry in this file has a slot for
   them, and re-rolling a good take you cannot find again is the most avoidable
   waste there is.
+
+### MyTunes' settings, as Dermot reported them (6 November 2026)
+
+| Setting | Choices | For instrumental themes and textures |
+|---|---|---|
+| Description | one box, **cut at 200 characters** | the one-box line, under 200 |
+| Instrumental or vocal | instrumental, or vocal | instrumental |
+| Vocals | male, female, or none chosen; **sometimes ignored** | not used |
+| Genre | Classic, Country, Pop, Jazz, Rock, Rap, House, or none | none first; *Classic* if a take comes back with a beat |
+| Live / Concert | on, or off | off: it adds an audience and a hall, and a card once claimed a live recording the file did not have |
+
+None of the seven genres fits the house sound. *Classic* is the nearest, since it
+leaves out the drum kit, and *Country* comes after it. The rest each add a beat, or
+in jazz's case swing, which would bury a late note. Because the vocal setting is
+sometimes ignored, a sung brief that needs one voice has to say so in the
+description too, and a take is checked by ear for the voice it got.
+
+### Running a prompt from the phone
+
+Dermot's route, 6 November 2026: *"copy and paste for MyTunes from a cloud claude
+session on my phone"*. He keeps the annual plan in the phone app, and a Claude Code
+cloud session is the go-between, since it can read this file and nothing else of his.
+
+1. He asks the session for a prompt by name. It reads the entry here, from `main`.
+2. It prints the one-box line first, then each of the six fields, every one in its own
+   code block, so that each takes one tap to copy. It adds nothing to them.
+3. He pastes them into MyTunes and runs it there.
+4. He brings the audio back to the same session, which takes the audio out of its
+   wrapper, measures it, and adds the take to the entry here with the prompt as
+   typed. A take he rejects is still logged, so it is not made twice. A take is
+   filed under `src/audio/` only when a page or a film uses it: everything there is
+   served on every domain, and MyTunes is the sketchpad, not the delivery path
+   (*Tools*, below). Until then he keeps the mp4.
+
+A new or changed prompt lands here first, as a pull request, before it is run.
 
 ### Delivery
 
@@ -290,6 +326,10 @@ an argument for choosing deliberately and writing down what was chosen.
 
 **Whatever the tool:** m4a or mp3, around −18 LUFS, seamless loop for themes, and
 an entry in this file with the prompt as typed.
+
+**Route.** Themes and textures go to Stable Audio or ElevenLabs Music, songs to Udio.
+None is run on MyTunes as delivery. To sketch one there, write its one-box line here
+first, under 200, counted.
 
 ---
 
@@ -400,14 +440,34 @@ dripping a fraction behind where the ear expects it.
 
 Somewhere warm under a great deal of cold rock, and nothing in it is afraid.
 
+**For MyTunes** (6 November 2026), 193 characters, under its 200-character cut:
+
+`Warm, curious, patient, a little funny cavern ambient, slow, gentle. Soft mallets on stone, low wooden flute, late water drips, small near hum. Short figure told twice, shorter the second time.`
+
+It drops *safe* from the mood, the reverb line and the loop. Run it with
+Instrumental on, genre none and Live off. Not *Classic*: the late note's take 2
+showed that it keeps the pulse and pulls the sound towards a stately orchestral
+piece, which is wrong for a cavern. A MyTunes take is a sketch. The theme still
+needs a seamless 90 s loop, which MyTunes cannot export, before anything is filed
+under `src/audio/` or the label goes into `lib/editions.js`.
+
+**The Told's theme is to be remade outside MyTunes** (Dermot, 6 November 2026,
+choosing *B* over filing the MyTunes loop on the live domain, which keeps the
+20 August ruling under *Tools*). Take 1, *Stone and Flute*, logged under *Entry
+format*, is the reference: its 60 s loop is what the remake is matched against,
+in Stable Audio or ElevenLabs Music.
+
+**Filed, 6 November 2026.** The remake is `told-theme.m4a`, made in Stable Audio
+3.0 from Dermot's *"Take C"* and *"90-second loop"*, and logged under *Entry
+format*. The edition now carries it under the label.
+
 **The label is *Cavern ambient*** — Dermot's ruling, 30 September 2026,
 verbatim *Cavern ambient for the Told*, from three shapes put (*Cavern
 ambient*, *Warm stone*, keep sharing). `themeAudio.label` ships to the reader
 on the player, so the label goes into `lib/editions.js` **with the file and not
 before**: a new label over the borrowed Five-O file is the half-overridden
-player the registry warns against, in reverse. Until the track is generated
-and filed the edition keeps *Sci-fi ambient* / `starquest-theme.wav`, and the
-entry's own comment says what it is waiting for.
+player the registry warns against, in reverse. The two went in together on
+6 November 2026.
 
 ### Young Star Rangers — keeps sharing Five-O's track (ruled 30 September 2026)
 
@@ -454,6 +514,172 @@ content at all.
 
 ---
 
+## A theme and title for the trailers: ideas, 5 November 2026
+
+**Chosen, 6 November 2026: the late note and the closing title** (Dermot, *"A,
+A"*). Ideas B and C of each stay below as the record of what was offered, and B
+of the theme stays as the *Below the Roof* variation. Nothing has been generated.
+
+Dermot's direction, the evening before: *"Theme Music and Title Sequence"*, then *"Could be
+varied slightly for each season, edition or thread"*. The shape he agreed to
+record is one core theme and one title treatment, varied by thread, on trailers
+only. A film told as a quiet scene, such as D6, keeps its own opening.
+
+**Why the thread and not the edition or the season.** A film is one file that
+every edition carries, so a variation per edition would need a copy of the film
+per domain and engine work to choose between them. A season is too fine: a new
+variation each time, most barely different from the last. A trailer usually
+speaks for a thread, so its variation costs nothing extra. It is made when that
+thread gets its first trailer, and the core theme is the only work up front.
+
+**What this is not.** It is a theme for the site's films, under the title
+*Fian Ilchruinne*. It is never filed as the Corps' own or as a *Star Rangers
+theme* (*Where a track may not be generated at all*, above). A film score is
+the listened-to case under *The target*, so it may build and arrive; the tone
+line and the shared negative still hold.
+
+### The core theme: three ideas
+
+All three come from the house signature, so a listener hears the same work
+beneath every variation.
+
+- **A. The late note (chosen).** A five-note figure over the hum, stated
+  three times, and its last note arrives a fraction behind where the ear
+  expects it, every time. It is the forty seconds made into a tune: short
+  enough to recognise, and it can sit in any instrument. Its one risk is that
+  the lateness sounds like a mistake on a first hearing. Three statements are
+  what make it read as meant.
+- **B. Told twice, shorter.** A figure stated in full, then again with notes
+  gone, and the shorter one is the one that lands. It comes from *Below the
+  Roof*, where a telling gets shorter the second time when it is getting true.
+  It is the most original of the three, but it is that thread's own custom, so
+  stretching it over the whole work would spend it. It is used below as that
+  thread's variation.
+- **C. Two tones that almost agree.** No tune: one held tone, and a second that
+  drifts towards it and never quite arrives. It is the purest statement of the
+  drift, and the easiest to make. It is also the likeliest to fail *The target*
+  as competent ambience, and it would be hard to recognise across eight threads.
+
+**A first prompt for A**, in the six fields, to be run with the shared preamble
+and negative where the app allows them:
+
+| Field | |
+|---|---|
+| **Style** | celtic ambient, spacer folk, title theme, dorian, slow, spacious |
+| **Mood** | beautiful, enigmatic, haunting, dramatic, mysterious |
+| **Instruments** | low whistle, wire-strung harp, bowed drone, low strings entering late |
+| **Production** | low station hum under everything, few-cent detune, one five-note figure stated three times, its last note a fraction late each time, third statement fuller, no cadence that closes |
+| **Exclude** | trailer riser, braam, impact, big drums, jig, reel, vocals, choir |
+| **Form** | instrumental, ends on a held tone, the best 12 to 20 seconds cut from a longer take |
+
+**The mood, 6 November 2026.** Dermot's words for the theme: *"beautiful enigmatic
+haunting dramatic mysterious"*. They are the Mood line above, in his order, and they
+replace the first draft's. Dramatic here is stakes and shape, so the third statement
+may arrive in full, and the tone line and the shared negative still hold.
+
+**One box:** `Beautiful, enigmatic, haunting, dramatic, mysterious title theme. Celtic spacer folk, dorian, slow. Low whistle, wire-strung harp, low strings. Station hum, few-cent detune. Five-note figure three times, last note late, third fuller. Ends on a held tone.`
+
+Too long for MyTunes, which cuts at 200: use the 194-character line below.
+
+**MyTunes cuts the box at 200 characters** (found 6 November 2026, when the line
+above, 254 characters, was cut off at *"three tim"*). The line to paste there, 194
+characters:
+
+`Beautiful, enigmatic, haunting, dramatic, mysterious Celtic title theme, dorian, slow. Low whistle, harp, low strings, station hum, detune. Five-note motif three times, last note late. Held end.`
+
+It drops *spacer folk*, *wire-strung*, *few-cent* and *third fuller*. If takes come
+back flat, put *third fuller* back in place of *Held end*.
+
+**The settings for take 1** (6 November 2026): genre left empty, Live off,
+Instrumental on, the 194-character line above. If a take comes back with a beat or
+a pop sound, take 2 is the same with genre set to *Classic*.
+
+### The variations, by thread
+
+The figure and its late note stay; the instrument and what the last note does
+change. Each draws on the edition brief above where one exists.
+
+| Thread | The figure on | The last note |
+|---|---|---|
+| Tissadelle Shepherd's Arc | low whistle and harp, the core as it stands | late, and stays late |
+| Founding Era | one bowed string, nearly bare | only just late, since this is before Threshold's drift had a name |
+| Undercover Pets | ukulele, with the hum played straight-faced | lands exactly on the beat: the wobble comes right, which is the gag |
+| Orbital Five-O | tremolo guitar, once only, over the running arpeggio | late against the rim tick, leaning forward |
+| Young Star Rangers | Five-O's, since the two young-adult doors share a track by ruling | as Five-O |
+| Below the Roof | low wooden flute and soft mallets on stone, told twice and shorter the second time | a water drip, a fraction late |
+| The Infinite Castle and the Timeless Library | three voices taking the figure in turn, one for each record | late on the third voice. This file has no theme brief for the thread, so this line is the least grounded |
+| Church Space | divided strings, slowed until the figure is held tones passed from hand to hand | a held note that will not resolve |
+
+### The title: three ideas
+
+The lettering is always set by script or composited, never generated, and it is
+read for spelling before anything is filed. *Fian Ilchruinne*, with the thread's
+name small beneath it, and no tagline. Lettering in one typeface across all
+threads; the picture behind it is what varies.
+
+- **A. The title closes (chosen).** No opening titles: the trailer starts
+  in the world, and the title cuts in on the last late note, over black or the
+  final held shot, for about six seconds. It is the rule for episodes applied to
+  film: the enigma arrives, it does not open. It is also the cheapest, and it
+  makes the late note do the work of the title.
+- **B. Hum, then black.** A few seconds of black with the hum alone, and the
+  title on the first statement of the figure, before the trailer proper. It is
+  plain and needs no picture, and it costs the first seconds of a short film.
+- **C. One held image.** About eight seconds on a single still image from the
+  thread, with a very slow drift and the title on the third statement. It is the
+  richest, and the one that most needs a good picture, under the same rule as
+  any clip: a generated image shows only what no camera can.
+
+Rejected: a title dressed as an Archive filing card. A film is an impression and
+never the record, so the title should not look like the record's own stamp.
+
+### Two supplied recordings as candidates, 6 November 2026
+
+Dermot supplied two MyTunes still-over-audio files the same night, and on being
+asked what they were for answered *"As candidates"*. The late note stays chosen
+unless he says otherwise. These are read from card frames and measured levels. The
+audio is not heard, and the files carry no lyric captions.
+
+| | `Ballad-of-the-Stars_7.mp4` | `Star-Rangers_5.mp4` |
+|---|---|---|
+| Length of the audio | 3:25 | 1:42 |
+| Card | *Ballad of the Stars*, *Celtic Techno* | *Star Rangers* |
+| Beat, estimated | about 103 a minute, strong | strong; 161 a minute by the measure, which may be double the felt beat |
+| Level | mostly even, softer from about 2:10 to 2:40, opening and tail softest | dense and even throughout, softer only in the last seconds |
+| What it is | a performance not in the repo: envelope correlation 0.17 against `ballad-of-the-stars.m4a` | by length, card and title the 1:44 muster piece of 20 August, not proved, since the earlier file is not to hand |
+
+**Against the brief.** The shared negative and the tone line hold for a film, and a
+dance beat or a dense full-band mix may break *no big cinematic percussion, no EDM
+build or drop*. A title that closes needs a quiet 12 to 20 seconds, and only the
+Ballad has passages that might give one. Only a listener can say what is in them.
+
+**What each would carry.**
+
+- **The Ballad.** Sung words in an excerpt fall under the lyric rule: the published
+  lyrics verbatim, confirmed lines only. Only someone who can hear it can check
+  that, so an instrumental passage is the safe cut. It stands beside
+  `ballad-of-the-stars.m4a`, never replaces it, because the entry's 1:27 claim
+  depends on that recording. Used in a trailer, it would be a theme and would not
+  be filed as a Slipwave recording.
+- **The muster piece.** It offers no quiet passage by level. Its title is the work's
+  former title and the Corps' name, so a theme drawn from it risks reading as the
+  *Star Rangers theme* that *Where a track may not be generated at all* refuses.
+  Its filing under the 20 August notes is still open.
+- **Both.** The cards do not travel. The audio alone would be taken, because the
+  badge, the doubled title on the Ballad's card, and the portrait and costume are
+  each a reason the picture stays out of the repo.
+
+### What is still unknown
+
+- Whether Director will take a supplied track or lay in supplied lettering. It
+  has composited a title card and spelled captions correctly, but it has not
+  been given a theme to use.
+- Whether a theme can be joined to a film outside Director. No tool for that
+  has been set up.
+- Whether a variation is better made as a fresh take or as an edit of the core.
+
+---
+
 ## Ready prompts — in-universe recordings
 
 These are artifacts, not themes. The brief is not "what would sound good" but
@@ -477,8 +703,8 @@ between them is the entry's whole point:
 |---|---|
 | **Style** | spacer folk, acoustic, live room recording, slow 3/4 |
 | **Mood** | reluctant, intimate, unpolished, quietly hopeful |
-| **Instruments** | female lead vocal, one acoustic guitar, sparse hand percussion, low whistle on the chorus only |
-| **Production** | single microphone in a small room, room tone and chair noise audible, low structural hum throughout, slight pitch drift on sustained notes, vocal a shade ahead of the beat |
+| **Instruments** | female lead vocal, one acoustic guitar, sparse hand percussion |
+| **Production** | single microphone in a small room, room tone and chair noise audible, low structural hum throughout, slight pitch drift on sustained notes, vocal a shade behind the beat |
 | **Exclude** | studio polish, reverb wash, string section, drum kit, backing vocals, autotune, double-tracked vocal |
 | **Form** | vocal, lyrics as published, full song |
 
@@ -489,10 +715,10 @@ not know who wrote it.
 |---|---|
 | **Style** | a cappella group singing, field recording, communal |
 | **Mood** | ragged, certain, unpolished, collective |
-| **Instruments** | twenty untrained voices in unison, one octave, no instruments |
+| **Instruments** | twenty untrained voices in unison, one octave |
 | **Production** | large hard-walled room, long natural reverb, recorded from inside the group rather than in front of it, chorus louder and surer than the verses |
 | **Exclude** | choir arrangement, harmony parts, soloist, instruments, studio reverb, applause |
-| **Form** | vocal, same lyrics and melody as Take A |
+| **Form** | vocal, unaccompanied, lyrics as published; run with Take A as the audio reference if the tool takes one |
 
 Lyrics verbatim from the entry. The chorus must sit inside a range a room full
 of non-singers can hold — that is the in-world reason it spread, and a take
@@ -518,12 +744,12 @@ changed only where the register changes:
 |---|---|
 | **Style** | spacer folk ballad, slow, elegy, live room |
 | **Mood** | grieving, tender, restrained, private |
-| **Instruments** | female lead vocal, acoustic guitar, one bowed string, no percussion |
-| **Production** | as Take A, closer to the microphone and quieter; sung to one person rather than to a room |
-| **Exclude** | swell, key change, drums, choir, orchestration |
+| **Instruments** | female lead vocal, acoustic guitar, one bowed string |
+| **Production** | single microphone in a small room, room tone and chair noise audible, low structural hum throughout, slight pitch drift on sustained notes, closer to the microphone and quieter, sung to one person |
+| **Exclude** | swell, key change, drums, percussion, choir, orchestration |
 | **Form** | vocal, lyrics as published — confirmed lines only, scaffolding verses **not** sung |
 
-The entry's own line for the register: *usually while a ship is overdue*.
+The glossary's line for the register: *usually while a ship is overdue*.
 
 ### *Baby Universe*
 
@@ -555,10 +781,10 @@ mixing booth instead of a dock common room."*
 
 | Field | |
 |---|---|
-| **Style** | anthem, close harmony, studio folk-rock, mid-tempo, march-adjacent |
+| **Style** | anthem, close harmony, studio folk-rock, mid-tempo, steady four |
 | **Mood** | declarative, confident, institutional, warm |
 | **Instruments** | two male voices in close harmony, acoustic guitar, kit percussion, low sustained pad |
-| **Production** | properly mic'd and separated, controlled plate reverb, steady tempo, unmistakable downbeat, **tuning true — no drift, no late pulse** |
+| **Production** | properly mic'd and separated, controlled plate reverb, steady tempo, unmistakable downbeat, **tuning true, every note on the beat** |
 | **Exclude** | room noise, single-mic capture, hum, detune, hesitancy |
 | **Form** | vocal, lyrics as published, full song |
 
@@ -589,22 +815,25 @@ the entry says does not exist.
 |---|---|
 | **Style** | unaccompanied congregational singing, memorial, slow, field recording |
 | **Mood** | grave, steady, shared, unshowy |
-| **Instruments** | one plain voice on the verse, a room of mixed untrained voices on the refrain, no instruments |
+| **Instruments** | one plain voice on the verse, a room of mixed untrained voices on the refrain |
 | **Production** | the verse carried by one voice and the refrain taken up by everyone, louder and surer than the verse; a large hard-walled station room, station hum audible in the gap before the refrain; slight drift on held notes; recorded from inside the room |
-| **Exclude** | organ, choir arrangement, harmony parts, plainchant, church acoustics, soloist vibrato, applause, reverb wash |
+| **Exclude** | instruments, organ, choir arrangement, harmony parts, plainchant, church acoustics, soloist vibrato, applause, reverb wash |
 | **Form** | vocal, the Threshold verse and the refrain as published, nothing else |
 
 **Take B — a Cadet commissioning, Eden.** The Eden verse; a brighter room,
-younger voices, more of them, the refrain identical to the note.
+younger voices, more of them, the refrain identical to the note: run with Take A as
+the audio reference if the tool takes one.
 
 | Field | |
 |---|---|
-| **Style** | as Take A |
+| **Style** | unaccompanied congregational singing, slow, field recording |
 | **Mood** | steady, expectant, plain, collective |
-| **Instruments** | as Take A; a larger and younger room |
-| **Production** | as Take A; a hall rather than a station room, less hum, the refrain taken up faster because this room has sung it before |
-| **Exclude** | as Take A, plus fanfare, drums, anything that makes it a ceremony's music rather than a room's |
+| **Instruments** | one plain voice on the verse, a larger room of younger mixed untrained voices on the refrain |
+| **Production** | the verse carried by one voice and the refrain taken up by everyone, quickly, louder and surer than the verse; a bright hall, faint hum in the gap before the refrain; slight drift on held notes; recorded from inside the room |
+| **Exclude** | organ, choir arrangement, harmony parts, plainchant, church acoustics, soloist vibrato, instruments, applause, reverb wash, fanfare, drums |
 | **Form** | vocal, the Eden verse and the refrain as published, nothing else |
+
+Take B also leaves out anything that makes it a ceremony's music rather than a room's.
 
 The refrain has to sit in a range a room of non-singers can hold, for the same
 in-world reason as the anthem's chorus, and here it is doubly the case: *"the
@@ -626,7 +855,7 @@ chorus is fully voiced at all.
 | **Style** | half-hummed, half-sung, unaccompanied, outdoor field recording, fragment |
 | **Mood** | private, absent-minded, tender, cold |
 | **Instruments** | one voice half under the breath; river, wind on water, rope, a boat against a slip |
-| **Production** | recorded at a distance and not for recording; verses mostly hummed with a word surfacing here and there, the chorus the only part fully voiced and still quiet; no reverb, winter air |
+| **Production** | recorded at a distance and not for recording; verses mostly hummed with a word surfacing here and there, the chorus the only part fully voiced and still quiet; dry winter air |
 | **Exclude** | performance, band, reverb, harmony, studio vocal, a listener |
 | **Form** | vocal fragment, under a minute; every audible word verbatim from the published lyric |
 
@@ -651,10 +880,10 @@ act.
 |---|---|
 | **Style** | drone, sub-bass, stone resonance, unmetered, no melody |
 | **Mood** | immense, patient, unhurried, alien |
-| **Instruments** | bowed metal, struck stone resonance, sustained low partials — nothing plucked |
+| **Instruments** | bowed metal, struck stone resonance, sustained low partials |
 | **Production** | several harmonic centres coexisting without conflict, partials layered as if added in different centuries, felt more than heard |
-| **Exclude** | melody, beat, rhythm, synth pad, whale song, choir, percussion hits |
-| **Form** | instrumental, long, no development |
+| **Exclude** | melody, beat, rhythm, synth pad, whale song, choir, percussion hits, plucked strings |
+| **Form** | instrumental, 150 s, no development |
 
 Two limits. It is **architecture rather than performance** — a burrow-cluster is
 judged on how it sounds the way another people judge a façade, which is not the
@@ -676,10 +905,10 @@ unison*, which the translation desk notes is rare.
 |---|---|
 | **Style** | call and confirm, click rhythm, low chorus swell, infrasonic drone brought into hearing, unmetered, no melody |
 | **Mood** | patient, fair, immense, faintly amused |
-| **Instruments** | layered clicks (wood, tongue, stone), many low bowed voices moving as one, a felt sub tone; nothing plucked, no words |
+| **Instruments** | layered clicks (wood, tongue, stone), many low bowed voices moving as one, a felt sub tone |
 | **Production** | one line of clicks answered by a broad low swell, the swell sometimes withheld; one passage where every low voice moves together; dense humid air, long low reverb as if through rock |
-| **Exclude** | whale song, dolphin, throat singing, human voices with words, melody, horror drone, sub-drop |
-| **Form** | instrumental, long, no development |
+| **Exclude** | whale song, dolphin, throat singing, human voices with words, spoken words, plucked strings, melody, horror drone, sub-drop |
+| **Form** | instrumental, 150 s, no development |
 
 Three limits. **No words** — the keeper's speech exists only as the desk's
 rendering (see *Where a track may not be generated*). The under-song is *felt
@@ -703,7 +932,7 @@ proof of intelligence behind it*, origin, intent and mechanism undetermined.
 | **Style** | electromagnetic signal rendered as audio, pulse train, a phrase that returns changed, sparse, dry |
 | **Mood** | patient, unfiled, quietly wrong |
 | **Instruments** | one filtered pulse, a second slower pulse beneath it, nothing recognisable as an instrument or a voice |
-| **Production** | an eleven-second cycle, each return almost the same and not quite; a slow drift across the whole; no reverb, direct to a headset, telemetry noise floor audible |
+| **Production** | an eleven-second cycle, each return almost the same and not quite; a slow drift across the whole; dry, direct to a headset, telemetry noise floor audible |
 | **Exclude** | melody, synth lead, voice, morse code, sci-fi bleeps, alarm, theremin, whale song |
 | **Form** | instrumental, 60–90 s; may loop, since the return is the point |
 
@@ -726,10 +955,10 @@ and its apparent sentience *is a live question and stays one*.
 |---|---|
 | **Style** | planetary drone, low-frequency hum, slow recurring pattern, vast, unmetered |
 | **Mood** | immense, indifferent, patterned, unresolved |
-| **Instruments** | a low hum whose partials briefly align into a pattern and slide apart; no bells |
+| **Instruments** | a low hum whose partials briefly align into a pattern and slide apart |
 | **Production** | long stretches of plain hum, then a pattern resolving out of it and dissolving back; the pattern recurs but never in the same place; slow electrical crackle at the edges |
 | **Exclude** | bells, chimes, carillon, church bells, voice, melody, sub-drop as threat, anything that addresses the listener |
-| **Form** | instrumental, long |
+| **Form** | instrumental, 150 s |
 
 **Bells are the name, not the sound** — a track with a bell in it has taken the
 metaphor literally and made the claim the page refuses. And the page's last
@@ -1015,8 +1244,91 @@ Same shape as `image-prompts.md`, one per generated file:
     - **Negative:**
     - **Notes:** seed, length, take count, loop point, loudness, format
 
-No entries yet. The five files in `src/audio/` predate this file and are
-recorded above as absences.
+The five files in `src/audio/` predate this file and are recorded above as
+absences.
+
+### The late note, take 1 — *The Fifth Note Held* (kept, not filed)
+- **Type:** generation
+- **Tool:** MyTunes (MWM), phone app
+- **Date:** 6 November 2026
+- **Used by:** nothing yet; candidate for the trailers' core theme (*The late note*)
+- **Prompt:** `Beautiful, enigmatic, haunting, dramatic, mysterious Celtic title theme, dorian, slow. Low whistle, harp, low strings, station hum, detune. Five-note motif three times, last note late. Held end.`
+- **Settings:** Instrumental on, genre none, Live off. MyTunes gave it the title.
+- **Lyrics:** instrumental
+- **Negative:** none (MyTunes has no exclude box)
+- **Notes:** 3:33, ending in a 4 s fade. AAC 48 kHz stereo inside a 640×360 mp4
+  with the MyTunes badge. −13.3 LUFS integrated, true peak −0.3 dBFS, LRA 8.2 LU.
+  Measured, not heard: a steady pulse of about 113–117 a minute throughout; a
+  quiet opening to about 0:10; a full middle from about 0:35 to 2:58 with sharp
+  high-frequency transients, likely percussion; a strong partial near 75 Hz from
+  about 0:15; a dip of 10–14 dB at 3:00–3:18, the likeliest title passage; a low
+  close fading from about 3:27. Whether a five-note figure is present, and whether
+  its last note lands late, could not be measured under the pulse. Dermot's
+  verdict: *"Sounds fine"*. The card (a stone arch in mist, a harp-like shape in
+  moss, drifting smoke) does not travel. Not in `src/audio/`: no page or film uses
+  it yet, and the delivery-path question under *Tools* stands.
+
+### The late note, take 2 — *The Whistle's Last Note* (kept, not filed)
+- **Type:** generation
+- **Tool:** MyTunes (MWM), phone app
+- **Date:** 6 November 2026
+- **Used by:** nothing yet; candidate for the trailers' core theme (*The late note*)
+- **Prompt:** as take 1, verbatim
+- **Settings:** Instrumental on, genre *Classic*, Live off. MyTunes gave it the title.
+- **Lyrics:** instrumental
+- **Negative:** none
+- **Notes:** 3:25. Same wrapper as take 1. −14.3 LUFS integrated, true peak
+  −0.8 dBFS, LRA 5.0 LU, so more even than take 1. Measured, not heard: a steady pulse of about
+  129 a minute; an opening with no low end for about 10 s, strongest notes G, F, D
+  and B♭; lighter high-frequency transients than take 1, peaking around 2:25–2:35;
+  and, unlike take 1, **a held ending**: the bass steps down through A♭ and B♭ to a
+  low C (65 Hz, with its octaves and fifth) held from about 3:15 and dying away by
+  3:25. The pitches read nearer C minor than the dorian asked for, unconfirmed.
+  The held C is the likeliest place for the closing title. *Classic* did not
+  remove the pulse. Dermot's verdict: *"Keep it"*; asked whether the held C is
+  the title ending, *"Yes it is"*. So the closing title cuts in on the held C,
+  about 3:15 to 3:25, when a trailer uses this take. Card: a stone arch on blue misty
+  moorland; does not travel. Not in `src/audio/`, for the same reason as take 1.
+
+### The Told's theme, take 1 — *Stone and Flute* (kept as the reference, not filed)
+- **Type:** generation, then a loop cut in a cloud session
+- **Tool:** MyTunes (MWM), phone app; the loop cut with ffmpeg and numpy
+- **Date:** 6 November 2026
+- **Used by:** nothing; the reference for the Told's *Cavern ambient* remake
+- **Prompt:** the 193-character line under *The Told*, verbatim
+- **Settings:** Instrumental on, genre none, Live off. MyTunes gave it the title.
+- **Lyrics:** instrumental
+- **Negative:** none
+- **Notes:** 2:54. Same wrapper as the late note's takes. −15.0 LUFS integrated,
+  true peak −0.5 dBFS, LRA 7.2 LU. Measured, not heard: no sharp high-frequency
+  transients (about a tenth of the late note's take 1), a low spectral centroid
+  throughout, a loose pulse near 63 a minute, a partial near 54 Hz from about
+  0:15, quieter passages at 0:05, 1:35–1:50 and 2:10–2:20, fading from about
+  2:45. **Loop chosen by Dermot: 60 s**, cut from 85.3 s to 146.9 s of the take,
+  the pair of points 60–95 s apart whose 2 s spectra matched best, with a 2 s
+  equal-power crossfade of the tail into the head; 59.6 s long, −15.7 LUFS before
+  any turning down. A second loop, 73.6–150.6 s (75 s), was offered and not
+  chosen. Dermot's verdict: *"Keep it, 60 s loop, B"*. Card: a wooden flute across
+  a stone bowl, a water drop hanging above; does not travel.
+
+### told-theme.m4a
+- **Type:** generation, then a loop edit
+- **Tool:** Stable Audio 3.0 (`stable-audio-3`) through the Stability API; the loop cut with NumPy, levelled and encoded with ffmpeg
+- **Date:** 6 November 2026
+- **Used by:** the-told edition, *Cavern ambient*
+- **Prompt:** `Cavern ambient, warm, low, wet-stone resonance, slow, gentle, curious. Warm, curious, safe, patient, a little funny. Soft mallets on stone, low wooden flute, a small even hum close by. The hum near and small, like a device asleep against a chest. Water drips near 60 a minute, each landing a fraction behind where the ear expects it. A short figure told twice, shorter the second time. A small uncorrected detune on the flute, a few cents, never fixed. Damp close reverb in a low stone room, air and noise floor audible. Instrumental, beatless, seamless loop.`
+- **Lyrics:** instrumental
+- **Negative:** none (the API has no exclude field)
+- **Notes:** take C of three, seed 3343281250, requested at 150 s. Takes A and B
+  (seeds 2040352193 and 1810373096) were not chosen. Loop cut from 34.2 s of the
+  take, 90.2 s long, the pair of points 85–100 s apart whose 2 s spectra matched
+  best (similarity 0.998), with a 3 s equal-power crossfade of the tail into the
+  head. A 105 s loop from 35.0 s was offered and not chosen. −18.0 LUFS integrated,
+  true peak −8.1 dB, AAC 128 kb/s, 1.5 MB. Loudness range about 13 LU, against
+  *Stone and Flute*'s 7.2 for the whole take. Measured, not heard.
+  Dermot's verdict: *"Take C"*, then *"90-second loop"*. Stability's terms say a
+  generated output is not to be presented as human-made, so this entry is the
+  record that it is generated.
 
 ---
 
@@ -1072,8 +1384,8 @@ Mirrored into [`open-questions.md`](open-questions.md).
    `validate-content.js` is a small script change and would close a gap that is
    currently covered by nothing at all.
 6. ~~**The Told's theme label**~~ Ruled 30 September 2026: *Cavern ambient*,
-   registered with the file when the track exists. What stays open is
-   generating the track.
+   registered with the file when the track exists. Filed 6 November 2026
+   as `told-theme.m4a`.
 7. ~~**Does Young Star Rangers get a sibling track?**~~ Ruled 30 September
    2026: keep sharing.
 8. **A recording of *Hymn of the Thin Places*** (30 September 2026). Two takes

@@ -4,6 +4,7 @@ title: "Verdance"
 category: "Locations"
 tags: [verdance, calyx-system, biosphere-planet, verdani, federation-of-sentient-beings, locations]
 description: "A biosphere world of extraordinary ecological range — four climate zones, each hosting a distinct native civilization under a loose external-affairs confederation, united by biology more than by government."
+plain: "Verdance is the second planet of the Calyx System and the home world of the Verdani. Its climate falls into four sharply different bands — rainforest canopy, tidal fenlands, high terraces and steppe — and each has its own ecology and its own Verdani nation, none able to rule the others. The four countries coordinate only on dealings with outsiders and disputes between the bands, through the Fourfold Accord, one delegate from each. That is how Verdance sits in the Federation of Sentient Beings. Verdani historians note that biology, ecology and politics there all tell the same story: unity beneath visible regional difference."
 image: "planets/verdance.jpg"
 image_alt: "An aerial view of Verdance where forest, dry savanna, red upland and wetland meet, small settlements in each, and across a broad fen channel in the foreground the long low pale line of a flood-gate."
 galaxy: "Milky Way"
@@ -12,6 +13,13 @@ locationType: "Planet"
 ---
 
 Most survey reports describe a world's biosphere in one paragraph and its politics in another, because the two rarely have much to say to each other. Verdance's first full Federation survey needed a single paragraph for both, because on Verdance they are close to the same subject.
+
+<video controls preload="none" poster="/star-rangers/video/verdance-poster.jpg" style="width:100%;max-width:40rem;display:block;margin:1.5rem 0;background:#000">
+  <source src="/star-rangers/video/verdance.mp4" type="video/mp4">
+  Your browser does not support the video element. <a href="/star-rangers/video/verdance.mp4">Download the clip</a>.
+</video>
+
+*Ten seconds from a survey camera at a terrace edge, looking down on forest, fen and grassland, and the flood-gate across the fen.*
 
 **Verdance** is the second planet of the **Calyx System** and the home world of the [Verdani](/star-rangers/lore/verdani/), a sapient people whose biology and civilization are both organized around the same fact: no two regions of their world support life the same way, and neither do the people who live in them.
 

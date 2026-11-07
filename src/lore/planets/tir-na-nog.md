@@ -5,6 +5,7 @@ revealed_by: s02e02c01
 category: "Locations"
 tags: [tir-na-nog, celtic-union, biosphere-planet, locations, human-compatible, anomaly, boirinn-uplands, donn, cliona, conjunction]
 description: "The flagship world of the Celtic Union of Planets — the only surveyed world in Solar System record naturally compatible with unmodified human atmosphere and gravity, and a standing scientific anomaly no institution has closed the file on."
+plain: "Tír na nÓg is the main world of the Celtic Union of Planets and the only known planet where humans can breathe the air and live without any help. Nobody knows why. Every other world surveyed needs domes, masks, engineering or at least a period of acclimatisation, and no explanation for this one exception has been proven; the file is still open. Its seasons, plants and animals all look close to Earth's, it has two moons and stony uplands, and Earth crops and animals now grow beside native life. The Survey Corps' interest in the world is said to be largely about that unexplained compatibility."
 image: "moorhen-wetland.jpg"
 image_alt: "A dark waterbird preening on a floating log in a still wetland"
 galaxy: "Milky Way"
@@ -93,6 +94,12 @@ What makes it worth recording in a planetary entry is the convergence rather tha
 Tír na nÓg follows the design register already documented across the Union's biosphere worlds: technology present but subordinate to the organic setting around it — smart-weave clothing that reads as ordinary cloth, invisible nanite upkeep, drones that hover at the edge of notice rather than announcing themselves. A visitor could mistake the world's larger towns for pre-industrial settlements without looking twice, which is, by design, close to the point. See [Environmental Technology Design](/star-rangers/lore/environmental-technology-design/) for the general pattern this world exemplifies.
 
 Irish remains the working language of planetary administration, alongside Scottish and Welsh Gaelic in regional use. Place names, land tenure customs, and the seasonal calendar all trace directly back to the founding cooperatives' own traditions, adapted rather than replaced.
+
+## Fields and Table
+
+Tír na nÓg's farming and its countryside are mixed. The Currach Fleet carried Earth's plants and animals as seed and as frozen embryos, which the record counts as [storage, not sleep](/star-rangers/lore/what-the-record-refuses/), and raised them after landfall. Their descendants now grow and graze in the open beside native life: Earth crops in the fields, and flocks and horses on Earth grasses sown over native ground, as in the Boirinn Uplands. Native plants and animals were never replaced, and the countryside a visitor walks through holds both. The two lives share the ground without much regard for each other: Earth's animals do not recognise the native plants and animals as being of any interest, as food, prey or anything else, and pass them by. Earth's smallest life has been quicker. The micro-organisms the fleet carried in its seed, its stock and its people adapted to the world much faster, and took to native soil and the native matter that decays in it; some of the smaller Earth plants followed, rooting and setting seed in ground that was never sown for them. That is adaptation to living alongside, not infection: no Earth organism has been found living off a living native body, and the bar on infection holds here as everywhere. Whether Earth's animals will follow the microbes and the small plants, and how long that would take, the record does not know.
+
+The cooking is mixed in the same way. A Union kitchen sets Earth-descended food beside food from the world's own life. The native food was not shaped for a human body, so it is eaten only after careful cooking and preparation, a craft passed down in households since the first settlement generation. The record does not set out which native foods need which preparation.
 
 ## Role in the Union
 

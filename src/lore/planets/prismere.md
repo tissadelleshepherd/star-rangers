@@ -4,6 +4,7 @@ title: "Prismere"
 category: "Locations"
 tags: [prismere, iridess-system, biosphere-planet, prismeri, federation-of-sentient-beings, locations, lattice]
 description: "A ringed biosphere world lit by its own crystalline biosphere as much as by starlight — home to the Prismeri and to the naked-eye fold-corridor phenomenon Survey Corps astrogators call the Lattice."
+plain: "Prismere is a ringed planet in the Iridess System and a Federation member world whose life is built from glass and crystal and glows in the dark. Crystal dust in its upper air makes the unusually dense fold-space corridors overhead visible as faint lines and figures across the night sky, a pattern astrogators call the Lattice. Its people, the Prismeri, can sense that geometry in their bodies, and reading corridor conditions for the Federation and the Survey Corps is the world's main contribution to the Ranger support compact."
 image: "prismere-orbital-vista.jpg"
 image_alt: "A wide night view from a rocky ridge: a broad pale ring plane slanting across a crowded sky past two small ringed worlds and several small moons, a dim valley of crystal forest glowing faintly far below, and an armoured grazer with a crest of crystal spines standing at the ridge edge for scale"
 galaxy: "Milky Way"
@@ -52,6 +53,13 @@ Taller, lattice-veined structures of fused silica — locally called **glass spi
 Prismere's low gravity and dense, particulate-rich atmosphere support a genuinely aerial ecosystem, not merely a flying one. **Driftjellies** — translucent, gas-bladder fauna that spend their entire adult lives aloft — ride thermals off the lumenspire groves in loose drifting colonies, trailing luminous feeding tendrils that filter airborne spore and particulate matter. They are harmless, common, and by far the most-photographed native animal on the world.
 
 ![Translucent bell-shaped gas-bladder animals drifting in a thick golden haze, lit from behind, trailing long fine feeding tendrils, the faint arc of a planetary ring high in the sky](/star-rangers/images/lore/prismere-driftjellies.jpg)
+
+<video controls preload="none" poster="/star-rangers/video/prismere-poster.jpg" style="width:100%;max-width:40rem;display:block;margin:1.5rem 0;background:#000">
+  <source src="/star-rangers/video/prismere.mp4" type="video/mp4">
+  Your browser does not support the video element. <a href="/star-rangers/video/prismere.mp4">Download the clip</a>.
+</video>
+
+*Ten seconds from a survey camera at the edge of a lumenspire grove at dusk, looking up as driftjellies ride a thermal.*
 
 Ground level belongs to **thornbacks**, armored, crystal-spined grazing fauna that browse glasswood undergrowth and shelter in lumenspire root-shadow during the brightest hours of the local day. Their shells are Prismere's most commonly exported novelty mineral good, shed naturally during growth molts and collected rather than harvested from a living animal.
 

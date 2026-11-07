@@ -6,6 +6,7 @@ revised_by: [s03e01c04]
 category: "Locations"
 tags: [sentinel, halyx-system, meridian, cerebraun-hegemony, em-pulse, tissadelle-shepherd, anomaly, boundary-adjacent, locations]
 description: "An airless, uninhabited world in the Halyx System, catalogued for centuries as an automated hazard beacon — until a Star Ranger with a musician's ear caught the structure in its EM pulse that pattern-recognition software had been filtering out as noise."
+plain: "The Sentinel is a small airless world in the Halyx System, near Meridian, with no life, no air and nothing worth mining. Something under its surface sends out a steady electromagnetic pulse that Cerebraun surveys filed for centuries as an old hazard beacon. Tissadelle Shepherd played the signal as sound and heard structure in it — repetition with variation, like music. That got the world reclassified as an anomaly. What the pulse is, where it comes from, and whether it has anything to do with Meridian are still unknown."
 galaxy: "Milky Way"
 system: "Halyx System"
 locationType: "Planet"
@@ -14,6 +15,13 @@ image_alt: "A bare grey cratered plain on an airless world under a black sky, ha
 ---
 
 Every automated survey classifier has a bin for signals it cannot parse: unmodulated, non-repeating, no known protocol match. File under noise. The Sentinel's pulse sat in that bin for centuries before anyone thought to just listen to it.
+
+<video controls preload="none" poster="/star-rangers/video/sentinel-poster.jpg" style="width:100%;max-width:40rem;display:block;margin:1.5rem 0;background:#000">
+  <source src="/star-rangers/video/sentinel.mp4" type="video/mp4">
+  Your browser does not support the video element. <a href="/star-rangers/video/sentinel.mp4">Download the clip</a>.
+</video>
+
+*Ten seconds walking toward a survey receiver on the plain, the neighbouring world low on the horizon.*
 
 **The Sentinel** is a small, airless world sharing the Halyx System with [Meridian](/star-rangers/lore/planets/meridian/), close enough in-system that early [Cerebraun](/star-rangers/lore/cerebraun/) survey logs treated the two as a matched pair before instrumentation confirmed the Sentinel was geologically inert and biologically empty. No atmosphere, no native life, no resource concentration worth a Hegemony extraction license. By every metric the [Cerebraun Hegemony](/star-rangers/lore/cerebraun-hegemony/) uses to prioritise a world, the Sentinel does not matter.
 

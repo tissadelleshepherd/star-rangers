@@ -424,6 +424,11 @@ page needs a temperature.
   *"ground cover that turns rust-red"*, conifer stands on the ridgelines, and
   *"livestock descended from Currach Fleet stock"*, horses as often as flock
   animals (same).
+- **Mixed fields, mixed countryside, mixed table** (Dermot, 2 November
+  2026; `intake-2026-11-02.md`; *Fields and Table* on the same page): Earth
+  plants and animals, carried as seed and frozen embryos, grow and graze in
+  the open beside native life, and Union cooking pairs Earth-descended food
+  with native food that is eaten only after careful cooking and preparation.
 
 ### What it derives
 
@@ -446,9 +451,13 @@ page needs a temperature.
   the holdings could not have run for generations. That is the ecological
   meaning of the exception, and it belongs to no other world.
 - **It follows that what crosses can cross further** (derived). A compatible
-  web is open both ways to invasion, to grazing pressure from introduced
-  stock, and in principle to disease. Whether any of this has happened is
-  **not established**, and the record should not be made to say it has.
+  web is open both ways to invasion and to grazing pressure from introduced
+  stock. Whether either has happened is **not established**, and the record
+  should not be made to say it has. **Not to disease** (corrected 1 November
+  2026, Dermot: *"No alien predators or viruses are biologically
+  possible"*): infection needs a shared record, and Tír na nÓg's likeness is
+  convergence on a chemistry, not a shared record
+  (`src/lore/what-a-life-is-built-from.md`).
 - **Tides of two periods** (derived, real physics). With two moons the tidal
   range beats between their periods, and is greatest when they pull in line.
   So the flats' widest exposure, the shore feeders' richest hours, cluster
@@ -882,7 +891,7 @@ Nothing; Trígrian's page already holds the record's most complete web.
 Written 31 October 2026 on Fable, at Dermot's *"Yes, all four"* to handing the
 owed Thavren and Ovruhn sheets to Fable, under the 31 October rule in
 `CLAUDE.md`, *When Fable may extend canon lore on its own*. Thavren has a
-world page of its own since 24 October (`src/lore/planets/thavren.md`), which
+world page of its own since 26 October (`src/lore/planets/thavren.md`), which
 says it *"adds nothing"* to the people's entry and the two chorus accounts;
 this section is built from those four pages and the one chapter with an
 Ovruhn in it, and it writes nothing to any of them. The row Thavren held in

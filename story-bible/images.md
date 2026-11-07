@@ -585,7 +585,7 @@ spells correctly and image models do not. Motifs: `rules`, `dissolution`, `none`
   (`story-bible/reference-art/…`) or absolute (a frame in one of the `F:\`
   camera folders):
 
-  > References: `story-bible/reference-art/tissadelle-headmate-2026-08-24.jpg`
+  > References: `story-bible/reference-art/example-reference.jpg`
 
   `--generate` sends them as image parts after the prompt; `--next` and
   `--only` print them so the clipboard loop can attach them by hand. A named
@@ -4591,8 +4591,8 @@ Dermot supplied one generated image in session (a third-party generator; no
 prompt kept),
 first captioned **"Asteria the Sage, codex art"** and reassigned by him in the
 same session, after the Asteria canon mismatch was raised, as **"a headmate of
-Tissadelle"**. Parked at
-`story-bible/reference-art/tissadelle-headmate-2026-08-24.jpg` — nothing ships.
+Tissadelle"**. Parked in `story-bible/reference-art/` until 1 November 2026
+and kept privately since — nothing ships.
 **Unparked 3 September 2026:** Dermot ruled *in-world artist's impression, no
 watermarks or overlaid text*; re-made clean at size from the reference and
 drafted as `src/codex/asteria-the-sage-impression.md` (see *7. Codex art* below
@@ -4702,9 +4702,8 @@ the character page. What each shows and where it lives:
 - **The still**, 1008×1792. A woman with long loose red hair, blue eyes and
   freckles, in a competition-conditioned physique — heavy musculature,
   visible vascularity — in a white halter top and white shorts, barefoot, on
-  a plain grey studio backdrop, smiling to camera. **Byte-identical to a
-  frame already in the private repository's reference material**, found by
-  checksum, so it is not copied here under that repository's hard limit.
+  a plain grey studio backdrop, smiling to camera. **Already kept privately**, so it is not
+  copied here.
 - **Clip dated 13 September 2026**, 15 s, 720×1280. The same figure, clothes
   and backdrop, holding a plank and doing push-ups with a leg raised, to
   camera. Not in either repository; Dermot holds it.
@@ -4735,11 +4734,10 @@ are read the same way: not her. The 7 July clip also carries readable
 signage naming a real city, the *formation-of-star-rangers.jpg* failure in
 motion.
 
-**Why nothing is parked:** the still is the private repository's already;
+**Why nothing is parked:** the still is kept privately already;
 the orphan is in `src/video/` already; and the three clips that are in
 neither repository were put to Dermot as a choice (nowhere here, a frame
-strip each in `reference-art/`, or the private repository in its own
-session) rather than parked by default — `intake-2026-09-18.md`, *Left
+strip each in `reference-art/`, or kept privately) rather than parked by default — `intake-2026-09-18.md`, *Left
 open*, B. The degree of strength the page states is choice A there; the
 recommended and drafted degree needs no image.
 
@@ -4748,7 +4746,7 @@ session, answered in the intake's addendum: decent as a file in a public
 repository, yes; modest enough for *this* site as a picture of *her*, no, on
 the 4 September any-age principle (the deep neckline), her page's *never
 dressed to be looked at*, and the portrait guardrails' *nothing invites the
-viewer*; and moot for filing, since it is the private repository's file. A
+viewer*; and moot for filing, since it is kept privately. A
 re-make through the pipeline — high-necked, at work, attention off-frame — is
 the shape that would clear every bar.
 
@@ -4805,7 +4803,7 @@ under `src/images/codex/`. Dermot's ruling of 3 September on the first case:
   were told about. Register still and watchful, hope in it, no grimness. The
   standing negative is inside the blockquote, with signatures, monograms and
   watermarks added to it, since the reference carries one.
-  References: `story-bible/reference-art/tissadelle-headmate-2026-08-24.jpg`
+  Reference: the supplied headmate image, kept privately since 1 November 2026.
   > A painted portrait in the manner of an artist's impression made from a description rather than a sitting: a woman who appears in her thirties, pale, with loose blue hair and pale blue eyes, in a black hooded cloak worked with fine silver botanical embroidery over dark layered clothing with a belt, standing among bare winter branches at night, three-quarter turn, level gaze past the viewer, still and watchful. Visible brushwork and a limited palette of night blue, black and silver; the branches thin and dissolve into the dark at the edges of the picture as if the painter stopped where the description ran out. Quiet, composed, a little hopeful rather than grim. No readable text, lettering, numerals, signature, monogram, watermark, logo, signage, labels, branding or written characters of any script anywhere in frame; no holograms, projected light, glowing displays, screens, monitors or consoles; no visible lamp, light fitting or bulb; no flat studio backdrop, gradient background, glamour lighting, corporate headshot or posed smiling to camera; no weapons; no drawn frame or border around the picture. 16:9 landscape.
 
 ### 8. Missing portraits — the 7 October 2026 audit (10)
@@ -10116,6 +10114,115 @@ question, and the body is not changed here in any case.
     > A natural-history reconstruction plate, painted in gouache and watercolour by a Survey Archive scientific illustrator, realistic and anatomically careful, on warm cream paper, 16:9: Inner Turn, a Spiralite of the walking kind, reconstructed from survey records, seen side-on in full like a field-guide plate. The body is one low, soft, smooth arch, about twice as long from foot to foot as it is high, standing on exactly two broad flat feet that spread and crease where they meet the ground, one at each end of the arch. There is no head and no face anywhere: the top of the arch is a smooth rounded crown, and along the crown runs one band of small dark spots. Under the crown, tucked up close to its underside and curled inward, are exactly four short, thick, rounded working limbs with plain blunt closed tips, no digits, no nails, no hooves, held tight against the body. The tissue is semi-translucent and frosted, dry and matte like sea-glass or polished horn, tinted honey-amber at the crown and fading to pale olive at the feet; inside it, faintly visible through the frosted tissue, one long fine nerve winds as an open helix the length of the arch, painted as a faint pale blue-green line. A plain ground line and soft cast shadow, plain cream paper behind, no background, no scenery. Muted natural colour, fine brushwork, visible paper grain, the restraint of a museum plate. No text, labels, numbers, scale bar or lettering; no head, eyes, mouth, snout, tail, fingers, hands, hooves, legs other than the two feet; no worm, caterpillar, banana, rainbow, horseshoe, croquet hoop, jellyfish, glowing lamp; not a cartoon, comic, anime, clip art, children's book, mascot, outline drawing, cute style, 3D render or exaggerated proportion.
   - **Impression result.** None of the six frames is a cartoon. The four plates hold the design: the arch on two creased feet, no head, the spot band, the frosted honey-to-olive tissue and the helix. Plates 2 and 4 drew the working limbs as fists. The two close studies lost the arch and are not candidates.
   - **Filed 31 October 2026 as an artist's impression**, plate 3, at Dermot's *"As recommended"*. It was imported with `import-image.ps1 -MaxEdge 1200 -Finish 0`, and the prompt of record is the plate prompt above, verbatim. Flaw passed and named: the four curled limbs still read a little like thumbs. Plate 1 was the other candidate.
+
+### 49. Missing portraits — Edvin Thorsby, a peer Field Officer on the L4 approach watch (written 2 November 2026, Fable; generation waits on the desktop)
+
+`src/characters/edvin-thorsby.md` landed in the same PR as this prompt, at
+Dermot's four rulings of 2 November 2026 (`intake-2026-11-02.md`): a Field
+Officer of Zoe Smith's rank on the same kind of watch, written so that a reader
+can tell the two apart only from what stands underneath the conduct. He is
+human and the page uses a pronoun, so the body is relevant and the page is owed
+a portrait under the 7 October rule; a prompt where a person's presence carries
+the frame is Fable's here (`CLAUDE.md`, *Which model does which work*). Same
+form as `zoe-smith.jpg`, which is the model: a documentary photograph taken
+inside the world by a 29th-century camera, available light, **16:9 landscape**
+at 1200×675 through `import-image.ps1 -MaxEdge 1200` at finish strength 1; at
+work, never posed; the 28 July guardrails and the modesty bar met by the
+uniform and the work. No image is generated by this entry; the page carries no
+`image:` until the desktop step runs.
+
+**What the frame is of.** Smith's filed frame is the least impressive on the
+roster on purpose, and this one is the same frame turned inward. She stands in
+a residential corridor, half-turned toward someone at a doorway, listening.
+He stands in the watch compartment his page describes (*a platform small
+enough that everyone aboard stands a shift, six instruments reading the
+approach on six principles, a log, a desk*): a long plain room lit evenly from
+nowhere in particular, a rack of sealed grey housings along one wall, each
+with one small indicator point, all one colour, and a desk with a bound log
+open on it. He is alone, reading the log standing, the way the page says he
+reads everything. Nobody is at the hatch. The one visible difference between
+the two frames is who else is in them, and the picture asserts nothing about
+why. **Readings taken for the frame** (Fable's under *Who approves whom*,
+Dermot's to overrule, none written to the page): his heritage, since the page
+fixes none of his looks, and the compartment's layout, which is Eden's watch
+as `s09e01c01` gives it, read across to a Corps platform because the record
+describes no other approach watch's room. **Cross-cast check:** no filed human
+portrait is a tall clean-shaven man of East African heritage in his late
+forties; Yusuf Adair is North African, iron-grey and bearded.
+
+- **`edvin-thorsby.jpg`** — *the nearest qualified officer to the event if the
+  event comes*, reading a log on a watch where it has not.
+  > Star Rangers service dress, plain and well kept, carrying small geometric rank marks only - a plain-finished tab at the collar with four short bars and a single muted slate-blue insert and nothing else. No name tape, no nameplate, no stitched badge, no printed words, no letters and no numerals anywhere on the clothing. Cinematic wide documentary photograph, available light, of a tall thin clean-shaven man in his late forties of East African heritage, close-cropped hair grey at the temples, standing alone at a plain desk in a long narrow compartment of a space platform, upper body, three-quarter profile, head bent to a bound log lying open on the desk, its pages seen at a low angle so that nothing on them can be read, one hand flat on the desk beside it. Along the wall behind him a rack of sealed matte grey housings, each with one small dull indicator point, all the same colour, no screens. The compartment is lit evenly from no visible source, clean, kept, seamless, with a plain closed hatch at the far end and nobody at it. Unhurried, exact, entirely ordinary; not a crisis and not a command deck. Warm neutral palette, fine grain, a real photograph. Absolutely no readable text, lettering, numerals, signage, labels, stencilled markings, name tapes, nameplates, badges with words, branding, logos or written characters of any script anywhere in frame, on clothing, on the log, on equipment, on walls or on the hatch; no holograms, projected light, glowing displays, screens, monitors, readouts or consoles; no visible lamp, light fitting or bulb; no window and no stars; no second person; no flat studio backdrop, gradient background, glamour lighting, corporate headshot or posed smiling to camera; no weapons; no beard. 16:9 landscape.
+  - **Triage:** first the century (no tablet, no office chair, no desk lamp, no paper stack from our century); then the log (nothing legible on it, and not a screen); then the tab (four bars, one insert, no words); then the room (kept, seamless, one colour of indicator, no screens, no window); then nobody else in frame; then the cross-cast check against `yusuf-adair.jpg`; then the photograph test.
+  - **Proposed alt** (to be corrected to the filed frame): *Edvin Thorsby, a tall clean-shaven man in his late forties with close-cropped hair grey at the temples, in plain grey-brown Star Rangers service dress with a small tab at the collar, standing alone at a plain desk in a long evenly lit compartment and reading a bound log lying open on it, a rack of sealed grey housings with small indicator points along the wall behind him and a closed hatch at the far end.*
+  - **Written 2 November 2026** (Fable); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only edvin-thorsby`; four variations, two rounds at most, each round changing one or two named things; judge each at full size in the triage order above; file through `import-image.ps1 -MaxEdge 1200` at strength 1 as `src/images/characters/edvin-thorsby.jpg`; add `image:` and `image_alt` to the page from the filed frame; register the result in `image-prompts.md`. If both rounds fail, record them here and leave the page without an image.
+
+### 50. Missing lore illustrations — the Convened, a header for the people page (written 2 November 2026, Opus; generation waits on the desktop)
+
+`src/lore/the-convened.md` and `src/lore/planets/aphel.md` landed in the same
+PR as this prompt, at Dermot's rulings of 2 November 2026
+(`intake-2026-11-02.md`, *A people without individual persons*). A people
+gets an illustration, so the people page is owed one. This is its **header
+image**: landscape, 1600 px on the long edge, at finish strength 1, filed as
+`src/images/lore/the-convened.jpg`. The page carries no `image:` until a
+frame is filed. **Aphel is owed its own illustration too, and no prompt is
+written for it yet** (the § 5m convention): when it is, it is Opus's under
+the 16 October rule, and what binds it is on the page (an orange star, the
+open season's low dark mats on frost-cracked ground, banks with den mouths,
+meltwater, nobody in frame).
+
+**Why this prompt is Opus's.** The body is a structural design
+(`species-design.md`, *The Convened — a body from Aphel*), and the frame is a
+body and a world with nobody's presence or mood carrying it: a structural
+prompt, Opus's under the 16 October rule and the `people-body-design` loop.
+**Generator exemption** (3 September): no camera can photograph a body of
+another biosphere, so a generator may make it.
+
+**What the design fixes, and the prompt keeps** (Dermot's choices of 2
+November): a dome on its own rim like a lid on a pot, wider than long, no
+legs, feet or tail showing; exactly two digging forelimbs with spade claws
+from under the front rim, smooth-hided; no head, neck, snout or mouth, the
+front a blank sloping brow; one small dark eye per flank, halfway back above
+the rim, never both in view; ochre and russet hide in long overlapping folds
+like shutters, parted in the bright season to bare near-black skin and shut
+for the dark; dens in banks.
+
+**The studies behind it** (`species-design.md`, *What failed on the way*):
+three rounds of two frames per plan, scratch only, nothing filed. Round 1's
+head became four legs and a mammal face every time; round 2's front eyes and
+rim edge made a face and a lip; round 3, eyes on the flanks and a blank
+front, gave two good frames of three, and one grew a head back. The near
+miss left is the eye: every study drew a mammal eye with lids and wrinkles.
+So this prompt states the blank front and the lidless pit in the positive
+text as well as the negative.
+
+**Readings taken for the frame** (Opus's, each his to overrule; none is
+written to the page):
+- **The closing of the season, one body**, half into a den mouth in a bank,
+  forelimbs braced at the edge, folds shut: round 3's best frame
+  (`c2-season-closing-2.jpg`, scratch) was this moment, and it shows the
+  body, the den and the season's close at once. The open season's parted
+  folds are the alternative, and the better choice if Dermot wants the dark
+  skin seen; the prompt below can swap the one sentence.
+- **One body only.** Several bodies at work would show a working, which is
+  the people's whole point, and would also invite the herd and swarm reading
+  the design forbids. A working is better left to a chapter; this frame is
+  the animal each person is made of.
+- **Three-quarter side view**, so one flank eye is visible and the blank
+  front is seen at an angle.
+
+- **`the-convened.jpg`** — one Convened body at the close of the season, half into a den mouth in a bank on Aphel; header image for the people page.
+  > Documentary photograph taken on another world by a field survey camera, low evening light, 16:9 landscape, an inhabited planet that is not Earth. A single heavy animal of a non-Earth biosphere, about the size of a large boulder, shaped like a broad low dome or an upturned bowl, wider than it is long. The dome rests directly on the ground on its own thick flat rim all the way round, like a lid set on a pot: no legs, feet or tail show anywhere along the sides or back. Only at the front, from under the rim, come exactly two massive digging forelimbs in smooth leathery hide, each ending in broad spade-shaped claws, and nothing else. There is no head, no neck, no snout, no muzzle, no nostrils and no mouth: the front of the dome is a smooth, blank, sloping brow of hide with no eyes, no markings, no mouth line and no lip, and the rim runs straight across it with no gap. The only eye is on the flank: one small, dark, round pit set into the hide halfway back from the front and just above the rim, lidless, with no eyelid, no fold, no wrinkle and no ring around it; a matching eye on the far flank is out of sight. Seen from a three-quarter side view. The hide is thick, smooth and leathery, ochre and russet, closing over the back in long overlapping folds like shutters, closed tight. The bright season is ending: the animal is half sunk into the mouth of a deep den cut sideways into a bank of dark soil, its two forelimbs braced at the edge of the opening, the dome still catching the last low light of a small pale-gold sun near the horizon. Frost on the ground and on low dark mats of growth around the bank; cold, bare, frost-cracked earth; a pale clear evening sky. Calm, ordinary, unhurried; an animal going to ground for the winter. Natural full colour and normal exposure: the warm ochre and russet of the hide against cold neutral frost and dark soil. Photographed, not rendered: real hide with fine texture and weathering, real soil and frost, slight softness at the edges, fine grain, a long lens at a working distance. Negative: badger, mole, wombat, tortoise, turtle, soft-shelled turtle, armadillo, pangolin, hippo, tapir, seal, walrus, manatee, capybara, naked mole-rat, tardigrade, blobfish, frog, toad, chiton, woodlouse, beetle, crab, or any other Earth animal; a fantasy creature or film monster; a head, a neck, a snout, a muzzle, nostrils, a mouth, a mouth line, a lip, a face, two eyes seen together, eyes on the front, big round eyes, an eyelid, lashes, wrinkles round the eye, an eye ring, a mammal eye; hind legs, more than two limbs, a tail, horns, a shell, shell plates, scutes, scales on the limbs, segments; a human hand or face; a second animal, a herd, a swarm; people, figures, structures, buildings, a camp; orange all over, an orange sky, grey, monochrome, desaturated; captions, overlays, date stamps, lettering, readable text. Render negatives: 3D render, CGI, creature design, concept art, digital painting, illustration, clay, toy, plastic sheen, over-smooth surfaces. Landscape orientation.
+  - **The test is the front.** A head, a snout, a mouth line or a lip across the front fails before anything else is read; so does a second eye seen at the same time.
+  - **Then the eye.** A mammal eye with a lid, lashes or wrinkles round it is the near miss of every study round; a small dark lidless pit passes.
+  - **Then the counts.** Exactly two forelimbs at the front, nothing else out from under the rim, no tail.
+  - **Then the Earth animal.** A tortoise, a soft-shelled turtle, a mole or a capybara on sight fails, scaly limbs included.
+  - **Then the colour and the finish.** Ochre and russet on the body, cold neutral ground; not orange all over, not grey, not a render, no caption.
+  - **Triage:** first the front; then the eye; then the counts; then the Earth animal; then nobody else in frame and no structure; then the colour; then the photograph test.
+  - **Proposed alt** (to be corrected to the filed frame): *A heavy, low, dome-shaped animal with ochre and russet hide in long folds closed over its back, half into a den dug into a frosty bank at dusk, braced on two broad spade-clawed forelimbs, with a blank sloping brow at the front and one small dark eye low on its flank.*
+  - **Written 2 November 2026** (Opus); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only the-convened`; four variations, two rounds at most, each round changing one or two named things; judge each at full size in the triage order above; file through `import-image.ps1 -MaxEdge 1600` at strength 1 as `src/images/lore/the-convened.jpg`; add `image:` and `image_alt` to `src/lore/the-convened.md` from the filed frame; register the result in `image-prompts.md`. No study frame is filed or sent as a reference. If both rounds fail, record them here and leave the page without an image.
 
 ### Intake 2026-10-10 — photorealism triage of the character portraits, and the cards that could become pictures
 
