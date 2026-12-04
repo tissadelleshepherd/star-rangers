@@ -35,7 +35,7 @@ The Codex was the closer call. The film is a first-person account by a named wom
 
 ## What it gets right
 
-Set the particulars aside, and the film understands the forty seconds better than its own facts do. Even its one borrowed date is right: the [Last Stand at Dock Seven](/star-rangers/seasons/s05/e02/s05e02c03/) is 2831 in the record, so *ten years after* is exactly 2841.
+Set the particulars aside, and the film understands the forty seconds better than its own facts do. Even its one borrowed date is right: the [Last Stand at Dock Seven](/star-rangers/seasons/s05/e06/s05e06c03/) is 2831 in the record, so *ten years after* is exactly 2841.
 
 Recalibration fails, and fails on a schedule: the clocks agree, hold, and drift home. That is the record's own finding. Threshold's discrepancy was *carried for most of that period as a calibration fault rather than a boundary reading*, and the lore says flatly that *recalibration alone cannot remove Type II drift*. The [night-watch addendum for Day 52](/star-rangers/codex/dock-seven-night-watch-addendum-day-52/) records the chronometers diverging by forty seconds again after a clean reset at the start of a shift.
 
@@ -52,3 +52,35 @@ In [Where the Record Lives](/star-rangers/journal/where-the-record-lives/) I wro
 So it is labelled. The film stays here, in the Journal, where the reader is someone interested in how the work is made. It is not linked from Threshold's page or from the chapter it echoes, and it carries no claim into either. If the story ever reaches the 2840s, the chapters will decide who kept that watch, and this film will not get a vote.
 
 *But the Archive will hold this morning*, the narrator says near the end, *and the drift will be written down, and both clocks will still be right.* The second half of that is true in this record now, and the first half belongs to a morning the record has not reached.
+
+## Added 10 November 2026: its ceiling
+
+Twelve days after this film was filed, a review of the site's earliest drafts found that the forty seconds were never my idea. The figure first appears on the first day of the repository, in the bootstrap a coding agent wrote from my opening brief. My brief asked for inconsistent constants and boundary anomalies and named no clock and no number. I did not choose it, and I have since confirmed it was not mine. The film is about a detail that a tool chose, retold by another tool.
+
+So its standing is settled lower than an impression of a choice of mine: **fictional codex, at best**, by which I mean in-story fiction. At most it is a story someone inside the world might have made up and told, like a ballad or a drama: never an account of what happened, and never something the record holds. Under the rule that lets an idea from one of my own films enter canon at my word, nothing enters from this one. It stays here because, as a video, it is very elegant.
+
+
+## Added 13 November 2026: one idea enters
+
+Three days after settling the film that low, I took one idea from it. Looking at the Season 1 banner, I asked why the forty seconds had to be two clocks side by side, and not a disagreement between Lúnasa and Threshold Station. Under the rule that an idea from one of my films may enter canon at my word, one film and one idea at a time, the record now holds [Lúnasa](/star-rangers/lore/lunasa/) as a Survey Corps station in Earth orbit. It keeps the reference time Threshold is checked against.
+
+What entered is narrow. Dock Seven still has its two chronometers, the station's own above the pressure seal and the other above the inner hatch. The other one now has a name: it repeats Lúnasa's time. The forty seconds are what is left of the comparison after every correction physics predicts has been made, the few microseconds a day between orbit and ground among them. So the gap is not time dilation, which the film's own caption had hinted. The lighthouse records still show the offset is older than either station: it has always lain between this shore and whatever kept the standard time of its day. What produces it is still unknown.
+
+Nothing else from the film comes with the name: no Maeve, no ring of habitats, no rail across the bay, no *Brightwater*, and no fifty-year watch. Of the objections listed above, the one about place is answered by making Lúnasa the far end of Threshold's comparison, not a second station with forty seconds of its own. Threshold's discrepancy is still one thing. The rest of the film stays where it was, an impression filed here.
+
+## Added 19 November 2026: the record moves toward the film
+
+Six days later I turned the question round. If the film stands on its own merits, and I think it does, then the record could be extended to meet it wherever that is easy, rather than the film being kept at arm's length for ever.
+
+More of it was already true than this entry said. Lúnasa had entered. A level rail along a causeway was on the [ascent javelins](/star-rangers/lore/ascent-javelins/) page. The ranks were right, the two days a reset holds are the record's own finding, and *ten years after the Last Stand* is 2841.
+
+Four things followed, each an extension and none a change to anything published:
+
+- **The ring.** Earth now has its ring at geostationary height: thousands of stations, a beaded arc low in the southern sky from Ireland that never moves, with [Lúnasa](/star-rangers/lore/lunasa/) one station in it. It is a ring of working stations below the habitat threshold, not a polity, and not the Compact's. That is also why so many Rangers are posted there.
+- **The far end of the comparison.** Lúnasa keeps a repeater of Threshold's time beside its own standard, so the same forty seconds can be read on its wall. Lúnasa has the docking spine the film shows.
+- **The bay.** Carrigbawn is a rail site on an Irish bay, and *Brightwater* is one of its javelins.
+- **The violet clocks.** Lúnasa's standard is a clock of ytterbium atoms, cooled by violet light, so they glow faintly violet behind the chamber's port. The film draws them in the open air of the room, which is still its own.
+
+Maeve is the larger question, because she is not yet anyone. She joins the watch in 2841 and speaks from 2894, and the record's present is 2826. I have reserved her for a later thread. Nothing is written about her until a chapter is, but the film is now a promise the story intends to keep, not an invention it has set aside. Her *layers* and *seam* are her own way of speaking.
+
+What still departs is short: the film's own dates, which sit after the record's present, and the clocks glowing in the room's open air.

@@ -8,6 +8,8 @@ description: "A Survey Archive working paper in which Senior Archivist Sen argue
 author: "Sen, Senior Archivist"
 institution: "Survey Archive"
 location: "Survey Archive, Threshold Station — archivist's working-paper series; circulated for comment, not for citation"
+image: "three-disciplines-of-the-record.jpg"
+image_alt: "Designed codex title card in the house navy palette, with pale blue accents and a mark of three level lines: the category line Working Papers, ruled lines, and the title Three Disciplines of the Record above the line Survey Archive and the name Sen, Senior Archivist."
 ---
 
 *Circulated for comment, not for citation. The Archive's working-paper series exists so an argument can be wrong in front of colleagues before it is wrong in front of history.*
@@ -24,7 +26,7 @@ Three professions in the Concord believe they have nothing in common, and I have
 
 Set the uniforms aside and the shared discipline is visible: **declared rules, conserved quantities, provenance on everything, and a loud stop in preference to a quiet error.** The archive conserves testimony. The count conserves the franchise. The gate conserves the boundary between the judged and the judge. In each case the institution's whole authority rests on a refusal — the refusal to let convenience touch the invariant.
 
-I will go one step further, since a working paper is where one is permitted to. The discipline is older than all three institutions, and none of us invented it. It is the discipline of the *watch*: the practice of standing beside something that must not drift — a claim, a count, a boundary — and attending to it on the days nothing is wrong, so that the one day something is wrong, someone competent is already there. My colleagues in the contemplative houses have a liturgy for this. The returning officers have a statute. I have a filing system. I decline to rank the three.
+I will go one step further, since a working paper is where one is permitted to. The discipline is older than all three institutions, and none of us invented it. It is the discipline of the *watch*: the practice of standing beside something that must not drift — a claim, a count, a boundary — and attending to it on the days nothing is wrong, so that the one day something is wrong, someone competent is already there. My colleagues in the contemplative houses have a rule for this. The returning officers have a statute. I have a filing system. I decline to rank the three.
 
 What I file this paper to say is only this: when the next institution is founded — and there will be a next one; there is always a new thing that must not drift — it should not begin by inventing its discipline. The discipline exists. It is in this building, and in the count, and at the gate, wearing whatever uniform was issued. Borrow it whole.
 

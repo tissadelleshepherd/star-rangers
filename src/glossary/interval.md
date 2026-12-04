@@ -7,15 +7,20 @@ revealed_by: s01e01c03
 id: interval
 category: "Cosmology"
 short: "The separation between two adjacent cosmic membranes, measured across the Common Manifold rather than through any universe's own space. Boundary zones are where the Interval narrows."
+plain: "The Interval is the distance between two neighbouring universes, measured across the Common Manifold rather than through either universe's own space. It is not a place: nothing lives in it or travels through it under its own power, and no vessel has been in one. What matters is that it varies. Where it narrows, at a boundary zone, effects begin to pass across it, and what crosses is field structure, not matter."
 related:
   - "Intermembrane Bleed"
   - "Membrane Shadow"
   - "Boundary Zone"
   - "The Common Manifold"
 tags: [interval, common-manifold, concordant-membranes, boundary-zone, cosmology]
+image: "glossary/interval.jpg"
+image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, two small rings joined by one curved line in a soft glow at the centre, and below a short rule the title The Interval in pale serif capitals, with the line “The separation between two adjacent cosmic membranes”"
 ---
 
 The **Interval** is the separation between one [cosmic membrane](/star-rangers/lore/concordant-membranes/) and the next — that is, between two universes — measured across [the Common Manifold](/star-rangers/lore/post-eleven-dimensional-manifold/) rather than through either universe's own space. Two universes can be adjacent across a narrow Interval while being unreachably far apart by every ordinary measure of distance either one has.
+
+**It has two scales.** Between neighbours in one [local bulk](/star-rangers/glossary/local-bulk/), the Interval runs along the bulk's own direction, which the manifold contains and neither universe does. Between bulks it runs through the manifold's higher dimensions, and no crossing at that scale is confirmed.
 
 **The Interval exists only between membranes.** A [Concordant Zone](/star-rangers/glossary/concordant/) is a region *inside* a universe, so two adjacent zones are separated by an ordinary internal edge and no Interval at all. Everything below is therefore inter-universe by definition.
 
@@ -29,6 +34,6 @@ The **Interval** is the separation between one [cosmic membrane](/star-rangers/l
 
 **What crosses is field structure, not matter.** A Membrane Shadow is gravity leaking across a narrowed Interval while every gram responsible for it stays on the far side. Intermembrane Bleed is template admissibility competing across one. In neither case has anything travelled.
 
-**Example:** Threshold Station's Dock Seven chronometer discrepancy is an Interval measurement that nobody on the station was equipped to read as one. Recalibrating instruments on this side of a narrowing Interval does not widen it, which is precisely why the discrepancy returned after every correction.
+**Example:** Threshold Station's Dock Seven chronometer discrepancy is an Interval measurement that nobody on the station was equipped to read as one. Recalibrating the comparison between the station's clock and the standard kept at [Lúnasa](/star-rangers/lore/lunasa/) does not widen a narrowing Interval, which is precisely why the discrepancy returned after every correction.
 
 See also: [Concordant Membranes and Intermembrane Bleed](/star-rangers/lore/concordant-membranes/), [The Common Manifold](/star-rangers/lore/post-eleven-dimensional-manifold/), [Membrane Shadow](/star-rangers/glossary/membrane-shadow/), [Boundary Zones and Concordant Edges](/star-rangers/lore/boundary-zones/).

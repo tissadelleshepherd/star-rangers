@@ -133,11 +133,13 @@ of purpose or a retirement elsewhere can make them false (added 30 October
 2026). Neither shares code or data with anything it describes.
 
 - **`dermot-r-cochran/dermot-r-cochran`** — the GitHub profile README. It
-  names `Voting`, the ADM and `swarm` (as EPISTEME) as where the thesis's
-  line continues, and links this site's About page (*The engineering behind
-  the record*) and dermotcochran.com. It describes the same three
-  repositories the About page does, so a change that breaks one description
-  breaks both.
+  names `Voting`, the ADM, `swarm` (as EPISTEME), `hybrid-agent` and
+  `engineering-intelligence` as where the thesis's line continues, and links
+  this site's About page (*The engineering behind the record*) and
+  dermotcochran.com. Three of those five, `Voting`, the ADM and `swarm`, are
+  the ones the About page describes, so a change that breaks one of their
+  descriptions breaks both. Its own `CLAUDE.md` (11 November 2026) keeps this
+  entry in step.
 - **`dermot-r-cochran/engineering-intelligence`** — the knowledge-system
   hub, published on GitHub Pages from `docs/`. Its `docs/evidence.md`
   (*Where this is practised*) maps each topic page to the repository that
@@ -234,6 +236,28 @@ from the portfolio; and `virtual-anthropology`'s simulated citizens, forks
 and continuity claims never cross into this record's digital persons or
 plural minds, nor the record into its scenarios — different licences, and
 a canon here that changes only by extension.
+
+## Outside contributions
+
+Since 18 November 2026 every public repository here under a fully open
+licence takes third-party contributions (Dermot's direction that day), each
+with its own `CONTRIBUTING.md`: `swarm`, `Voting`, `careful-memory`,
+`world-model`, `visual-llm`, `foundation-model`, `shadow-architect`,
+`hybrid-agent`, `virtual-anthropology`, `applied-statistics-for-AI-engineers`,
+`engineering-intelligence` and the ADM. The rules are the same in all of
+them, and each one's `CLAUDE.md` (the ADM's included, `engineering-intelligence`'s
+`AGENTS.md`) carries them: an outside pull request is reviewed and reported to
+Dermot with a recommendation, he merges it, and no session merges or approves
+one; no sign-off is required, and a contribution comes in under the
+repository's own licence.
+
+Not eligible: this repository and the photography portfolio (excluded by
+name), and the repositories that carry CC BY-NC-ND material and so are not
+fully open: `photo-safari-tutorial-game` and `photo-safari-range` (copies of
+the portfolio's photographs) and `four-islands-quest` (its pictures and clips).
+`four-islands-quest`'s own `CLAUDE.md` already welcomed code contributions
+before this date, and that line stands as it was. The profile repository has
+no licence, and the two comment boards hold no code.
 
 ## Keeping this true
 

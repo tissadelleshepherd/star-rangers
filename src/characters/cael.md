@@ -8,6 +8,9 @@ system: sen
 status: Active
 tags: [plural-mind, survey-archive, archivist, threshold-station, records]
 description: "A member of Sen Lovax's plural system and the Survey Archive desk's verifier: re-derives every citation, checks an absence twice, and trusts least what closes most cleanly."
+image: "characters/sen.jpg"
+image_alt: "Sen Lovax, Senior Archivist, grey-haired, in the deep olive field shell of the Survey Corps with a small tab at the collar, seated still at a clear desk in a warm, quiet room of the Survey Archive, one hand flat on a closed volume, a mug beside it and a rust-coloured scarf over the chair."
+image_caption: "Sen Lovax at the Archivist's desk; the one body the system shares"
 ---
 
 *It is tidy* is not praise when Cael says it.
@@ -21,6 +24,8 @@ Cael is the one who checks. A record that closes cleanly is what a closed file l
 Cael goes first. On the Shepherd submission to the inquiry, in Late Autumn 2831 UCSD, Cael read every citation against its source, found every one of them sound, and said so, with the reluctance of somebody handing over a finding they had hoped to keep. Cael then pointed out that the submission quoted three lines of a four-line flag and that a discrepancy between a document and its source is exactly what a note is for. Sen declined to add the note, the first time in sixteen years the desk had done so ([On the Record First (S06E02C01)](/star-rangers/seasons/s06/e02/s06e02c01/)).
 
 In Deep Winter 2831 UCSD, when the signal at Dock Seven was set beside the record, Cael knew the Union land-survey frame on sight, because the desk had set it beside a Ranger marker once before and Cael does not forget an entry, and then searched the whole shelf for three lines it did not hold. Cael checked the absence twice. The second answer did not change ([Enough Is Enough (S07E01C03)](/star-rangers/seasons/s07/e01/s07e01c03/)).
+
+On the closed Dock Seven file, in a later autumn that the record does not number, Cael went first again. Cael verified the final phrasing on the arrays' log, and that the account in it is the account in the binder, mark for mark, and said that the desk had not confirmed the arrays. Cael had the boundary manual down, found that the logged founding profile agrees with its plate at every point the plate gives, and added that nobody on the station had seen one, so nobody on the station could say the plate is right. It was Cael who saw what the boundary desk's entry at 0600 was worth: the certified instruments, which had filed the signal as noise for the whole life of the file, could no longer find the place, and so the closing sentence had one leg that is not the arrays. Cael had the count of entries on the Dock Seven line, and did not give it ([None Further (S15E06C01)](/star-rangers/seasons/s15/e06/s15e06c01/)).
 
 ## In Cael's own words
 

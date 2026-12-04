@@ -13,6 +13,8 @@ related:
   - "Instrument Drift"
   - "Etheric"
 tags: [boundary, concordant, cosmology, undercover-pets.com]
+image: "lore/boundary-zones-dock-seven.jpg"
+image_alt: "A plain cream dock wall with two shut doors, a large pressure seal on the left and a smaller hatch on the right, and the edge of a desk with one closed book along the bottom of the frame. Above each door, on a small bracket, an identical atomic clock: a clear glass cylinder, nothing glowing in it, over a wide dark readout. The left one reads 03:10:01 and the right one 03:10:41."
 ---
 
 A **boundary zone** is a region where two sets of physical and [Etheric](/star-rangers/glossary/etheric/) conditions meet and neither wholly governs. Where that happens, the difference between them becomes measurable.
@@ -29,6 +31,8 @@ Boundary zones are not acutely hazardous to life, but extended exposure has docu
 
 The Survey Corps, an operational branch of the Star Rangers, maintains monitoring posts at boundary zones. Threshold Station is one such post.
 
-**Example:** The Marsh Causeway outpost sits directly on a boundary zone. Elvira's chalk-and-thread instruments there behave predictably within known tolerances, then drift in ways that match no equipment fault once conditions shift. Aldera, the cyber-enhanced field unit stationed nearby, registers the same zone as a persistent wrongness in air pressure and reed vibration long before any instrument confirms it.
+**Example:** The Marsh Causeway outpost sits directly on a boundary zone. Elvira's chalk-and-thread instruments there behave predictably within known tolerances, then drift in ways that match no equipment fault once conditions shift. Aldera, the Smart Pet field agent stationed nearby, registers the same zone as a persistent wrongness in air pressure and reed vibration long before any instrument confirms it.
+
+**Whether boundary effects are more common now than in earlier centuries is a question the record cannot settle.** A flexure keeps its address; how far it narrows the [Interval](/star-rangers/glossary/interval/) may vary a little and slowly ([Concordant Membranes](/star-rangers/lore/concordant-membranes/)). Two other things have certainly changed since the twenty-first century CE. Far more people now live and work within reach of a zone, on more worlds and stations than ever before. And the record now has instruments and a name for what earlier centuries filed, where they filed it at all, as a fault that could not be found, a calibration that would not hold, or the reputation of an uneasy place. Monitoring posts, sensor robots and Smart Pets notice what was always there. Either change alone would raise the number of reports with the zones unchanged. No earlier century measured, so the Archive holds no baseline against which a change in the rate itself could be shown, and it records that question as open.
 
 See also: [Concordant](/star-rangers/glossary/concordant/), [Instrument Drift](/star-rangers/glossary/instrument-drift/).

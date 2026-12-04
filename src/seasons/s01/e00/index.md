@@ -12,10 +12,10 @@ permalink: /seasons/s01/e00/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/s01e00-cat.jpg" alt="A black cat with amber eyes walking along a fallen branch towards the camera, rim-lit against a dark background" />
+<img class="page-hero-image" src="/star-rangers/images/hero/s01e00-aldera-wall.jpg" style="object-position: center 30%" alt="A young brown tabby cat in a slim black collar with a small round grey tag steps along the top of an old moss-covered dry-stone wall in a wood, looking back over her shoulder, with leaf litter on the slope and tall trunks behind." />
 <h1 class="page-title">Season 1 · Episode 0</h1>
 <p class="page-intro">
-  What came before Episode 1, and beside it, at different distances. These chapters run from a long-voyage ship in 2788 UCSD to the autumn of the station itself, some of them years back and some in the same year. They are listed in their numbered order, not the order they happened, so each line carries its date. They read best after the station, when you know what they were before.
+  Season 0 is the Founding Era. This episode comes after it, and is not one story but several short ones, each introducing some of the people of Season 1's world. What came before Episode 1, and beside it, at different distances. These chapters run from a long-voyage ship in 2788 UCSD to the autumn of the station itself, some of them years back and some in the same year. They are listed in their numbered order, not the order they happened, so each line carries its date. They read best after the station, when you know what they were before.
 </p>
 
 {% set seasonNumber = "1" %}
@@ -28,7 +28,7 @@ permalink: /seasons/s01/e00/
     <li class="chapter-list__item">
       <a href="/star-rangers{{ chapter.url }}">
         <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
-        <span class="chapter-list__title">{{ chapter.data.title }}</span>
+        <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
         {%- if chapter.data.location -%}
         <span class="chapter-list__loc">{{ chapter.data.location }}</span>
         {%- endif -%}
@@ -43,5 +43,7 @@ permalink: /seasons/s01/e00/
 {% endfor %}
 </ul>
 {% if not hasEpisodeChapters %}
-  <p class="page-intro">No chapters published yet for this episode.</p>
+  <p class="page-intro">This edition carries no chapters of this episode.</p>
 {% endif %}
+
+{% include "episode-nav.njk" %}

@@ -37,6 +37,7 @@
 const fs = require("fs");
 const path = require("path");
 const { checkText, urlFor } = require("./extract-designs");
+const { ownPortrait } = require("../lib/character-image");
 const { PEOPLE_RULES, EXTRA_PEOPLE_PAGES } = require("./extract-places-and-peoples");
 
 const REPO_ROOT = path.resolve(__dirname, "..");
@@ -94,25 +95,25 @@ const PEOPLES = [
       "vaurel": { check: "agrees", evidence: ["src/characters/vaurel.md", "Vaurel"], note: "Filed 26 October 2026 from a scripted Blender blockout (scripts/blockouts/vaurel.py) turned into a photograph, the first Cerebraun portrait standing on the four ventral limbs; superseded 27 October by vaurel-2.jpg from a second blockout (scripts/blockouts/vaurel-2.py) with a teaching surface and doorway for scale, one hard light and the raised limb rooted in the body, after Dermot read the first as a child's model." },
       sohrel: { check: "agrees", evidence: [IMAGES_FILE, "There is no cephalopod in it."], note: "Filed 13 October 2026, the night the body was ruled." },
       tavesh: { check: "agrees", evidence: ["src/characters/tavesh.md", "small dark eyes set along the limbs"], note: "Briefed from the species page and Sohrel's entry, point for point." },
-      essaran: { check: "agrees", evidence: [IMAGES_FILE, "Essaran's round 3, filed"], note: "Filed 31 October 2026, round 3 variation 3 (his pick), after a body review found the body held and only the framing had failed; text-to-image with sohrel.jpg as the body reference, in the Cerebraun-made room of his A." },
+      essaran: { note: "First filed 31 October 2026 and removed 10 November as a clay sculpture in a room of our century. Filed again 18 November 2026 (images.md § 85) and removed the same day at Dermot's ruling, as it still read as moulded clay; the page borrows the Hegemony card." },
     },
   },
   {
     id: "chthonari", name: "Chthonari", page: "src/lore/chthonari.md", places: "chthonari", species: ["Chthonari"],
     design: {
       heading: "Vessik and the Chthonari — the Undersong Belt", scope: FORCED,
-      date: { text: "13 August 2026", quote: "Started 13 August 2026" },
-      body: "the Chthonari are already committed", colour: null,
+      date: { text: "13 August 2026; body ruled 17 November 2026", quote: "Body: the sole (ruled 17 Nov 2026)" },
+      body: "One flat disc", colour: null,
     },
     pageBody: ["src/lore/chthonari.md", "six-limbed, exoskeletal, and built low and dense"],
     portraits: {
-      pekkat: { check: "agrees", evidence: ["src/characters/pekkat.md", "sensing organs, like close-set beads"], note: "Filed 29 October 2026, a close frame on one foreleg and the carapace rim, after six failed rounds read as an Earth beetle and a seventh as a rubber model; the vibration-sensing organs of the species page made prominent as the one fundamental difference (images.md, Conventions, 29 October)." },
-      kattik: { check: "agrees", evidence: ["src/characters/kattik.md", "a small six-legged Chthonari"], note: "Filed 11 October 2026 with Tekka, Tsikk and Tikket as one set." },
-      akkit: { check: "agrees", evidence: ["src/characters/akkit.md", "a low, broad, segmented body"], note: "Filed 20 October 2026 at his pick, variation 2, with filed Chthonari frames as body references." },
-      kettsa: { check: "agrees", evidence: ["src/characters/kettsa.md", "a small six-legged Chthonari"], note: "Filed 19 October 2026 from the two filed Chthonari frames as references." },
-      tekka: { check: "agrees", evidence: ["src/characters/tekka.md", "a small six-legged Chthonari"], note: "" },
-      tikket: { check: "agrees", evidence: ["src/characters/tikket.md", "a small six-legged Chthonari"], note: "" },
-      tsikk: { check: "agrees", evidence: ["src/characters/tsikk.md", "a small six-legged Chthonari"], note: "" },
+      pekkat: { check: "agrees", evidence: ["src/characters/pekkat.md", "sensing organs, like close-set beads"], note: "First filed 29 October 2026 as a close frame on one foreleg and the carapace rim. Re-made 17 November 2026 as an artist's impression on the ruled A body (images.md, Chthonari body A, applied, Impressions)." },
+      kattik: { check: "agrees", evidence: ["src/characters/kattik.md", "a Chthonari, painted in gouache and watercolour as a natural-history plate"], note: "First filed 11 October 2026 with Tekka, Tsikk and Tikket as one set. Re-made 17 November 2026 as an artist's impression on the ruled A body (images.md, Chthonari body A, applied, Impressions)." },
+      akkit: { check: "agrees", evidence: ["src/characters/akkit.md", "a Chthonari, painted in gouache and watercolour as a natural-history plate"], note: "First filed 20 October 2026 at his pick. Re-made 17 November 2026 as an artist's impression on the ruled A body (images.md, Chthonari body A, applied, Impressions)." },
+      kettsa: { check: "agrees", evidence: ["src/characters/kettsa.md", "a Chthonari, painted in gouache and watercolour as a natural-history plate"], note: "First filed 19 October 2026. Re-made 17 November 2026 as an artist's impression on the ruled A body (images.md, Chthonari body A, applied, Impressions)." },
+      tekka: { check: "agrees", evidence: ["src/characters/tekka.md", "a Chthonari, painted in gouache and watercolour as a natural-history plate"], note: "Re-made 17 November 2026 as an artist's impression on the ruled A body (images.md, Chthonari body A, applied, Impressions)." },
+      tikket: { check: "agrees", evidence: ["src/characters/tikket.md", "a Chthonari, painted in gouache and watercolour as a natural-history plate"], note: "Re-made 17 November 2026 as an artist's impression on the ruled A body (images.md, Chthonari body A, applied, Impressions)." },
+      tsikk: { check: "agrees", evidence: ["src/characters/tsikk.md", "a Chthonari, painted in gouache and watercolour as a natural-history plate"], note: "Re-made 17 November 2026 as an artist's impression on the ruled A body (images.md, Chthonari body A, applied, Impressions)." },
     },
   },
   {
@@ -156,15 +157,17 @@ const PEOPLES = [
       note: ["The tripod with a slung body and a head on a long neck replaced the six-limbed walker of 19 October", "Dermot rejected it after three rounds"],
     },
     portraits: {
-      osune: { check: "agrees", evidence: ["src/characters/osune.md", "three tall arched legs meeting at a hub"], note: "Filed 20 October 2026 at his pick, variation 3; the tripod reads plainly." },
-      ulessa: { check: "agrees", evidence: ["src/characters/ulessa.md", "standing on three tall arched legs that meet at a hub above her"], note: "Filed 20 October 2026 in the re-made body, after nine rounds." },
+      osune: { check: "agrees", evidence: ["src/characters/osune.md", "three tall arched legs meeting at a hub"], note: "Filed 20 October 2026 at his pick, variation 3; the tripod reads plainly. Neck brought to option A (jointed, carried folded), 17 November 2026." },
+      ulessa: { check: "agrees", evidence: ["src/characters/ulessa.md", "standing on three tall arched legs that meet at a hub above her"], note: "Filed 20 October 2026 in the re-made body, after nine rounds. Neck brought to option A (jointed, carried folded), 17 November 2026." },
     },
   },
   {
     id: "ollune", name: "Ollune (the Held)", page: "src/lore/ollune.md", places: "ollune", species: ["Ollune"],
     frame: null, design: null,
-    pageBody: ["src/lore/ollune.md", "Lift is not a property an Ollune has; it is a bill an Ollune pays."],
-    portraits: {},
+    pageBody: ["src/lore/ollune.md", "Lift is not a property an Ollune has. It is a bill an Ollune pays."],
+    portraits: {
+      vellire: { note: "Filed 18 November 2026 at Dermot's word: Gemini with Ilyare's portrait as a body reference, round 2 take 2, after two Firefly rounds and one text-only Gemini round failed." },
+    },
   },
   {
     id: "ovruhn", name: "Ovruhn (Deep-Sung)", page: "src/lore/ovruhn.md", places: "ovruhn", species: ["Ovruhn"],
@@ -172,7 +175,7 @@ const PEOPLES = [
     designNote: ["The species note records the people as designed by its method straight onto the lore page", "Designed by this file's method, and a direct continuation"],
     pageBody: ["src/lore/ovruhn.md", "An Ovruhn is among the largest bodies in Corps service"],
     portraits: {
-      rhuven: { note: "Filed 29 October 2026 as an artist's impression, the first under images.md's When a photograph keeps failing, after photographic rounds in two providers drew a horse with a saddle, and the first painted round an elephant; a part-body survey plate of the flank and tendrils." },
+      rhuven: { note: "Removed 9 November 2026 at Dermot's word, failed on aesthetics: the artist's impression of 29 October, a part-body survey plate of the flank and tendrils, filed after photographic rounds in two providers drew a horse with a saddle and the first painted round an elephant. The page is bare." },
     },
   },
   {
@@ -190,7 +193,7 @@ const PEOPLES = [
   },
   {
     id: "prismeri", name: "Prismeri", page: "src/lore/prismeri.md", places: "prismeri", species: ["Prismeri"],
-    frameNote: ["The page gives the Prismeri a shell: the taxonomy table files them in Endoskelia", "src/lore/prismeri.md", "hardened, gold-and-blue chitin plating replaces the soft grey-violet exoskeleton"],
+    frameNote: ["The page gives the Prismeri a shell: the taxonomy table files them in Endoskelia", "src/lore/prismeri.md", "Hardened, gold-and-blue chitin plating replaces the soft grey-violet exoskeleton"],
     design: {
       heading: "Prismeri — Prismere", scope: "body sheet",
       date: { text: "derived 3 September 2026; body sheet 14 October 2026", quote: "The body sheet: flight, shell, neck and tail against Prismere's physics (drafted 14 October 2026)" },
@@ -199,6 +202,7 @@ const PEOPLES = [
     pageBody: ["src/lore/prismeri.md", "The frame is a flier's"],
     portraits: {
       isserith: { check: "agrees", evidence: ["src/characters/isserith.md", "a soft still-hardening exoskeleton in grey-violet tones"], note: "Filed 23 October 2026 as a render, by his ruling the same day, round 1 variation 4." },
+      essarith: { check: "agrees", evidence: ["src/characters/essarith.md", "Reader of an astrogation guild of Prismere, Full Wings"], note: "Filed 18 November 2026 as a render under the 23 October ruling, round 4 reference take 2, after a head study (slate blue, both forward eyes)." },
       orisseth: { check: "agrees", evidence: ["src/characters/orisseth.md", "came out Full Wings, too heavy for the groves"], note: "Filed 23 October 2026 as a render, by his ruling the same day, round 2 variation 1." },
     },
   },
@@ -231,10 +235,11 @@ const PEOPLES = [
     },
     pageBody: ["src/lore/verdani.md", "A Verdani is not humanoid, and the reason is arithmetic rather than aesthetics."],
     portraits: {
-      "elsha-rootkin": { check: "agrees", evidence: ["src/characters/elsha-rootkin.md", "each edged along its leading margin with a row of dark bead-like nodes"], note: "Filed 29 October 2026 as an artist's impression, after photographic rounds that drew Earth leaves, a potato sprouting ferns and studded midribs; the sensing organs on the leading margins, as the species page puts them." },
-      "isren-farrowkin": { check: "agrees", evidence: ["src/characters/isren-farrowkin.md", "with no head and no face"], note: "Filed 12 October 2026 (century batch 6)." },
+      "isren-farrowkin": { check: "agrees", evidence: ["src/characters/isren-farrowkin.md", "with no head and no face"], note: "Filed 12 October 2026 (century batch 6); re-made 19 November 2026 on the ruled body, option A, the apron: a band of creased hide, six vanes, four to the light and two bent to a sheet held in two tendrils, no head or face, no rim and no feet." },
       "meril-duskkin": { check: "agrees", evidence: ["src/characters/meril-duskkin.md", "the duller olive-brown of a fenland strain"], note: "Filed 26 October 2026 (round 1, his pick): one olive-bronze vane over a creased mound, no head or face." },
-      "tavin-ledgekin": { check: "agrees", evidence: ["src/characters/tavin-ledgekin.md", "the pale, high-reflectance colour of a high-terrace strain"], note: "Filed 26 October 2026 (round 1, his pick): one pale vane over a creased mound, no head or face." },
+      "tavin-ledgekin": { check: "agrees", evidence: ["src/characters/tavin-ledgekin.md", "the pale, high-reflectance colour of a high-terrace strain"], note: "Filed 26 October 2026 (round 1, his pick) and remade 10 November 2026 (his pick): three pale vanes from one creased mound, leaning together toward the settlement below, no head or face." },
+      "elsha-rootkin": { check: "agrees", evidence: ["src/characters/elsha-rootkin.md", "No face, no legs and no markings are in view."], note: "Removed 10 November 2026 under the century bar; re-made 20 November 2026 on the apron body (images.md § 42, his 'File Elsha'): a close band of creased hide, five vanes, three open to the light and two bent toward a capsule she has set down; her shell marks out of frame." },
+      "ruvel-swardkin": { check: "agrees", evidence: ["src/characters/ruvel-swardkin.md", "reddish colour of a steppe strain"], note: "Filed 18 November 2026 (images.md § 85, round 2, an edit of round 1's frame): three russet-red vanes from one creased mound, leaning together away from the low sun, no head or face." },
     },
   },
   {
@@ -246,25 +251,25 @@ const PEOPLES = [
     },
     pageBody: ["src/lore/veyr-basaltborn.md", "The load-bearing structure is an external lattice of fine chitinous members"],
     portraits: {
-      "oshek-var": { check: "agrees", evidence: ["src/characters/oshek-var.md", "an open lattice of fine dark iridescent struts"], note: "Filed 26 October 2026 (round 2, his pick): struts of the lattice at a seam, no hub and no eyes in frame." },
+      "oshek-var": { check: "agrees", evidence: ["src/characters/oshek-var.md", "No eyes, no hub and no other part of the body is in view"], note: "Removed 10 November 2026 under the century bar; re-made 20 November 2026 (images.md § 40, his 'File Oshek'): part of the body, close, slender dark members of living shell resting on a composite housing, two fine tips meeting on its seam while the others brace." },
       "qiren-tal": { check: "agrees", evidence: ["src/characters/qiren-tal.md", "The body is an open lattice of fine dark iridescent struts with no solid trunk", IMAGES_FILE, "Keep the filed portrait for now"], note: "The body matches; the filed frame is kept with a recorded gap, since every round since 10 October drew the lattice as a rendered spider." },
     },
   },
   {
-    id: "the-told", name: "The Told (Pandoids of Fliade)", page: "src/glossary/the-told.md", places: null, species: ["Pandoid"],
+    id: "the-told", name: "The Told (Pandoids of Fliade)", page: "src/lore/pandoids.md", places: null, species: ["Pandoid"],
     frame: { name: "Endoskelia", evidence: ["src/lore/planets/fliade.md", "they fall in Endoskelia"] },
     design: {
-      heading: "The Told — a second warm's body", scope: "a second warm only: the body for Pandoids of another community",
-      date: { text: "19 October 2026", quote: "The Told — a second warm's body (19 October 2026" },
-      body: "A blunt face with very small eyes nearly hidden in the fur", colour: "thick fur that reads as grey against the stone",
-      note: ["The design is for a second warm; the four filed Told frames are the first warm's and are kept as they are", "keeps the four filed Told frames as they are"],
+      heading: "The body of the Told — ruled 17 November 2026", scope: "every Pandoid, the Told and any other warm alike",
+      date: { text: "17 November 2026", quote: "The body of the Told — ruled 17 November 2026" },
+      body: "heavy and pear-shaped, widest at the hips", colour: "thick, coarse and uneven, grey against the stone",
+      note: ["The ground-listener's face on option A's coat, for every Pandoid; the four filed frames, kept as the first warm's on 19 October, were re-made on it", "plan B no longer marks a second warm"],
     },
     pageBody: ["src/lore/planets/fliade.md", "They are large, powerfully built and upright, with thick fur that reads as grey against the stone"],
     portraits: {
-      "stone-first": { check: "kept", evidence: [DESIGN_FILE, "keeps the four filed Told frames as they are"], note: "The first warm, filed before the second-warm design; kept by his direction of 19 October." },
-      teddy: { check: "kept", evidence: [DESIGN_FILE, "keeps the four filed Told frames as they are"], note: "The first warm; kept by his direction of 19 October." },
-      "went-round": { check: "kept", evidence: [DESIGN_FILE, "keeps the four filed Told frames as they are"], note: "The first warm; kept by his direction of 19 October." },
-      "keeps-a-hand-on-it": { check: "kept", evidence: [DESIGN_FILE, "keeps the four filed Told frames as they are"], note: "The first warm; kept by his direction of 19 October." },
+      "stone-first": { check: "agrees", evidence: ["src/characters/stone-first.md", "small blunt earless head"], note: "Re-made 17 November 2026 on the ruled body." },
+      teddy: { check: "agrees", evidence: ["src/characters/teddy.md", "small blunt earless head"], note: "Re-made 17 November 2026 on the ruled body; pictured grown." },
+      "went-round": { check: "agrees", evidence: ["src/characters/went-round.md", "small blunt earless head"], note: "Re-made 17 November 2026 on the ruled body." },
+      "keeps-a-hand-on-it": { check: "agrees", evidence: ["src/characters/keeps-a-hand-on-it.md", "small blunt earless head"], note: "Re-made 17 November 2026 on the ruled body; pictured grown." },
     },
   },
   {
@@ -299,6 +304,17 @@ const PEOPLES = [
     id: "doreth", name: "Doreth", page: "src/lore/planets/aspenar.md", places: null, species: ["Doreth"],
     frame: null, design: null,
     pageBody: ["src/lore/planets/aspenar.md", "the Doreth, a heavy-built, radiation-tolerant people"],
+    portraits: {},
+  },
+  {
+    id: "solstavi", name: "Solstavi", page: "src/lore/solstavi.md", places: null, species: ["Solstavi"],
+    frame: null,
+    design: {
+      heading: "Solstavi — a body from the tilt", scope: "body sheet",
+      date: { text: "28 November 2026", quote: "Solstavi — a body from the tilt (28 November 2026" },
+      body: "long, broad and low, with a fan on each flank", colour: "warm buff and dun",
+    },
+    pageBody: ["src/lore/solstavi.md", "A Solstavi is long, broad and low"],
     portraits: {},
   },
 ];
@@ -509,7 +525,8 @@ function build(root = REPO_ROOT, peoples = PEOPLES, opts = {}) {
     for (const id of Object.keys(r.portraits)) if (!mine.some(c => c.id === id)) failures.push(`${where}: portrait rule names ${id}, which is not a character of this people`);
     const characters = mine.map(c => {
       const rule = r.portraits[c.id] || {};
-      const image = c.data.image ? String(c.data.image) : null;
+      // A borrowed picture (lib/character-image.js) is not a portrait of this body.
+      const image = ownPortrait(c.data.image);
       let check;
       if (!image) check = "none";
       else if (bnr) check = "not-relevant";
@@ -530,7 +547,7 @@ function build(root = REPO_ROOT, peoples = PEOPLES, opts = {}) {
     let picture = null;
     if (page && page.data.image && page.data.category === "Species") {
       const img = String(page.data.image);
-      const found = ["lore", "lore/planets", "glossary"].map(d => "src/images/" + d + "/" + img).find(p => fs.existsSync(path.join(root, p)));
+      const found = ["lore", "lore/planets"].map(d => "src/images/" + d + "/" + img).concat(["src/images/" + img]).find(p => fs.existsSync(path.join(root, p)));
       if (found) picture = { path: found, alt: page.data.image_alt ? String(page.data.image_alt) : null };
       else warnings.push(`${where}: ${r.page}'s image ${img} is not on disk`);
     }

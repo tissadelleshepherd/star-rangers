@@ -20,6 +20,15 @@ audio enters the repo without an entry here.
 [`open-questions.md`](open-questions.md)**, so they can be found without reading
 this one.
 
+**No footer theme music since 15 November 2026** (Dermot, verbatim *"Remove it"*,
+after *"less sure about the ambient audio, unless it belongs to codex"*;
+`CHANGELOG.md`, the same day). The footer player and its six theme tracks are
+gone from all eight editions, and no ambient audio is added outside the Codex.
+What music this file still serves is the Codex recordings on their own pages
+and the audio a chosen video carries (`CLAUDE.md`, *Images*: *a video chosen for
+narrative prose or the Codex carries its own audio*). The theme sections below
+stay as a record of what was briefed and filed, and none of them is queued.
+
 ---
 
 ## The five existing files: mark the absence, do not invent one
@@ -32,13 +41,34 @@ this one.
 | `pets-theme.wav` | Undercover Pets, "Playful ukulele" | **unrecorded** |
 | `ballad-of-the-stars.m4a` | `src/codex/ballad-of-the-stars.md` | **unrecorded** |
 
-Tool, date, model and seed are unknown for all five. **Do not reconstruct a
+Tool, date, model and seed were unknown for all five; the Ballad's tool is now
+known (below), and the rest stands. **Do not reconstruct a
 prompt for them and file it as though it were the original** — the Prismere
 cluster's reconstructions are labelled as reconstructions for exactly this
 reason, and an invented provenance line is worse than a blank one because it
 stops anyone looking further. The prompts below are **new briefs written from
 canon**, not recoveries; a regeneration under one of them produces a *different*
 track, and that is a decision for Dermot, not a maintenance job.
+
+**Since 15 November 2026 only `ballad-of-the-stars.m4a` of the five is still in
+`src/audio/`.** The four `.wav` themes went with the footer player, as did the
+two filed later (`rotational-hum.m4a`, `told-theme.m4a`). The audio folder now
+holds the Ballad and `paper-galaxies.m4a`, both on their own Codex pages.
+
+**The Codex recordings were made in MyTunes** (Dermot, 21 November 2026,
+verbatim: *"They were made using MyTunes app for Android phones"*, of the
+MyTunes-generated audio in the Codex). That settles the tool for
+`ballad-of-the-stars.m4a` and `paper-galaxies.m4a`, and for `baby-universe.mp4`,
+which is MyTunes' usual output: an mp4 holding a single cover image over the
+audio. The two Slipwave videocasts carry MyTunes audio under moving pictures
+remade in Grok (his words the same evening: *"The video casts were probably from
+Grok. MyTunes tends to produce an MP4 with a single cover image."*, then
+*"The video casts were remade inside Grok to match the MyTunes audio."*; `video-prompts.md`).
+**The original prompts were not saved** (Dermot, the same evening, verbatim:
+*"The original prompts were not saved."*). So the prompts, dates and seeds of
+these Codex files are not recoverable: the entries stay *unrecorded* for good,
+and no prompt is reconstructed and filed as the original. A remake would be a
+new take from a new brief, which is his decision.
 
 ---
 
@@ -170,7 +200,9 @@ Three anchors, all of them already canon, none invented for the music:
    (`src/glossary/slipwave.md`). So the house signature is a **slow, small,
    uncorrected detune** — a few cents, wandering, never fixed. It is the setting's
    own name for itself, and it is the single most useful instruction in this file.
-3. **The forty seconds.** Threshold's clock runs slow and has for eleven years.
+3. **The forty seconds.** Threshold's two Dock Seven chronometers have disagreed by
+   forty seconds for eleven years: a gap that comes back after every recalibration
+   and holds near forty, never growing (`src/glossary/instrument-drift.md`).
    Wherever a track carries a pulse, **the pulse arrives a fraction late and never
    catches up.** Not a stumble — a steady, patient wrongness that a listener
    notices only on the second pass.
@@ -264,6 +296,13 @@ A new or changed prompt lands here first, as a pull request, before it is run.
 
 ### Delivery
 
+**Retired with the footer player, 15 November 2026.** The three lines below were
+the spec for a looping footer theme, and no edition has one now. They are kept as
+the record of what the filed themes were held to. For audio that still ships:
+a Codex recording plays once on its own page, so it needs no loop and may end;
+the audio under a chosen video is cut to the clip's length; and both keep the
+quiet target (around −18 LUFS) and the small-file habit.
+
 - **Loopable**, 90–150 s, no fade in or out, ending on a tone that can meet its
   own beginning. `base.njk` sets `loop`, so a track with a produced ending will
   audibly restart forever.
@@ -298,7 +337,7 @@ evening. Keep it for sketching.
 
 | Job | Tool | Why |
 |---|---|---|
-| The four edition themes | **Stable Audio** | Built for instrumental beds and loops rather than songs, exports MIDI as of 2.5, and ships clean commercial terms. The loop requirement is the whole spec here, and song-shaped generators give you an intro and an outro that will not meet. |
+| Instrumental audio under a chosen video, or an instrumental Codex recording (until 15 November 2026: the edition themes) | **Stable Audio** | Built for instrumental beds and loops rather than songs, exports MIDI as of 2.5, and ships clean commercial terms. The loop requirement is the whole spec here, and song-shaped generators give you an intro and an outro that will not meet. |
 | *Half-Light Causeway*, *Protectors of the Fold* | **Udio** | **Inpainting** — regenerate one section without touching the rest, so a mangled canonical line is fixed in place instead of costing the take. Stems too. Also the cleanest licensing of the song generators: Universal, Warner, Merlin and Kobalt have signed with it. |
 | Anything where terms matter more than polish | **ElevenLabs Music** | Clean commercial terms, quality a step behind the leaders. |
 | Best raw quality | **Suno** | Strongest vocals and coherence, cheapest, and the least settled rights position — Sony and Universal litigation was still live in mid-2026. |
@@ -327,13 +366,26 @@ an argument for choosing deliberately and writing down what was chosen.
 **Whatever the tool:** m4a or mp3, around −18 LUFS, seamless loop for themes, and
 an entry in this file with the prompt as typed.
 
-**Route.** Themes and textures go to Stable Audio or ElevenLabs Music, songs to Udio.
-None is run on MyTunes as delivery. To sketch one there, write its one-box line here
+**After 15 November 2026.** The footer themes, the job Stable Audio was first
+chosen for, are gone (top of this file). The split between the tools still holds
+for what remains, and the reasons carry over: audio under a chosen video has to
+be cut to a length and carry no other product's badge, and a Codex recording is
+served on its page on every domain that carries it, so its terms matter as much
+as a theme's did. MyTunes stays the sketchpad. The `told-theme.m4a` remake, the
+one Stable Audio file filed, left `src/audio/` with the player; its entry under
+*Entry format* stays as the worked example of the route.
+
+**Route.** Instrumental audio for a chosen video, and textures, go to Stable Audio
+or ElevenLabs Music; songs go to Udio. None is run on MyTunes as delivery. To sketch one there, write its one-box line here
 first, under 200, counted.
 
 ---
 
 ## Ready prompts — site theme audio
+
+**Retired 15 November 2026, with the footer player** (top of this file). Nothing
+in this section is queued, and no edition carries a `themeAudio` label. The briefs
+stay as the record of what each edition was given and why.
 
 One per edition, keyed to the `themeAudio.label` already registered in
 `lib/editions.js`, because the label ships to the reader and a track that
@@ -508,6 +560,19 @@ beside the entry:
   who did not ask to. If the loop restart ever grates, the fix is a trimmed 90 s
   cut of the same recording, not a different track.
 
+**Trimmed to a loop, 10 November 2026** (Dermot's pick, *"Loop B (1:54)"*, after a
+music-critic read). The file as filed on 20 August was 4:00.00, cut off while
+still at full level (the supplied piece ran 4:02), so on repeat it stopped dead and
+faded back in. It also played at −11.6 LUFS, about 6 LU over the −18 target. It
+is now **1:54, cut from 0:12 to 2:06 of the same recording**: the dark opening and
+the first bright section. The join sits on the piece's own dip at 2:06. Its first
+6 seconds blend, with an equal-power crossfade, what followed that dip (a dark,
+low passage) into the opening, so the seam copies a move the piece already makes.
+One gain change of −6.6 dB brings it to −18.1 LUFS, true peak −7.3 dBFS, with no
+limiting. The music is otherwise untouched. The working files and the longer
+3:36 alternative are kept on the desktop. The tool that made the recording is
+still unconfirmed (below).
+
 A brief, should this domain ever want a purpose-made theme instead: vigil rather
 than liturgy, as the Fellowship entry above, but slower and with no melodic
 content at all.
@@ -609,6 +674,124 @@ change. Each draws on the edition brief above where one exists.
 | Below the Roof | low wooden flute and soft mallets on stone, told twice and shorter the second time | a water drip, a fraction late |
 | The Infinite Castle and the Timeless Library | three voices taking the figure in turn, one for each record | late on the third voice. This file has no theme brief for the thread, so this line is the least grounded |
 | Church Space | divided strings, slowed until the figure is held tones passed from hand to hand | a held note that will not resolve |
+
+#### Orbital Five-O's variation: the first prompt (9 November 2026)
+
+The first variation written as a prompt, because a Five-O take serves two
+threads (Young Star Rangers shares the track by ruling) and Five-O is the one
+edition allowed a pulse, which MyTunes added to both core takes unasked. It
+also answers *fresh take or edit* for one thread: this is the fresh take.
+The figure is stated once, as the table above says, so the risk named under
+idea A, that a single late note sounds like a mistake, is the thing to listen for.
+
+| Field | |
+|---|---|
+| **Style** | sci-fi ambient, procedural, title theme, two-chord vamp, minimal, mid-tempo |
+| **Mood** | taut, enigmatic, mysterious, forward-leaning |
+| **Instruments** | analogue arpeggio, tremolo reverb guitar, upright bass, dry rim tick |
+| **Production** | low station hum under everything, arpeggio runs the whole length without resolving, five-note figure on the guitar stated once, its last note a fraction late against the rim tick, ends on a held tone |
+| **Exclude** | brass fanfare, surf rock kit, full drum groove, sixties pastiche, orchestral hit, trailer riser, braam, vocals |
+| **Form** | instrumental, ends on a held tone, the best 12 to 20 seconds cut from a longer take |
+
+**For MyTunes**, 198 characters, under its 200-character cut:
+
+`Taut, enigmatic, mysterious sci-fi title theme, mid-tempo. Analogue arpeggio never resolving, upright bass, dry rim tick, station hum. Tremolo guitar: five-note motif once, last note late. Held end.`
+
+It drops *procedural*, *two-chord vamp*, *reverb* and the exclusions. Run it with
+Instrumental on, genre none and Live off. If a take comes back as surf rock or a
+full kit, take 2 is the same line with genre *Classic*. If the motif is lost
+under the arpeggio, put *motif twice* in place of *motif once* and say so in the
+take's entry. A take is a sketch, logged under *Entry format*, and not filed
+under `src/audio/` until a trailer uses it.
+
+#### Below the Roof's variation: the first prompt (14 November 2026)
+
+The second variation written as a prompt, after Dermot asked for the next audio
+piece. It is next because the thread already has a filed clip
+(`src/video/fliade.mp4`), the Told's theme proved the instruments come through in
+MyTunes, and it is instrumental. This is idea B of the core theme, kept for this
+thread: the figure is stated in full, then again with notes gone, and the shorter
+statement is the one that lands. It is a title theme, not the Told's loop. It
+draws on that brief's instruments and its small, near hum (*the humming stone*),
+and it adds the five-note figure and a held end.
+
+| Field | |
+|---|---|
+| **Style** | cavern ambient, title theme, warm, low, wet-stone resonance, slow |
+| **Mood** | quiet, enigmatic, mysterious, curious, patient |
+| **Instruments** | low wooden flute, soft mallets on stone, water drips, a small even hum close by |
+| **Production** | the hum small and near, like a device asleep against a chest; five-note figure on the flute, stated once in full, then again shorter with notes gone; one water drip a fraction late after the second statement; damp close reverb, not a cathedral; ends on a held tone |
+| **Exclude** | ukulele, cartoon, toy piano, horror cave drone, bat squeaks, choir, synth pad, sub-drop, trailer riser, braam, big drums, vocals |
+| **Form** | instrumental, ends on a held tone, the best 12 to 20 seconds cut from a longer take |
+
+**For MyTunes**, 195 characters, under its 200-character cut:
+
+`Quiet, enigmatic, mysterious cavern title theme, slow. Low wooden flute, soft mallets on stone, faint hum. Five-note motif told twice, shorter the second time. Water drip a little late. Held end.`
+
+It drops *warm*, *wet-stone*, *close reverb* and the exclusions. Run it with
+Instrumental on, genre none and Live off. If a take comes back with a beat, take
+2 is the same line with genre *Classic*. If it comes back sounding like the
+Told's loop with no figure in it, put *flute motif* in place of *Five-note motif*
+and say so in the take's entry. For his ear only: whether the second statement is
+audibly shorter, and whether the drip lands late. A take is a sketch, logged
+under *Entry format*, and not filed under `src/audio/` until a trailer uses it.
+
+#### Tissadelle Shepherd's Arc's variation: a Stable Audio prompt for D5 (20 November 2026)
+
+Written for *The Character of the Light* (D5, S01E01C03), at Dermot's *"Write a
+Stable Audio prompt for the next film"* and his choice of D5 the same day. It is
+the only film left in the running to become a trailer (`video-prompts.md`,
+*Trailers: the bar*: D2 and D7 were withdrawn on 20 November), and the bar's
+third test needs the late note under it. Season 1 belongs to Tissadelle
+Shepherd's Arc, so this is that thread's variation: the core as it stands, low
+whistle and harp, the last note late and staying late. It is the first trailer
+score written for Stable Audio rather than sketched in MyTunes, because a
+trailer is delivery, not a sketch (*Tools*). It is the film's own audio under
+the 15 November ruling, not footer music.
+
+**What the film asks of it.** The chapter's subject is the light's timing: two
+flashes, then dark, fifteen seconds from group to group. So the score never
+marks a flash. It runs at 64 a minute in four-bar phrases, and four bars of 4/4
+at 64 is exactly fifteen seconds, so in the cut each statement of the figure can
+be laid in the dark between two groups and never on one. The film's own sound
+(the gale, the sea, the door, the two voices) stays in front, and the score
+carries no wind, sea or room sound of its own to fight it.
+
+| Field | |
+|---|---|
+| **Style** | celtic ambient, title score, dorian, slow, 64 bpm, 4/4, spacious |
+| **Mood** | beautiful, enigmatic, haunting, dramatic, mysterious |
+| **Instruments** | low whistle, wire-strung harp, bowed low drone, low strings entering late |
+| **Production** | low station hum under everything; few-cent detune on the whistle, never fixed; five-note figure stated three times, four bars each with long rests between, its last note late every time; third statement fuller; beatless; ends on a held low tone |
+| **Exclude** | (the API has no exclude field, so these stay out by wording) percussion, riser, braam, impact, choir, wind or sea sound |
+| **Form** | instrumental, request 120 s, the trailer cut taken from it, held end for the title |
+
+**The prompt to paste** (Stable Audio 3.0, `stable-audio-3`, through the
+Stability API or the web app):
+
+`Celtic ambient title score, dorian, slow, 64 BPM, 4/4, spacious. Beautiful, enigmatic, haunting, dramatic, mysterious. Low whistle and wire-strung harp over a bowed low drone, low strings entering late. A low sustained hum under everything, like a great structure heard through a wall. A small uncorrected detune on the whistle, a few cents, never fixed. One five-note figure on the low whistle, stated three times, each statement four bars long with long rests between; its last note arrives a fraction late every time and never catches up. The third statement fuller, low strings joining. Beatless. Instruments only, close natural room, air and noise floor audible, unpolished. Ends on a long held low tone that does not resolve. Instrumental.`
+
+**Settings.** Duration 120 s. Three takes, each seed kept, as the Told's theme
+was made. Nothing else changed from the defaults, so a take can be remade.
+
+**Judging a take, by his ear** (the bar's fourth test: Claude measures, he
+hears). It fails if a beat, a drum or a riser comes in; if the figure cannot be
+heard, or its last note lands on time; if the whistle's tuning is corrected
+rather than left to drift; if it ends in a fade or a cadence rather than a held
+tone; or if it sounds like wind or sea, which the film already has. If a take
+comes back with a pulse, the next adds *unmetered* after *Beatless*. If the
+figure is lost, the next names it *a clear five-note melody* and says so in the
+take's entry.
+
+**In the cut.** The trailer's last statement of the figure lands its late note
+as the *Fian Ilchruinne* title cuts in, with *Tissadelle Shepherd's Arc* small
+beneath it, set by script; the title holds on the held low tone. The score sits
+under the film's own sound, which leads; the file itself is levelled to about
+−18 LUFS like any other, and its level in the mix is for his ear. A take is
+logged under *Entry format* with prompt, seed and measurements, and is filed
+under `src/audio/` or muxed into the film only when he passes it and a trailer
+uses it. Stability's terms say a generated output is not to be presented as
+human-made, so the entry is that record.
 
 ### The title: three ideas
 
@@ -862,6 +1045,79 @@ chorus is fully voiced at all.
 Words that surface are the entry's; a generator that supplies its own where the
 humming should be has written a verse, and that is the codex's job, not the
 track's.
+
+### *The Verb That Was Left* — *An Briathar a Fágadh*, added 10 November 2026
+
+`src/codex/the-verb-that-was-left.md` — Gráinne Ní Chathail's note to a
+going-to-sleep song of one hull's households, in Union Irish. Dermot asked for the
+MyTunes prompt the same evening. **No recording exists**: the collection prints the
+air in a Union notation the desk has not reproduced, so a take is an impression of
+the song as the note describes it, never the air itself. The note decides the
+whole brief, in its own words: *one voice sings it; there is no instrument, and
+nobody remembers there ever being one; it is sung low and unhurried, and each line
+falls at its end; the four lines go through twice, and the second time the last
+word, mise, is held until the breath is done.*
+
+**The words are the published four lines, verbatim, sung twice and nothing more.**
+A take that adds a verse, a refrain or a vocable chorus has written lyrics, which
+is the Codex's job.
+
+**Why the lyrics box is respelled.** Dermot, 10 November 2026: *"MyTunes does accept
+a Lyrics prompt but its pronunciations are usual too American and less Irish
+sounding"*. So the lyrics box takes the same words spelled the way an English reader
+would say them in Connacht Irish. The respelling is a tool input and lives here
+only: the Codex entry keeps the Irish, and the dialect rule bars phonetic spelling
+in prose. **Checked by ear, 11 November 2026:** Dermot heard take 1 and the Irish came
+through as Irish (*"it sounded right to me"*), and he chose to record that as the check
+(*"Yes, record it"*). That is enough for a take kept as an impression. If a take is
+ever placed on the Codex page as the song's sound, a fluent speaker's check comes
+first, because that is a stronger claim. The record gives the Union's Irish no accent,
+and this song came through by ear rather than by the rebuilding, so a living sean-nós
+sound is the right stand-in for it.
+
+| Field | |
+|---|---|
+| **Style** | sean-nós suantraí, a cappella, Irish-language lullaby, field recording |
+| **Mood** | low, patient, tender, unresolved |
+| **Instruments** | one low female voice, unaccompanied |
+| **Production** | sung close to one microphone in a small quiet room in the evening; a faint low steady hum in the walls under the voice; slight drift on held notes, never corrected; each line falling at its end; breath audible |
+| **Exclude** | instruments, piano, harp, strings, pad, music box, choir, harmony, reverb wash, vibrato, vocal runs, new verses, English words, applause |
+| **Form** | vocal, unmetered, about one minute: the four lines sung twice, the last word held the second time until the breath runs out, then silence |
+
+**One-box line for MyTunes' description** (181 characters, under its cut at 200):
+
+> Sean-nós suantraí, a cappella, one low female voice in Irish, slow, unmetered, each line falling at its end, small quiet room, faint low hum in the walls, slight drift on held notes
+
+**Lyrics box** (the four lines twice, respelled):
+
+> KHOO-ee un GHREE-un uh LEE,
+> KHOO-ee un TAY-un uh LEE,
+> KHOO-ee un LAW HART, uh STORE,
+> iss nee YAKH-uh MISH-eh.
+>
+> KHOO-ee un GHREE-un uh LEE,
+> KHOO-ee un TAY-un uh LEE,
+> KHOO-ee un LAW HART, uh STORE,
+> iss nee YAKH-uh MISH-ehhh.
+
+The words they stand for, as published: *Chuaigh an ghrian a luí, / chuaigh an
+t-éan a luí, / chuaigh an lá thart, a stór, / is ní dheachaigh mise.* (*Chuaigh*
+"went", *ghrian* "sun", *éan* "bird", *a luí* "to its bed", *lá* "day", *thart*
+"by", *a stór* "my dear", *ní dheachaigh* "did not go", *mise* "I".)
+
+**Settings:** vocal; female voice (the setting is sometimes ignored, so the
+description says *one low female voice* too); genre none, and *Classic* only if a
+take comes back with a beat; Live off.
+
+**Critic's read, 10 November 2026** (`music-critic`): passes the prompt ladder. Two
+risks named for the takes: MyTunes' song-shaped default may stretch a one-minute
+song to three and invent lines to fill it, which fails on the words; and *lullaby*
+alone pulls toward a music box and soft piano, which is why the style leads with
+*sean-nós* and *a cappella* and the excludes name them. For his ear only: whether
+the Irish sounds Irish, whether it is one voice with nothing under it but the hum,
+and whether the last *mise* is held.
+
+- **Tool:** MyTunes (phone app) · **Date:** 10 November 2026 · **Seed:** not shown by the app · **Takes:** 1, kept, not filed (under *Entry format*)
 
 ---
 
@@ -1159,7 +1415,8 @@ not go straight into the record as it stands.
 
 ### `PaperGalaxies_5.mp4` — the one that already has a home
 
-2:35, same wrapper. Its card is a singer before a large swirling painted galaxy
+2:35, same wrapper. **Tool: MyTunes (MWM), Android phone app** (Dermot, 21 November
+2026); prompt unrecorded. Its card is a singer before a large swirling painted galaxy
 with a band behind her — **and the corpus has already written about this exact
 artifact.** `src/codex/paper-galaxies-audit-dialogue.md` describes the recovered
 fragment as *"a single held frame, a singer before a painted, swirling field of
@@ -1212,7 +1469,7 @@ wrong would be the expensive mistake.
 
 | File | Audio | Card | What to change |
 |---|---|---|---|
-| `RotationalHum_1` | **adopted** | **keep** | Done — `src/audio/rotational-hum.m4a`, registered as the Church Space theme ("Ambient drone"). Card needs nothing: matte object, real light, no lettering. |
+| `RotationalHum_1` | **adopted, then retired** | **keep** | Was `src/audio/rotational-hum.m4a`, the Church Space theme ("Ambient drone"), until the footer player was removed on 15 November 2026. Card needs nothing: matte object, real light, no lettering. |
 | `PaperGalaxies_5` | **adopted** | **keep** | Done — audio extracted to `src/audio/paper-galaxies.m4a` and attached to its own audit entry. The card stays as the entry's designed cover. |
 | `AoifeofStars_3` | keep | hold | Not a fix — a decision. First depiction of a character with no portrait, so it waits for you. |
 | `InnerSpaceBloom_3` | keep | **regenerate** | Garbled lettering; and *"Live Concert Recording"* claims a provenance the file does not have. |
@@ -1310,6 +1567,88 @@ absences.
   any turning down. A second loop, 73.6–150.6 s (75 s), was offered and not
   chosen. Dermot's verdict: *"Keep it, 60 s loop, B"*. Card: a wooden flute across
   a stone bowl, a water drop hanging above; does not travel.
+
+### Orbital Five-O's variation, take 1 — *Unresolved Arpeggio* (kept, not filed)
+- **Type:** generation
+- **Tool:** MyTunes (MWM), phone app
+- **Date:** 9 November 2026
+- **Used by:** nothing yet; candidate for the Orbital Five-O and Young Star Rangers trailers (*Orbital Five-O's variation*)
+- **Prompt:** the 198-character line under *Orbital Five-O's variation*, verbatim
+- **Settings:** Instrumental on, genre none, Live off, as the entry says to run it. MyTunes gave it the title.
+- **Lyrics:** instrumental
+- **Negative:** none
+- **Notes:** 3:13. Same wrapper as the late note's takes, 640×360, AAC 48 kHz
+  stereo. −13.6 LUFS integrated, true peak −0.8 dBFS, LRA 5.9 LU. Measured, not
+  heard: a steady pulse of about 70 a minute from 0:30 to the end (or 140, double
+  time), with the opening 30 s reading near 144. The level climbs from a quiet
+  opening (about −22 dB at 0:00) to its fullest at 2:15–2:45. The spectral
+  centroid rises to its brightest at 1:30–2:30 and falls after. Pitches read
+  nearest C minor (C, E♭, G, F, D, B♭ strongest), unconfirmed. There is a dip of
+  about 4 dB at 2:45–2:55 on a sustained G, the likeliest title passage. Then the
+  bass steps G, F, C, and a low C (65 Hz) is held at about 2:58–3:02. Over it a
+  B, then an E♭ above a C sound as the take fades, and it is gone by about 3:11.
+  The B is a leading tone left unanswered over the C. Whether a five-note figure
+  is present, played once on guitar, and whether its last note lands late could
+  not be measured under the arpeggio. Card: a film reel throwing a beam, in
+  cyanotype blue; it does not travel. Dermot's verdict, 9 November 2026: *"A"*,
+  keep it with the closing title on the held low C, so the title cuts in at about
+  2:58–3:02 when a Five-O or Young Star Rangers trailer uses this take. Not in
+  `src/audio/`: no trailer uses it yet.
+
+### Below the Roof's variation, take 1 — *Deep Cavern Hum* (kept, not filed)
+- **Type:** generation
+- **Tool:** MyTunes (MWM), phone app
+- **Date:** 14 November 2026
+- **Used by:** nothing yet; candidate for the Below the Roof trailers (*Below the Roof's variation*)
+- **Prompt:** the 195-character line under *Below the Roof's variation*, verbatim
+- **Settings:** Instrumental on, genre none, Live off, as the entry says. MyTunes gave it the title.
+- **Lyrics:** instrumental
+- **Negative:** none (MyTunes has no exclude box)
+- **Notes:** 5:00, the longest take so far. AAC 48 kHz stereo inside a 640×360
+  mp4 with the MyTunes badge. −14.7 LUFS integrated, true peak −1.1 dBFS, LRA
+  5.5 LU. Measured, not heard: much of the energy sits under 80 Hz (often half or
+  more, peaking near 33 and 58 Hz), so the hum came through far larger than the
+  *small, near* hum the brief asks for, and the title matches. The pulse is weak
+  throughout (autocorrelation 0.1–0.2, against a clear beat in the late note's
+  takes), so the take is close to beatless. Pitches read nearest C minor (E♭, C,
+  B♭, A♭, G strongest), unconfirmed. **At about 3:38–3:55 the low end drops out
+  entirely** and single high notes sound alone, roughly C, A♭, C, E♭, F, G, D, F,
+  with gaps between them. This may be the figure stated bare. It is the
+  quietest passage (−23 to −39 dB) and the likeliest place for the late drip, so
+  it is the passage to listen to first. The low end returns at about 3:56. The
+  close: the bass settles on a low C (33, 65 and 131 Hz) at about 4:50, a G
+  sounds over it from 4:55, and it is gone by 4:58, so the take ends on a held C
+  like the other takes. Whether the figure is stated twice with the second
+  statement shorter, and whether a drip lands late, could not be measured. The
+  card shows a mossy boulder in a cave lit by a shaft of daylight from above,
+  lettered with the title. It does not travel, and the daylight is wrong for a
+  people who never look up. Dermot's verdict, 14 November 2026: *"A"*, keep it
+  with the closing title on the held low C, so the title cuts in at about
+  4:50–4:58 when a Below the Roof trailer uses this take. Not in `src/audio/`:
+  no trailer uses it yet.
+
+### *The Verb That Was Left*, take 1 (kept, not filed)
+- **Type:** generation
+- **Tool:** MyTunes (MWM), phone app
+- **Date:** 10 November 2026
+- **Used by:** nothing yet; an impression of the song in `src/codex/the-verb-that-was-left.md`, which holds no recording
+- **Prompt:** the 181-character one-box line under *The Verb That Was Left*, verbatim
+- **Settings:** vocal, female voice, genre none, Live off, as the entry says. MyTunes kept the song's own title.
+- **Lyrics:** the entry's respelled lyrics box, standing for the four published lines twice
+- **Negative:** none (MyTunes has no exclude box)
+- **Notes:** 1:00, the length the Form asks for. AAC 48 kHz stereo inside a 640×360
+  mp4 with the MyTunes badge. −14.5 LUFS integrated, true peak −0.6 dBFS, LRA
+  12.4 LU. Measured, not heard: a quiet opening (about −20 to −25 dB) with almost
+  nothing below 80 Hz; a swell from about 0:15 to 0:40, the loudest passage (about
+  −10 to −12 dB), with 7–18% of the energy below 80 Hz, under the range of a
+  female voice, so either the asked-for hum sounding stronger than *faint* or
+  something under the voice the prompt did not ask for; then a fall back to the
+  opening's level and a fade to nothing by the end, which matches the held last
+  word. Card: a creased, stained paper note on a wooden floor in window light,
+  with the title lettered on it; it does not travel. Dermot's verdict, 10 November
+  2026: *"It sounds fine to me"*. Not in `src/audio/`: no page uses it. The
+  Irish was checked by his ear on 11 November 2026 (the prompt entry above); a
+  fluent speaker's check comes first if a take is ever put on the Codex page.
 
 ### told-theme.m4a
 - **Type:** generation, then a loop edit

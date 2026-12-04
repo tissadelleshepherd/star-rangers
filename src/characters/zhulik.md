@@ -10,7 +10,7 @@ aliases:
 tags: [cat, eden, pet, undercover-pets.com, season-2]
 description: "A young grey-and-white cat who, for three weeks in the spring of 2827, was the only cat on Eden's books without being on them — and did all the stealing while the station mascot took the blame."
 image: "zhulik.jpg"
-image_alt: "A young grey-and-white cat sits upright on top of a plain two-door cabinet in a bare, softly lit room of seamless pale panels, one forepaw resting on a wooden-handled rubber stamp, looking straight at the viewer. Laid out beside him on the cabinet top are a stylus, a wooden reel of thread, a spoon and a pair of glasses. No collar; nothing on the walls but a single recessed line of warm light near the ceiling."
+image_alt: "A young grey-and-white cat with no collar crouches on a low rounded pale storage unit in a small family berth, one forepaw on a small wooden-handled hand seal, looking at the camera; around him lie a stylus, a wooden reel of thread, a spoon, a pair of glasses and a clip, and behind him a folded blanket on a low bench, a child's jumper on the floor and a narrow window onto the habitat's terraces."
 ---
 
 Eden Space Habitat's small-livestock register carries two cats. For three weeks in the late spring of 2827 UCSD it carried one, and the second did all the work.
@@ -30,5 +30,7 @@ Zhulik is not a [Smart Pet](/star-rangers/glossary/smart-pet/) and was never a c
 The record holds no motive. Play is the obvious reading, and a small collection on the cabinet top where the station mascot sits most afternoons admits at least one other; Barsik has declined to file either, on the grounds that a young cat's reasons are not evidence and are, in any case, his own. Five of the fourteen objects were never recovered. Barsik has a professional opinion about where they are and no intention of writing it down.
 
 His conduct box is ticked *acceptable*. The boy has been told to keep the berth door shut. At the last check, the boot that propped it open was still where it had always been.
+
+In the late summer of 2837 UCSD Barsik's file corrects its line of 2827 on the boy, and the middle of the line is unchanged: *He is eighteen, he has a cat, and he is theirs* ([Not Carried (S02E13C01)](/star-rangers/seasons/s02/e13/s02e13c01/)). The record says no more of the cat at that date.
 
 See also: [Agent Barsik](/star-rangers/characters/agent-barsik/), [Bubochka](/star-rangers/characters/bubochka/), [Superintendent Rasa Oyelaran](/star-rangers/characters/rasa-oyelaran/), [Knopka](/star-rangers/characters/knopka/), [The Unacceptable Cat](/star-rangers/seasons/s02/e06/s02e06c01/).

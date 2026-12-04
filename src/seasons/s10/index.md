@@ -19,6 +19,9 @@ permalink: /seasons/s10/
 <p class="page-intro">
   Season 4's case turned on the difference between a machine that works and one that only holds still. This season's turns on the difference between a structure that is certified and a structure that is heard — and on who, out of three parties with no standing to report to each other, carries one account into the other room. Read the two strands in order; they are complete apart, and they meet once.
 </p>
+<p class="page-intro">
+  Episodes 2 to 6 follow both strands through the spring and summer of 2828: the mount is shored and a witness records the hour; four who have never been out of contact are carried home through silence; the Commissioner holds a date and the habitat says what a reading rests on; at home the job is still open; and the watch stands two shifts it cannot see. Episode 7 closes the season months later, in two rooms again, with the form back up the ring and a certification reaching the Belt in the first one's words.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (10 | threadForSeason).id }}/">{{ (10 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "10" %}
@@ -41,7 +44,7 @@ permalink: /seasons/s10/
           <li class="chapter-list__item">
             <a href="/star-rangers{{ chapter.url }}">
               <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
-              <span class="chapter-list__title">{{ chapter.data.title }}</span>
+              <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
               {%- if chapter.data.location -%}
               <span class="chapter-list__loc">{{ chapter.data.location }}</span>
               {%- endif -%}
@@ -52,5 +55,7 @@ permalink: /seasons/s10/
 {% if hasSeasonChapters %}
   </ul></div>
 {% else %}
-  <p class="page-intro">No chapters published yet for this season.</p>
+  <p class="page-intro">This edition carries no chapters of this season.</p>
 {% endif %}
+
+{% include "season-nav.njk" %}

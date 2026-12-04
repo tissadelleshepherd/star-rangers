@@ -4,13 +4,17 @@ title: "Climate Repair and the Origin of Terraforming"
 category: "History"
 tags: [earth, history, climate, terraforming, transformation-protocols, crisis-centuries, united-space-consortium, mars, technology]
 description: "Terraforming was never a frontier technology. It was developed on Earth, for Earth, as the engineering answer to the Crisis Centuries — and the slow, partial, never-finished shape of that repair is the shape every later transformation doctrine converged on."
+image: "journal/the-same-discipline-at-a-different-desk.jpg"
+image_alt: "A curving pale sand beach seen from above, meeting shallow green-blue water, with a line of dark rock groynes projecting into the sea and dune vegetation along the near edge; one of Dermot's own photographs, standing in for a rebuilt coast"
 plain: "Terraforming began on Earth, not on Mars. Every technique in the modern toolkit — managing air and ocean chemistry, scaffolding reefs, moving species, rebuilding coasts — was worked out during the Crisis Centuries by people trying to keep a living world alive; the word came back to Earth only when the same methods crossed to Mars. The repair was slow and partial and is not finished, and every later transformation doctrine converged on that shape. The Rangers' charter forbids terraforming living worlds; restoring Earth toward a state it had already held is read as a different act, though no hard case has tested the line."
+known: learned
+era: historical
 related: ["The Crisis Centuries: Terran Wildlife from Collapse to Stewardship", "Frontier Transformation Protocols", "Mars", "Venice", "New London Space Habitat", "United Space Consortium"]
 ---
 
 The first world anyone terraformed was the one they were standing on.
 
-Terraforming is usually filed as a frontier technology: something carried out to [Mars](/star-rangers/lore/planets/mars/) and the charter worlds and applied to ground that had never been lived on. The record says otherwise. Every technique in the modern transformation toolkit — atmospheric chemistry managed at planetary scale, ocean alkalinity and oxygen held within bounds, reef and soil scaffolding, assisted migration, coastlines rebuilt to ride water rather than resist it — was developed on Earth, during the [Crisis Centuries](/star-rangers/lore/crisis-centuries-terran-wildlife/), by people who were not trying to make a new world. They were trying to keep the old one.
+Terraforming is usually filed as a frontier technology: something carried out to [Mars](/star-rangers/lore/planets/mars/) and the charter worlds and applied to ground that had never been lived on. The record says otherwise. Every technique in the modern transformation toolkit was developed on Earth: atmospheric chemistry managed at planetary scale, ocean alkalinity and oxygen held within bounds, reef and soil scaffolding, assisted migration, coastlines rebuilt to ride water rather than resist it. They were developed during the [Crisis Centuries](/star-rangers/lore/crisis-centuries-terran-wildlife/), by people who were not trying to make a new world. They were trying to keep the old one.
 
 ## The Repair
 
@@ -22,9 +26,9 @@ The patchwork consolidated the way most Earth-side infrastructure of the period 
 
 ## What the Repair Taught
 
-Three centuries of work produced a planet healthier than at any point since the early industrial era, and not the planet that had existed before. The amphibians did not come back. The reefs are scaffolded, not wild. The preserves hold the flagship lineages still and let everything outside them go on changing. The repair was slow, it was partial, and it is not finished; the institutions that run it do not expect it to be.
+Three centuries of work produced a planet healthier than at any point since the early industrial era, and not the planet that had existed before. The amphibians did not come back. The reefs are scaffolded, not wild. The preserves hold the flagship lineages still and let everything outside them go on changing. The repair was slow, it was partial, and it is not finished. The institutions that run it do not expect it to be.
 
-That shape is the lesson. Every transformation doctrine since — every polity's version of the [Frontier Transformation Protocols](/star-rangers/lore/frontier-transformation-protocols/) — converges on slow, incomplete and ongoing, and the record explains why: it is the only shape that has ever been made to work on a world with something to lose. Earth's repair also holds the other half of the lesson. The decades that produced the toolkit produced hurried programmes as well, started under emergency authority by people who could not be made to wait, and the cost of those is in the record beside the successes. The drafters of the first frontier protocols had read both columns.
+That shape is the lesson. Every transformation doctrine since, every polity's version of the [Frontier Transformation Protocols](/star-rangers/lore/frontier-transformation-protocols/), converges on slow, incomplete and ongoing, and the record explains why: it is the only shape that has ever been made to work on a world with something to lose. Earth's repair also holds the other half of the lesson. The decades that produced the toolkit produced hurried programmes as well, started under emergency authority by people who could not be made to wait, and the cost of those is in the record beside the successes. The drafters of the first frontier protocols had read both columns.
 
 Mars is the clearest consequence. Its oldest domed cities had accumulated four centuries of civic identity before the technology existed to finish converting the planet, and the reason the technology arrived so late is not Martian. It matured on Earth first, where it was needed first, on a schedule set by an emergency rather than an ambition.
 
@@ -32,7 +36,7 @@ Mars is the clearest consequence. Its oldest domed cities had accumulated four c
 
 Planetary engineering is a career because the Crisis Centuries made it one. Before the repair there were climatologists, civil engineers, ecologists and oceanographers, and no profession whose object was a whole world's chemistry held within bounds on purpose. The emergency produced one out of the people already doing the work, and the institutions that consolidated the repair consolidated the discipline with it: a training ladder, a certification, and the habit of measuring success in centuries.
 
-It is a civil discipline, not a Corps one. The Star Rangers survey the worlds it may touch and certify transformation work through the Safety Corps, and the charter's living-world clause keeps them from conducting it; the engineers themselves belong to polities and cooperatives, as [Demelza Trevithick](/star-rangers/characters/demelza-trevithick/) of [Kernowek Reach](/star-rangers/lore/planets/kernowek-reach/)'s Ridge Processor Cooperative does, four generations into a job that will not finish in her lifetime. What the discipline carries from its origin is its temperament. A planetary engineer is trained to expect to be outlived by the work, and to treat that as the specification rather than the failure.
+It is a civil discipline, not a Corps one. The Star Rangers survey the worlds it may touch and certify transformation work through the Safety Corps, and the charter's living-world clause keeps them from conducting it. The engineers themselves belong to polities and cooperatives, as [Demelza Trevithick](/star-rangers/characters/demelza-trevithick/) of [Kernowek Reach](/star-rangers/lore/planets/kernowek-reach/)'s Ridge Processor Cooperative does, four generations into a job that will not finish in her lifetime. What the discipline carries from its origin is its temperament. A planetary engineer is trained to expect to be outlived by the work, and to treat that as the specification rather than the failure.
 
 ## Restoration and Transformation
 

@@ -6,11 +6,14 @@ irish_gloss: "literacy in constraints; srian is also a bridle"
 id: constraint-literacy
 category: "Practices"
 short: "The ability to read Etheric structures as they express through the physical world, and to work with rather than against them. Not magic."
+plain: "Constraint literacy is the developed ability to read the Etheric structures that show through the physical world, and to work with them rather than against them. It is not magic: it overrides no physical law, but tells a practitioner which actions will hold and which will be rejected, as a builder reads the grain of wood before cutting. Levrils sometimes teach it, indirectly; Elvira's version is self-taught, so she reacts where a trained practitioner could predict."
 related:
   - "Etheric"
   - "Levril"
   - "Boundary Zone"
 tags: [constraint-literacy, etheric, practice, levrils]
+image: "glossary/constraint-literacy.jpg"
+image_alt: "Designed emblem card on a warm brown-black ground: the category Practices in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Constraint Literacy in pale serif capitals, with the line “Not magic.”"
 ---
 
 **Constraint literacy** is the developed ability to read the [Etheric](/star-rangers/glossary/etheric/) structures that express through the physical world — to understand the rules of one's current layer and to work with those rules rather than against them.

@@ -144,7 +144,7 @@ test("a pov header carries the chapter's label from env.povs, and the aria-label
   const env = { povs: [{ id: "Aldera", label: "Aldera Vane (Human)" }] };
   const html = md.render(["::: pov aldera", "Text.", ":::", ""].join("\n"), env);
   assert.ok(html.includes('aria-label="POV: Aldera Vane (Human)"'));
-  assert.ok(html.includes('class="pov-header__name">Aldera Vane (Human)</h'));
+  assert.ok(html.includes('class="pov-header__name">Aldera Vane <span class="pov-header__frame">(Human)</span></h'));
   assert.ok(html.includes('data-pov="aldera"'), "the id stays the machine key");
 });
 
@@ -200,4 +200,13 @@ test("a heading inside a tier-gated block the build drops gets no id and costs n
   assert.ok(!general.includes("the-same-heading-1"));
   const contemplative = createMarkdownRenderer({ buildTier: "contemplative" }).render(src);
   assert.ok(contemplative.includes('<h2 id="the-same-heading">') && contemplative.includes('<h2 id="the-same-heading-1">'));
+});
+
+test("a POV header's name links to the character page when one is known", () => {
+  const { createMarkdownRenderer } = require("../lib/markdown-containers");
+  const md = createMarkdownRenderer({ characterUrl: (id) => (id === "aldera" ? "/characters/aldera-vane/" : null) });
+  const env = { povs: [{ id: "aldera", label: "Aldera Vane (Human)" }] };
+  const html = md.render("::::: scene 1\n::: pov aldera\nText.\n:::\n::: pov brin\nMore.\n:::\n:::::\n", env);
+  assert.ok(html.includes('<h3 class="pov-header__name"><a class="pov-header__link" href="/star-rangers/characters/aldera-vane/">Aldera Vane</a> <span class="pov-header__frame">(Human)</span></h3>'));
+  assert.ok(html.includes('<h3 class="pov-header__name">brin</h3>'), "an id with no page stays plain text");
 });

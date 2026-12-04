@@ -141,7 +141,7 @@ const DESIGNS = [
     sources: [["src/lore/threshold-station.md", "a mid-grade Survey Corps post built where the Interval between two universes narrows"], ["src/codex/survey-corps-protocol.md", "Threshold-class"]],
     page: true,
     images: [
-      { path: "lore/threshold-station.jpg", check: "agrees", evidence: [IMAGES_FILE, "the far end is one low dark line with three working lights, which is all the record allows"], note: "His own plate, composited 9 October 2026; sheet E leaves the shape open, and the frame keeps the station a silhouette." },
+      { path: "lore/threshold-station.jpg", check: "agrees", evidence: [IMAGES_FILE, "one long, smooth, seamless hull-shaped form low on the water"], note: "His own plate, composited 9 October 2026, its far end edited again 10 November 2026; sheet E leaves the shape open, and the frame keeps the station a silhouette." },
       { path: "hero/season-01.jpg", check: "interior", evidence: [IMAGES_FILE, "so the hero does not show the station from outside"], resolves: true, note: "The Season 1 hero: Dock Seven's chronometers from the watch desk." },
     ],
   },
@@ -257,8 +257,8 @@ const DESIGNS = [
     id: "navigation-buoy", name: "Survey instrument buoy", kind: "platform", sheet: null, principles: [5],
     owner: { text: "the Star Rangers Navigation and Survey Corps", quote: "The station builds, calibrates and services long-baseline instrument buoys" },
     era: { text: "in service at the record's present", quote: "The station builds, calibrates and services long-baseline instrument buoys" },
-    sources: [["src/lore/callisto-station.md", "The station builds, calibrates and services long-baseline instrument buoys"], ["src/lore/star-rangers-navigation-corps.md", "A small plain cylindrical buoy"]],
-    images: [{ path: "lore/star-rangers-navigation-corps.jpg", check: "no-sheet", evidence: ["src/lore/star-rangers-navigation-corps.md", "A small plain cylindrical buoy with an antenna mast"], note: "The Navigation Corps page's picture; sheet H's note keeps this shape for Callisto's buoys." }],
+    sources: [["src/lore/callisto-station.md", "The station builds, calibrates and services long-baseline instrument buoys"], ["src/lore/star-rangers-navigation-corps.md", "A small smooth cylindrical buoy"]],
+    images: [{ path: "lore/star-rangers-navigation-corps.jpg", check: "no-sheet", evidence: ["src/lore/star-rangers-navigation-corps.md", "A small smooth cylindrical buoy with a single slim mast"], note: "The Navigation Corps page's picture; sheet H's note keeps this shape for Callisto's buoys." }],
   },
   {
     id: "landing-craft", name: "Landing craft", kind: "ship", sheet: null, principles: [1],
@@ -285,7 +285,7 @@ const DESIGNS = [
     id: "sufficient-cause", name: "Sufficient Cause", kind: "ship", sheet: null, principles: [],
     owner: { text: "the Star Rangers", quote: "off the Star Rangers vessel Sufficient Cause" },
     era: { text: "lost off Dock Seven, 2831 UCSD", quote: "2831 UCSD, Mid-Autumn" },
-    sources: [["src/codex/dock-seven-loss-adjustment.md", "off the Star Rangers vessel Sufficient Cause"], ["src/seasons/s05/e02/s05e02c03.md", "2831 UCSD, Mid-Autumn"]],
+    sources: [["src/codex/dock-seven-loss-adjustment.md", "off the Star Rangers vessel Sufficient Cause"], ["src/seasons/s05/e06/s05e06c03.md", "2831 UCSD, Mid-Autumn"]],
     images: [],
   },
   {

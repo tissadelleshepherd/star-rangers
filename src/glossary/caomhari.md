@@ -6,12 +6,15 @@ irish_gloss: "the Good People, the Union's own name since its First Landing; the
 id: caomhari
 category: "Cosmology"
 short: "The official record's name for the sapient beings native to Tír Tairngire, who cross the Harmonic Membrane at a Conjunction window: Class II, and not predatory. The Celtic Union calls them the Good People; off-world speech calls them elves."
+plain: "The Caomhari are the sapient people native to Tír Tairngire, the neighbouring universe whose membrane opens onto Tír na nÓg. The Celtic Union calls them the Good People; off-world speech calls them elves, a word the record quotes but never adopts. They are not predatory. They are met only at certain thin places on Tír na nÓg where that membrane runs close: as an imprint, as an outline gathered from daylight, or in a body at a Conjunction window."
 related:
   - "Luminescent Ethereal Beings"
   - "Membrane Shadow"
   - "Photographic Beings"
   - "Boundary Zone"
 tags: [caomhari, good-people, tir-tairngire, meta-dimensional, boundary-zone, cosmology]
+image: "glossary/caomhari.jpg"
+image_alt: "Designed emblem card on a dark violet-black ground: the category Cosmology in spaced capitals at the top, the thin outline of an oval head over an arch in a soft glow at the centre, and below a short rule the title Caomhari in pale serif capitals, with the line “Class II, and not predatory”"
 ---
 
 **Caomhari** (pronounced: **KEEV-ar-ee**) is the official record's name for the sapient beings native to [Tír Tairngire](/star-rangers/lore/universes/tir-tairngire/), the neighbouring universe whose membrane opens onto Tír na nÓg's Concordant on a regular rhythm. The name comes from the Irish *caomh*: gentle, kind, dear.

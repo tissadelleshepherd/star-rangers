@@ -908,3 +908,52 @@ converts into authority over every question — which is the same intuition as
 **Usable summary.** Take the analogy for the *shape* of authority — scoped,
 non-overruling, escalating rather than adjudicating — and drop it the moment the
 subject turns to knowledge, where it misleads in both directions at once.
+
+## Conservation: coherence is the threshold, not virtue (Dermot, 27 November 2026)
+
+**His words, verbatim, two messages:** *"While overly simplistic to classify people as entirely good or entirely bad, a disordered chaotic mind would be much less likely to persist intact after the death of a physical body"*, then *"Virtue, if genuine, implies coherence"*. He approved recording them with the two guards below (*"Yes, record it"*).
+
+**What it clarifies.** `src/glossary/conceptual-conservation.md` already conserves *"no coherent mind is lost"*, with *"Every mind is kept alike, whatever it achieved"*. The ruling makes three points explicit:
+
+1. **The test is coherence.** What is kept intact depends on whether a mind held together as an identity. That is a fact about structure, never a verdict on worth. People are not sorted into good and bad.
+2. **Coherence comes in degrees.** The page treats "coherent" as yes or no. The ruling adds degree: a mind that never held together has less structure to keep, so less of it is kept whole. This extends the page and moves nothing on it.
+3. **Virtue reaches conservation only through coherence, and only in one direction.** Genuine virtue implies coherence. Coherence does not imply virtue: a coherent mind that did harm is still kept, as *"whatever it achieved"* says. Counterfeit virtue, a performance with nothing holding it together, earns nothing here. That is the same distinction the record draws against the Obligers, who present as obliging.
+
+**Two guards, part of the ruling:**
+- **"Disordered" is not a clinical category.** Nothing in the record may imply that a person with mental illness is less likely to be conserved. The test is whether a mind held together as itself, and illness does not decide that.
+- **Plural is not chaotic.** A plural system that holds together, as Tissadelle Shepherd's does, is coherent. Disorder here means a mind that never held together as an identity, not one that holds together as several.
+
+**Spiritual translation is the other half, and it does depend on virtue.** His words, the same day, verbatim: *"Spiritual translation does depend on virtue, merit and grace as seen and understood by Kieme"*. So the two halves differ in kind:
+- **Conservation** is universal, unelected and structural. Every coherent mind is kept at the Conceptual layer, by the degree of its coherence.
+- **Translation into the Spiritual layer** is Kieme's election alone. It depends on virtue, merit and grace **as Kieme sees and understands them**, which are not a measure anyone in the setting holds.
+
+What follows from that:
+- The record still states translation only as what *"many traditions hold"*, untestable and unfalsifiable from the Survey Corps' layers. Nothing in a chapter, a canon_fact or the Archive's voice may say that a named person was or was not translated, or why.
+- No character may know Kieme's judgement of another, and the record never ranks people by it.
+- In the church-space overlay, *grace* is read in generic Christian terms, as that thread's rule requires.
+- The clinical and plural guards above apply here too.
+
+**Evil and the Unfounded.** His words, the same day, verbatim: *"A person who behaves in evil ways is probably already strongly attached to the Unfounded"*. It is a tendency (*probably*), not a law, and it fits the published class. Per `src/glossary/unfounded.md`, nobody can strike a bargain with one, and *"The way to stop one is not to feed it."* An attachment is fed, and a person feeds it by their own conduct over time. It also joins the conservation ruling above. What the Unfounded leave behind, the Obligers' *"value drift"* and *"faint loop of obsession"*, wears a mind's coherence down. So a strong attachment tends to leave less of a mind to be kept intact. That is a consequence, never a sentence passed. Three guards:
+- **Not an excuse.** The attachment is fed by the person's own conduct, and the way out is the published one: stop feeding it. No page may present an evil act as the Unfounded's act instead of the person's.
+- **Not the converse.** Being preyed on is not being attached. A person an Obliger works on, or who carries its residue, is not thereby evil, and no page may read them as such.
+- **No verdict from outside.** As with Kieme's judgement, the record shows conduct and what it did. It never diagnoses a named person as attached in the Archive's own voice, and it never ranks people by it.
+
+**What it does not touch:**
+- The general resurrection, a partial mystery by his ruling.
+- The no-literal-reincarnation rule.
+- The shut mysteries.
+
+**Where it shows.** Story bible only, until a chapter shows it. The public glossary page is unchanged. It agrees with what is already on the page: what feeds on ambiguity (the Obligers' residue, the shadow-seed Rook-7 filed as *non-viable*) is the opposite of a mind that holds.
+
+## Folk devils: popular names for what is not Unfounded (Dermot, 27 November 2026)
+
+**His words, verbatim:** *"A membrane shadow or incursive could be labelled as a Devil or Dark Lord in popular culture without actually being one of the Unfounded"*.
+
+**What it settles.** Popular culture inside the setting may call a Membrane Shadow, or anything that intrudes across a membrane, a *Devil* or a *Dark Lord*. The name says what people feared, not what the thing is. A Membrane Shadow is the imprint of a real mass in a neighbouring universe, usually a living being, and nothing crosses (`src/glossary/membrane-shadow.md`). The being that casts it belongs to no class by being seen. In particular it is not Unfounded unless it is one, which is a separate classification by feeding method.
+
+**How it sits with the published refusal.** *What the Record Refuses* curtails the dark lord in the Archive's own voice: predators are *"classified by sapience and feeding method… not by allegiance to evil"*. This ruling keeps that, and adds the folk side. The setting's people may still say *Devil* and *Dark Lord*, and the record may report them saying it. The same rule renamed the Archive's *Demons* to *Overbearers* in 2026-09 while leaving older and folk usage standing.
+
+**Guards:**
+- **The Archive never adopts the folk name as a class.** It quotes it as somebody's word, with the class or *unclassified* beside it.
+- **The label is not a verdict.** A being called a Devil is not thereby evil, Unfounded or hostile. Nor is it thereby harmless: the label is simply silent on what it is.
+- **Nothing crosses because a name was given.** The Membrane Shadow page's *nothing crosses over* stands. An intrusion that does cross is its own case and needs its own ground.

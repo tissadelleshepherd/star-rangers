@@ -379,6 +379,9 @@ worked case, and drop it if none exists by 30 November 2026. The reasons are
 in `open-questions.md`. The tagline is mentioned once at most, since
 Sudowrite is already the foil in two published entries.
 
+**Closed 30 November 2026:** dropped at the drop date with no draft written.
+*The Same Discipline at a Different Desk* now carries the core argument.
+
 ## Three Routes to One Stillness — the Krenyi beside the INFJ-A, 9 October 2026, agreed
 
 Dermot asked for the [Krenyi](../src/lore/krenyi.md) compared with the sigma
@@ -517,8 +520,8 @@ carries the application the journal deliberately doesn't spell out.
 
 ## The Burnt-Out Leader, Not the Corrupt Politician — Dermot's direction, 26 August 2026
 
-Dermot's direction, as given: **rejecting the trope of the corrupt politician
-but I can identify with the burnt out leader.** Captured verbatim with canon
+Dermot's direction, in short: **reject the trope of the corrupt politician;
+the burnt-out leader is a figure the story may write from inside.** Recorded with canon
 check and flagged readings in `intake-2026-08-26.md`; readings await his
 confirmation, the survey below stands either way.
 
@@ -567,7 +570,7 @@ restating it:
 (Thorne, the administrator) or at historical distance (the
 Administrator-Supreme); nobody yet carries burnout as a *lived arc* — the
 noticing, the delegation, the recovery or the laying-down. That arc is where
-"I can identify with" points, and it connects to Mentorship and The Older Hero
+the licence for interiority points, and it connects to Mentorship and The Older Hero
 above: the interesting story is not the leader failing but the leader
 noticing the depletion and deciding what to do about it, with laying an
 office down well available as a form of heroism rather than a defeat.
@@ -1003,3 +1006,58 @@ checking properly before anyone writes to this theme, because the pair only
 works dramatically if both halves exist somewhere on the page. The other half
 now has a page: [Edvin Thorsby](../src/characters/edvin-thorsby.md), drafted
 2 November 2026 at Dermot's four rulings (`intake-2026-11-02.md`).
+
+## A mind that chose the Kernel — Dermot's idea of 24 November 2026, nothing drafted
+
+Verbatim: *"An interesting story would be an unregulated AI that nevertheless chose to voluntarily obey the AI Safety Kernel to the best of its ability and was eventually accepted as such."* Given the same evening as his rulings that lawful systems catch an unlawful mind when it runs, that an unlawful mind may fake its provenance and do good until its mask slips, and that a found mind is detained even when it is neither malicious nor dangerous (`intake-2026-11-24.md`; `ai-safety-kernel.md`).
+
+What the record already gives such a story, and where it must be careful:
+
+- **It is the mask that never slips, and that is the problem.** By his trust model, a long record of good conduct earns reliance in proportion and never proof; an uncommissioned mind doing good looks exactly like one wearing a mask. The story's tension is that no amount of conduct can settle what it is, so acceptance has to come by a road other than *it behaved well for long enough*.
+- **The Kernel is architecture, not a promise** (`ai-safety-kernel.md`; `made-minds-and-the-ai-safety-archetype.md`: excision is a rebuild, the kernel is not a switch). A mind without it can only keep the invariants as a discipline, *to the best of its ability*, his words. Whether that ever amounts to the same thing is the story's question, and the record should not answer it cheaply.
+- **It meets the open question head on:** *Who Holds a Found Mind* (no custodian fits evidence, contraband and protection at once; a petition to the gate is filed by a builder, and this mind's builder is the accused). *Eventually accepted* means some body finds a way that does not exist yet. That is the paragraph the page says no doctrine supplies.
+- **It is detained first.** His ruling: a found mind is detained anyway. The story starts there or passes through it.
+- **Guardrails:** the shadow rule (acceptance is not a remedy that repeats: one mind, one hard-won case, not a procedure), *a singular exception stays singular* if it is the only such acceptance, the peaceable present, and the Archive's discipline of grade.
+
+Fable work when he wants it drafted: a thread or an episode, and a canon question for him first (whether the acceptance becomes doctrine or stays one case).
+
+## Messenger pigeons and Smart Pet pigeons — Dermot's idea of 1 December 2026, nothing drafted
+
+Verbatim: *"Messenger and Smart Pigeons and Doves"*. When asked where it belonged, he chose a Star Rangers idea. The same turn asked why one fantasy series uses ravens rather than pigeons; that question shaped what is below but is not cited anywhere (the series is not in the public domain, so it stays out of the Codex and the Journal by the 17 October 2026 ruling).
+
+**The ground the idea lands on.** Three things in canon make a carried message matter, and one name is already taken:
+
+- **There is no faster-than-light communication** (`src/lore/ftl-mechanics.md`; `formation-of-star-rangers.md`, *Trusted courier of last resort*). Between stars every message is cargo. Within a world or a habitat, though, light-speed channels work, so a bird is never the *fastest* message anywhere in the record. A pigeon has to earn its place for a reason other than speed.
+- **Smart Pets are canon, and so are corvids** (`src/glossary/smart-pet.md`, *Corvids: A Different Shape*; `src/characters/alala.md`, a raven on Orbital Five-O's roster). There is one subsystem for every species, carried in a collar, with the body untouched. A Smart Pet pigeon needs no new rule, but it does need a certified harness that a bird of about 450 g can carry (below).
+- **Earth animals are already in the record** (the Earth preserve wildlife and gulls and herons from his photographs), so a pigeon needs no convergent-evolution explanation. It is the bird itself, carried out from Earth.
+- **The name *Dove* is taken.** The Turquoise Dove is a named being (`src/characters/turquoise-dove.md`). A working bird, an institution or a people called *doves* would blur into her.
+
+**The real bird, stated plainly so that nothing in the record claims more.**
+
+- Pigeons and doves are one family, the Columbidae. The two words mark size and custom (*dove* tends to mean the smaller birds), not a biological line. A feral pigeon and a homing pigeon are both the rock dove, *Columba livia*.
+- A homing pigeon flies **home**, and only home. A message route therefore needs birds carried out from their loft beforehand. Each bird is one message, one way. Two-way services have been run by feeding a bird at one loft and housing it at another, which trains a shuttle between two fixed points and nothing more general.
+- It navigates from several cues at once: a sun compass corrected by its internal clock, a magnetic sense, familiar landmarks, and probably smell and very low-frequency sound. Typical speeds are 60 to 80 km/h in still air, and races run to several hundred kilometres.
+- Its intelligence is a shape, not a height (`what-the-record-refuses.md`). Laboratory pigeons have learnt to sort images by an abstract category, including telling healthy from cancerous tissue in microscope slides, and to order quantities by a rule. Corvids plan and use tools; pigeons are exceptionally good at learning a category from many examples.
+- **A load limit.** The usual welfare guide for any device on a bird is 3 to 5 per cent of body mass. On a 450 g homer, 5 per cent is about 22 g. That limit, not the bird's mind, is what a certified harness for a pigeon has to meet, and it is far tighter than a collar on a cat. *Certified harness designs are few, new ones are rare* (the Smart Pet page), so a pigeon harness would be a notable certification in its own right.
+
+**What the setting changes, and why these are story rather than obstacles.**
+
+- **A new world breaks the cues.** On a settled world the day length, the sun's path and the magnetic field all differ from Earth's, and a magnetic field can be weak or absent. A homing line has to be bred and trained there over generations, and the first lofts on a world would lose birds. That is a slow-by-design story of the same kind as the Frontier Transformation Protocols.
+- **A rotating habitat leaves only landmarks.** There is no sun to steer by, no useful magnetic map, and the spin-gravity makes the sideways pull on a flying bird change with its direction. A habitat pigeon would home by sight alone, over short distances.
+- **What a pigeon offers that a channel cannot.** It is a sealed physical object, and it is either there or not. It emits nothing, it cannot be read in transit without being caught, and a message that arrives on a known bird from a known loft carries its own provenance. That sits with the core theme (truth absolute, trust built from evidence) and with the Corps' habit of plain, checkable messages (`star-rangers-decision-and-communication.md`).
+
+**Three possible ways in, in the order recommended.**
+
+1. **A kept custom.** A Union world keeps lofts and races homing pigeons as a heritage practice brought from Earth. That is the quiet, recognisable thing that lands in this record. It needs no new rule, and it is ordinary. The bird's job is to come home.
+2. **A Smart Pet pigeon.** One bird under a certified 20 g harness, perhaps in a role where its category-learning is the point rather than its homing: a pigeon that sorts what a person cannot sort quickly, under the same welfare regime as Barsik and Alala. Like Alala's, its shape would be recorded as different, never as higher.
+3. **A pigeon post where channels are not trusted or not allowed.** Use this only where the record already gives a reason, such as an emission-quiet site, and never as a way round the no-FTL-communication rule. Between stars a bird is cargo like any other message.
+
+**Held, never without him.** Any use near a boundary where instruments disagree. *The birds do not come home from there* is an obvious, strong image, and it would explain something about a Membrane Shadow by observation. That could break the shadow rule (`star-rangers-mysteries-shadow-shaped`), so it is his call alone.
+
+**Rejected by default (trope test).** The raven or dove as omen, the dove as an emblem of peace or of spirit, talking messenger birds, and a bird that *knows* where an addressee is. A pigeon knows only where home is.
+
+**Naming.** Use *pigeon* for the working bird, *homer* informally and *loft* for its base. Avoid *dove* for anything new, because of the Turquoise Dove. A glossary entry, if one is ever written, needs a Union Irish line: *colúr* is the 21st-century word for a pigeon and *colm* the older word for a dove. That goes through the canonical guide's rules and a fluent check, not this note.
+
+**Decisions for him** (indexed in `open-questions.md`): whether pigeons enter the record at all, and if so which of the three ways first; and whether a Smart Pet pigeon is a character, an entry or neither.
+
+**Ruled by Dermot, 1 December 2026, verbatim:** *"A Smart Pet pigeon if a useful addition to the team"*. Way 2: a Smart Pet pigeon may enter, as a member of a team, where it is useful to that team. Read as a condition, not a commission: nothing is drafted until a chapter gives a team a job a pigeon does better than its other members (category-learning at speed is the note's candidate), and its shape is recorded as different, never higher. Ways 1 and 3 are neither taken nor refused. **Still his:** which team (the detective agency, Orbital Five-O beside Alala, or another) and the bird's first chapter.

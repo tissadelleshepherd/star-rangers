@@ -3,7 +3,7 @@ layout: base.njk
 comments: true
 commentsCategory: episodes
 ---
-<article class="chapter" data-chapter-id="{{ id }}">
+<article class="chapter" data-chapter-id="{{ id }}" data-continue-title="{{ title | escape }}" data-continue-code="S{{ season | zeroPad }}E{{ episode | zeroPad }}C{{ chapter | zeroPad }}">
   <header class="chapter-header">
     <nav class="chapter-breadcrumb" aria-label="Chapter location" data-pagefind-ignore>
       <ol class="breadcrumb" role="list">
@@ -14,8 +14,17 @@ commentsCategory: episodes
       </ol>
     </nav>
 
+    {#- Where the reader is, and about how long this takes (Dermot,
+        2026-11-26, the recommended reading improvements): derived from the
+        build's own chapters and this chapter's source (lib/reading-time.js),
+        so it asserts nothing. -#}
+    {%- set place = collections.chapters | chapterPosition(id) -%}
+    {%- set minutes = page | readingMinutes -%}
     <div class="chapter-meta">
       <span class="chapter-label">S{{ season | zeroPad }}E{{ episode | zeroPad }}C{{ chapter | zeroPad }}</span>
+      <span class="chapter-position">
+        <a href="/star-rangers/seasons/s{{ season | zeroPad }}/e{{ episode | zeroPad }}/">Season {{ season }} · Episode {{ episode }}</a>{% if place %} · {{ place.position }} of {{ place.total }} in this episode{% endif %}{% if minutes %} · about {{ minutes }} min{% endif %}
+      </span>
     </div>
 
     <h1 class="chapter-title">{{ title }}</h1>
@@ -35,21 +44,25 @@ commentsCategory: episodes
       {% endif %}
     </dl>
 
-    {% if tags and tags.length %}
-    <ul class="chapter-tags" aria-label="Tags" role="list">
-      {% for tag in tags %}
-      <li class="chapter-tag">{{ tag }}</li>
-      {% endfor %}
-    </ul>
-    {% endif %}
 
-    {#- Optional, and no chapter has one yet - the field exists so a chapter
-        can carry its own Open Graph preview instead of falling back to the
-        site hero (see OG_IMAGE_DIRS in .eleventy.js). Rendered here on the
-        same pattern as lore-entry.njk / codex.njk so the file a card shows is
-        the file a reader sees, rather than a preview-only asset nobody on the
-        page can check against its own alt text. -#}
-    {% if image %}
+    {#- Optional. Added 2026-07-30 so a chapter can carry its own Open Graph
+        preview instead of falling back to the site hero (see OG_IMAGE_DIRS in
+        .eleventy.js), and rendered here on the same pattern as lore-entry.njk
+        / codex.njk so the file a card shows is the file a reader sees. Since
+        2026-11-15 it is also the chapter's illustration (Dermot: "An image
+        for every chapter" - story-bible/images.md, "Reversed for chapters");
+        Season 0 carries the first six. A chapter without the field renders
+        exactly as before.
+        `image_caption` is optional and rare (Dermot, 30 November 2026:
+        "Only where misread"): it names who is in the frame only where a
+        reader would otherwise take one character for another. A chapter
+        without it renders the bare image as before. -#}
+    {% if image and image_caption %}
+    <figure class="chapter-image__figure">
+      <img class="entry-image" src="/star-rangers/images/chapters/{{ image }}" alt="{{ image_alt | default(title) }}" />
+      <figcaption class="chapter-image__caption">{{ image_caption }}</figcaption>
+    </figure>
+    {% elif image %}
     <img class="entry-image" src="/star-rangers/images/chapters/{{ image }}" alt="{{ image_alt | default(title) }}" />
     {% endif %}
   </header>
@@ -69,9 +82,11 @@ commentsCategory: episodes
       <button
         class="pov-btn"
         data-pov="{{ pov.id }}"
+        data-label="{{ pov.label }}"
+        title="{{ pov.label }}"
         aria-pressed="false"
         type="button"
-      >{{ pov.label }}</button>
+      >{{ pov.label | povButtonName }}</button>
       {% endfor %}
     </div>
   </div>
@@ -87,6 +102,8 @@ commentsCategory: episodes
       (main.css, .chapter-reading). The DOM order is the same either way, so
       a reader without the grid meets it directly under the text. -#}
   {%- set archiveCompanions = { id: id } | fromTheArchive(related, collections.glossary, collections.lore, collections.codex, edition.tier) -%}
+  {% set previousChapter = collections.chapters | previousChapterIn(id) %}
+  {% set nextChapter = collections.chapters | nextChapterIn(id) %}
   <div class="chapter-reading">
   <div class="chapter-body">
     {{ content | safe }}
@@ -108,6 +125,16 @@ commentsCategory: episodes
   {% endif %}
   </div>
 
+  {#- The same links straight after the prose (Dermot, 2026-11-26: *"The link
+      to the next episode or next chapter is not always easy to find"*): the
+      reader who has just finished the text meets Next before the scene list,
+      the canon facts and the Archive asides, and the copy at the foot stays
+      for whoever reads those first. -#}
+  {% set paginationLabel = "Chapter navigation, after the text" %}
+  {% set paginationClass = "chapter-pagination--after-text" %}
+  {% include "chapter-pagination.njk" %}
+  {% set paginationClass = "" %}
+
   {% set scenes = scenePovPages | scenesForChapter(id) %}
   {% if scenes.length %}
   <section class="chapter-scenes" aria-label="Scenes in this chapter" data-pagefind-ignore>
@@ -117,7 +144,7 @@ commentsCategory: episodes
       <p class="chapter-scene__label">Scene {{ scene.number }}</p>
       <ul class="chapter-scene__povs" role="list">
         {% for entry in scene.characters %}
-        <li><a href="/star-rangers{{ entry.url }}">{{ entry.character.label }}</a></li>
+        <li><a href="/star-rangers{{ entry.url }}" title="{{ entry.character.label | escape }}">{{ entry.character.label | povButtonName }}</a></li>
         {% endfor %}
       </ul>
     </div>
@@ -138,6 +165,16 @@ commentsCategory: episodes
       {% endfor %}
     </ul>
   </aside>
+  {% endif %}
+
+  {#- Tags sit under the text with the canon facts, not above the first
+      sentence (Dermot, 2026-11-26): they are metadata, not reading. -#}
+  {% if tags and tags.length %}
+  <ul class="chapter-tags" aria-label="Tags" role="list">
+    {% for tag in tags %}
+    <li class="chapter-tag">{{ tag }}</li>
+    {% endfor %}
+  </ul>
   {% endif %}
 
   {#- "In the Archive": the record's own pages that read this chapter, derived
@@ -161,8 +198,6 @@ commentsCategory: episodes
   </aside>
   {% endif %}
 
-  {% set previousChapter = collections.chapters | previousChapterIn(id) %}
-  {% set nextChapter = collections.chapters | nextChapterIn(id) %}
   {#- "Other ways on": up to two options beside the Next link at the end of an
       episode, an episode of another thread opening at the same moment and
       one Archive entry. Dermot, 2026-11-05: *"As reading navigation
@@ -192,30 +227,8 @@ commentsCategory: episodes
   </aside>
   {% endif %}
 
-  <nav class="chapter-pagination" aria-label="Chapter navigation" data-pagefind-ignore>
-    {% if previousChapter %}
-    <a class="chapter-pagination__prev" href="/star-rangers{{ previousChapter.url }}">
-      ← {{ previousChapter.data.title }}
-    </a>
-    {% endif %}
-    {% if nextChapter %}
-    {#- A cue when the next chapter moves the reader somewhere else (Dermot,
-        2026-10-26: some prose lacks a bridge between chapters, or a cue that
-        the setting is about to change between episodes). Derived only from
-        the next chapter's own season, episode, location and timestamp, so it
-        asserts nothing the chapter does not already say. -#}
-    {% set nd = nextChapter.data %}
-    {% set newSeason = nd.season != season %}
-    {% set newEpisode = newSeason or nd.episode != episode %}
-    {% set newPlace = nd.location and nd.location != location %}
-    <a class="chapter-pagination__next" href="/star-rangers{{ nextChapter.url }}">
-      {% if newSeason %}<span class="chapter-pagination__cue">Season {{ nd.season }} begins</span>
-      {% elif newEpisode %}<span class="chapter-pagination__cue">Episode {{ nd.episode }} begins</span>{% endif %}
-      {{ nd.title }} →
-      {% if (newEpisode or newPlace) and nd.location %}<span class="chapter-pagination__setting">{{ nd.location }}{% if nd.timestamp %} · {{ nd.timestamp }}{% endif %}</span>{% endif %}
-    </a>
-    {% endif %}
-  </nav>
+  {% set paginationLabel = "Chapter navigation" %}
+  {% include "chapter-pagination.njk" %}
 
   {#- Surfaces the permanent citation alias (src/chapter-aliases.njk). Without
       this the aliases exist and nobody knows, which is no use to the wiki

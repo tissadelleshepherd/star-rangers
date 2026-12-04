@@ -6,6 +6,8 @@ sort_order: 15
 era: "2800-2825"
 summary: "The Survey Corps returns to the surveyed membrane of Counterpane with the same three sealed sources, braids them on the same bench, and carries the value home as cargo. The reading is confirmed at this revisit and every one after it, on a cadence that reaches the seventh in the spring of 2829."
 tags: [counterpane, archecluster, survey-corps, calibration, fold-transit, ingrid-halvorsen, cosmology, history]
+image: "lore/counterpane-archecluster.jpg"
+image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Counterpane: The Discrepant Archecluster in pale serif capitals."
 ---
 
 <article class="lore-entry">
@@ -17,7 +19,7 @@ tags: [counterpane, archecluster, survey-corps, calibration, fold-transit, ingri
     </ol>
   </nav>
   <h1 class="lore-entry__title">The First Revisit to Counterpane</h1>
-  <p><span class="character-badge">~2817 UCSD</span> <span class="character-badge">The calibration shelter on the surveyed membrane of Counterpane</span></p>
+  <p><span class="character-badge">~2817 UCSD</span> <span class="character-badge">The calibration shelter on the surveyed membrane of Counterpane</span></p>{% include "timeline-image.njk" %}
 </header>
 <div class="lore-entry__body">
 

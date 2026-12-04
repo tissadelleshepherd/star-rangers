@@ -6,11 +6,14 @@ irish_gloss: "conceptual conservation"
 id: conceptual-conservation
 category: "Cosmology"
 short: "The principle that no coherent mind is lost: identity structures that once cohered remain admissible concept states at the Conceptual layer, retained without being continued."
+plain: "Conceptual Conservation is the principle that no coherent mind is lost. Once a mind has held together as an identity, its structure is kept at the Conceptual layer, and nothing in the record deletes or wears it down. It is kept, not continued: a conserved mind does not act and cannot be addressed. Every mind is kept alike, whatever it achieved. The record says the structures persist; whether 'you' persist, it neither claims nor denies."
 related:
   - "Etheric"
   - "Concordant"
   - "Noögenic Protouniverse"
 tags: [conceptual, five-layers, conservation, mind, cascade, cosmology]
+image: "glossary/conceptual-conservation.jpg"
+image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, three concentric rings in a soft glow at the centre, and below a short rule the title Conceptual Conservation in pale serif capitals, with the line “No coherent mind is lost”"
 ---
 
 **Conceptual Conservation** is the principle that no coherent mind is lost. An identity structure that once achieved coherence remains an admissible concept state at the [Conceptual layer](/star-rangers/lore/five-layers/), and no mechanism in the record deletes, degrades or overwrites one.

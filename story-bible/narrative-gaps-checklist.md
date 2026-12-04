@@ -2,7 +2,7 @@
 
 What's actually written versus what the story bible and site copy have committed to. **Re-derived from `src/seasons/` on 2026-10-03**, per this file's own standing instruction not to trust it once stale (the previous derivation, 2026-08-10, said 44 chapters; disk said 69). **Re-counted from disk on 2026-10-06**: the opening line below had still said 69, twelve and seven while the table under it said 86, fourteen and eight, and disk said 93. **Re-derived from `src/seasons/` and `lib/storyline-threads.js` on 20 October 2026**, after the Arcs and Threads extractor (`scripts/extract-arcs.js`) reported the counts below as stale: the file said 93 and 94 chapters, disk said 114 (chapter files only, episode `index.md` files excluded). Open questions this raises are indexed in `open-questions.md`.
 
-**119 chapter files exist across fifteen seasons (0 to 14) and eight storyline threads** (counted 2026-11-02: Season 0 six, 1 twenty-seven, 2 fifteen, 3 nine, 4 six, 5 six, 6 four, 7 four, 8 two, 9 five, 10 seven, 11 eight, 12 nine, 13 four, 14 seven; the 26 October count was 118, the 20 October count 114).
+**Re-counted from disk on 27 November 2026**, by the critic read of #2159: the 23 November line below said 205 with Season 8 at seven, and at `49481de5` disk held 206, Season 8 holding eight, as `thread-completion-2026-11-27.md` counted. Season 8 also ends on a finale at Episode 7, so eleven seasons do (0, 3 and 6 to 14), not the ten listed below. *None Put*, S15E01C01, landed later the same day (#2160) and makes 207 chapter files in sixteen seasons (0 to 15). Before that: **205 chapter files exist across fifteen seasons (0 to 14) and eight storyline threads** (counted from disk 2026-11-23, after Dermot's *"At least 7 episodes per season"* and his finale request of the same day added seventy-nine: Season 0 twelve, 1 thirty-four, 2 sixteen, 3 fifteen, 4 eleven, 5 eleven, 6 ten, 7 eleven, 8 seven, 9 twelve, 10 fourteen, 11 fourteen, 12 fifteen, 13 ten, 14 thirteen; every season now has at least seven episodes, Episode 0 counted, and Seasons 0, 3, 6, 7, 9, 10, 11, 12, 13 and 14 end on a finale at Episode 7; Season 5's Dock Seven episode is now Episode 6 and *As It Stands* is S06E00C01. The count below this note is the earlier one.) Before that: **126 chapter files exist across fifteen seasons (0 to 14) and eight storyline threads** (counted from disk 2026-11-23, with *At Its Ends*, S05E00C03, added that day; this line said 124 and *Season 0 six* until then, having missed *Correctly Formed* of 19 November: Season 0 seven, 1 thirty, 2 fifteen, 3 eleven, 4 six, 5 seven, 6 four, 7 four, 8 two, 9 five, 10 seven, 11 eight, 12 nine, 13 four, 14 seven; the 16 November count was 124, the 9 November count was 120, the 2 November count 119, the 26 October count 118, the 20 October count 114).
 
 ---
 
@@ -17,7 +17,7 @@ Against the 2026-08-10 list:
 | **Church Space** — "a thread on one chapter" | **Two** (*The Night Office*; *Asteria's Night*, the corpus's first `tier=contemplative` block) |
 | *(Young Star Rangers not listed)* | **Exists** — Season 9, five chapters, its own edition on young.fianilchruinne.com |
 | **Below the Roof** — three chapters | **Twenty-four**, across three seasons (11, 12 and 14) |
-| **Season 3** — two chapters | **Nine** (*What Meridian Asked* added; *Aware of Weather* opened Episode 2, 4 October 2026; *Honest Clocks* added 5 October 2026, the record's first chapter outside the local archecluster; *For the Record*, *Standing Practice* and *Pending a Lead* added 18 October 2026; *Received* added 2 November 2026, the revisit home and the department ended) |
+| **Season 3** — two chapters | **Eleven** (*What Meridian Asked* added; *Aware of Weather* opened Episode 2, 4 October 2026; *Honest Clocks* added 5 October 2026, the record's first chapter outside the local archecluster; *For the Record*, *Standing Practice* and *Pending a Lead* added 18 October 2026; *Received* added 2 November 2026, the revisit home and the department ended; *Spent* opened Episode 3, 9 November 2026, the word asked for her first command, with Shepherd in none of its rooms; *On Assumption* added 16 November 2026, the day she assumes the post, and the count is eleven) |
 
 **The lesson stands from last time: count threads, not seasons**, and re-derive before trusting any count here.
 
@@ -29,14 +29,16 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 
 | Thread | Seasons | Chapters | State |
 |---|---|---|---|
-| **Founding Era** | 0 | 6 | **Complete** — 2712 departure through the 2723 signing |
-| **Tissadelle Shepherd's Arc** | 1, 3, 5, 6, 7 | 50 | The spine. Ends written; middle thin (S3 nine chapters, five in Episode 1 and four in Episode 2, which opened 4 October 2026 and gained *Received* on 2 November); S5 gained its E00 the same day; S1 gained her first viewpoint 7 October 2026 (*Station Time*, S01E01C04) — until then no Season 1 chapter named her |
-| **Undercover Pets** | 2 | 15 | Substantial; eleven episodes |
-| **Orbital Five-O** | 4, 10 | 13 | Season 4 six chapters, two in each of E00 (the Shepherd guest, 4 October 2026, and *Nobody at the Desk*), E01 and E02; Season 10 complete at seven (the Deputy's strand five, the crew's two), closed 3 October 2026 |
-| **Church Space** | 8 | 2 | The overlay's own thread; tier-gated to the contemplative editions |
-| **Young Star Rangers** | 9 | 5 | **Complete** — one episode, the corridor season; the fifth chapter (3 October 2026) pays the officer's silence, ruled complete the same day |
-| **Below the Roof** | 11, 12, 14 | 24 | Seasons 11 and 12, each two episodes, both complete (`below-the-roof-second-season-treatment.md`); Season 14, the third season, drafted 19 October 2026, seven chapters in two episodes, four below and three above (`below-the-roof-third-season-treatment.md`) |
-| **The Infinite Castle and the Timeless Library** | 13 | 4 | Registered 3 October 2026; two chapters in each strand, the convergence closing both, all rulings landed 4 October; whether either strand grows is Dermot's (`five-islands-treatment.md`) |
+| **Founding Era** | 0 | 12 | **Complete** — 2712 departure through the 2723 signing; nothing proposed |
+| **Tissadelle Shepherd's Arc** | 1, 3, 5, 6, 7, 15 | 90 | **Complete** — Season 15, seven episodes, closed by S15E07C01 *You're Up Early* (27 November 2026); its second chapter, S15E07C02 *Consistent With* (1 December 2026, #2266), now ends it |
+| **Undercover Pets** | 2 | 17 | **Complete** — coda S02E13C01 *Not Carried*, Lev Saunders as a Cadet in 2837 (28 November 2026) |
+| **Orbital Five-O** | 4, 10 | 27 | **Complete** — coda S04E07, the Threnody matter closed (27 November 2026) |
+| **Church Space** | 8 | 9 | **Complete** — coda S08E08C01 *If There's Anything* (27 November 2026); tier-gated to the contemplative editions |
+| **Young Star Rangers** | 9 | 14 | **Complete** — coda S09E08, Varn's reposting (27 November 2026) |
+| **Below the Roof** | 11, 12, 14, 16 | 52 | **Complete** — Season 16, the fourth and last, closed by S16E07 *Who Was There* and *Slept Through It* (29 November 2026) |
+| **The Infinite Castle and the Timeless Library** (Five Islands) | 13 | 13 | **Complete** — coda S13E08, a crowning entered three ways (28 November 2026) |
+
+**Re-counted from disk on 29 November 2026**, at the close of the completion plan (`thread-completion-2026-11-27.md`): 233 chapter files in seventeen seasons (0 to 16), eight threads, every one complete. Counted per `lib/storyline-threads.js`, chapters as `sNNeNNcNN.md` under each season.
 
 ---
 
@@ -46,7 +48,7 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 
 **Church Space** carries a deployment (church-space.site and .online, their own comments board) on two chapters, and is advertised as a thread in its own right. **Orbital Five-O**, listed here until 20 October 2026 on nine chapters with Season 4 on two, now carries thirteen, Season 4 on six. Its second season (`five-o-second-season-treatment.md`) is written as Season 10, seven chapters with the Chthonari crew's strand among them, closed 3 October 2026; the Five-O case mechanism and the three-rung ladder (bureau, Five-O, Rangers) were ruled 8 September.
 
-### 2. Season 3 is eight chapters for a whole rank-era
+### 2. Season 3 is eleven chapters for a whole rank-era
 
 *Filed Under Noise*, *Independent Verification* and *What Meridian Asked* stand in for Principal → Section Lead → Chief Ranger; *Aware of Weather* (Section Lead, summer 2828) and *Honest Clocks* (Chief Ranger, spring 2829, the Counterpane revisit) have since paid the two later rungs once each, and *For the Record*, *Standing Practice* and *Pending a Lead* were added 18 October 2026 (this heading said three until 20 October).
 
@@ -108,7 +110,7 @@ against `src/seasons/` on 20 October 2026 and held.
 
 ### Treated, nothing drafted
 
-- [ ] **The Five Islands** — *The Infinite Castle and The Timeless Library*: the
+- [x] **The Five Islands** — *The Infinite Castle and The Timeless Library*: the
   court's oral chronicle against the Abbey's Long Accounting, the survey's
   instrument log off both (`five-islands-treatment.md`). First chapter
   drafted 3 October 2026 (S13E02C01 *The Same Hand*, the Library's strand)
@@ -120,19 +122,101 @@ against `src/seasons/` on 20 October 2026 and held.
   October (*1 a 2 yes 3 yes*); the convergence drafted the same day as
   S13E01C02 *A Door Was Given* and S13E02C02 *Always There* on shape (a),
   ruled the same day (*1 a 2 yes 3 yes*; `intake-2026-10-04.md`).
+  Drafted since, and completed 28 November 2026 by the coda S13E08 (#2185),
+  thirteen chapters in all; see the *Five Islands* entry under the completion
+  plan above.
+
+### Thread completion: the map of 27 November 2026
+
+Asked for by Dermot on 27 November 2026 (*"Yes Option 1 - completion of each
+saga"*, read as each of the eight threads, Tissadelle's first). The map and the
+plan are in `thread-completion-2026-11-27.md`: for each thread, where its arc
+ends, what is owed, and the one piece that would close it; for the Tissadelle
+arc, a seven-episode outline that places the two approved drafts below; and
+eleven choices for him, all ruled as recommended the same day (*"Yes, as recommended"*): Season 15, no year in its timestamps, general tier, the mechanism unwritten, the other threads in debt order with Below the Roof's fourth season last. Nothing is drafted yet, and nothing under `src/` moves.
+**Counted from `origin/main` at `49481de5` for that note: 206 chapter files**,
+Season 8 holding eight, where the 23 November line at the head of this file
+said 205 and seven (updated there the same day).
+
+- [x] **Tissadelle arc** — a completion season, Season 15: recovery, the
+  terminus, the founding. His choices 1 to 8 are ruled (27 November, as
+  recommended); E01, *None Put*, landed the same day (#2160), and the season
+  was completed the same day by its seventh episode, S15E07C01 *You're Up
+  Early*. Eight chapters in seven episodes; nine since S15E07C02 *Consistent
+  With* was added on 1 December 2026 (#2266).
+- [x] **Undercover Pets** — Lev Saunders as a cadet, about 2837 (ruled
+  27 September); one episode.
+  Paid 28 November 2026 by S02E13 (S02E13C01 *Not Carried*, #2189): in the
+  late summer of 2837 Lev Saunders, eighteen and a Cadet, reads the manifest
+  at a Rangers' ramp on Eden's transfer dock, refuses a child's cup aloud
+  because it is not on the list, enters it as not carried and sends it back
+  down the chain with a form of four boxes. One dock hand hands back a tin.
+  His corps, his posting and whether the plant goes are not said. His nine
+  choices are ruled, as recommended (`intake-2026-11-28-s02e13.md`); the
+  page updates are in `intake-2026-11-28-s02e13-pages.md`.
+- [x] **Orbital Five-O** — the end of the Threnody matter; one episode.
+  Paid 27 November 2026 by S04E07 (S04E07C01 *Not Shown*, S04E07C02 *Struck
+  Late*, #2179): the fifth stamp is struck late by Halcyon's stores and the
+  2826 inquiry is closed with no offence (S04E07C02). His seven choices are
+  ruled, as recommended (`intake-2026-11-27-s04e07.md`); the page updates
+  are in `intake-2026-11-27-s04e07-pages.md`.
+- [x] **Young Star Rangers** — Varn's reposting; one coda episode.
+  Paid 27 November 2026 by S09E08 (S09E08C01 *The Same Day*, S09E08C02 *A
+  Different Walk*, #2181): in the early winter of 2828 the Corps posts Varn
+  on, still a Deputy Officer, to a watch that is not Eden's; Varn tells Noah
+  the same day, and the sixteenth Deputy knocks at the hatch (S09E08C02). His
+  seven choices are ruled, as recommended (`intake-2026-11-27-s09e08.md`);
+  the page updates are in `intake-2026-11-27-s09e08-pages.md`.
+- [x] **Below the Roof** — the survey's last shift; a fourth season, last in
+  order. Paid 29 November 2026 by Season 16, seven episodes and ten chapters
+  (S16E01 to S16E07, #2201 to #2210), closed by S16E07C01 *Who Was There* and
+  S16E07C02 *Slept Through It*: on shift 382 the station is lifted entire, the
+  319 stones are left as set, and the last entry ends on who was there; below,
+  on the first working time with no loud, the newest one is named
+  Slept-Through-It. Every choice of the treatment and of each episode is ruled,
+  as recommended (`below-the-roof-fourth-season-treatment.md`,
+  `intake-2026-11-29-s16e07.md`).
+- [x] **Five Islands** — a crowning, entered three ways; one episode.
+  Paid 28 November 2026 by S13E08 (S13E08C01 *As Long as a Name*, S13E08C02
+  *The Day's Line*, S13E08C03 *As Heard*, #2185): in the survey's fourth year
+  a crowning is held under the Elder Grove, and each record makes its own
+  entry for the day. Wren says her line with no name and stops where a name
+  goes; the Long Accounting takes the day in one line that counts five; la
+  Chapelle's write-up is filed with no band and says the placing could be
+  read only by being told. No record is ruled right. His twelve choices are
+  ruled, as recommended (`intake-2026-11-27-s13e08.md`); the page updates
+  are in `intake-2026-11-28-s13e08-pages.md`.
+- [x] **Church Space** — what the spring brings back; one episode.
+  Paid 27 November 2026 by S08E08 (S08E08C01 *If There's Anything*, #2183):
+  on the first warm day of 2829 the second hive is alive, the carrier brings
+  the post's return slip signed in the addressee's own hand, opened and read
+  not known, and *"Not this time"* is true. His six choices are ruled, as
+  recommended (`intake-2026-11-27-s08e08.md`); Fintan's page needs nothing.
+- **Founding Era** — complete; nothing proposed.
 
 ### Drafted, approved, unslotted
 
 Finished prose in the story-bible waiting for a slot; each stays out of
 `src/` until one is chosen.
 
-- [ ] **The terminus farewell** (`scene-draft-terminus-farewell.md`) — after
-  `s07e01c03` by an interval deliberately unfixed. Slotting it unlocks the
-  next.
-- [ ] ***You're Up Early*** (`scene-draft-youre-up-early.md`) — the shadow at
-  the edge of Tobble's universe; sits after the terminus, so waits on it.
-- [ ] **Elvira's dream** (`scene-draft-elviras-dream.md`) — at the causeway,
-  after Aldera's arrival; slot unfixed, five readings flagged.
+- [x] **The terminus farewell** (`scene-draft-terminus-farewell.md`) — slotted
+  27 November 2026 as S15E05C01, *None to Correct*, word for word, one chapter
+  in two scenes (`intake-2026-11-27-s15e05.md`). The interval stays
+  unnumbered.
+- [x] ***You're Up Early*** (`scene-draft-youre-up-early.md`) — the shadow at
+  the edge of Tobble's universe; sits after the terminus. Slotted
+  27 November 2026 as S15E07C01, word for word, one chapter in two scenes,
+  after the founding episode (`intake-2026-11-27-s15e07.md`). The interval
+  since the founding stays unnumbered. A second chapter, S15E07C02
+  *Consistent With*, was drafted 1 December 2026 at his direction of
+  29 November (*"Tobble's conclusion about the visitor"*): Tobble's finding,
+  entered as his and held at *consistent with*; merged 1 December 2026
+  at his *"Yes, as recommended"*, readings as drafted (#2266,
+  `intake-2026-12-01-s15e07c02.md`). C01 is untouched.
+- [x] **Elvira's dream** (`scene-draft-elviras-dream.md`) — at the causeway,
+  after Aldera's arrival. Slotted 13 October 2026 as S01E02C00 *A Working
+  That Worked*, before the failed ritual at the causeway ruins; published.
+  (This line still read "slot unfixed" until 4 December 2026.)
 - [ ] ***One Warmth in the Room*** (`scene-draft-one-warmth-in-the-room.md`) —
   Suvra Kel and Sen; after Suvra Kel's entry into service.
 - [ ] **The Tír na nÓg expulsion parting**
@@ -164,14 +248,42 @@ Finished prose in the story-bible waiting for a slot; each stays out of
   she asks for a finding and writes the mark. Her page and his cite it. Not
   paid, and not owed by it: what the Dún Rí household knew, and whether any
   affection forms (the reserved singular exception, still in play, not shown).
-- [ ] **Tissadelle at the terminus; Tobble's downgraded inner codex** — the
+  **Allowed, not asserted** (Dermot, 10 November 2026): a medieval game
+  between the two of them, *Sir Galahad* and *the Enchantress*, would be
+  fine. No page says it until a chapter shows it (`intake-2026-11-10.md`).
+- [ ] **Where Dún Rí is** — on or near the Kingdom of the Five Islands'
+  fifth island, on Earth (Dermot, 13 November 2026, the link authorial
+  intent only, `intake-2026-11-13.md`, last
+  section). Not paid: no chapter shows the link. `dun-ri.md` says Earth,
+  from the Boyne and its old kings; the Kingdom page is unchanged.
+- [x] **Tissadelle at the terminus; Tobble's downgraded inner codex** — the
   register ruled 27 August (fond farewell, almost no grief), the mechanism
   deliberately unwritten until its chapters (`tissadelle-arc-s6-7.md`).
-- [ ] **The saga's last four beats** — silent gradual recovery,
+  Paid 27 November 2026: the terminus by S15E05C01 *None to Correct*, the
+  approved farewell word for word; the book, shown as an account and not a
+  world, by S15E03C01 *None Asked*. The mechanism stays unwritten, by his
+  ruling of the same day (choice 5 of `thread-completion-2026-11-27.md`).
+- [x] **The saga's last four beats** — silent gradual recovery,
   transformation, sacrifice at the terminus, the founding — all after the
   published end (`story-bible-summary.md`, *The shape of the saga*).
-- [ ] **Lev Saunders joins the Rangers when older** — ruled 27 September;
+  Paid 27 November 2026 by Season 15: silent gradual recovery by S15E01C01
+  *None Put*, S15E02C01 *None Held* and S15E03C01 *None Asked*; transformation
+  by S15E04C01 *None Admitted* and S15E06C02 *None Seated*; sacrifice at the
+  terminus by S15E05C01 *None to Correct*; the founding by S15E05C01, told
+  again from outside and inside by S15E06C01 *None Further* and S15E06C02.
+  S15E07C01 *You're Up Early* closed the season, and with it the line went
+  public on the thread's intro and in the README synopsis; S15E07C02
+  *Consistent With* (1 December 2026) now ends it.
+- [x] **Lev Saunders joins the Rangers when older** — ruled 27 September;
   waits on a thread reaching about 2837.
+  Paid 28 November 2026 by S02E13C01 *Not Carried* (#2189): a Cadet at
+  eighteen, in the late summer of 2837, with his corps unstated.
+- [ ] **What Noah Adeyemi chooses in later life** — *"A gardener, botanist
+  or similar"* (Dermot, 27 November 2026, answering his own question while
+  the pages after S09E08 were written; `intake-2026-11-27-s09e08-pages.md`).
+  A future-canon waypoint. It waits on a chapter that reaches Noah's later
+  life. His page does not assert it until a chapter shows it: *What he does
+  next is not established* stands there.
 - [x] **The younger Shepherd as a Five-O guest** (2826) — licensed 3 September,
   used 4 October 2026 by S04E00C01 *What It Did Not Say*: her Deputy posting
   under Zoe Smith on Eden's fold-approach watch, late autumn 2826, Five-O on

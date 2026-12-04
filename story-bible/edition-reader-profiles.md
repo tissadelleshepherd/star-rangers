@@ -97,6 +97,10 @@ this reader got here and what they already know. **Wants**: what they came for.
 one that decides most of the rest. **Posture, palette, voice**: what the build
 does about it. **Never**: the thing this edition specifically must not do.
 
+Each edition's one-line focus, approved 9 November 2026, lives in `focus.md` and
+is not repeated here. It is read from this file's profile, and a change to a
+profile that would move the edition's focus goes to Dermot as a change to its line.
+
 Page counts are *pages that render as themselves* rather than as an
 `excluded.njk` placeholder, out of 638 built — measured 2026-08-21 against a
 build of each edition with its registry filters applied. They include the
@@ -229,9 +233,11 @@ that is when it earns `archive` or something new, and not before.
 **Palette** the most saturated on the site: `#060714` page, cyan accent at
 12:1, amber canon facts. It reads as instrumentation, which is the point.
 
-**Voice** the only tagline that is a hook rather than a description — *"forty
-seconds of drift, eleven years unexplained… that's not a rounding error, it's a
-warning."* Sound: sci-fi ambient.
+**Voice** a hook rather than a description, and since 13 November 2026 on its
+own story rather than the station clock — *"Eleven seconds in a log on Eden
+that nobody cleared."* (Until then it was *"forty seconds of drift, eleven
+years unexplained… that's not a rounding error, it's a warning."*) Sound:
+sci-fi ambient.
 
 **Cast** (its own since 2026-08-21): Larsen, Albercombe, Voss, Calloway, Jeeves
 — a jurisdiction seen top to bottom, which is what the procedural is actually
@@ -253,7 +259,7 @@ exactly as elsewhere.
 ## `young-star-rangers` — young.fianilchruinne.com
 
 **Registered 3 September 2026; first chapter *Nothing to Report* (S09E01C01)
-13 September 2026; live at young.fianilchruinne.com since 7 September 2026. Theme `starquest` for now. Posture `story`. Threads: the young-adult floor
+13 September 2026; live at young.fianilchruinne.com since 7 September 2026. Theme `watch` since 9 November 2026. Posture `story`. Threads: the young-adult floor
 (undercover-pets, orbital-five-o) plus young-star-rangers. Brand: Young Star
 Rangers.**
 
@@ -280,8 +286,11 @@ the record says so.
 
 **Posture** `story`, shared with starquest for the reason given there.
 
-**Palette** borrowed from starquest; the first chapter now exists, so a face of
-its own is design work behind the contrast gate, and open.
+**Palette** its own since 9 November 2026, `watch` (Dermot's *"Palette, no
+alias"*). It uses graphite, with slate blue for links and amber for canon
+facts. It is muted and matte like the Corps' own marks, because starquest's neon
+belongs to the procedural. The edition borrowed starquest's palette until then.
+The alias host stays held until the name settles (7 September).
 
 **Cast** Zoe Smith, alone, until the Deputy exists — and then the Deputy
 first, because this site is theirs. The Deputy exists in the thread since 13

@@ -4,9 +4,12 @@ title: "Caldra"
 category: "Locations"
 tags: [caldra, ice-moon, biosphere-moon, locations]
 description: "An ice-shelled moon of a gas giant whose ocean has never been lit: its only warmth comes up through the floor, its life is rooted where the warmth comes out, and its water runs one way along each fault for longer than anyone has been there to measure."
-plain: "Caldra is an ice-covered moon of a gas giant with a deep, dark ocean under its shell. No starlight has ever reached the water; its only warmth rises through the floor along fault zones, driven by the tidal flexing of its core, and all its life crowds into the metre of water around each vent. The vents wander, quake and collapse, and that is what kills there — nothing found there hunts. The water runs one way along each fault. The moon has a catalogue number and no name of its own."
+plain: "Caldra is an ice-covered moon of a gas giant with a deep, dark ocean under its shell. No starlight has ever reached the water; its only warmth rises through the floor along fault zones, driven by the tidal flexing of its core, and all its life crowds into the metre of water around each vent. The vents wander, quake and collapse, and that is what kills there — nothing found there hunts anything big enough to see. The water runs one way along each fault. The moon has a catalogue number and no name of its own."
+known: specialist
 galaxy: "Milky Way"
 locationType: "Moon"
+image: "planets/caldra.jpg"
+image_alt: "In black water lit only by a small lamp, a shimmering plume of hot water rises from a crusted mound on the ocean floor. Around it, rooted in the mound, thick unbranched limbs crusted black and rust, their tips paler and grey, rise and arch over the plume; one leans its tip against a cracked mineral chimney beside the vent."
 ---
 
 Most worlds are surveyed from above. Caldra was surveyed from below its own sky, because it has one, and the sky is ice.

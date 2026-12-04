@@ -6,12 +6,15 @@ irish_gloss: "units of allocation of cognition"
 id: ai-usage-credits-auc
 category: "Economics"
 short: "The canonical allocation unit of intelligent computation capacity, issued in relation to novelty contribution."
+plain: "Allocation Units of Cognition, or AUC, measure how much cognitive work can be authorised and carried out. Humans and AIs alike earn them for work shown to be genuinely new; work that repeats or reshuffles without adding anything new earns nothing. As the universe nears creative closure, fewer new units are issued, and the scarcity becomes structural rather than administrative."
 related:
   - "Creative Entropy Index (CEI)"
   - "Noöseed"
   - "Universe Fertility Index (UFI)"
   - "Entropy Horizon"
 tags: [auc, economics, computation, novelty]
+image: "lore/ai-usage-credits.jpg"
+image_alt: "Designed cover for Allocation Units of Cognition: Cognition as Scarce Infrastructure: concentric rings in a soft glow under the category Economics, with the title below in two lines, on a dark brown-black background."
 ---
 
 **Allocation Units of Cognition (AUC)** are the allocation unit for intelligent computation capacity — the canonical measure of how much cognitive work can be authorised and performed.

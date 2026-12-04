@@ -13,7 +13,7 @@ permalink: /seasons/s00/e01/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with tiers of pale upholstered seats facing a long bare table, a long thick window onto red Martian ground under a dusty sky, and a pale rectangle with bolt holes on the wall where something has been taken down" />
+<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with tiers of pale upholstered seats facing a long pale table that holds a shut bound book, a glass and a carafe of water, a long thick window onto red Martian ground under a dusty sky, and a pale rectangle with bolt holes on the wall where something has been taken down" />
 <h1 class="page-title">Founding Era · Episode 1</h1>
 <p class="page-intro">
   Eden Space Habitat, 2712-2714 UCSD. A chief scientist's buried analysis sends one small crew through a fold corridor and returns them safely — then, two years later, sends a larger one past it, into ground nothing has ever measured. The gap between a correct finding and a confirmed one is the first thread of what will eventually force the Star Rangers into existence.
@@ -29,7 +29,7 @@ permalink: /seasons/s00/e01/
     <li class="chapter-list__item">
       <a href="/star-rangers{{ chapter.url }}">
         <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
-        <span class="chapter-list__title">{{ chapter.data.title }}</span>
+        <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
         {%- if chapter.data.location -%}
         <span class="chapter-list__loc">{{ chapter.data.location }}</span>
         {%- endif -%}
@@ -42,5 +42,7 @@ permalink: /seasons/s00/e01/
 {% endfor %}
 </ul>
 {% if not hasEpisodeChapters %}
-  <p class="page-intro">No chapters published yet for this episode.</p>
+  <p class="page-intro">This edition carries no chapters of this episode.</p>
 {% endif %}
+
+{% include "episode-nav.njk" %}

@@ -5,6 +5,9 @@ category: "Locations"
 tags: [stillwater, titan, ligeia, titan-settlement-authority, sol-system, locations, outer-system]
 description: "The oldest surface station on Titan, on the shore of the methane sea Ligeia Mare: where the Titan Settlement Authority's charter was first signed, worked ever since by crews who rotate down from the ring and go home again."
 plain: "Stillwater is the oldest station on the surface of Titan, a moon of Saturn. It stands on the shore of Ligeia Mare, a sea of liquid methane so calm that its surface is almost always as flat as a mirror. People have worked there since the 2130s CE, drawing methane from the sea and cutting water ice from the shore. Nobody lives there for good: crews come down from the Ligeia habitat in orbit, work their turn and go back up. The station's first room, where Titan's government was founded, is still kept as it was."
+known: specialist
+known_note: "Titan's own crews know it well: each new crew is walked through the First Hall."
+era: historical
 galaxy: "Milky Way"
 system: "Sol System"
 locationType: "Station"
@@ -36,7 +39,7 @@ A Titan day lasts almost sixteen Earth days, and Stillwater's shifts are set by 
 
 The station's first landed module still stands at the centre of the oldest section, heated and sealed and not used for anything. It is called the **First Hall**. The Titan Settlement Authority's founding charter was signed in it, and the charter's original enrolment is kept there, in the form the [enrolled text](/star-rangers/lore/the-enrolled-text/) of settled space keeps a founding: whole, unedited, with every later amendment enrolled beside it rather than over it. Among those first clauses is the one that has never been amended: no boring through Titan's crust into the ocean below.
 
-![The First Hall at Stillwater Station from just inside: a small cream-walled module with rounded corners and broad raised seams of renewed sealant, a plain fixed table with block seats, a closed dark case lying on a long shelf, a small sealed housing with one white indicator by the hatch, a round port showing black, and a person in a grey jumper and work overalls stepping through the rounded hatch with their back to the camera.](/star-rangers/images/lore/stillwater-first-hall.jpg)
+![The First Hall at Stillwater Station from just inside: a small cream-walled module with rounded corners and broad raised seams of renewed sealant, a plain fixed table with block seats under a round port showing black, a closed dark case lying on a shelf to the right, a small sealed housing with one white indicator on the wall, and a person in a slate-blue jumper and grey-brown overalls standing with their back to the camera, one hand on the rounded hatch frame.](/star-rangers/images/lore/stillwater-first-hall.jpg)
 
 The Hall is not a shrine, and the Authority's register is careful not to describe it as one. It is the place where the law Titan lives under can be read as it was first written. New crews are walked through it on their first rotation down, and shown the clauses that were later struck as well as the ones that stand.
 

@@ -1,11 +1,22 @@
 const path = require("path");
 const { platesFor, resolvePlates } = require("./lib/plates");
+const { loreImageRel } = require("./lib/lore-image");
+const { VIDEOS } = require("./lib/videos");
+const { mp4DurationSeconds, isoDuration } = require("./lib/mp4-info");
+const { imageObject, videoObject, jsonLd } = require("./lib/media-structured-data");
+const { chapterObject, seriesObject } = require("./lib/work-structured-data");
 const { DateTime } = require("luxon");
 const pluginNavigation = require("@11ty/eleventy-navigation");
 const { createMarkdownRenderer, povTierVisible } = require("./lib/markdown-containers");
+const { loadCharacterPages } = require("./lib/character-pages");
 const { imageSize } = require("./lib/image-size");
 const { isPlaceholderImage } = require("./lib/placeholder-marker");
 const { seasonPortraits } = require("./lib/season-portraits");
+const { episodeNeighbours, seasonNeighbours } = require("./lib/episode-nav");
+const { readingMinutes, chapterPosition } = require("./lib/reading-time");
+const { shortSetting } = require("./lib/short-setting");
+const { followNeighbours } = require("./lib/follow-character");
+const { characterImageRel, ownPortrait } = require("./lib/character-image");
 const {
   getContentFilter,
   isCharacterIncluded,
@@ -26,9 +37,12 @@ const { findMeanwhile, pickArchiveOption } = require("./lib/reading-options");
 const { statusKey } = require("./lib/status-key");
 const { byTitle, groupCharacters, groupLore, groupTimeline } = require("./lib/index-grouping");
 const { findArchiveBacklinks } = require("./lib/archive-backlinks");
+const { findLoreChapters } = require("./lib/lore-chapters");
 const { findArchiveCompanions } = require("./lib/archive-companions");
 const { getEdition, validateEditions, PRESENTATION_MODES, editionForDomain } = require("./lib/editions");
 const { unlinkExcluded } = require("./lib/unlink-excluded");
+const { viewpointChapters } = require("./lib/viewpoint-chapters");
+const { planEpisodes } = require("./lib/plan-episodes");
 const matter = require("gray-matter");
 const fs = require("fs");
 
@@ -46,8 +60,11 @@ const OG_IMAGE_DIRS = {
   character: "characters",
   lore: "lore",
   codex: "codex",
-  glossary: "glossary",
-  chapter: "chapters"
+  // "" = the value carries its own folder ("lore/x.jpg"): a glossary entry
+  // usually borrows another page's picture (lib/content-schema.js).
+  glossary: "",
+  chapter: "chapters",
+  journal: "journal"
 };
 
 // Site-wide fallback for any page with no page-specific image (chapters,
@@ -78,6 +95,9 @@ const DEFAULT_OG_IMAGE_ALT =
 // twentieth-century vehicle, as the face of a 29th-century record (Dermot's
 // Replika screenshot, 8 October 2026). The Journal has its own hero, the
 // notebook the index shows, and that is what a journal card should carry.
+// Since 2026-11-15 an entry may carry its own `image` (one of Dermot's own
+// photographs, via OG_IMAGE_DIRS above), and the notebook is the fallback
+// only for an entry without one.
 const JOURNAL_OG_IMAGE = "/images/hero/journal-notebook.jpg";
 const JOURNAL_OG_IMAGE_ALT =
   "An open journal on a wooden desk, headed Author's Journal in cursive above a dated handwritten entry, with an ink bottle behind it";
@@ -86,7 +106,18 @@ function computeOgImage(data, included) {
   if (!included) return DEFAULT_OG_IMAGE;
   const kind = classifyContentPath(data.page && data.page.inputPath);
   const dir = OG_IMAGE_DIRS[kind];
+  // A lore page may borrow a chapter's, character's or glossary entry's
+  // picture by naming that folder first (lib/lore-image.js).
+  if (kind === "lore" && data.image) return `/images/${loreImageRel(data.image)}`;
+  // A character page may show a borrowed picture, whose value carries its
+  // own folder (lib/character-image.js, 2026-11-18).
+  if (kind === "character" && data.image) return `/images/${characterImageRel(data.image)}`;
   if (dir && data.image) return `/images/${dir}/${data.image}`;
+  // A timeline entry (since 2026-11-17) borrows the picture of what it
+  // records from wherever that picture is filed, so its `image` carries its
+  // own directory below src/images/ (src/_includes/timeline-image.njk).
+  if (kind === "timeline" && data.image) return `/images/${String(data.image).replace(/^\/+/, "")}`;
+  if (dir === "" && data.image) return `/images/${String(data.image).replace(/^\/+/, "")}`;
   return kind === "journal" ? JOURNAL_OG_IMAGE : DEFAULT_OG_IMAGE;
 }
 
@@ -100,6 +131,25 @@ function computeOgImageAlt(data, ogImage) {
   if (ogImage === DEFAULT_OG_IMAGE) return DEFAULT_OG_IMAGE_ALT;
   if (ogImage === JOURNAL_OG_IMAGE) return JOURNAL_OG_IMAGE_ALT;
   return data.image_alt || data.title || undefined;
+}
+
+// The header image computeOgImage picks (never the site or Journal fallback,
+// never a PENDING placeholder) and, on a character page, the gallery.
+function computePageImages(data, included) {
+  if (!included) return [];
+  const own = computeOgImage(data, included);
+  if (own === DEFAULT_OG_IMAGE || own === JOURNAL_OG_IMAGE) return [];
+  const real = (src) => !isPlaceholderImage(path.join(__dirname, "src", src));
+  const images = [];
+  if (real(own)) images.push({ src: own, alt: data.image_alt || data.title });
+  if (classifyContentPath(data.page && data.page.inputPath) === "character" && Array.isArray(data.gallery)) {
+    for (const item of data.gallery) {
+      if (!item || !item.image) continue;
+      const src = `/images/characters/${data.id}/${item.image}`;
+      if (real(src)) images.push({ src, alt: item.image_alt || data.title });
+    }
+  }
+  return images;
 }
 
 // og:image:width / og:image:height, read from the file itself (lib/image-size.js).
@@ -196,8 +246,8 @@ module.exports = function(eleventyConfig) {
   // per-domain tagline. Resolved from EDITION, falling back to THEME so the
   // untracked deploy.conf on every live clone keeps working unchanged - see
   // that file's MIGRATION SAFETY note before renaming any id.
-  // Throws on a duplicate id or a themeAudio file that isn't in src/audio/ -
-  // see validateEditions for why those two in particular need checking here
+  // Throws on a duplicate id or a missing theme file -
+  // see validateEditions for why these need checking here
   // rather than by check-internal-links.js.
   validateEditions({
     audioDir: path.join(__dirname, "src", "audio"),
@@ -211,6 +261,17 @@ module.exports = function(eleventyConfig) {
   // No selection, no page: an ignored template is never rendered, which a
   // `permalink: false` page still is (and base.njk cannot read a false url).
   if (!platesFor(getEdition().id).length) eleventyConfig.ignores.add("src/plates/**");
+  eleventyConfig.addFilter("loreImageRel", loreImageRel);
+  // The Next link's setting cue, first place and year (lib/short-setting.js).
+  eleventyConfig.addFilter("shortSetting", shortSetting);
+  // The watch-page id of the clip a host page carries (lib/videos.js), or "".
+  // A children's-tier short lore page leaves its body out, player included,
+  // and keeps a link to the clip's watch page with this (Dermot, 25 November
+  // 2026, the critic read of #2127 to #2131, as recommended).
+  eleventyConfig.addFilter("watchClipFor", (url) => {
+    const video = VIDEOS.find((v) => v.page === url);
+    return video ? video.id : "";
+  });
   eleventyConfig.addFilter("editionPlates", (editionId, lore, characters, codex) =>
     resolvePlates(platesFor(editionId), { lore, characters, codex }, (rel) =>
       isPlaceholderImage(path.join(__dirname, "src", "images", rel))
@@ -275,6 +336,68 @@ module.exports = function(eleventyConfig) {
     return content;
   });
 
+  // Watch pages (lib/videos.js, src/watch/): one per clip whose host page
+  // this build carries, so a narrowed edition never gets a watch page for a
+  // clip it hides. The set of ids feeds the transform below, which puts a
+  // link to the watch page under the player on the host page, the one place
+  // a reader (and a crawler) finds it from.
+  const watchIds = new Set();
+  eleventyConfig.addCollection("watchVideos", (collectionApi) => {
+    watchIds.clear();
+    const all = collectionApi.getAll();
+    const out = [];
+    for (const video of VIDEOS) {
+      const host = all.find((item) => item.url === video.page);
+      if (!host || host.data.layout === "excluded.njk") continue;
+      if (!fs.existsSync(path.join(__dirname, "src", "video", `${video.id}-poster.jpg`))) continue;
+      watchIds.add(video.id);
+      // The page the film is an impression of, named only where this
+      // edition carries it, so a narrowed build never points at a placeholder.
+      const source = video.impressionOf && all.find((item) => item.url === video.impressionOf);
+      const sourceCarried = source && source.data.layout !== "excluded.njk";
+      out.push({
+        ...video,
+        impressionOf: sourceCarried ? video.impressionOf : undefined,
+        impressionTitle: sourceCarried ? source.data.title : undefined,
+        hostTitle: host.data.title,
+        description: video.caption || host.data.description,
+        // An English subtitle track where one sits beside the film
+        // (<id>.en.vtt), found the same way as the poster so nothing is
+        // registered twice. The watch page shows it on by default.
+        subtitlesEn: fs.existsSync(path.join(__dirname, "src", "video", `${video.id}.en.vtt`)),
+        duration: isoDuration(mp4DurationSeconds(path.join(__dirname, "src", "video", `${video.id}.mp4`)))
+      });
+    }
+    return out;
+  });
+  eleventyConfig.addTransform("watchPageLinks", function (content, outputPath) {
+    if (!outputPath || !/\.html$/.test(outputPath) || !content.includes("</video>")) return content;
+    if (/[\\/]watch[\\/]/.test(outputPath)) return content;
+    return content.replace(
+      /<source src="\/star-rangers\/video\/([a-z0-9-]+)\.mp4"[^]*?<\/video>/g,
+      (block, id) =>
+        watchIds.has(id)
+          ? `${block}\n<p class="video-watch-link"><a href="/star-rangers/watch/${id}/">Open the clip on its own page</a></p>`
+          : block
+    );
+  });
+  eleventyConfig.addFilter("chapterJsonLd", (data, pageUrl, siteUrl, workName) =>
+    jsonLd(chapterObject({ ...data, pageUrl, siteUrl, workName }))
+  );
+  eleventyConfig.addFilter("seriesJsonLd", (siteUrl, workName, description) =>
+    jsonLd(seriesObject({ siteUrl, workName, description }))
+  );
+  eleventyConfig.addFilter("imageJsonLd", (img, pageUrl, siteUrl, workName) =>
+    jsonLd(imageObject({ src: img.src, alt: img.alt, pageUrl, siteUrl, workName }))
+  );
+  eleventyConfig.addFilter("videoJsonLd", (video, watchUrl, siteUrl, workName) =>
+    jsonLd(videoObject({
+      name: video.hostTitle, description: video.description, id: video.id,
+      uploadDate: video.uploadDate, duration: video.duration,
+      watchUrl, hostUrl: video.page, aboutUrl: video.impressionOf, siteUrl, workName
+    }))
+  );
+
   // prefix with its own post-build sed step, independently of this.
   const sitePathPrefix = process.env.SITE_PATH_PREFIX;
   if (sitePathPrefix && sitePathPrefix !== "/star-rangers/") {
@@ -309,14 +432,28 @@ module.exports = function(eleventyConfig) {
   // tier=contemplative`) by this build's edition tier - see the TIER-GATED
   // section of lib/markdown-containers.js. scenePovPages.js builds its own
   // instance with the same option, so both views of a chapter agree.
-  eleventyConfig.setLibrary("md", createMarkdownRenderer({ buildTier: getEdition().tier }));
+  // Each POV header links its name to the character's page
+  // (lib/character-pages.js), read once at config time.
+  const characterPages = loadCharacterPages();
+  eleventyConfig.setLibrary("md", createMarkdownRenderer({
+    buildTier: getEdition().tier,
+    characterUrl: (id) => (characterPages.get(String(id).toLowerCase()) || {}).url || null,
+  }));
 
   // The chapter layout's "View from" buttons come from `povs:` front matter,
   // not from the rendered body, so they need the same gate: an entry carrying
   // `tier:` above this build's tier names a block the body no longer has.
+  // A character page's Viewpoint chapters (lib/viewpoint-chapters.js).
+  eleventyConfig.addFilter("viewpointChapters", (chapters, id, slug) =>
+    viewpointChapters(chapters, [id, slug], (p) => povTierVisible(p.tier, getEdition().tier))
+  );
+
   eleventyConfig.addFilter("povsForTier", (povs) =>
     (povs || []).filter((p) => povTierVisible(p && p.tier, getEdition().tier))
   );
+
+  // The buttons show the rank and name only; the header keeps the full label.
+  eleventyConfig.addFilter("povButtonName", require("./lib/pov-button-name").povButtonName);
 
   eleventyConfig.addPlugin(pluginNavigation);
 
@@ -486,6 +623,33 @@ module.exports = function(eleventyConfig) {
     return findArchiveBacklinks(chapterData, pages);
   });
 
+  // The lore layout's "In the chapters" block: the chapters this build
+  // includes that reveal, revise, name, link to or are cited by this lore
+  // page, in story order. The inverse of the two chapter-side blocks above
+  // and below; derived, never authored. See lib/lore-chapters.js.
+  const rawSource = (item) => typeof item.rawInput === "string"
+    ? item.rawInput
+    : (item.template && item.template.frontMatter && item.template.frontMatter.content) || "";
+  eleventyConfig.addFilter("loreChapters", function(pageData, pageUrl, chapters, lore) {
+    const loreItem = (lore || []).find((item) => item.url === pageUrl);
+    const page = {
+      title: pageData && pageData.title,
+      url: pageUrl,
+      raw: loreItem ? rawSource(loreItem) : "",
+      revealedBy: pageData && pageData.revealed_by,
+      revisedBy: pageData && pageData.revised_by,
+    };
+    const list = (chapters || []).map((item) => ({
+      id: item.data.id,
+      comment_id: item.data.comment_id,
+      title: item.data.title,
+      url: item.url,
+      related: item.data.related,
+      raw: rawSource(item),
+    }));
+    return findLoreChapters(page, list).map((entry) => ({ ...entry, url: `/star-rangers${entry.url}` }));
+  });
+
   // The chapter layout's "From the Archive" aside: the Archive entries that
   // accompany this chapter - every glossary, lore or codex page the build
   // includes whose revealed_by names the chapter, plus those the chapter's
@@ -516,8 +680,35 @@ module.exports = function(eleventyConfig) {
   // "Other ways on": at the end of an episode, an episode of another thread
   // opening at the same moment, and one Archive entry, beside the Next link.
   // Derived, navigation only; see lib/reading-options.js.
+  // The Reading Plan's first episodes (src/_includes/start-episodes.njk).
+  eleventyConfig.addFilter("planEpisodes", (chapters, threadId) => planEpisodes(chapters, threadId, threadForSeason));
   eleventyConfig.addFilter("meanwhileIn", (chapters, id) => findMeanwhile(chapters, id, threadForSeason));
   eleventyConfig.addFilter("archiveOption", (companions) => pickArchiveOption(companions));
+
+  // About how long a chapter takes to read (lib/reading-time.js), from its
+  // own source file, read once per build. Takes a collection item.
+  const readingMinutesCache = new Map();
+  eleventyConfig.on("eleventy.before", () => readingMinutesCache.clear());
+  eleventyConfig.addFilter("readingMinutes", (item) => {
+    const inputPath = item && (item.inputPath || (item.page && item.page.inputPath));
+    if (!inputPath) return 0;
+    if (!readingMinutesCache.has(inputPath)) {
+      let source = "";
+      try { source = fs.readFileSync(inputPath, "utf8"); } catch (_) { source = ""; }
+      readingMinutesCache.set(inputPath, readingMinutes(source));
+    }
+    return readingMinutesCache.get(inputPath);
+  });
+  // One character's previous and next viewpoint, for a scene-POV page
+  // (lib/follow-character.js).
+  eleventyConfig.addFilter("followNeighbours", (pages, item) => followNeighbours(pages, item));
+  // A chapter's place in its own episode: { position, total }.
+  eleventyConfig.addFilter("chapterPosition", (chapters, id) => chapterPosition(chapters, id));
+
+  // An episode index page's way in and its neighbouring episodes
+  // (src/_includes/episode-nav.njk; lib/episode-nav.js).
+  eleventyConfig.addFilter("episodeNeighbours", (chapters, season, episode) => episodeNeighbours(chapters, season, episode));
+  eleventyConfig.addFilter("seasonNeighbours", (chapters, season) => seasonNeighbours(chapters, season));
 
   eleventyConfig.addFilter("previousChapterIn", (chapters, id) => {
     const index = (chapters || []).findIndex((c) => c.data.id === id);
@@ -576,10 +767,15 @@ module.exports = function(eleventyConfig) {
   // the front page shows finished portraits or nothing, on every domain. The
   // characters/ path here is the same one the slideshow template hardcodes
   // in src/index.md, which is the only caller of this filter.
+  // The path below images/ of a character page's header picture: its own
+  // portrait in characters/, or a borrowed picture that names its folder
+  // (lib/character-image.js). character.njk is the only caller.
+  eleventyConfig.addFilter("characterImage", (image) => characterImageRel(image) || "");
+
   eleventyConfig.addFilter("withImages", (pages) =>
     (pages || []).filter((p) =>
-      p && p.data && !isBlankValue(p.data.image) &&
-      !isPlaceholderImage(path.join(__dirname, "src", "images", "characters", String(p.data.image)))
+      p && p.data && ownPortrait(p.data.image) &&
+      !isPlaceholderImage(path.join(__dirname, "src", "images", "characters", ownPortrait(p.data.image)))
     )
   );
 
@@ -687,11 +883,11 @@ module.exports = function(eleventyConfig) {
       .sort((a, b) => b.date - a.date)
   );
 
-  // Out-of-character author's notes (src/journal/), not subject to
-  // CHARACTERS/TOPICS/THREADS narrowing - see classifyContentPath's
-  // "journal" case falling through to isContentIncluded's unconditional
-  // `return true`, the same way the About page always shows regardless of
-  // a narrowed deploy. Sorted oldest-first so journal-entry.njk's
+  // Out-of-character author's notes (src/journal/). Since #271 (2 August
+  // 2026) these ARE narrowed like the Codex on a filtered deploy - see
+  // classifyContentPath's "journal" case in lib/classify-content.js - so
+  // this collection lists every entry and the excluded ones render as
+  // placeholders. Sorted oldest-first so journal-entry.njk's
   // previousChapterIn/nextChapterIn-style neighbor lookup reads in
   // publication order; journal/index.md reverses it for newest-first display.
   eleventyConfig.addCollection("journalEntries", (collectionApi) =>
@@ -759,6 +955,9 @@ module.exports = function(eleventyConfig) {
     ogImageSize: (data) =>
       computeOgImageSize(computeOgImage(data, isContentIncluded(data, contentFilter))),
     ogType: (data) => computeOgType(data),
+    // The pictures a page shows as its own, for image search: read by the
+    // image sitemap (src/sitemap.njk) and the ImageObject JSON-LD in base.njk.
+    pageImages: (data) => computePageImages(data, isContentIncluded(data, contentFilter)),
     // Only read by excluded.njk (see computeReferenceDomain) - the domain a
     // reader is sent to for a page this build hides. A tier-gated thread's
     // excluded page points at its own homeDomain instead of the default
@@ -804,6 +1003,11 @@ module.exports = function(eleventyConfig) {
     // rather than data.layout for the reason documented at the top of this
     // file - by the time this evaluator runs, data.layout may already read
     // "excluded.njk" for an INCLUDED page's sibling and cannot be trusted.
+    // A placeholder carries no Discussion widget: a comment box on a page the
+    // build does not carry mounts another edition's board (Season 8 stubs on
+    // a general-tier domain showed the contemplative board) and lets a
+    // reader comment on a page they never saw. Weekly unit review, 12 Nov 2026.
+    comments: (data) => (isContentIncluded(data, contentFilter) ? data.comments : false),
     robots: (data) => (isContentIncluded(data, contentFilter) ? data.robots : "noindex, follow")
   });
 

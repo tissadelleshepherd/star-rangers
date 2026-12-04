@@ -6,12 +6,15 @@ irish_gloss: "generalised quantum mechanics"
 id: generalised-quantum-mechanics
 category: "Physics"
 short: "The single lawful theory behind the cosmos's probability, coherence and information physics: standard quantum mechanics preserved exactly as its kernel, plus Etheric extension terms that add couplings — never permissions."
+plain: "Generalised quantum mechanics is the one theory behind probability, coherence and information physics across the cosmos. At its core is standard quantum mechanics, kept exactly as the laboratory knows it. Laid over that are Etheric extension terms, which add couplings but never permissions: none signals faster than transit, edits an outcome or reaches back in time. Where nothing couples to it, the theory simply is standard quantum mechanics."
 related:
   - "Cosmic Cascade"
   - "Quantum Space Harmonic Wave"
   - "Archecluster"
   - "Formcluster"
 tags: [quantum, physics, etheric, cascade, coherence]
+image: "lore/generalised-quantum-mechanics.jpg"
+image_alt: "A long low bench of pale composite on two plinths in a seamless pale laboratory, five small round optical holders standing in a sunken channel along its top"
 ---
 
 **Generalised quantum mechanics** is the record's name for the one theory the cosmos's probability, coherence and information physics belongs to. It has two parts with different scopes.

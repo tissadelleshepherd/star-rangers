@@ -13,7 +13,10 @@ const matter = require("gray-matter");
 const { CONTENT_TYPES, TIMELINE_TYPE, CHAPTER_ID_PATTERN, isTimelineEntry, chapterIdFor, characterStatusProblem } = require("../lib/content-schema");
 const { checkGatedThreadSignatureTags } = require("../lib/content-filter");
 const { isPlaceholderImage } = require("../lib/placeholder-marker");
+const { loreImageRel } = require("../lib/lore-image");
 const { TIER_ORDER } = require("../lib/editions");
+const { correctionProblems } = require("../lib/locked-pages");
+const { isBorrowedCharacterImage, ownPortrait } = require("../lib/character-image");
 
 const SRC_DIR = path.join(__dirname, "..", "src");
 
@@ -333,26 +336,37 @@ function checkFrontMatterImageExists(data, relativePath, index) {
 // per type: layout directory + front-matter value, exactly as the template
 // builds it.
 //
-// The map mirrors the five layouts that hardcode a category directory
-// (character.njk, codex.njk, lore-entry.njk, glossary-entry.njk, chapter.njk).
-// Two of them - glossary and chapters - have no page carrying an `image:`
-// today, so those rows are dormant rather than dead: they cost nothing and the
-// first such page gets checked instead of quietly 404ing.
+// The map mirrors the six layouts that hardcode a category directory
+// (character.njk, codex.njk, lore-entry.njk, glossary-entry.njk, chapter.njk,
+// and journal-entry.njk since 2026-11-15).
+// Glossary is the exception (2026-11-17): its value is the path below
+// src/images/ with the folder included ("lore/plainmark.jpg"), because an
+// entry usually borrows another page's picture and one picture is one file
+// (lib/content-schema.js); "" below means exactly that.
 const IMAGE_DIR_BY_SECTION = {
   characters: "characters",
   codex: "codex",
   lore: "lore",
-  glossary: "glossary",
-  seasons: "chapters"
+  glossary: "",
+  seasons: "chapters",
+  journal: "journal",
+  // A timeline entry's value carries its own directory (since 2026-11-17,
+  // src/_includes/timeline-image.njk), so the include supplies none.
+  timeline: ""
 };
 
 function checkFrontMatterImageUrlResolves(data, relativePath, index) {
   if (isBlank(data.image)) return [];
   const section = relativePath.split(/[/\\]/)[1]; // "src/lore/planets/x.md" -> "lore"
   const dir = IMAGE_DIR_BY_SECTION[section];
-  if (!dir) return [];
+  if (dir === undefined) return [];
   const value = String(data.image).replace(/^\/+/, "");
-  const rel = `${dir}/${value}`;
+  // A lore page may borrow another folder's picture by naming the folder
+  // first (lib/lore-image.js). A character page may too, and then the
+  // value names the folder itself (lib/character-image.js, 2026-11-18).
+  // Every other value is below its section's own folder.
+  const borrowed = section === "characters" && isBorrowedCharacterImage(value);
+  const rel = section === "lore" ? loreImageRel(value) : dir && !borrowed ? `${dir}/${value}` : value;
   if (index.byRelPath.has(rel)) return [];
   const elsewhere = index.byBasename.get(path.basename(value).replace(/\.[^.]+$/, "")) || [];
   return [
@@ -464,7 +478,7 @@ function checkCharacterGallery(data, index, seasons) {
 // hero) rather than an edit to this list.
 function checkEditionHeroCasts(characterPages) {
   const { DEFAULT_EDITION, allEditions, editionFor } = require("../lib/editions");
-  const { getContentFilter, isCharacterIncluded } = require("../lib/content-filter");
+  const { getContentFilter, isCharacterIncluded, editionCarriesAllReference } = require("../lib/content-filter");
 
   const byId = new Map();
   for (const { data, relativePath } of characterPages) {
@@ -491,6 +505,7 @@ function checkEditionHeroCasts(characterPages) {
       // without this, Brother Fintan (church-space) fails the fellowship
       // cast on a general-tier run, which is not what that domain sees.
       filter.tier = edition.tier;
+      filter.referenceComplete = editionCarriesAllReference(edition);
       return filter;
     } finally {
       for (const [key, value] of Object.entries(saved)) {
@@ -514,13 +529,13 @@ function checkEditionHeroCasts(characterPages) {
         problems.push(`edition "${edition.id}" casts "${rawId}", which is not a character id`);
         continue;
       }
-      if (isBlank(page.data.image)) {
+      if (!ownPortrait(page.data.image)) {
         problems.push(
           `edition "${edition.id}" casts "${rawId}", whose page has no image: - the slideshow drops it`
         );
         continue;
       }
-      if (isPlaceholderImage(path.join(SRC_DIR, "images", "characters", String(page.data.image)))) {
+      if (isPlaceholderImage(path.join(SRC_DIR, "images", "characters", ownPortrait(page.data.image)))) {
         problems.push(
           `edition "${edition.id}" casts "${rawId}", whose portrait is a PLACEHOLDER-stamped pending card - ` +
           "the slideshow only shows finished portraits, so the slide never renders; " +
@@ -541,8 +556,8 @@ function checkEditionHeroCasts(characterPages) {
     // once and do not fail: the static hero is a legitimate front page.
     if (!renderable.length && ids.length) {
       const pool = [...byId.values()].filter(
-        (p) => !isBlank(p.data.image) &&
-          !isPlaceholderImage(path.join(SRC_DIR, "images", "characters", String(p.data.image))) &&
+        (p) => ownPortrait(p.data.image) &&
+          !isPlaceholderImage(path.join(SRC_DIR, "images", "characters", ownPortrait(p.data.image))) &&
           isCharacterIncluded(p.data, filter)
       ).length;
       console.warn(
@@ -726,6 +741,9 @@ function main() {
     if (!schema) continue; // Not a recognized content-leaf type - nothing to check.
 
     const problems = checkAgainstSchema(data, schema);
+    // A correction note on a locked page (Dermot, 2026-11-13) is any page's
+    // to carry, so it is checked here for every type, not in the schema.
+    problems.push(...correctionProblems(data.corrections));
     if (isChapter) problems.push(...checkChapterConsistency(filePath, data, relativePath));
     if (schema === CONTENT_TYPES.character) {
       problems.push(...checkKnownCodex(data, codexSlugs));
@@ -741,6 +759,12 @@ function main() {
     }
     problems.push(...checkFrontMatterImageExists(data, relativePath, imageIndex));
     problems.push(...checkFrontMatterImageUrlResolves(data, relativePath, imageIndex));
+    // A timeline entry has no layout to draw its `image` (since 2026-11-17);
+    // the body's own include does, so an image without it never shows.
+    if (schema === TIMELINE_TYPE && !isBlank(data.image) &&
+        !matter(fs.readFileSync(filePath, "utf8")).content.includes('{% include "timeline-image.njk" %}')) {
+      problems.push('has an image: but its body never includes "timeline-image.njk", so the picture is not drawn - put the include at the end of the header\'s date line');
+    }
     for (const { threadId, signatureTag } of checkGatedThreadSignatureTags(data)) {
       problems.push(
         `tagged "${signatureTag}" (a "${threadId}" signature tag - see lib/storyline-threads.js) but missing ` +

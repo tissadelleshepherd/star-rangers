@@ -5,8 +5,10 @@ category: "Locations"
 tags: [new-cotswolds, new-london, wolds-end, evenlode-system, extragalactic, settlement, cultural-preservation, locations, human, transit-lag]
 description: "A limestone village country in another galaxy, founded from the New London Space Habitat — and the one entry in the record the Archive keeps in the past tense, because nothing has come back from it in ninety-one years."
 plain: "New Cotswolds is a human farming country of limestone villages in another galaxy, Wolds End, reached by the single Evenlode fold corridor and founded from the New London Space Habitat as a deliberate act of cultural preservation. Because nothing travels faster than a ship, news arrives only when a hull returns, and the last one returned ninety-one years ago. The Archive believes the settlement exists but writes its file in the past tense, describing only what that fourth hull brought back."
+known: specialist
+era: historical
 image: "new-cotswolds.jpg"
-image_alt: "A village of honey-coloured limestone houses with steep stone-tile roofs beyond a rough winter pasture with a single pale cow in it, drystone walls and a lane between the fields, grey overcast light, and one slim pale mast on the skyline beyond the roofs."
+image_alt: "A village street of honey-coloured limestone houses with steep stone-tile roofs, paved in pale dressed stone with no kerbs, two people in plain work clothes walking with a covered basket and a small wheeled yard robot carrying a tray of seedlings, warm light in a few windows, and walled green fields rising behind to a ridge with a slim pale tower on it."
 galaxy: "Wolds End"
 system: "Evenlode"
 locationType: "Settlement"
@@ -22,7 +24,7 @@ The Evenlode corridor is such a case — a single admissible route, surveyed onc
 
 ## Who Went, and Why It Looks Like This
 
-The founding party came out of the [New London Space Habitat](/star-rangers/lore/new-london-space-habitat/), which had by then spent five centuries at Earth–Moon L5 doing the one job its charter gave it: holding a cultural inheritance intact through an emergency that had long since ended. A preservation institution offered a corridor to somewhere nobody could follow is a preservation institution presented with its own argument, and the record of the debate survives in full at New London because they kept it, as they keep everything.
+The founding party came out of the [New London Space Habitat](/star-rangers/lore/new-london-space-habitat/), which had by then spent some three and a half centuries at Earth–Moon L5 doing the one job its charter gave it: holding a cultural inheritance intact through an emergency that had long since ended. A preservation institution offered a corridor to somewhere nobody could follow is a preservation institution presented with its own argument, and the record of the debate survives in full at New London because they kept it, as they keep everything.
 
 What that produced at the far end is not a reconstruction and was never meant as one. It is a working agricultural country built by people who had an explicit brief about what they were carrying, which is the whole of the difference between this entry and [Winterbourne](/star-rangers/lore/planets/winterbourne/). On Winterbourne the record cannot establish whether the pattern was intended. Here the intent is a filed document with a date on it.
 

@@ -5,8 +5,9 @@ category: "Physics"
 tags: [teleportation, quantum-space-harmonics, line-of-sight, medical-risk, energy-budget]
 description: "Canonical limits on teleportation, including sightline requirements, physiological costs, and harmonic-energy constraints."
 plain: "Teleportation is a short-range jump that runs on the same physics as faster-than-light transit, and it is tightly limited. A legal jump needs a direct line of sight to the endpoint, a stable local harmonic field and a large power reserve; if any one fails, the jump is unsafe. The jump itself feels like a brief electroconvulsive shock, and repeated jumps do measurable harm, so recovery is enforced. The deciding variable is gravity, not distance: a jump made standing on something massive is costly and dangerous, while the same physics in free fall is ordinary interstellar travel."
-image: "teleportation-limitations.jpg"
-image_alt: "A dense tangle of multicoloured light trails, as though a long exposure had been swept through a field of lights: cyan and blue threads dominating, shot through with green, yellow and orange, dark at the top and massing into a bright band across the lower half."
+known: specialist
+image: "teleportation-sightline-port.jpg"
+image_alt: "An empty pale grey bay with a round dark floor set into it, a low rounded housing against the right-hand wall and a small lever beside it. In the middle of the far wall is one small round port of thick glass in a plain metal ring, and through it a narrow passage runs straight back to a small patch of light far off, with a faint wisp of dust drifting in from the left toward the line of sight."
 ---
 
 A legal jump is over before a witness can finish a breath, but the body remembers it longer. That aftershock is part of the rule, not an accident.
@@ -73,7 +74,7 @@ A relocation lock is held against the local harmonic field, and a gravity gradie
 
 QSHW transit does none of this in a well. A vessel phase-locks in free fall or close to it, where the field is quiet enough that a corridor either resolves or does not, and a failed lock produces a lawful abort rather than a survivable injury. That is the whole of why interstellar transit is routine commercial infrastructure while a two-metre jump across a containment door is a Medical Corps event.
 
-The clearest demonstration is the one every generation of engineering students rediscovers and the constraints file has never moved on: a surface-to-orbit jump fails all three conditions simultaneously — see [Ascent Javelins](/star-rangers/lore/ascent-javelins/), and note that bulk ascent by jump has never been certified anywhere in the Concord.
+The clearest demonstration is the one every generation of engineering students rediscovers and the constraints file has never moved on: a surface-to-orbit jump fails all three conditions simultaneously. See [Ascent Javelins](/star-rangers/lore/ascent-javelins/), and note that bulk ascent by jump has never been certified anywhere in the Concord.
 
 The rule the Medical Corps teaches from this is deliberately blunt, because the intuitive version is backwards. **Distance is not what makes a jump dangerous. Standing on something massive is.**
 
@@ -86,7 +87,7 @@ The rule the Medical Corps teaches from this is deliberately blunt, because the 
 
 ## In the Record
 
-The three-condition rule above is not a background regulation the stories inherited; [The Harmonic Price (S01E02C05)](/star-rangers/seasons/s01/e02/s01e02c05/) is the room where it gets written, hours after the rescue that made writing it unavoidable — and the argument that shapes it is about whether to include an exception clause. Thorne, who had just authorised a jump on a thin margin, wanted one on the grounds that a rule nobody will keep under pressure protects only its author. He was talked out of it by the observation that a clause excusing him in advance is exactly what stops a good officer from feeling the weight of the call. The published constraint set has no exception clause for that reason.
+The three-condition rule above is not a background regulation the stories inherited. [The Harmonic Price (S01E02C05)](/star-rangers/seasons/s01/e02/s01e02c05/) is the room where it gets written, hours after the rescue that made writing it unavoidable, and the argument that shapes it is about whether to include an exception clause. Thorne, who had just authorised a jump on a thin margin, wanted one on the grounds that a rule nobody will keep under pressure protects only its author. He was talked out of it by the observation that a clause excusing him in advance is exactly what stops a good officer from feeling the weight of the call. The published constraint set has no exception clause for that reason.
 
 ## See Also
 

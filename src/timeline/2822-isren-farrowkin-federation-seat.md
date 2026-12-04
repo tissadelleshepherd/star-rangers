@@ -7,6 +7,8 @@ era: "2800-2825"
 major: true
 summary: "Isren Farrowkin, senior Fourfold Accord delegate for Verdance's Canopy Concord since 2819 UCSD, first holds Verdance's rotating seat in the Federation assembly."
 tags: [verdani, verdance, federation-of-sentient-beings, fourfold-accord, isren-farrowkin]
+image: "characters/isren-farrowkin.jpg"
+image_alt: "Isren Farrowkin, a Verdani delegate, seen close and low in a pale terrace room. The top of her broad body runs along the bottom of the frame, a creased grey-green hide with pale scars and a fine nap, with no head and no face; the rest of her is out of frame. From it, each out of its own collar of skin, rise six leaf-like vanes with rows of small dark nodes along their edges: four broad and green, opened to the daylight from tall glazing at the left, and two drawn narrow and dark and bent toward a plain pale sheet, which two slender tendrils of her own skin hold up beside them, their blunt tips against it. A plain doorway with rounded corners stands open in the far wall."
 ---
 
 <article class="lore-entry">
@@ -18,7 +20,7 @@ tags: [verdani, verdance, federation-of-sentient-beings, fourfold-accord, isren-
     </ol>
   </nav>
   <h1 class="lore-entry__title">A Verdani Delegate First Holds Verdance's Federation Seat</h1>
-  <p><span class="character-badge">2822 UCSD</span></p>
+  <p><span class="character-badge">2822 UCSD</span></p>{% include "timeline-image.njk" %}
 </header>
 <div class="lore-entry__body">
 

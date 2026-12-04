@@ -6,6 +6,7 @@ irish_gloss: "a cluster of formtypes; a Formwright is a Saor Foirme, a wright of
 id: formcluster
 category: "Cosmic Cascade"
 short: "Every archecluster tracing to one Formwright, built from the lawful templates that Formwright instantiates. The foundation an archecluster is drawn on, not a rank above it."
+plain: "A formcluster is every archecluster that traces back to one Formwright, the tier of the Cosmic Cascade that instantiates the lawful templates archetypes are later built from. It is a foundation, not a higher rank. Its universes share one arena, the Common Manifold, which is why they can be measured against one another at all, and why folding transit works only inside a single formcluster. Belonging to one gives no authority over anything."
 related:
   - "Cosmic Cascade"
   - "Formtype"
@@ -13,6 +14,8 @@ related:
   - "Worldwright"
   - "Concordant"
 tags: [formcluster, formwright, archecluster, cascade, cosmology]
+image: "glossary/formcluster.jpg"
+image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmic Cascade in spaced capitals at the top, three concentric rings in a soft glow at the centre, and below a short rule the title Formcluster in pale serif capitals, with the line “The foundation an archecluster is drawn on”"
 ---
 
 A **formcluster** is the set of [archeclusters](/star-rangers/glossary/archecluster/) that trace to a single Formwright — every archetype vocabulary an Archewright assembled out of the lawful templates that Formwright instantiates, together with every universe eventually descended from them. [Formwrights instantiate lawful templates](/star-rangers/lore/cosmic-cascade/); Archewrights draw archetypes and possibility space from whatever those templates admit. It is the same kind of fact as an archecluster taken one tier higher: a statement about authorship, never about command.

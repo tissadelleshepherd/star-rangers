@@ -14,7 +14,10 @@ permalink: /seasons/s05/e00/
 
 <h1 class="page-title">Season 5 · Episode 0</h1>
 <p class="page-intro">
-  What came between Season 3 and Season 5. Three years separate the Chief Ranger who left the Hegemony's review chamber from the Line Captain who opens Season 5, and in them Shepherd crosses the hinge rank into command, where nothing can be examined and the Corps assigns a mentor instead. The officer it assigns her is the one who came to command from the other side, and who had been reading her silences for years before anyone made it a duty. In the spring of 2831 that officer is made High Captain, given a command ship built not to arrive first, and goes in person to ask one Chief across.
+  What came between Season 3 and Season 5. Three years separate the Principal who left the Survey Corps' review chamber from the Line Captain who opens Season 5, and in them Shepherd crosses the hinge rank into command, where nothing can be examined and the Corps assigns a mentor instead. The officer it assigns her is the one who came to command from the other side, and who had been reading her silences for years before anyone made it a duty. In the spring of 2831 that officer is made High Captain, given a command ship built not to arrive first, and goes in person to ask one Chief across.
+</p>
+<p class="page-intro">
+  The episode is a prologue and its side-lights, and each chapter introduces some of the season's people: Wender, as a mentor and then as a High Captain, and in the third chapter Galen Kane of the Frontier Corps, the adviser Shepherd kept for herself. It steps back to 2830, to the end of one of his passages, where the question she sent him in her first weeks of command is answered from the back of a hall, and to the post, where the answer arrives.
 </p>
 
 {% set seasonNumber = "5" %}
@@ -27,7 +30,7 @@ permalink: /seasons/s05/e00/
     <li class="chapter-list__item">
       <a href="/star-rangers{{ chapter.url }}">
         <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
-        <span class="chapter-list__title">{{ chapter.data.title }}</span>
+        <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
         {%- if chapter.data.location -%}
         <span class="chapter-list__loc">{{ chapter.data.location }}</span>
         {%- endif -%}
@@ -40,5 +43,7 @@ permalink: /seasons/s05/e00/
 {% endfor %}
 </ul>
 {% if not hasEpisodeChapters %}
-  <p class="page-intro">No chapters published yet for this episode.</p>
+  <p class="page-intro">This edition carries no chapters of this episode.</p>
 {% endif %}
+
+{% include "episode-nav.njk" %}

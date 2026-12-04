@@ -7,9 +7,10 @@ role: "A child of the holding below the tree line at one of Tír na nÓg's two C
 status: Active
 aliases: []
 tags: [human, celtic-union, tir-na-nog, tir-tairngire, conjunction, boundary-zone, holding, child, civilian, season-1-prologue]
-image: "una-ni-dhalaigh.jpg"
-image_alt: "Úna Ní Dhálaigh, a small girl of about eight with dark jaw-length hair, in a cream jumper and dark trousers, standing barefoot beside a made bed with a grey blanket in a plain whitewashed room, her head tipped right back to look at the bare ceiling; through a deep window with a dark timber frame and an open wooden shutter, a small smooth grey drone hangs high over a field and a line of bare trees."
 description: "Mairéad Ní Dhálaigh's daughter, a child of the holding below the tree line at one of Tír na nÓg's two Conjunction sites, whose age the record does not give; on a Conjunction night in the autumn of 2826 UCSD she was sent to bed with the shutter left a hand's width, watched the ceiling come up warmer than the moon and move like river light, heard the humming, and stayed where she had been asked to stay."
+image: "chapters/s01e00c13.jpg"
+image_alt: "A dark bedroom ceiling seen from the bed at night. One hard narrow bar of white moonlight crosses the pale limewashed plaster, and over the rest of the ceiling lies a soft rippled amber-gold light. At the right a small deep-set window is almost covered by a plain pale shutter, the gap a hand wide and bright; a slim conduit runs along the wall under the ceiling, and the dark edge of a wool blanket lies along the bottom of the frame. Nobody is in the picture."
+image_caption: "The ceiling of her room on the Conjunction night; from Before the Close (S01E00C13)"
 ---
 
 Úna Ní Dhálaigh is [Mairéad Ní Dhálaigh's](/star-rangers/characters/mairead-ni-dhalaigh/) daughter, a child of the holding below the tree line at one of [Tír na nÓg's](/star-rangers/lore/planets/tir-na-nog/) two Conjunction sites, in the [Celtic Union](/star-rangers/lore/celtic-union-of-planets/). The record does not give her age. It meets her once, in the autumn of 2826 UCSD, on a Conjunction night it does not date: told bed, she went, which was not every night, and the shutter on her room stayed as she had been told it would, a hand's width, and the moon came in the gap and put a white bar across the ceiling that did not move. She was nearly asleep when the ceiling round it began to come up. In the morning the ceiling was the ceiling, and she looked at it for a while anyway. The record renders her as *she*.

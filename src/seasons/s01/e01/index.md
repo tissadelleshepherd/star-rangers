@@ -13,7 +13,7 @@ permalink: /seasons/s01/e01/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/s01e01-corridor.jpg" alt="A dim industrial corridor aboard an aging space station, wet scuffed decking and exposed overhead conduit, a single figure walking away under harsh strip lighting" />
+<img class="page-hero-image" src="/star-rangers/images/hero/s01e01-corridor.jpg" alt="A long, kept passage of pale seamless composite at a station on a sea coast at dawn: a wide low window along the left wall looks onto a calm grey sea under a pale pink sky, and halfway down, a bearded man in grey-green field dress walks away toward a shut rounded pressure seal at the far end" />
 <h1 class="page-title">Season 1 · Episode 1</h1>
 <p class="page-intro">
   The first episode opens on arrival, inspection, and the first hard proof that something at Threshold Station refuses to settle back into order. Read every published chapter for this episode here.
@@ -29,7 +29,7 @@ permalink: /seasons/s01/e01/
     <li class="chapter-list__item">
       <a href="/star-rangers{{ chapter.url }}">
         <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
-        <span class="chapter-list__title">{{ chapter.data.title }}</span>
+        <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
         {%- if chapter.data.location -%}
         <span class="chapter-list__loc">{{ chapter.data.location }}</span>
         {%- endif -%}
@@ -42,5 +42,7 @@ permalink: /seasons/s01/e01/
 {% endfor %}
 </ul>
 {% if not hasEpisodeChapters %}
-  <p class="page-intro">No chapters published yet for this episode.</p>
+  <p class="page-intro">This edition carries no chapters of this episode.</p>
 {% endif %}
+
+{% include "episode-nav.njk" %}

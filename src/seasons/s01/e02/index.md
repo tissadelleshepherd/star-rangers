@@ -13,10 +13,9 @@ permalink: /seasons/s01/e02/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/s01e02-machinery.jpg" alt="A bright, daylit factory hall crowded with old, worn lathes and machine tools, an overhead crane under tall industrial windows and a work lamp out of focus in the foreground" />
 <h1 class="page-title">Season 1 · Episode 2</h1>
 <p class="page-intro">
-  Episode 2 carries the investigation outward, where broken infrastructure and boundary pressure turn a local anomaly into a wider civic problem. Read every published chapter for this episode here.
+  Episode 2 is a day at the Marsh Causeway, a night in its grove two days later, and the morning after at Threshold Station, in the late autumn of 2826 UCSD. A ritual fails at the causeway ruins and the team follows what is pressing through the boundary to a grove of pale-barked trees; back at the station a sealed section and a trapped hull-fitter force a short-range teleport, and the team writes down what a jump costs.
 </p>
 
 {% set seasonNumber = "1" %}
@@ -29,7 +28,7 @@ permalink: /seasons/s01/e02/
     <li class="chapter-list__item">
       <a href="/star-rangers{{ chapter.url }}">
         <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
-        <span class="chapter-list__title">{{ chapter.data.title }}</span>
+        <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
         {%- if chapter.data.location -%}
         <span class="chapter-list__loc">{{ chapter.data.location }}</span>
         {%- endif -%}
@@ -42,5 +41,7 @@ permalink: /seasons/s01/e02/
 {% endfor %}
 </ul>
 {% if not hasEpisodeChapters %}
-  <p class="page-intro">No chapters published yet for this episode.</p>
+  <p class="page-intro">This edition carries no chapters of this episode.</p>
 {% endif %}
+
+{% include "episode-nav.njk" %}

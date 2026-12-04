@@ -10,7 +10,7 @@ aliases:
   - "Asteria"
 tags: [star-rangers, star-captain, retired, fellowship-of-light, sage, cascade]
 image: "asteria-the-sage.jpg"
-image_alt: "Asteria Wessex in her hundreds, a broad-shouldered white-haired woman with a deeply creased, age-spotted face, in a plain belted grey working robe over a blue undergarment, hands clasped before her, standing beside the door of a stone chapter house. A walled lane winds into green hills behind her, and far off through a break in the cloud the thin pale trail of an ascent javelin climbs away."
+image_alt: "Asteria Wessex in her hundreds, a broad-shouldered white-haired woman with a weathered, lined face and a strong, upright bearing, in a plain belted grey working robe over a blue undergarment, hands behind her back, standing beside the door of a stone chapter house. A walled lane winds into green hills behind her, and far off through a break in the cloud the thin pale trail of an ascent javelin climbs away."
 description: "A retired Star Captain of the Star Rangers who withdrew to a quiet planet and now leads its local Fellowship of Light chapter — consulted, sighed at, and quoted on the Cascade more often than she would like. Known to the chapter as Asteria the Sage, which is the chapter's word and not hers."
 ---
 
@@ -21,6 +21,8 @@ She was about a hundred years old when she did it, which is late by any standard
 **Asteria Wessex** is a retired Star Captain of the Star Rangers. She withdrew to a quiet planet after her service and now leads its local [Fellowship of Light](/star-rangers/lore/fellowship-of-light/) chapter, where she is generally called **Asteria the Sage** — the honorific is the chapter's, not the Rangers', and she is said to tolerate rather than encourage it. The surname survives chiefly on a service record nobody on the hill has read.
 
 The ordinary route she did not take is worth naming, because it was closed rather than declined. Most Rangers who want to stay useful to a world after active service transfer to the [Liaison Corps](/star-rangers/lore/planetary-liaisons-and-recruiters/) and hold a planetary representative's posting. Its senior post is **Chief Liaison Officer**, and an officer leaving at Star Captain — or at High Captain, the rung above — is over-ranked for a Chief's berth. The Corps does not invent a larger title to accommodate a large career. So the third path, which absorbs a great many Rangers, is simply not available at the top of the ladder, and what a departing flag-tier officer does next is her own affair.
+
+Distinct from [Asteria](/star-rangers/characters/asteria-headmate/), a member of Tissadelle Shepherd's plural system, who has this woman's face as a younger woman, from Karla Wender's telling. The two never met, and the member has never answered to this surname ([None Admitted (S15E04C01)](/star-rangers/seasons/s15/e04/s15e04c01/)).
 
 ## The Two She Taught
 

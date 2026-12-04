@@ -128,6 +128,172 @@ the people whose tunnels it lives in*, which means **the Chthonari are already
 committed** to being low, six-limbed and substrate-hearing. That commitment was
 made by describing an animal.
 
+#### Body: the sole (ruled 17 Nov 2026)
+
+Dermot, 17 November 2026, verbatim, to the four options below: *"A: the sole
+(Recommended)"*. And to the second question, on the species page's summary
+word: *"Outsider's loose term"*. This is the Chthonari body from that day.
+Every point is from *Physical Characteristics* in `src/lore/chthonari.md`
+(**derived**) or from the option as put to him (**ruled**); nothing else is
+added, and no written fact of the body changes.
+
+1. **Small** (derived): roughly forearm-to-torso length.
+2. **One flat disc** (ruled): low and broad, round or a little oval seen
+   from above, nearly flat on top. No head, no neck, no waist, no sections,
+   no seam down the back and no line round the rim. Exoskeletal (derived):
+   the disc is the hard body, and it is what tolerates brief vacuum.
+3. **It lies on its lower carapace** (ruled, from the derived organs): the
+   whole underside rests on the structure, with no gap beneath it and no
+   legs beneath it, because the lower carapace is where much of the hearing
+   is. In negligible gravity it holds itself by gripping, not by standing.
+4. **Six limbs from the rim like spokes** (ruled; *six-limbed* derived):
+   jointed, short, lying low along the structure and gripping, every tip a
+   blunt pad.
+5. **The pair nearest the work lifts** (ruled): to strike a name or a
+   member, or to write on a slab. Any adjacent pair can be the working pair;
+   it is whichever faces the work. Whether that pair is heavier than the
+   other four (option C's striker arms) was not drawn and is not decided.
+6. **No face** (derived; `what-the-record-refuses.md`). What shows a mind in
+   a frame is attention: the rim turned to one thing, the working pair
+   raised over it, the other four pressed to the structure, listening.
+7. **Colour** stays an illustration decision, not canon (`images.md`, the
+   Orbital Five-O block): dull slate with a bronze cast.
+
+**The word *insectoid*.** At his *"Outsider's loose term"*, the species page
+keeps *insectoid* and *insect-like* only as what off-worlders first called
+them, with the record's own outline beside it (`chthonari.md`, description,
+`plain:`, opening and *Physical Characteristics*). The word describes the
+six limbs and the exoskeleton, never the outline.
+
+**The vessik.** *"Built on the same physical principle"* is read as the
+substrate hearing and the forelimb drumming, which A keeps. The vessik's own
+outline is not described anywhere and is not decided by this.
+
+**Traps, from the studies of 17 November** (`images.md`, *Chthonari body A,
+applied*):
+
+- **Crab, turtle, tick.** The nearest animals to a disc on six limbs. Blunt
+  limb tips, never pointed; no lid-like seam round the rim; never a domed
+  shell and never plates or scutes; the disc low and broad on the
+  structure; the working pair raised, so the spokes are not an even star.
+- **Legs beneath.** An edit of a filed beetle frame, or a prompt with no
+  geometry, puts the six limbs under the body and lifts it: a tick or a
+  crab. The disc down needs the geometry fixed first (the blockout,
+  `scripts/blockouts/chthonari-a.py`).
+- **Toy, leather, cast metal.** Short limbs drawn as even round tubes come
+  back as a stuffed or rubber toy; drawn as hard tapered segments they come
+  back as a cast-metal robot. Neither finish has yet read as a living body
+  (rung 3). This is the open problem.
+- **Fingers.** A raised limb of even girth with creased joints reads as a
+  finger, and a thick-rooted limb as a hand (rung 2).
+- **Similes are drawn literally** (from the options round): no *pebble*,
+  *lens*, *lid*, *star* or *keg* in a prompt.
+
+The grey blockout of the body is `story-bible/reference-art/chthonari-body-2026-11-17.jpg`:
+it fixes the shape and the pose, never the finish.
+
+#### Body: options put to Dermot, 17 Nov 2026 — RULED: A
+
+**Ruled the same day.** Dermot, verbatim: *"A: the sole (Recommended)"* and,
+on *insectoid*, *"Outsider's loose term"*. The body is written above; the
+block below is kept as the record of the choice.
+
+**Nothing above was changed by this block when it was written, and no frame is filed from it.**
+Dermot, 17 November 2026, to running a body design pass after the Season 10
+fix pass (`images.md` § 72): *"As recommended"*. The problem is the outline.
+Every filed Chthonari frame reads as an Earth beetle at a thumbnail (Tikket a
+dung beetle or weevil, Kattik a ground beetle, Tsikk a tick or spider crab,
+Tekka a scarab's wing cases), and the fix pass found that no framing avoids
+it, because every part of the drawn body is a beetle's part. Drafted on
+Fable; a people's body is his to decide.
+
+**What the record says of the body** (derived; `src/lore/chthonari.md`,
+*Physical Characteristics*, unless marked):
+
+- Small: *"roughly forearm-to-torso length"*.
+- *"Six-limbed, exoskeletal, and built low and dense for a life spent
+  gripping tunnel walls in negligible gravity rather than standing upright
+  against a strong one."*
+- The exoskeleton *"tolerates brief unsuited vacuum exposure"*; a sealed,
+  pressurised burrow is needed for sustained work.
+- It hears through *"vibration-sensing organs distributed along each limb
+  and the lower carapace"*, from whatever solid structure it stands on.
+- A name is *struck* on the structure underfoot; the vessik, *"built on the
+  same physical principle"*, drums with its forelimbs (above).
+- It cannot read a face (`what-the-record-refuses.md`), and the page gives
+  it none.
+- The page's summary words are *insectoid* (description and opening) and
+  *insect-like* (the `plain:` line).
+
+**What is only the generator's, or a prompt's** (`images.md`, the four crew
+entries and the paragraph above them): the domed back in two or three
+sections with a seam down it; a separate head, a *smooth rounded dome*; six
+legs *of equal kind*, all slung beneath the body and all reaching down;
+*beetle-like* (the word is in the Kattik and Tekka prompts); the slate
+surface with a bronze cast, which that paragraph already calls *an
+illustration decision, not canon*. The filed image alts repeat these
+(*segmented carapace*, *smooth featureless head*) because they describe the
+frames.
+
+**What the body is for** (derived from the same pages; nothing new):
+
+- **No weight, in a tunnel.** In negligible gravity nothing presses a body
+  to a floor. It holds itself by gripping or bracing against rock on any
+  side, so there is no reason for six legs to hang beneath a back. An Earth
+  beetle's legs are under it because of weight.
+- **Hearing is contact.** The organs are on the limbs and the lower
+  carapace, so the more of both that touch the structure, the more is
+  heard. A body held up off the structure on leg tips is listening badly.
+- **Work is cutting and striking**, on native metal, with no smelter
+  (*They Never Needed a Smelter*). The page does not say what cuts.
+- **A record is made by touch**: Kattik's two forelegs on a slab
+  (`kattik.md`, its frame).
+- **A person reads another by contact through the structure**, never by a
+  face.
+
+**Four options**, each studied as an edit of the filed `kattik.jpg` that
+asked for the body alone to change (`scripts/image-edit.js`, two takes
+each), then a second edit round for A and B, then a grey Blender blockout
+made photographic for A and B, because the edits kept the filed frame's
+legs beneath the body whatever was asked: 8 jobs, 16 generations, no
+refusals. None is filed. Sheet: `chthonari-body-options-2026-11-17.jpg` in
+the working folder (not in this repository), the filed portrait first.
+Prompts: `image-prompts.md` under the same date.
+
+| | The option | Written fact it changes | Earth attractor it risks | What the studies showed (rung 1 of the image ladder) |
+| --- | --- | --- | --- | --- |
+| **A** | **The sole.** One piece, a low flat disc with no head, sections or seam, lying with its whole lower carapace on the structure, which is how it hears. Six limbs leave the rim like spokes and lie low along the structure, gripping; the pair nearest the work lifts to strike or write. | None of *Physical Characteristics*. It is at odds only with the summary word *insectoid*. | Crab, turtle, tick, starfish, horseshoe crab; a lidded dish. | The edits (two rounds, four takes) would not put the body down: a pebble on six legs, a tick or a footstool. The blockout held the plan in both takes and lost the beetle. What is left reads as a crab or a turtle's shell, less strongly: the generator drew pointed tips where the design wants blunt, and take 2 drew a seam round the rim like a lid. |
+| **B** | **Two whorls.** A thick spindle with both ends alike and no top or underside, three limbs round each end. In a tunnel all six brace outward. On a deck four stand and the two that happen to be uppermost rise over the body and come down on the work. | *Built low* is strained: the working pair stands above the body. *The lower carapace* becomes whichever side is to the structure. | Spider, harvestman, scorpion, crab with raised claws; a barrel if the body is called one. | Edit round 1 drew a wooden keg on spider legs (the prompt's simile, taken literally). Round 2 drew a smooth spindle with two raised arching limbs and eight limbs in all. The blockout held six in take 1; take 2 added two small ones. No beetle in any take. The long thin working limbs read as a harvestman's, and the blockout's finish as a sculpture (rung 3). |
+| **C** | **The striker.** One wedge with no head, carried low; four short limbs at the back grip, and two long heavy arms from the front corners end in blunt strikers, for striking a name, sounding a member and writing. | *Legs of equal kind*, which is a prompt's line and not the page's. No page fact. | Lobster, mantis, mole cricket; a mallet, a doorstop, a toy. | Both takes lost the beetle and gained a made thing: a wedge of cast metal with two hammers. Nothing in either reads as grown. The arms on the slab do read as working, the one thing here the others lack. |
+| **D** | **Paved hide.** The present plan kept, six legs beneath; the continuous dome replaced by separate small plates set in dark hide, on body and legs. | *Exoskeletal* becomes plates in a hide, and the vacuum tolerance the page rests on the exoskeleton would need another reason. | Tick, weevil, pangolin, armadillo, woodlouse. | Both takes are still a beetle or a tick at a glance, now tiled. A change of surface does not change the outline. Recorded so it is not tried again. |
+
+**Recommendation: A**, his to overrule. Basis: it is the only option that
+changes no written fact of the body; its outline follows from the two
+things the page gives the body for (no weight, and hearing by contact), so
+a frame of one listening shows the people's sense where the present frames
+show an animal standing; and it is the only plan whose geometry held in
+both blockout takes without a miscount. It does not yet pass rung 1
+cleanly. The crab and the turtle are nearer than they should be, and the
+next round would be the blockout again with blunt tips, limbs of unequal
+reach and no rim line. B is the most unlike any Earth animal's plan on
+paper and the hardest to draw: three of its six takes miscounted the limbs,
+and its working pair breaks *low*. C's striker arms are worth keeping as a
+question for A (whether the working pair is heavier than the other four);
+that merge has not been drawn. D fails and is not offered.
+
+**A second thing for him, whichever he picks:** A, B and C are none of them
+*insectoid*. The word stands in `chthonari.md`'s description and opening
+and in its `plain:` line as *insect-like*, and other pages may lean on it. It
+may stay as an outsider's loose word for a small six-limbed people in an
+exoskeleton, or go; it is published prose and his.
+
+**What a pick starts:** a Chthonari body section here, written from the
+pick with a revision note quoting him; a second study round on the pick;
+then the six filed frames (`tikket`, `kattik`, `tsikk`, `tekka`, `kettsa`,
+`pekkat`) and the S10E01C05 frame brought to it under the *one people, one
+look* practice of 17 November, with the vessik's *same physical principle*
+checked against it. None of that is done here.
+
 ### Verdani — Verdance
 
 > Distinct thallenwort strains, adapted over generations to the **light quality,
@@ -145,6 +311,9 @@ implies vertical structure in the habitat and therefore in the people.
 variety — the [cast principle](/story-bible) against monoculture, built into the
 biology — but four regional variants is also exactly how a species becomes four
 stereotypes. Use them for texture, not for temperament.
+
+**The body itself** is option A, the apron, ruled by Dermot on 19 November
+2026 (*"A, the apron"*): see *Verdani — the body, as options* below.
 
 ---
 
@@ -393,6 +562,9 @@ answer gets derived when a page needs it. Nothing below is canon.
   Pandoids sit just below them on the humanoid scale, above every other
   people the record holds. The cold-suit reading is noted in
   `intake-2026-10-07.md` and not yet on a page.
+  *Status, 26 November 2026:* the scale half is now on a page,
+  `src/lore/pandoids.md` (*The Body*: a human in a cold suit is almost the
+  size of an adult); the black-and-white-markings beat is not used.
 
 Rule for using this list: pick a shape only in the page that needs it, in
 that page's own voice, and log the pick in the canonical guide if it coins
@@ -503,6 +675,8 @@ from `src/lore/planets/prismere.md` and what the Prismeri page already held:
    this gives it a reason).
 
 **Neck and tail, confirmed 12 October 2026** (Dermot, confirming two readings the Codex plates of the Prismeri had added, after every photographic attempt drew the Prismeri as dragons, and his test that same day, verbatim *"The Prismeri would no longer be confused with Levrilic dragons"*). The derivation above fixed the spine, the limbs and the head and was silent on both; it now says: **the neck is short, the head carried close against the shoulders, and there is no tail**, the body ending at the hind legs with the membrane running between wing and leg. Both follow from the frame already derived: a flier that rests by hanging and works from the hang gains nothing from a long neck or a tail, and both are the features that would sort a Prismeri outline into a Levril's dragon. Realized as a clarification in `src/lore/prismeri.md`'s *A Body for Thin Ground and Thick Air*.
+
+**The head against the turtle: a reading, proposed 18 November 2026** (Fable, from a head study run for Essarith's portrait, `images.md` § 45; **proposed, not ruled**, Dermot's to overrule, and nothing on a page changes). Every generated Full Wings Prismeri so far has carried some form of a turtle's head, and five frames of Essarith on the ground carried all of it. The page fixes five things about the head: it is *blunt*; it is carried close against the shoulders on a short neck; it has *two large forward eyes low on the head*; a facet band runs along the skull ridge, with the tendrils behind it in Full Wings; and the mouth is *a rasping plate behind a hard lip*. It is silent on the rest, and a generator fills the silence with the nearest shelled animal. The reading that removed the turtle keeps all five and adds these, each open on the page: the head is blunt **squarely**, a broad flat front plate and no taper to a tip; the forward eyes sit **side by side on that front plate** and none on the side of the head; the mouth is **on the underside**, as suits a body that rasps mineral from a surface, so no jaw line crosses the side of the head; **no length of neck shows**, the head being the front end of the body with one band of plate behind it as wide as itself; the plate is **a few long pieces following the body**, never a mosaic of polygons and never a dome over the back; and **which of gold and blue is the larger colour varies from one person to the next**, Essarith being mostly slate blue with gold at the plate edges. What the study found about each, and which frame shows it, is in `images.md` § 45.
 
 ### The body sheet: flight, shell, neck and tail against Prismere's physics (drafted 14 October 2026)
 
@@ -924,6 +1098,232 @@ Two lines for the attractors list, from this review: **a close crop of a headles
 
 **Ruled, same evening** (*"Yes Agreed"*): plan B for a second warm, and the canon half, the extension to `planets/fliade.md` that the Pandoids are not one community, stands. The second warm itself, its place, its name and any character from it, waits for a chapter that needs one.
 
+**Superseded for the first warm, 17 November 2026** (below): the whiskered face is now every Told's face, so the four filed frames this section kept as they were have been re-made, and plan B no longer marks a second warm.
+
+### The body of the Told — ruled 17 November 2026
+
+**His ruling, verbatim:** *"B on A's coat (Recommended)"*, to the four options
+below. The ground-listener's face goes onto option A's coarse real coat and
+proportions, for every Pandoid, the Told and any other warm alike. Every
+point is **derived** from a page or chapter (listed under *What is written
+about the body* below) or was **proposed** in the options block and is now
+his choice.
+
+- **Frame** (derived): large, powerfully built and upright, on the Endoskelia
+  frame, not humanoid. Stands, sits, squats and lies down; goes through the
+  squeeze sideways; an adult does not fit it.
+- **Body** (ruled): heavy and pear-shaped, widest at the hips, with narrow
+  sloping shoulders, long arms and short thick legs.
+- **Head** (ruled): small for the body, blunt, carried low with no neck, and
+  no external ears. Very small dark eyes nearly hidden in the coat; sight is
+  the lesser sense (S12E01C06). A wide fan of long stiff pale whiskers round
+  the blunt muzzle and over the brow: a body that feels its way in the dark
+  and hears the ground.
+- **Coat** (ruled): thick, coarse and uneven, grey against the stone; long and
+  shaggy over the chest, shoulders and back (where a weight is carried,
+  S11E01C02), shorter on forearms and shins, damp and matted with silt at the
+  feet. Individuals differ in shade (Went-Round dark, Stone-First silvery at
+  the crown with age, Keeps-A-Hand-On-It a plain mid grey).
+- **Hands and feet** (ruled): broad, with thick blunt digits and bare pale
+  leathery pads on palms and soles. No count is fixed; the three digits of
+  the study were a device against a human hand and are not canon.
+
+**Two consequences, said plainly.** (1) **His flat face of 7 September 2026
+is replaced.** The earless flat face with large ringed eyes and a wide
+lipless mouth, from his *"more alien"* and his pick of that frame, is no
+longer the Told's face; *Teddy is curious and bright* (7 September) is kept
+as a ruling on one person's look, not on the anatomy. (2) **The second warm
+loses its difference.** Plan B was the mark of a second warm (19 October);
+with the whiskered face on every Pandoid, a second warm differs only as
+`planets/fliade.md` now says, in size and coat, and would need a mark of its
+own when a chapter needs one.
+
+**What the round showed and what is accepted.** The toy reading is gone in
+every re-made frame. Up close the face reads as a large marmot, mole, otter
+or capybara, the mildest of the attractors, and that reading is accepted by
+his pick; a frame fails if it reads as a sloth, an ape, a yeti or a human
+(*a bear* struck on 30 November 2026, below). The re-made frames and their rounds are in `images.md` (the four
+portrait entries and §§ 73 and 74, *17 November 2026*); the reference frame
+for the body is `story-bible/reference-art/told-body-2026-11-17.jpg` (body
+only; its room is Went-Round's passage).
+
+**Prompt vocabulary and standard negative** for any Told frame: *a heavy
+pear-shaped body widest at the hips, narrow sloping shoulders, long arms,
+short thick legs; a small blunt head set low with no neck and no external
+ears; very small dark eyes almost hidden in the coat; a wide fan of long
+stiff pale whiskers round the muzzle and over the brow; a coarse uneven grey
+coat, long on the chest and shoulders, matted with silt at the feet; broad
+hands and feet with bare pale pads*. Negative: *sloth, ape,
+gorilla, monkey, yeti, troll, human; toy, plush, puppet, costume, animated
+film character, render; cub, young one; external ears, large round eyes, eye
+rings; head turned backwards* (*bear* and *panda* removed and the last
+added on 30 November 2026, below). Where a small ear-like nub comes back anyway, it is edited out:
+two of the four portraits needed a second edit for it.
+
+**Panda-like is allowed — ruled 30 November 2026.** Dermot, verbatim: *"It
+is ok for them to look like upright humanoid pandas or similar, hence the
+name."* Asked of a generated frame of five Told in a fungus-lit cavern, in
+which the standing one's head faced back over a body turned the other way
+and four others lay at rest. What it changes:
+
+- **A frame no longer fails for reading as an upright panda or a bear-like
+  person.** *Bear* and *panda* are out of the fail list and the standard
+  negative above. The prompt still describes the body ruled on 17 November and
+  does not ask for a panda; the ruling widens what passes, not what is
+  asked for.
+- **Still fails:** a sloth, an ape, a yeti or a human reading; a toy,
+  plush or film creature; and a head turned back over the shoulders,
+  which a body with no neck cannot do (it turns the shoulders with the
+  head, or the whole body). That last is now in the negative.
+- **Lying is not a fault (corrected the same day).** This block first
+  also failed *a Told lying flat on all fours* and put it in the negative.
+  That was wrong: the Told lie down (*The Body*, `pandoids.md`), the old
+  ones lie at the edge of the amber (S14E03C01), and the frame that
+  prompted the ruling, `s16e01c01.jpg`, asks for exactly that. Withdrawn at
+  Dermot's *"Yes, both"*; the whiskered-marmot reading of a lying Told
+  stays accepted as on 17 November.
+- **The record's refusal is untouched.** *Humanoid* here means the general
+  upright shape with two arms, not the human frame: `pandoids.md` and
+  `planets/fliade.md` keep that no observer could mistake a Pandoid for a
+  person, and a panda-like upright body is not one that could be.
+
+### Body: options put to Dermot, 17 Nov 2026 — RULED: B on A's coat
+
+**Ruled the same day.** Dermot, verbatim: *"B on A's coat (Recommended)"*.
+The body is written above, in *The body of the Told — ruled 17 November
+2026*. The block below is kept as the record of the choice.
+
+**Nothing in the design above, on any page or in any filed frame was changed
+by this block when it was written.** Dermot, 17 November 2026, verbatim *"As recommended"*, to
+running a body design pass like the Mnemari one: the Told read as plush
+bears, sloths or soft toys, closer to an animated film than a photograph, in
+all four filed portraits (`teddy.jpg`, `stone-first.jpg`, `went-round.jpg`,
+`keeps-a-hand-on-it.jpg`) and in Season 11's eight frames (`images.md`,
+§§ 73 and 74). The thread is the children's tier's, whose register is
+*interesting and playful*, so an option may stay gentle and approachable. It
+must read as a real, photographed people: not a toy, a plush or a film
+creature, and not a bear, a sloth, an ape or a yeti. Drafted on Fable; the
+body is his to decide (CLAUDE.md, *Never without Dermot*).
+
+**What is written about the body** (derived; a page or chapter says it):
+
+- *Large, powerfully built and upright*, with *thick fur that reads as grey
+  against the stone*; on the Endoskelia frame; not humanoid; *strength, gait,
+  mass and face are all their own* (`planets/fliade.md`). The face is
+  described on no page.
+  *Status, 26 November 2026:* stale. The body ruled on 17 November, face
+  included, is now stated in `src/lore/pandoids.md` (*The Body*), at his
+  *"Add the body"*; this list is kept as the record of the choice.
+- The survey reached for *bear*, then *panda*, then a child's toy, and the
+  record reads each name as a fact about the observers (`planets/fliade.md`;
+  `teddy.md`). So a soft, heavy, furred outline is what a human eye sees.
+  His own words of 7 September 2026 are *more like a panda and less like a
+  gorilla*, and `images.md` records the 7 October ruling as *cute giant teddy
+  bears*.
+- Quiet on broken vertical ground; an adult is announced by the shift of a
+  boulder (`planets/fliade.md`). The survey's instrument classed the youngest
+  as *an upright bipedal profile*; Individual Four is smaller and rounder than
+  an adult, with a denser coat (`teddy.md`).
+- Arms that carry a weight against the chest, *where the fur is thickest*;
+  hands; feet that leave shapes in silt; teeth; eyes; a heart; breath
+  (S11E01C02; S12E01C05, *breathe out*). They stand, sit and lie down, and
+  go through the squeeze sideways. An adult does not fit the squeeze and a
+  small one does (S11E01C03; S12E01C05).
+- **Senses.** They hear the ground: a stone moved is heard by everyone in
+  the warm (S11E01C01 on). They feel *the warm*, which tells them who is
+  where, and it runs out at the line, where *there is only the eye*
+  (S12E01C06). So sight is the lesser sense, used last.
+- **Ears.** The chapters use the idiom (*the smallest ears in the deep*,
+  *anything with ears*, S11E01C01 and C03). The filed frames have no external
+  ears. The two do not conflict (an ear need not show), and no option below
+  turns on it.
+
+**What is only the generator's or a prompt's** (on no page): the head as
+large as the trunk; the short, even limbs; large round dark eyes with grey
+rings; fur in tidy overlapping ridges of one length; the wide lipless mouth;
+no neck; the clean coat. These are the toy. The earless flat face came from
+his *"more alien"* of 7 September and his pick of that frame, so it is his
+choice, though no page states it. *Teddy is curious and bright* (7 September)
+is a ruling on one character's expression and is kept by every option.
+
+**Already decided, and relevant.** A second warm takes the whiskered face
+(plan B above, *"Yes Agreed"*, 19 October 2026); the first warm's four frames
+were kept as they were that day. Option B below would bring that face to the
+first warm as well.
+
+**Four options**, derived from Fliade (dark, warm deep networks, broken
+vertical rock, the squeeze), from the senses above and from what the Told do
+(carry, move a stone, stand on the line). Each was studied as an edit of the
+filed `went-round.jpg` that changed the body only (`scripts/image-edit.js`,
+two takes each; `stone-first.jpg` and `teddy.jpg` were not used because the
+record calls both renders, and an edit of a render stays a render). B and D
+had a second round. One merged study and two fresh photographic checks at
+the line followed. 18 generations, no refusals, none filed. Sheet:
+`told-body-options-2026-11-17.jpg` in the working folder (not in this
+repository), the current portrait first. The prompts are in
+`image-prompts.md`, 17 November 2026.
+
+| | The option | Written fact it changes | Earth attractor it risks, and how a frame avoids it | What the studies showed (rungs 1 to 3 of the image ladder) |
+| --- | --- | --- | --- | --- |
+| **A** | **The same body, with a real coat and real proportions.** The round, earless, flat-faced kind as filed. The head is a quarter of the body's width and set low; the eyes are small, deep-set and far apart; the coat is coarse and uneven, long on the chest and shoulders (as S11E01C02 has it), short on forearms and shins, matted with silt at the feet; shoulders, elbows and knees show under it; palms and soles are bare dark skin. | None. It changes only what the generator supplied. | Bear, sloth, ape, yeti: the 7 September lesson, that *upright, furred, heavy-shouldered, no snout* is a gorilla. A frame avoids it by distance, back light and a turned head, as the filed frames already do. | The toy reading went in both takes (rung 3 passed). Take 1 is a sloth, face and forearm hair; take 2 is a yeti or ape with human feet. Fails rung 1 in both. |
+| **B** | **The ground-listener.** A body that feels its way in the dark: the whiskered face of 19 October (a blunt head, very small eyes nearly hidden, a fan of long stiff pale whiskers), broad hands and feet with bare pale pads that read the rock, a pear-shaped body widest at the hips with narrow sloping shoulders. Studied in round 2 with A's coarse coat, three blunt digits and feet as round pads. | No page. It changes the filed face (large eyes, flat and bare of whiskers), which is his pick of 7 September, and it ends the difference between the first warm and a second. Three digits would be new and is not needed; it was a device against a human hand. | Mole, marmot, otter, seal, walrus. A frame avoids it by scale (a crack, a boulder, a person far off), by the hand doing something careful, and by never showing the head in clean profile. | Round 1 (a short dense coat) stayed a plush toy, a mole from behind. Round 2 lost the toy in both takes and stayed gentle; both read as a large marmot or mole standing up. Fails rung 1, at its mildest. A fresh photographic check at the line (no plush source) drew a whiskered seal-like head on a shaggy yeti body, plainer and more photographic in light and rock; its second take leaned back toward plush. |
+| **C** | **The mantle.** Thick long hair only as a mantle over chest, shoulders and back, hanging to the hips; forearms, hands, lower legs, feet and face are bare, thick, creased grey skin. The head is small and carried low in front of the shoulders. A body that sheds heat in the warm deep and keeps a coat where a weight is carried. | *Thick fur* becomes a mantle of it; bare skin is new. | Ape, baboon, musk ox; and a human in a cloak, since bare limbs are read as human limbs. | Both takes read as a troll or a stooped man under a hair cloak, with human hands, feet and face (rung 2). The most photographic skin of the four and the furthest from the children's tier: it tips toward the grim. |
+| **D** | **The standing boulder.** No separate head: head and trunk are one tall dome, widest at the base, under a coat that hangs straight down; the face sits low on its front; arms leave the coat at mid-height. From *Stone-First is one of those boulders* (`stone-first.md`): at rest a Told is one more stone at the margin. | The outline. *Upright* and *thick fur* are kept; *powerfully built* is hidden by the coat. | A haystack or mop creature from a film; an owl; a yeti. A frame avoids it only by showing the arms at work. | Round 1 put a bearded human face under a fringe (rung 2). Round 2, with no nose or mouth asked for, gave a sloth's face in a haystack in one take and a faceless mop with a lip in the other (rungs 1 and 6a). Reads as a film creature throughout. |
+
+**Also tried, not an option:** B's body with a flat face, a bare pale drum of
+skin each side of the head in place of an ear, and bristles along the
+forearms and flanks for feeling the squeeze. The drums came back as a
+monkey's ears in all four takes, edited and fresh, and the body as an ape.
+Recorded so the next round does not repeat it.
+
+**What the round taught, whichever is picked.** (1) The toy is in the coat
+and the proportions, and it goes when the coat is coarse, uneven and dirty
+and the head is small; that part of A costs no written fact and belongs
+under any option. (2) What replaces the toy is set by the face: flat and
+bare returns a sloth or an ape, whiskered returns a marmot or a seal, bare
+skin returns a human. (3) An edit of a filed Told frame keeps that frame's
+film lighting; the fresh frames at the line were plainer photographs.
+(4) **No option passed the first rung outright.** An upright furred biped
+with two arms is close to several Earth animals at once, and the round moved
+the reading from *toy* to *animal* without reaching *nobody's animal*.
+(5) No study frame has a person or a made thing in it, so none shows scale
+(rung 4); a filed frame would need one.
+
+**Recommendation: B on A's coat and proportions**, his to overrule. Basis:
+it is the only combination whose second-round takes both lost the toy
+reading without becoming a sloth, an ape or a human, which are the readings
+he named and the 7 September ruling refused; its face is derived from the
+dark and the senses the chapters give, and he has agreed that face once
+already, for a second warm; it stays gentle, which the thread needs; and it
+changes no page. What it costs: a marmot or mole reading remains at close
+range; the second warm loses its mark and would need another when a chapter
+needs one; and it moves the first warm away from the flat face he picked on
+7 September. **If the flat face matters more to him than the reading, A
+alone is the least change**, and rests on the record's own line that a human
+eye sees something bear-like here; it will go on returning a sloth or an ape
+whenever the anatomy shows, so it would be held to far, back-lit frames. C
+and D are not recommended: C fails on a human reading and on tone, D on a
+film creature. If he wants the first rung passed outright, none of these
+does it, and the next step is a larger change to the plan than any drawn
+here, studied from a blockout, not a fifth round of text.
+
+**The young of the Told, put separately.** CLAUDE.md's *A child is pictured
+grown* (15 November 2026) says no generated image on the site has a child as
+its subject. `teddy.jpg` and `keeps-a-hand-on-it.jpg` were filed as young of
+the Told before the rule, and the audit that made it did not name either.
+Whether the rule reaches them is his, and is in `open-questions.md` with
+three options. It is independent of A to D, except that a re-made portrait
+would follow both answers at once. **Ruled the same day**, verbatim *"Every
+people (Recommended)"*: the rule reaches every people, and both portraits
+were re-made grown (`images.md`, Conventions and the two entries).
+
+**What a pick starts:** the chosen body is written into this section in
+place, with a revision note quoting him; the four portraits and Season 11's
+frames are brought to it under the *one people, one look* practice of
+17 November; `planets/fliade.md` needs no change under A or B; the prompt
+vocabulary and the standing negative gain the option's attractors by name.
+None of that is done here.
+
 ---
 
 ## Mnemari — a body from Ilenne (19 October 2026, Dermot's *"1 A"*)
@@ -1016,9 +1416,12 @@ below. Ilenne's page needed no change: everything it states still holds.
    **thick column** of the same hide, so that the weight rides low between the
    legs like a load in a sling and the animal cannot topple (proposed). It is
    one animal from foot to hub to head.
-3. **Head and neck.** From the front of the slung body a **long, curving neck**
-   sweeps out and forward beneath the arch of the legs, so the head hangs in
-   front at the height of a table (proposed). The head is smooth, rounded and
+3. **Head and neck.** From the front of the slung body a **long, jointed neck,
+   carried folded**, reaches out and forward beneath the arch of the legs, so
+   the head hangs in front at the height of a table: two straight lengths with
+   one heavy knuckle between them, built like the legs' joints, the first rising
+   from the body to the knuckle and the second folding down and forward to the
+   head (ruled 17 November 2026; it was *long, curving*). The head is smooth, rounded and
    blunt, with **two small, dark, deep-set eyes** placed far apart on its
    sides, calm and level, and two breathing slits; no mouth visible from the
    side (it opens on the underside), no ears, no snout, no beak, no crest. A
@@ -1050,6 +1453,12 @@ legs and neck, darker burnt-umber bands across the hub and back, paler sand
 on the underside, with a fine close velvety nap. Not grey. **Voice**
 (proposed): low, carrying across open country, quiet in a room.
 
+**Neck ruled, 17 November 2026.** Dermot, to the four options below, verbatim:
+*"Head pick A"*. Option A, the jointed neck carried folded, with the head as
+written. The one change to the design is point 3's *curving* neck, which
+becomes *jointed, carried folded*; reach, table height, the head and the lean
+are as they were.
+
 **Dress and marks: open, his, and not needed for a portrait** (unchanged).
 
 ### Traps closed
@@ -1058,7 +1467,32 @@ on the underside, with a fine close velvety nap. Not grey. **Voice**
 - **The Earth animal.** The four-legged level-backed walker returned a horse
   or tapir in every round however the details were worded; a long neck alone
   returns a llama or a sauropod. The arched tripod and the slung body are
-  what keep it from any Earth animal.
+  what keep it from any Earth animal. **So every Mnemari frame shows the
+  hub and the slung body; never the neck alone** (Dermot, 17 November 2026,
+  *"Yes, as recommended"*, after the S01E00C08 terrace frame cut them away
+  and read as a dinosaur; `images.md`, Conventions). The head counts too:
+  drawn with a mouth line and forward eyes it read as a sauropod's even on
+  the whole body, so a frame that shows the head shows the written one, eyes
+  far apart on the sides, two slits, no mouth from the side (Ulessa's
+  portrait, re-filed the same day).
+- **The jointed neck's own risks** (option A, ruled 17 November 2026). A
+  folded neck can read as a **desk-lamp arm**, an **elbow** or a **fourth
+  leg**. A frame avoids them three ways. The neck is as thick as the legs,
+  in the same hide, with skin creases at the knuckle, never a thin smooth rod
+  or a hinge (which is the lamp). The head is always at the end of the second
+  length, a little wider than it, with its eye and slits in view where the
+  angle allows, so the folded length ends in a head and not a hand (which is
+  the elbow). The second length folds down and forward toward the table or the
+  person attended, ending well above the floor, never reaching it beside the
+  legs (which is the fourth leg). Drawn thin, it is a swan or a crane. Of the
+  first takes, the one whose second length hung straight down beside the far
+  leg read nearest a fourth leg and was not filed.
+- **The human fist.** Working-limb tips described as short blunt digits
+  folded over a pad came back as clenched fists in both takes of two edit
+  rounds, on 16 and 17 November 2026. What held: *a small closed bud like an unopened
+  flower bud, several short blunt lobes pressed together meeting at a point*,
+  the limbs short and folded close beneath the body (said long or straight,
+  they drew as extra legs).
 - **The spider, the harvestman and the walking machine.** Three thick padded
   legs, not eight thin ones; hide, not metal; no rivets, panels or seams of
   manufacture.
@@ -1070,12 +1504,80 @@ on the underside, with a fine close velvety nap. Not grey. **Voice**
   undying memory is a liability, never wisdom; no large bald head or black
   eyes; the body grants nothing.
 
+### Head and neck: options put to Dermot, 17 Nov 2026 — RULED: A
+
+**Ruled the same day.** Dermot, verbatim: *"Head pick A"*. Point 3 above now
+reads *long, jointed neck, carried folded*; the risks A named are under *Traps
+closed*; `ulessa.jpg`, `osune.jpg` and the S01E00C08 terrace frame were
+brought to it (`images.md`, the three entries' 17 November notes). The block
+below is kept as the record of the choice.
+
+**Nothing in the design above was changed by this block when it was written.** Dermot, 17 November
+2026, to the three choices put after the re-filed portrait: *"Design pass
+(C)"*, a design pass on the head and neck only. The problem is the outline.
+The re-filed head has the written details (eyes far apart on the sides, two
+slits, no mouth line), and at a thumbnail a long smooth neck ending in a
+smooth blunt wedge still reads as a sauropod or a llama. The tripod, hub,
+column, slung body, working limbs and membranes are not in question and stay
+exactly as written. Drafted on Fable; the body is his to decide.
+
+**What the head and neck are for** (derived from points 3, 4 and 7 above and
+`planets/ilenne.md`; nothing new):
+
+- The body hangs high between the legs, and the food, the seep and the table
+  are low or out in front. The neck is the reach from a slung body to those
+  places; at a table the same reach brings the head to table height.
+- The head carries the eyes (sight for the horizon, wide field, little
+  overlap), the two slits (breath, and smell read by swinging the head into
+  the wind) and the feeding opening on its underside. Hearing is on the
+  body, not the head. Close work is felt by the working limbs.
+- Attending is leaning the head toward someone. Any option must keep a part
+  that can be seen to lean.
+
+**Four options**, each studied as an edit of the filed `ulessa.jpg` that
+changed only head and neck (`scripts/image-edit.js`, two takes each, plus one
+second round for C and one merged study; 12 generations, no refusals; the count was given as 14 when first recorded, and the runs on disk hold 12). None
+is filed. Sheet: `mnemari-head-options-2026-11-17.jpg` in the working folder (not in this repository), the
+current portrait first.
+
+| | The option | Written fact it changes | Earth attractor it risks | What the studies showed (rung 1 of the image ladder) |
+| --- | --- | --- | --- | --- |
+| **A** | **A jointed neck, carried folded.** Two straight lengths with one heavy knuckle between them, built like the legs' joints; it rises from the front of the body to the knuckle and folds down and forward to the table. Head as written. | One word of point 3: *long, curving neck* becomes *long, jointed neck, carried folded*. Reach, table height and the lean are kept. | A swan or crane if drawn thin; a desk-lamp arm; an elbow; a fourth leg. Kept thick, in hide, with skin creases at the joint. | Both takes broke the sauropod arc. Neither reads as an Earth animal in one word. Named risks seen: the knuckle can read as an elbow, and the neck as a fourth limb; the head at its end is still the wedge. |
+| **B** | **A short neck and a deep head, carried close under the arch.** She brings the head down by letting her feet out and lowering the whole sling (S01E00C08 already has her *with her feet let out and her head down*). | Point 3: the neck is short, not long; the head is *taller than long*, not rounded. Reaching the ground and a table is done by the legs. The lean becomes a lean of the whole body. | Hippo, manatee, seal (the section's own trap: a short neck on a heavy body). | No dinosaur. Take 2 reads as a blank deep head on a slung body; take 1 drew a pale front with an eye, close to a face (rung 2). The head so near the body also makes the sling read more as an animal hanging in a frame. |
+| **C** | **The written neck, with a broad flat head.** A level disc much wider than the neck, an eye at each far edge (the widest baseline a horizon-watcher can have), two slits on top, the feeding opening beneath, pressed flat to low growth or a seep. | Point 3: *smooth, rounded and blunt* becomes *broad and flat, wider than long*. Everything else kept. | A ray or flatfish; hammerhead; duck bill; cobra hood. | The outline is no land animal's and is the most distinctive of the four. The wide disc reads as a ray. A second round at about twice the neck's width fell straight back to a snake or duck-billed head, so only the wide form holds. Both rounds added a small dot at the rim that reads as a nostril. |
+| **D** | **No separate head.** The neck keeps its thickness and ends blunt; the eyes and slits sit on its last length. | Point 3: there is no widened head. The study asked for four slits to mark the end, where two are written; two would be kept. | Elephant trunk, worm, eel, lamprey (a row of slits is gills). | Take 2 held the blunt end and reads as a trunk or hose. Take 1 grew a head back with an eye, an eel's. The generator restores a head whenever an eye is asked for. |
+
+**Also tried, not an option:** A and D merged (a jointed neck with no
+separate head). Both takes put a head back, and one added a second joint.
+It is recorded so the next round does not repeat it.
+
+**Recommendation: A**, his to overrule. Basis: it is the only option whose
+two takes both lost the sauropod reading without gaining another animal; it
+changes one word of the written design; it gives the neck the same build as
+the legs, so the reach reads as part of this body; and it keeps what the
+frame turns on, a head leaned to the table the way a lamp is leaned to a
+page. Its remaining weakness is the wedge head at the end, which A does not
+address; if he wants the head changed as well, C's wide disc on A's neck is
+the merge to study next, and it has not been drawn. B is the most economical
+reading of the prose and the nearest to the hippo trap. D is the weakest:
+the generator would not hold it.
+
+**What a pick starts:** the chosen option replaces point 3 in place with a
+revision note quoting him; `ulessa.jpg`, `osune.jpg` and the S01E00C08
+terrace frame are brought to it under the *one people, one look* practice
+of 17 November; the prompt vocabulary and the standing negative gain its
+attractors by name. None of that is done here.
+
 ### Prompt vocabulary and standard negative
 
 The prompt of record is Ulessa's in `images.md` § 20, the generator's input
-for the filed frame; a new Mnemari prompt starts from it. **Rules learned:**
+for the filed frame; a new Mnemari prompt starts from it, with point 3's neck
+as ruled on 17 November 2026 in place of that prompt's *long, graceful,
+curving neck*. **Rules learned:**
 the working limbs hang curled beneath the body and touch nothing (a limb laid
-on a table returns a human hand); state *exactly three legs*; say the chairs
+on a table returns a human hand); state *exactly three legs*; the neck is a
+thick jointed arm of the same hide in two straight lengths with one heavy
+knuckle, folded down and forward, never one smooth arc (17 November 2026); say the chairs
 are empty and nobody is in frame; ask for natural full colour and normal
 exposure, never *muted*.
 
@@ -1084,7 +1586,7 @@ figure, humanoid, human face, human hands, fingers, spider, harvestman,
 insect, crab, octopus, jellyfish, tentacles, war machine, tripod robot,
 walking machine, metal, horse, giraffe, elephant, dinosaur, bird, frog, toad,
 hooves, a tail, horns, teeth, an open mouth, clothing, big round eyes, cute
-face, readable text, screens, lit ceiling panels, visible lamps, windows, 3D
+face, swan, crane, sauropod, a smooth curving neck, a desk lamp, a hinge, a fourth leg, readable text, screens, lit ceiling panels, visible lamps, windows, 3D
 render, CGI, cartoon, toy, concept art.*
 
 ### Where this goes
@@ -1297,8 +1799,9 @@ what the page did.
 
 1. **Scale.** *Among the largest bodies in Corps service* (derived). No
    height, length or mass is on any page; **not established**. In practice the
-   three filed frames show part of the body so close that its outline is never
-   seen, so no frame fixes a scale either.
+   three frames filed (two since Rhuven's was removed on 9 November 2026, § 34)
+   show part of the body so close that its outline is never seen, so no frame
+   fixes a scale either.
 2. **Plan.** *A broad, deep-chested quadruped mass, standing lower than its
    bulk suggests* (derived). Four legs by the page's word; no page describes
    them, and no filed frame shows one (**practice**, §§ 17 and 28: *any floor
@@ -1419,8 +1922,9 @@ Every one is recorded in `images.md` §§ 17, 28 and 34, where it cost a round.
 
 ### The prompts of record
 
-No new prompt is written here, and none is owed: all three Ovruhn pages carry
-a portrait. The prompts of record are § 17's for `vhen.jpg` (round 4,
+No new prompt is written here. Two of the three Ovruhn pages carry a
+portrait; Rhuven's was removed on 9 November 2026 at Dermot's word, and the
+page is bare (`images.md` § 34). The prompts of record are § 17's for `vhen.jpg` (round 4,
 variation 2), § 28's for `mhoren.jpg`, and § 34's impression round 2 for
 `rhuven.jpg`, each the generator's input for the filed frame, verbatim. A
 fourth Ovruhn prompt starts from one of them, under
@@ -2530,6 +3034,387 @@ grey, monochrome, desaturated; captions, overlays, date stamps, lettering;
 - **For the next release:** the Peoples and Bodies artefact gains a row for
   the Convened, read against this section; `scripts/extract-peoples.js` may
   need a rule for a people with no individual persons.
+
+---
+
+## Verdani — the body, as options (19 November 2026, Fable, at Dermot's *"Yes, sheet first"*) — RULED: A, the apron
+
+**Ruled 19 November 2026: A, the apron.** Dermot, verbatim *"A, the apron"*,
+to the three options below. The apron is now the Verdani body for prompts,
+portraits and study frames; B and C stay below as the record of what was
+weighed. Whether `src/lore/verdani.md` says anything of the supports, the
+edge or the tendrils is still his, and that page is unchanged.
+
+**Status when written: three options, one recommended, none chosen.** Dermot, 19 November
+2026, verbatim *"Yes, sheet first"*, to designing a Verdani body sheet before
+another attempt at the S01E00C08 picture of Isren attending to Ulessa. A
+people's designed body is his to decide (CLAUDE.md, *Never without Dermot*),
+so this section settles nothing. **No page, prompt of record, alt text or
+filed frame was changed when it was written.** The question is in
+`open-questions.md`.
+
+**Why now.** The Verdani had no body section here. The body lived in
+`src/lore/verdani.md` and in Isren Farrowkin's portrait prompt (`images.md`,
+*Missing portraits*), and the filed `isren-farrowkin.jpg` shows a dome on
+stub feet that reads close to a tortoise. On 19 November a round for
+S01E00C08 failed four takes of four at the image critic's first rung
+(anteater, tortoise, rhinoceros; `images.md` § 61): a low body on legs, told
+to lean toward someone, is drawn as a quadruped with a snout, because a
+Verdani has no front and the generator supplies one. Only the vanes carried
+facing.
+
+### What is written about the body (derived)
+
+- **Spread, on vanes.** *"A compact body with a small ratio of surface to
+  volume (a torso, four limbs, a head) presents almost nothing to the sky"*;
+  the body is *"organised the way a plant is organised: to be spread out"*;
+  the kinbeds ride on *"broad extensible vanes, held folded when the light is
+  poor or the work is close, and opened when there is sky worth taking"*
+  (`verdani.md`).
+- **Low, and held at many points.** *"Low-slung and multiply supported
+  rather than balanced on two points, because a broad opened frame in a gust
+  is a sail and needs anchoring"* (`verdani.md`). *"Isren was a low thing
+  when she was open"*, and Ulessa's head *"came down to her, and stopped at
+  her own height"* (S01E00C08).
+- **No front.** *"There is no single face. Sensory structures are
+  distributed along the leading margins where the vanes meet, which is why
+  Verdani read as attentive from every direction and why outsiders never
+  quite learn where to look when speaking to one"* (`verdani.md`). A
+  colleague *"addresses a vane's edge, or the air above the body, or the
+  tab"* (`elsha-rootkin.md`).
+- **It turns to the light without deciding to.** *"A Verdani orients
+  continuously … an unconscious, unbroken adjustment toward the light"*
+  (`verdani.md`). *"The vanes went out. It was not a decision"* (S01E00C08).
+- **Held up by turgor and fibre.** The taxonomy files the Verdani in the
+  frame **Turgorida**: *"Turgor and fibre, in the manner of a plant"*
+  (`cross-biosphere-taxonomy.md`). So there is no bone, and nothing on the
+  body is a jointed leg.
+- **It moves, slowly.** *"The same Verdani crossing a corridor"*; *"haste has
+  a real price"* (`verdani.md`). *"Isren took the terrace the moment the
+  session rose"* (S01E00C08).
+- **It speaks, sits at a table, and keeps a sheet in its own writing.**
+  *"She had brought her sheet out with her … and on it … was the head of her
+  own item in her own hand"*; *"Isren looked at the sheet once more"*; the
+  folded vanes *"made a small dry sound when the delegate held still"*
+  (S01E00C08). No page says how a Verdani holds a sheet, writes or speaks.
+- **A hide between the vane roots.** Elsha Rootkin's shell sits *"on the
+  hide of the low body between the roots of the vanes, and nothing on any
+  vane"* (`elsha-rootkin.md`; `civilian-dress.md`, Verdani).
+- **Colour is the strain's**, green, olive-brown, pale or reddish, and is
+  never a mark (`verdani.md`; *The uniform equivalent* above).
+
+### What is only a prompt's or the generator's (on no page)
+
+The round mound; its *"six or more short sturdy limbs spaced evenly around
+its rim"* (Isren's prompt of record); the plain unbroken rim; the creased
+grey hide *"like the skin of a very large animal"* (Elsha's round 4), which
+is the cue for an elephant or a rhinoceros; the fern or banana-leaf shape of
+the vanes; the beads along a vane's edge as the form of the senses. The
+vanes, the beads and the hide are the people's **filed look** across
+`isren-farrowkin.jpg`, `meril-duskkin.jpg`, `tavin-ledgekin.jpg`,
+`ruvel-swardkin.jpg` and `s01e00c08.jpg`, and every option below keeps them.
+What the options decide is what those frames hide or get wrong: the
+supports, the edge, and the working parts.
+
+### What the body is for (derived from the same lines; nothing new)
+
+- **A gust is what the page names as the danger**, to an opened body. A
+  thing that must not be lifted wants its edge on the ground or its hold
+  spread wide, and wants no daylight under it.
+- **Turgor holds a low thing up and a tall thing badly.** A body without
+  bone stands on pressure, so its supports are short, thick and many, or it
+  lies on itself.
+- **Close work happens at the vanes.** The vanes fold *"when … the work is
+  close"*, and the senses are on their margins. So a Verdani brings the work
+  to the vanes, or bends a vane to the work; it does not bend a head to it.
+
+### How a Verdani faces someone (proposed; common to all three options)
+
+The light gets every vane without a decision. **Attention is the decision
+that takes some of them away from it.** The vanes nearest the person or the
+work are drawn half closed and bent toward it, each at its own angle, their
+leading margins and the senses along them turned to it; the rest stay open
+to the light. It is the gesture of close work, aimed at a person. The body
+does not turn, lean, rise or point, because no part of the body is nearer
+the person than any other part. This is what take 2 of the 19 November
+round drew (`images.md` § 61), and it is what the critic's rung 6a asks for:
+several parts turned together toward one thing that is not food or light.
+It costs her light for as long as she attends, which a reader of the page
+will understand as a courtesy with a price.
+
+### Three options
+
+Each was run as a design study on Gemini (`gemini-3.1-flash-image`,
+`scripts/image-edit.js`, no reference image, 2K, 16:9): one Verdani alone on
+a kept terrace in low sun, the whole body in view, a doorway for scale, four
+vanes to the sun and two bent to a sheet. Two takes each, then a second
+round of four on A. Ten generations, none refused, none filed. Sheet:
+`negative-examples/verdani-body-options-2026-11-19.jpg`, the filed portrait
+first. Prompts: `image-prompts.md`, 19 November 2026.
+
+**A. The apron (recommended).**
+
+- **Support.** She rests on the whole of her own edge. The hide runs down
+  on every side to the ground and lies out on it in a loose pleated hem. The
+  page's many supports are short turgor pads under the body, which bear the
+  weight and creep it along, and are never seen. In a gust the hem spreads
+  and presses, and nothing gets under her. She stands a little higher folded
+  and moving, and settles lower and wider when she opens, which is the
+  chapter's *"a low thing when she was open"*.
+- **Edge.** The hem itself: soft, uneven, lying on the floor. No rim line,
+  no underside, no gap, no shadow beneath.
+- **Facing.** The divided vanes, as above, and nothing else.
+- **Sheet and writing.** Two or three slender pale tendrils rise from the
+  hide among the vane roots, each no thicker than a thumb, ending in a plain
+  blunt tip. They hold a sheet up at the height of the folded vanes, where
+  the senses are, and one holds what she writes with. At rest they lie
+  coiled between the roots.
+- **Rests on:** *low-slung and multiply supported*; *a sail and needs
+  anchoring*; *Turgorida*; *folded when … the work is close*; *in her own
+  hand*.
+- **Changes on a page:** nothing. The supports stay many; they stop being
+  seen. The tendrils are new and are on no page.
+- **Never drawn as:** a tortoise or a footstool (a dome over a gap with
+  feet); a potato, a boulder or a sack with a plant in it (a round mound,
+  vanes bunched at the top); a slug, a sea slug or a seal (a long body, a
+  taper, a wet shine); a slab of clay or a puddle (too flat); a heap of
+  cloth or a tent (a hem with no body in it); an octopus or a vine (tendrils
+  longer than a forearm, or more than three).
+- **Filed frames.** `isren-farrowkin.jpg` would be re-made: it shows a rim
+  and stub feet. Meril's, Tavin's, Ruvel's and the chapter frame hold, since
+  each shows hide and vanes and no edge.
+
+**B. The stays.**
+
+- **Support.** The low body lies at the middle of eight to ten long stays
+  of its own hide, which run outward along the ground in every direction and
+  end in flat pads, like the guy lines of a tent. She walks by moving them
+  in turn, most always down.
+- **Edge.** None of its own: the body runs out into the stays.
+- **Facing.** The divided vanes; and the stays on that side may lie nearer.
+- **Sheet and writing.** The two stays nearest the work lift and hold it.
+- **Rests on:** *multiply supported*; *a sail and needs anchoring*, read as
+  literally as it can be.
+- **Changes on a page:** nothing in words. It adds long limbs that no page
+  mentions and every filed frame lacks.
+- **Never drawn as:** an octopus, a squid, a starfish, a spider or a crab; a
+  tree stump with roots.
+- **Filed frames.** `isren-farrowkin.jpg` would be re-made. The other four
+  hold only while the frame stays close.
+
+**C. The pillars (the filed body, written down).**
+
+- **Support.** The mound of Isren's prompt of record: eight short thick
+  columns of hide round the rim, each ending in a flat pad, no joint, toe or
+  claw.
+- **Edge.** A plain rim with a gap under it.
+- **Facing.** The divided vanes alone. Any lean of the body is forbidden.
+- **Sheet and writing.** The sheet lies on the floor. A writing part would
+  still be owed; a pillar that lifts is a foreleg.
+- **Rests on:** *multiply supported*, and the filed portrait.
+- **Changes on a page:** nothing.
+- **Never drawn as:** a tortoise, a hippopotamus, a rhinoceros, an anteater
+  or a tapir; a footstool or a low table.
+- **Filed frames.** None is re-made. `isren-farrowkin.jpg` keeps its
+  tortoise reading.
+
+### What the studies showed (the image critic's ladder, stopped at the first failure)
+
+| Take | Verdict |
+| --- | --- |
+| A, take 1 | No Earth animal. A soft knee-high mass with a crimped hem; at a thumbnail a tied sack or a bulb. Two tendrils hold the sheet up and two dark folded vanes bend to it: it reads as someone reading (rung 6a met). Fails rung 3, a render's smoothness. The tendril tips came back as hooks through the sheet. |
+| A, take 2 | No Earth animal. The mound is rounder and the vanes bunch at its top, so it leans toward a boulder with a plant on it (rung 1, as a thing). The sheet rests against the body. |
+| B, take 1 | Rung 1: an octopus or a starfish at a thumbnail. More than ten thin tapering arms. |
+| B, take 2 | Rung 1: the same. The lifted stays holding the sheet do read as work. |
+| C, take 1 | Rung 1: an upholstered footstool on turned legs, a made thing. |
+| C, take 2 | Rung 1: a tortoise's dome on stub feet, the filed portrait's reading. |
+| A round 2, flat mat, takes 1 and 2 | No Earth animal. The body, made shin-high and lobed, stopped being a body: a slab of poured clay with a plant and two stalks on it (rungs 1 and 3, as a thing). The reading gesture is clear in both. |
+| A round 2, knee-height camera from the side, takes 1 and 2 | No Earth animal, no snout, no leg and no front, in the camera position that drew a quadruped four times that morning. The body is again a slab. Take 2 has the plainest gesture on the sheet: two vanes arched over to the sheet in two tendrils. |
+
+**What the two rounds taught, whichever is picked.** (1) The animal is in
+the legs and the gap. With no support in view and the edge on the floor,
+six takes of six drew no Earth animal, two of them from the side at knee
+height. (2) Height is the remaining dial for A: knee-high and pleated reads
+as a living mass and risks the sack; shin-high reads as the floor. The body
+wants the first round's height, an uneven outline, and the vanes rooted
+apart across it. (3) A sheet held up with vanes bent to it reads as a mind
+at work in every A take, with no face anywhere. (4) Every frame is smooth
+and lit like a render. That is rendering, not design, and a filed frame
+would be made as the people's passed frames were. (5) Thin tendrils held a
+sheet without growing fingers; the tips want *lying against the edge*, not
+*curled round it*.
+
+### Recommendation: A, his to overrule
+
+The basis. It is the only option whose studies drew no Earth animal, and it
+held from the side at knee height, which is the view the Isren picture
+needs. Its support follows from the two things the page gives the body to
+contend with, a gust and a frame of turgor, where B and C follow from one.
+It changes no written line. And it leaves four of the five filed Verdani
+frames standing.
+
+What it costs. It does not yet pass the first rung cleanly: the residue is
+a sack or a slab, a thing and not an animal, and the next study would hold
+the height at the knee and break the outline. It adds tendrils no page
+mentions, though the chapter's sheet needs some writing part on any option.
+And Isren's portrait is re-made.
+
+B gives the most literal anchoring and an honest working limb, and is an
+octopus in both takes. C is the least change and is the body that failed
+six takes of six on 19 November; it is offered because it is what is filed.
+
+**If he would rather keep the page silent on a writing part**, A stands
+without the tendrils: the sheet then lies on the floor or the table, and
+the vanes bend to it there.
+
+### What a pick starts
+
+*Started 19 November 2026 on the ruling of A: the study round, the re-made
+`isren-farrowkin.jpg` and the S01E00C08 round, in that order (§ 61).*
+
+The chosen body is written into this section in place, with a revision note
+quoting him. One more study round runs on it. Then `isren-farrowkin.jpg` is
+re-made under A or B, with its alt text, and the Verdani prompts in
+`images.md` gain the option's attractors by name. The S01E00C08 round
+waits on the pick. Whether `verdani.md` gains a sentence on the supports,
+the edge or the tendrils is a separate question of published canon and is
+his. None of that is done here.
+
+### The study round on A, and what it started (19 November 2026, Fable, desktop)
+
+**Done the same day as the ruling:** one study round on A, the re-made `isren-farrowkin.jpg`, the apron's attractors named in `images.md` (Conventions, *Every Verdani frame is the apron's, and names its attractors*), and the S01E00C08 frame re-made and filed (`images.md` § 61, *The apron round*). `verdani.md` is unchanged. Its question was settled by Fable 2026-11-23 as *unchanged*, his to overrule (`open-questions.md`, *The body of the Verdani*).
+
+**The study** (four takes, Gemini, no reference, 2K, 16:9; prompts in `image-prompts.md`, *2026-11-19 — The apron*; sheet `negative-examples/verdani-apron-study-2026-11-19.jpg`). Against the first studies it changed three things: the outline (knee-high at its highest, *three or four broad shallow swells of different heights with slack hollows between*, three times as wide as tall), the vane roots (*set far apart, each on a different swell, never in a bunch*), and the tendril tips (*the last hand's length lies straight and flat along an edge of the sheet*). The hide was asked for as a photographed one: crossing creases, pores, scars, flaking, a nap that catches the sun.
+
+| Take | Verdict |
+| --- | --- |
+| 1, eye height, whole body | No Earth animal, and no sack: an uneven lumped mass with a crimped hem of its own skin and the vanes rooted apart. It reads as something large under a hide. The tendrils are long pale rods laid along the top of the sheet, with no hook. Rung 3, still lit like a render. |
+| 2, eye height, whole body | Rung 1: an animal asleep under a blanket. The hem is drawn as cloth, the vanes stand in one row along a ridge, and the tendrils leave one end like a snail's stalks. |
+| 3, knee height, cut by the left edge | Rung 1: a walrus or a hippopotamus lying down. The body fills the frame's height, its one visible end rounds into a wrinkled muzzle, and a tendril leaves it like a tusk. The hide is the most photographic of the four. |
+| 4, knee height, cut by the left edge | No Earth animal. A low lobed mass with its hem on the floor, the vanes in two groups rooted apart, two tendrils holding the sheet with their tips lying against it. Scars, flaking and nap. The nearest of the four to the design, and still a hide thrown over something (rung 1, as a thing). |
+
+**What it settled.** (1) *Lying flat along the edge* ended the hooks in the study, none in four takes; in the portrait rounds a hook came back only in two takes of the frame from above. (2) The swells end the sack and the bulb, and the roots set apart end the boulder with a plant on it. (3) **The whole body does not pass at any height yet.** Flat, it is poured clay; knee-high and smooth, a sack; knee-high and lumped, something under a blanket; knee-high with a mammal's hide and one end in view, a walrus. The portrait rounds confirmed it: of the takes that showed an edge of her body, none passed (a seal, two hippopotamuses, a cushion, a rug, a blanket, a sea slug). The hem is the trigger for cloth, and a visible end is the trigger for a muzzle. (4) So a filed Verdani frame is **the close band**, as the people's passed frames already were: the top of the body along the bottom of the frame, running out of three edges, and the apron shown by what is absent (no rim, no gap, no foot) and by the tendrils. (5) The tendrils must be named as her own creased skin, each from its own collar, or they are rods, wires or hoses.
+
+**Added to A's *Never drawn as*, from these rounds:** a walrus, a hippopotamus, a seal or a manatee lying down (knee-high, one end in view); an animal under a blanket, or a cushion, a beanbag or a rug (the hem as cloth); a sea slug (a tapering end with a frilled skirt and the tendrils as stalks); rods, wires, hoses or eye stalks for tendrils; fingertips for their tips.
+
+**Left open by the pictures, his if he wants it:** a frame that shows the hem. It would want a route other than a text prompt, most likely a Blender blockout of the apron made photographic by an edit, as Vaurel's body was (`image-critic`, a prompt that fails twice for one cause is geometry). Nothing filed needs it.
+
+---
+
+## Solstavi — a body from the tilt (28 November 2026, Dermot's *"Flank fans is fine"*; the name his, *"Solstavi"*)
+
+**Why.** Dermot asked for *"a people kind that changes colour or shape slightly or suddenly as needed"*, then narrowed it: *"Not shapeshifters, just maybe a change in eye color or more pronounced features"*, *"Dopelgangers would be ruled out"*, and *"New people"*. The world was written first (`src/lore/planets/solsta.md`, merged in #2188; the name his, *"Keep Solsta"*), and the body follows from it. The record is in `intake-2026-11-28-solsta.md`. Three plans were studied in two rounds on one sheet. He chose the third, giving his reasons: *"Options A and B looks too comical to me. Option C looked more plausible"*, and *"The resemble to an earth animal was not close enough to disqualify Option C"*. Drafted on Opus. Every point is marked **his**, **derived** (follows from a page cited, or from physics applied to one) or **proposed** (a choice that fits, his to overrule). A people's designed body is on the never-without-Dermot list, so every proposed point waits on his read. The name is his, chosen from his own three (*Wendon*, *Knevvari*, *Solstavi*): *"Solstavi"*. It says where they are from, as the record's names should.
+
+### What the rulings and pages force (derived)
+
+- **Not on the human frame.** The Krenyi are the only other people on it (*A singular exception stays singular*).
+- **Not the Cerebraun's channel.** Their skin is a fast, chosen display (`cerebraun.md`). This people's change is slow where it is honest (the eye) and chosen only as emphasis (the fans).
+- **No mimicry, no change of shape.** His exclusion of shapeshifters and doppelgängers, with the trope default. Nothing in the body copies another being, hides it, or alters its outline beyond the fans standing and settling.
+- **A large body at high latitude** (`solsta.md`, *What Kills a Large Animal*). Heat in the summer that does not set and dark in the winter that does not rise. Both traits answer that one tilt.
+- **Eyes another can read.** The eye's colour must be visible to another of the people at speaking distance, so the eyes sit where they can be seen, not hidden under a fold.
+
+### The body (his where marked; proposed unless marked)
+
+- **Plan: long, broad and low, with a fan on each flank** (his). The back is level and about chest height to a human. The body is perhaps three metres long (proposed), heavy, and with soft, thick, matte hide in warm buff and dun.
+- **Six thick, short legs in three pairs, each ending in a broad rounded pad** (his: *"Six legs"*, 28 November 2026; the reason derived). The lit season thaws the high-latitude ground to a soft, waterlogged surface over frozen subsoil, and six broad pads spread a heavy body's weight over it. Both study frames drew four legs, so a portrait prompt must name exactly six, in three pairs, and every frame must be counted.
+- **The fans** (his, as the plan). Along each flank, from shoulder to hip, there is one great fan of thin crest skin, ribbed and scalloped at the edge, translucent at the rim, with fine dark vessels visible through it.
+  - **Heat:** in the heat the fans fill with blood, stand wide and upward, and flush deep rose red. Spread, the two together are far wider than the body.
+  - **Cold** (proposed): in the cold they fold flat and pleated along the flanks, a layer over the body.
+  - **Like a breath:** the filling runs by itself, and can be taken in hand the way a breath can be held (`solsta.md`).
+  - **Emphasis:** raised on purpose, the fans widen the outline for some minutes and then settle. That is the record's *"more pronounced features"*.
+- **A head** (his: *"Keep the head"*, 28 November 2026; its shape proposed, from the study frames). The study prompt asked for a blank front, and both frames drew a short, broad, blunt head instead, carried low with no neck, with a small mouth beneath. He kept it. The head has no trunk, tusks, ears or horns.
+- **Eyes** (derived from `solsta.md`; their place proposed). There are two eyes, small, dark, deep-set and calm, one on each side of the head, set wide apart so that both are never seen together from the front. Behind the retina a reflecting layer turns gold in the lit season and deep blue in the unlit one, over some weeks. The colour shows at the pupil as a sheen. It cannot be willed, and under a ship's steady light it settles between the two.
+- **Two grasping limbs** (proposed). They are smooth, tapering and muscular, rooted on opposite sides beneath the head, and curl outward and apart. Both rounds drew them as an elephant's trunk when they hung together from the middle of the face, so a prompt must keep their roots apart. They are the working limbs, for handling things.
+
+### What failed on the way (two study rounds, 28 November 2026)
+
+These were scratch studies, never filed: two images per plan on the house pipeline's image model at 2K, with no reference images, all in one place and light (high-latitude summer ground under thin overcast).
+
+- **Round 1:** all six frames came back as elephants, A and C with a sail-back. The cause was the prompt: the grasping limbs were written as *"like elephant trunks"*, an Earth animal in the positive text, and the paired eyes above them completed the face. Plan A also drew four legs where it asked for five, and C four where it asked for six.
+- **Round 2:** the limbs were described by structure only, with roots on opposite sides, and the eyes moved to the flanks. A and B lost the face. A's ruff still read as a sail and B's limb still hinted at a trunk. C kept a head with a face, and both frames drew four legs. He judged A and B *"too comical"* and C *"more plausible"*.
+
+### Traps closed
+
+- **Never name an Earth animal in the positive text**, however apt the likeness. *"Like elephant trunks"* drew elephants in every frame.
+- **A fan that stands on the back reads as a sail-back** (dimetrodon). C's fans are rooted along the flanks and spread outward and upward, so keep them there.
+- **Leg counts drift down to four.** Name the count exactly, and check it in every frame.
+
+### Prompt vocabulary and standard negative (proposed, for the portrait that follows)
+
+The round 2 text for plan C is kept in the study script (`study.js`, in the session scratchpad) and is not a prompt of record. The words that held were: *long, broad and low*, *a single great fan of thin crest skin along each flank, spread wide and upward like an opened pleated sheet*, *translucent at the edges, flushed deep rose red with fine dark vessels*, *smooth tapering muscular grasping limbs rooted on opposite sides, curling outward and apart, touching nothing*, *small, dark, deep-set, calm eyes with a faint gold sheen at the pupil*. The standard negative names: dragon, dinosaur, stegosaurus, dimetrodon, iguana, frilled lizard, chameleon, elephant, mammoth, tapir, hippo, rhino, horse, insect, caterpillar, crab, manta ray, bat; no wings, no ears, no big round eyes, no human hand or face, no fingers, no tail, no horns, no scales, no feathers, no shell; no lettering.
+
+### Where this goes
+
+A lore page for the Solstavi, with its portrait. The portrait gets a prompt of record in `images.md` and must also show a mind: attention or work, per the image critic's rung 6a. The leg count (six), the head (kept) and the name are his, and nothing in the body is open.
+
+### Plans A and B: smaller animals of Solsta (his)
+
+His words: *"Images A and B would be other smaller creatures in the same biosphere if relevant"*. So the two plans not chosen stay in the record as animals of Solsta, not people, smaller than the Solstavi and on the same answer to the tilt: crests that fill to shed heat in the summer that does not set.
+- **The crown ruff (A):** a low rounded mound on short legs, with a radiating ruff of crests on its crown.
+- **The ribbed column (B):** an upright barrel on one broad foot, with flushed crests running down it like ribs.
+
+**Kinship** (his: *"They might even have a distant common ancestor or other biological heritage in common"*). They are one biosphere's lineages, so a shared ancestor is possible, and the record leaves it as a possibility, not a fact. The obvious shared inheritance is the blood-filled crest itself, found in three body plans as one old answer to the tilt (proposed). The eye's seasonal layer may be shared too (proposed). Cross-Biosphere Taxonomy's frames say how a body is held up, not kinship, so any such kinship is a lineage within Solsta and nothing more.
+
+They are for use where a scene, a world page or a picture of Solsta needs other life. Nothing requires them. If either is pictured, the round 2 study text applies, with no Earth animal in the positive text, and the frame shows an animal, not a person.
+
+---
+
+## The people of Caldra (working heading; no name yet) — a body from the vent (2 December 2026, Opus, at Dermot's ruling of 27 October 2026: *"Yes C is the best of those three"*)
+
+**Why.** A people for Caldra, the ice-shelled vent moon (`src/lore/planets/caldra.md`, merged in #1552). The world was written first and the body follows from it. Three plans were studied on one sheet on 27 October 2026 (`F:\CLAUDE\_caldra-studies.jpg`), and Dermot chose the third, plan C, *the cage over the vent*, in his words: *"Yes C is the best of those three"*. That session's transcript is gone; the ruling survives in a line of `F:\CLAUDE\TODO.md`, and the round history below is read back from the three study sheets. Drafted on Opus. Every point is marked **his** (his ruling), **derived** (follows from the planet page, or from physics applied to it) or **chosen, his to amend** (a choice that fits, made here). A people's designed body is on the never-without-Dermot list, so every chosen point waited on his read. **Read 3 December 2026: every chosen point kept as drafted** (his *"Keep as drafted"*), so the whole body below is now his; the open items under point 12 and the name stay open. **The people has no name.** The heading is descriptive; nothing here proposes one, and any name that appears in a study file or prompt is not his.
+
+### What the rulings and pages force (derived)
+
+- **Not on the human frame**, and not an Earth vent animal. The Krenyi are the only other people on the human frame (*A singular exception stays singular*); the alien dilemma's first failure is the familiar, and on a vent floor the familiar is the tube worm, the vent crab and the deep-sea fish.
+- **No eyes.** *"Nothing that lives there has eyes"* (`caldra.md`). The ocean has never been lit, so nothing in the body is for light: no eye, no eyespot, no colour made for being seen.
+- **No colour of its own.** *"What a camera records is the colour of the minerals it has drawn out of the water, black and rust and white"* (`caldra.md`). The body's surfaces are mineral black, iron rust and silica white, and a picture never gives it a hue the floor does not have.
+- **No gas space anywhere.** About 1,700 atm at the floor (`caldra.md`, checked in the 28 October critic read). No bladder, float, lung or hollow; every part is solid or water-filled tissue.
+- **It lives in the metre.** All life on Caldra is in the metre of water round a vent, between scalding and near-freezing (`caldra.md`, *Heat From Below*). So the body sits astride a vent and spans that gradient.
+- **It must move with its warmth.** A vent wanders a few metres a year; *"a body that cannot move with its warmth dies"* (`caldra.md`).
+- **What kills is the floor, not a hunter.** A vent going cold, a vent shifting or opening, a chimney falling (`caldra.md`, *What Kills on Caldra*). Nothing hunts anything large enough to see, so the body carries no armour against teeth and no speed for flight.
+- **Chemistry goes one way; sound goes everywhere.** *"Sound carries far in that water, and the quakes carry further. Chemistry carries only one way"* (`caldra.md`). Anything the body releases reaches only those downstream.
+
+### The body (his: ruled where marked, the rest chosen and kept as drafted at his *"Keep as drafted"*, 3 December 2026)
+
+1. **Plan: a cage of grown limbs over the vent (his, plan C).** The body stands astride a vent mouth on a ring of limbs rooted in the floor round it, arching up and over the rising water, so that the hot water passes up through the body and out. *Derived:* this puts the body across the whole metre between scald and cold, which is where Caldra's chemistry is.
+2. **Grown, never made (chosen, kept 3 December 2026; the reason derived).** The limbs are of unequal thickness and unequal number, never evenly spaced. The body lays mineral into its own limbs from the vent water, as the chimneys do, so the old limbs are thick, crusted black and rust, and partly fused at their roots into the chimney's own precipitate. **Young growth is a pale tip on an old limb (his, 2 December 2026, *"Yes, run both"*, approving the change after round 4):** every limb is thick, crusted and unbranched; new growth shows only as a paler, smoother tip on an old limb, never as a separate thin stem, and no limb forks. *This is the point the three study rounds missed, and the render strategy turns on it (below).*
+3. **Lopsided with the current (derived from *The Water That Runs One Way*; the form chosen).** The vent's plume leans downstream, and minerals drop where the warm water cools, so the body is built up heavily on its downstream side: the thickest, most crusted limbs are there, leaning into the current like a windbreak, and the upstream side is open and light.
+4. **It walks by growing (derived; the form chosen).** The body follows a wandering vent by lengthening the limbs on the side the warmth moves toward, their pale growing tips reaching on, and letting the old limbs on the far side die back, at about the vent's pace of a few metres a year. A body at any moment therefore shows pale growing tips on one side and dead or dying stumps on the other.
+5. **Breaks and regrows (derived from the quakes and the falling chimneys; the form chosen).** Limbs snap in quakes and under falling chimney fragments; a snapped limb is not mended but regrown from beside the break, so old bodies carry stumps with newer limbs rising next to them. Limbs are stiff with mineral near the root and flexible towards the top, the better to ride a quake.
+6. **No top ring, no crown (chosen, kept 3 December 2026; the reason is the study history).** The limbs do not meet in a ring. Some arch over and fuse into one another partway; some stop short; the top is an irregular open tangle where the plume comes through. A ring at the top is what made round 2 a lampshade and round 3 a birdcage.
+7. **Size (chosen, kept 3 December 2026).** About two to three metres tall and as wide, the old downstream limbs as thick as a person's thigh at the root, the upstream ones thinner but never stem-thin (his, 2 December 2026, above). At a seventh of standard gravity and in water, so slender an arch carries itself (derived: low gravity and buoyant support; the limit is the quakes, not the weight).
+8. **How it feeds (derived).** The vent water carries dissolved hydrogen and sulphide to be burned against the moon's oxidants (`caldra.md`, *The Pressure and the Floor*). The body takes them through the limb surfaces as the water rises past; it has no mouth and eats nothing that moves.
+9. **How it senses (derived for sound and taste; the organs chosen).** No eyes. It hears and feels pressure through the whole frame and the rock it stands on, which is how it would know a quake coming and a chimney leaning. It tastes the water, and since chemistry comes only from upstream, it tastes what the vents above it are doing. *Chosen:* the sense organs are clusters of fine pale filaments on the limbs, which can turn and lean together.
+10. **The sign of a mind (chosen, kept 3 December 2026; required by his 10 November ruling, *"Not all peoples have a face but they should look sapient and sentient in some way"*).** Attention and deliberate work on the floor's own danger: the filament clusters on several limbs turned together, at slightly different angles, toward one thing that is neither food nor light (a cracked chimney leaning over the vent), and one thick limb laid against that chimney as a brace. A plant does not prop a chimney; a body that does is minding what kills.
+11. **Speech (chosen, kept 3 December 2026; the medium derived).** Sound carries far and both ways, so they speak by sound, knocked or rung through the limbs and the rock. Chemistry carries only downstream, so a scent can be a message only to those below, never a reply.
+12. **Not established:** reproduction, young, how one body tells another apart, lifespan, numbers, whether bodies share a vent, and the people's name.
+
+### What failed on the way (three study rounds, 27 October 2026; a fourth, 2 December 2026)
+
+Scratch only, never filed. Sheets at `F:\CLAUDE\_caldra-studies.jpg`, `_caldra-studies-c.jpg` and `_caldra-studies-c3.jpg`; the prompts of those rounds are not on record.
+
+- **Round 1 (plans A, B, C).** A, a mottled white dome on many short limbs, read as a pot or puffball on feet. B, a long body laid along the floor, read as a sea cucumber or slug. C, pale limbs branching down from a point above the vent into the floor, read as **tree roots** turned over, with a hairy fringe. Dermot chose C.
+- **Round 2 (C, the roots reading fixed).** Limbs made separate and webbed, meeting at the top. The roots went, but the frame read as **made**: evenly spaced identical struts, a neat padded **ring at the top**, sheets of membrane like fabric: **a lampshade**.
+- **Round 3 (C, "irregular, leaning, lopsided" added to the same prompt; not reported to him).** The whole leaned, and nothing else changed: the struts stayed white, even and evenly spaced, the ring stayed a clean torus, the webbing stayed fabric. **A birdcage.** Adding an adjective to a prompt whose nouns describe a made object does not unmake it.
+- **In every frame of all three rounds:** a present-day ROV manipulator arm with a sampling tube, and a floodlight array in the corner. Both are wrong for the period (`twenty-ninth-century-look`) and both pull the frame toward a 21st-century documentary.
+- **Round 4 (2 December 2026, Opus; one take and two rounds, eight frames):** the nouns changed instead of the adjectives (grown, unequal, crusted limbs; no cage words; no top ring; no membrane; the camera's own light; no ROV). Every frame lost the made-object reading and the ROV arm. None passed the critic: anemone tufts on branches, then limb tips as snake heads, then **bleached dead branches and tree roots on a rock**, the round 1 roots reading come back from below. Detail under `images.md` § 119.
+- **Round 5 (2 December 2026, Opus, at Dermot's *"Yes, run both"*):** no thin young limbs; every limb thick, crusted and unbranched, young growth a pale tip on an old limb. The trees went; nothing passed: thick round-tipped limbs from one place read as **fingers, a hand or a tube-worm cluster**, and a spotlight crept into one frame. Recorded under `images.md` § 119.
+
+### Traps closed
+
+- **The lampshade and the birdcage.** Never use *cage*, *strut*, *ring*, *frame* or *web* in the positive text: they are words for made things. Describe the growth: unequal limbs, mineral crust, fusion with the chimney, stumps and regrowth, lopsided with the current, no top ring. Negate *birdcage, lampshade, basket, lantern, crinoline, chandelier, sculpture, scaffolding* by name.
+- **The roots.** Limbs that branch downward from one point read as an upturned tree. They rise from the floor and arch over; they do not branch from a top.
+- **The ROV.** Name no vehicle, probe or lamp. The light is the survey camera's own, small and close, falling off to black within a few metres; negate robot arm, manipulator, sampling tube, floodlights and lamps in frame.
+- **The fabric.** No membrane between the limbs.
+- **The Earth vent fauna.** Tube worms, vent crabs, squat lobsters, sponges, coral, sea fans, crinoids, jellyfish and octopus are each a one-word reading; negate them by name.
+
+### Prompt vocabulary and standard negative
+
+The prompt of record for any portrait is the `images.md` entry (§ 119, a portrait-candidate round, not filed). **Standard negative:** *birdcage, cage, lampshade, basket, lantern, crinoline, chandelier, sculpture, statue, architecture, scaffolding, a ring or hoop at the top, evenly spaced identical bars, fabric or membrane webbing, tree roots, mangrove, a tree, tube worms, vent crabs, squat lobsters, coral, sponge, sea fan, crinoid, sea lily, jellyfish, octopus, squid, spider, or any other Earth animal or plant; eyes, a face, a mouth; ROV, submersible, robot arm, manipulator, sampling tube, floodlights, lamps or light beams in frame; divers, people; lettering, captions, overlays, date stamps; 3D render, CGI, concept art, clay, plastic, toy, figurine.*
+
+### Where this goes
+
+The body is settled (3 December 2026). A Caldra header is filed from round 5 as an artist's impression (`images.md` § 119, 2 December 2026), with its flaw stated there. A people page for Caldra's people waits on a name, which is his, and on the open items under point 12. The study sheets themselves stay scratch, never filed.
 
 ---
 

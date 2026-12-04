@@ -4,6 +4,9 @@ title: "A Name You Have to Argue With"
 date: "2026-07-29"
 description: "Two renames in one sitting — Dynarch to Mediarch, and Starwarden First Officer to Archwarden — and the tell they had in common: both entries carried a paragraph explaining what the name didn't mean."
 tags: [worldbuilding, editorial, naming, terminology, cosmology, ranks]
+image: "a-name-you-have-to-argue-with.jpg"
+image_alt: "Two marabou storks standing close together on grass, one behind the other, their heavy pale bills crossing as the rear bird looks right and the front one faces the camera, bare grey heads and pink-flushed necks above black wings and white breasts"
+image_caption: "Cross Bills, Nairobi National Park, Kenya, 2025"
 ---
 
 I renamed two things this week that had nothing to do with each other. One is a tier of the Cosmic Cascade several strata above anything with a body. The other is a rung on the Star Rangers' rank ladder. They came from opposite ends of the setting, I made the calls a day apart, and they turned out to be the same mistake twice.
@@ -34,7 +37,7 @@ I assumed I was doing one job twice. I wasn't, and the difference is worth writi
 
 *Starwarden First Officer → Archwarden* is **an institution renaming its own rank**, which is a completely different act. The Corps restyled it in 2833 UCSD. That means both names are correct — each for its period — and a record from 2831 that says *Starwarden First Officer* is not an error to be fixed. It's a document with a date.
 
-Which decided something I'd otherwise have blundered into: [the Dock Seven chapter](/star-rangers/seasons/s05/e02/s05e02c03/) stays exactly as published. Shepherd convenes her Field Triumvirate in 2831 and the officer who goes out on the last shuttle is her Starwarden First Officer, because in 2831 that is what he was. I dated the restyling after every chapter I've published on purpose, so the rename cost me no prose. This site has done that once before, with the Solar System Concordant becoming [the Solar System Concord](/star-rangers/lore/solar-system-concord/) in 2790 — the 2723 charter preamble still carries the founding name and is quoted as written.
+Which decided something I'd otherwise have blundered into: [the Dock Seven chapter](/star-rangers/seasons/s05/e06/s05e06c03/) stays exactly as published. Shepherd convenes her Field Triumvirate in 2831 and the officer who goes out on the last shuttle is her Starwarden First Officer, because in 2831 that is what he was. I dated the restyling after every chapter I've published on purpose, so the rename cost me no prose. This site has done that once before, with the Solar System Concordant becoming [the Solar System Concord](/star-rangers/lore/solar-system-concord/) in 2790 — the 2723 charter preamble still carries the founding name and is quoted as written.
 
 Both migration rows went into the [canonical glossary](/star-rangers/lore/glossary/canonical-glossary-and-migration-guide/), and they now sit next to each other saying opposite things about the past, which is correct. One row has a dating rule. The other can't have one.
 

@@ -6,6 +6,8 @@ sort_order: -460
 era: "2543-2799"
 summary: "Survey Corps analysts begin classifying the readings that will not recalibrate away at boundary posts as Etheric interference, filed beside instrument drift. A symptom is named; the coupling that produces it is not."
 tags: [survey-corps, etheric, boundary, instrument-drift, overfold, cosmology, history]
+image: "glossary/etheric.jpg"
+image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Etheric in pale serif capitals, with the line “Layer 3 of the Five Layers of Reality”"
 ---
 
 <article class="lore-entry">
@@ -17,7 +19,7 @@ tags: [survey-corps, etheric, boundary, instrument-drift, overfold, cosmology, h
     </ol>
   </nav>
   <h1 class="lore-entry__title">Boundary Readings Classified as Etheric Interference</h1>
-  <p><span class="character-badge">~2780 UCSD</span></p>
+  <p><span class="character-badge">~2780 UCSD</span></p>{% include "timeline-image.njk" %}
 </header>
 <div class="lore-entry__body">
 

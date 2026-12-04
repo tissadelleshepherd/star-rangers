@@ -6,11 +6,14 @@ irish_gloss: "the initials kept as the record writes them; their expansion is no
 id: tafs
 category: "Technology"
 short: "A filtering system of the 29th century UCSD, known in the record only by its initials, which removes degraded material before it can accumulate and stands behind the era's passive, system-level medicine; a guild may hold the permission to modify its thresholds."
+plain: "TAFS is a filtering system of the 29th century UCSD, known in the record only by its initials; what they stand for is not on record. It removes degraded material before it can build up, and it is credited with the era's medicine, which works by passive, system-level filtering rather than intervention. It works to thresholds, which a guild may hold the authority to change. What it filters for, how, and who set the first thresholds, the record has not established."
 related:
   - "Reclaimers"
   - "Ashwardens"
   - "Civilisation Comparison: 13th, 21st, and 29th Centuries"
 tags: [tafs, technology, infrastructure, matter, medicine, guild, reclaimers, ashwardens]
+image: "glossary/tafs.jpg"
+image_alt: "Designed emblem card on a dark green-black ground: the category Technology in spaced capitals at the top, three concentric rings in a soft glow at the centre, and below a short rule the title TAFS in pale serif capitals, with the line “Known in the record only by its initials”"
 ---
 
 **TAFS** is one of the hidden systems the [Civilisation Comparison](/star-rangers/lore/civilisation-comparison/) names for the 29th century [UCSD](/star-rangers/glossary/ucsd/), and the record uses only the initials. No page in it spells them out, and the Archive does not guess at what they stand for.

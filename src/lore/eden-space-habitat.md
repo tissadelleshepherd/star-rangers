@@ -6,6 +6,8 @@ category: "Locations"
 tags: [eden, space-habitat, fold-route, msc, history, formation, boundary]
 description: "Eden Space Habitat: built in the wrong place for the right reasons, and accidentally positioned near one of the Solar System's first confirmed natural higher-dimensional fold routes."
 plain: "Eden is a space station far out past the Moon, about one and a half million kilometres from Earth, built in 2671 as an ordinary research habitat. By accident, it was placed right next to a natural fold route — a hidden shortcut through higher dimensions that leads out of the Solar System. Eden's own scientists proved the route was real, and in 2712 the first ship ever to leave the Solar System, the Constant Margin, launched from here without permission. The slow official response to all of this is a large part of why the Star Rangers were founded. The route is now mapped and monitored, and is called the Eden Passage."
+known: common
+era: historical
 galaxy: "Milky Way"
 system: "Sol System"
 locationType: "Habitat"
@@ -15,7 +17,7 @@ image_alt: "Designed cover for Eden Space Habitat: a blue orbital ring/station e
 
 Eden was built to be forgettable: a civilian habitat set where supply lines were steady and traffic was thin. Then its instruments began to disagree with the sky.
 
-Eden Space Habitat was commissioned in 2671 UCSD as a civilian deep-range research and habitation platform, meant for long-duration study of the outer boundary between the Solar System's primary [Concordant](/star-rangers/glossary/concordant/) and the adjacent boundary zone. It holds station in the Earth–Sun L2 region, about 1.5 million kilometres beyond Earth, on the side facing away from the Sun. By every model available to the MSC survey office, its location was ordinary.
+Eden Space Habitat was commissioned in 2671 UCSD as a civilian deep-range research and habitation platform, meant for long-duration study of the adjacent [boundary zone](/star-rangers/lore/boundary-zones/). It holds station in the Earth–Sun L2 region, about 1.5 million kilometres beyond Earth, on the side facing away from the Sun. By every model available to the MSC survey office, its location was ordinary.
 
 It was not ordinary.
 
@@ -55,7 +57,7 @@ It responded to the disappearance of *Patience First* by opening an inquiry, ass
 
 What the MSC could not do quickly—because its structure was not built to do it—was recognize that an inhabited habitat beside a natural extrasolar fold route demanded a different order of institution.
 
-The route did not wait for committee calendars. The boundary zone at its far end did not pause for compliance review. Whatever had happened to *Patience First* was happening beyond the edge of the Solar System's [Concordant](/star-rangers/glossary/concordant/), where MSC authority stopped and procedural confidence became memory.
+The route did not wait for committee calendars. The boundary zone at its far end did not pause for compliance review. Whatever had happened to *Patience First* was happening beyond the reach of the [Solar System Concord's](/star-rangers/lore/solar-system-concord/) law, where MSC authority stopped and procedural confidence became memory.
 
 ## Eden's Role in the Founding of the Star Rangers
 
@@ -64,6 +66,8 @@ Eden's fold-adjacent position, combined with the MSC's documented inability to r
 The founding charter cited Eden directly: *a permanent inhabited platform at fold-route proximity requires a dedicated, independent operational capacity with authority and response time adequate to the environment — not a committee, not a compliance framework, and not a monitoring officer with no chain of command that reaches the boundary.*
 
 Eden remains active. It is now designated a Class I Fold-Proximate Research Platform under joint oversight from the Star Rangers' Survey Corps and the Solar System Defence Command, the institution that replaced the MSC after the Consolidation Accords. That oversight governs the fold route. Eden's ordinary civil administration and policing runs on a separate, parallel chain — the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/) — that answers to neither the Survey Corps nor the SSDC at all. Day to day, most residents' only contact with either chain is indirect, riding the [Ring-Rail](/star-rangers/lore/eden-ring-rail/) that circles the habitat's spin ring — ordinary Compact-run transit, except for the one spoke car that answers to the Passage oversight instead.
+
+Who may come to live at Eden is the habitat's own decision, made on its civil side by [the common custom of the Compact's habitats](/star-rangers/lore/orbital-habitats-compact/#coming-to-live-in-a-habitat). A research platform beside a fold route is most often short of the studies and trades its research depends on, though the record does not hold what Eden names at present.
 
 The route is now mapped, monitored, and named: the Eden Passage.
 

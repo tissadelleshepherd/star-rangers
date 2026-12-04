@@ -130,6 +130,22 @@
   {%- if ogImageAlt %}
   <meta name="twitter:image:alt" content="{{ ogImageAlt }}" />
   {%- endif %}
+  {#- ImageObject JSON-LD for each picture the page shows as its own
+      (pageImages in .eleventy.js), so image search can credit and license
+      it; lib/media-structured-data.js holds the shape and the one
+      third-party exception. -#}
+  {%- for img in pageImages %}
+  <script type="application/ld+json">{{ img | imageJsonLd(page.url, site.url, site.name) | safe }}</script>
+  {%- endfor %}
+  {#- The story's own structure (lib/work-structured-data.js): the series on
+      the home page, and on a chapter its place in episode, season and series.
+      A chapter this build hides has had its layout swapped to excluded.njk
+      by now, so the layout test keeps placeholders out. -#}
+  {%- if page.url == "/" %}
+  <script type="application/ld+json">{{ site.url | seriesJsonLd(site.name, site.description) | safe }}</script>
+  {%- elif layout == "chapter.njk" and not site.noindex %}
+  <script type="application/ld+json">{{ { title: title, description: description, season: season, episode: episode, chapter: chapter, date: date } | chapterJsonLd(page.url, site.url, site.name) | safe }}</script>
+  {%- endif %}
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -242,6 +258,23 @@
   <main id="main-content" class="main-content" data-pagefind-body>
     {{ content | safe }}
 
+    {#- CORRECTION NOTES (Dermot, 2026-11-13: "If I do modify a locked page it
+        would need a correction note attached to it"). A page whose assertions
+        changed after it locked carries a dated `corrections:` list in its front
+        matter; scripts/check-locked-pages.js refuses such a change without one
+        (lib/locked-pages.js, NOTE_REASONS). Shown on every page that has one,
+        under the text and above the discussion, oldest first. -#}
+    {%- if corrections and corrections.length %}
+    <aside class="correction-notes" aria-labelledby="correction-notes-heading">
+      <h2 class="correction-notes__heading" id="correction-notes-heading">Corrections</h2>
+      <ul class="correction-notes__list" role="list">
+        {%- for c in corrections %}
+        <li class="correction-notes__item"><span class="correction-notes__date">{{ c.date if c.date.length else (c.date | isoDate) }}</span> {{ c.note }}</li>
+        {%- endfor %}
+      </ul>
+    </aside>
+    {%- endif %}
+
     {% if comments and commentsEnabled %}
     {#- The board is the PAGE's, not the build's: .eleventy.js's giscusBoard
         picks a thread's own board (church-space -> the Communion's) on any
@@ -306,12 +339,6 @@
 
   <footer class="site-footer" role="contentinfo">
     <div class="site-footer__inner">
-      <div class="site-theme-audio">
-        <span class="site-theme-audio__label">Site theme — {{ edition.themeAudio.label }}</span>
-        <audio class="site-theme-audio__player" src="/star-rangers/audio/{{ edition.themeAudio.file }}" controls loop preload="none">
-          Your browser does not support the audio element.
-        </audio>
-      </div>
       <p>
         <span>{{ site.name }}</span> — An Open-Ended, Multi-Viewpoint Story.
         Copyright © {{ build.copyrightYears }} Dermot R. Cochran.
@@ -337,5 +364,7 @@
   <script src="/star-rangers/js/presentation.js?v={{ build.assetVersion }}" defer></script>
   <script src="/star-rangers/js/pov.js?v={{ build.assetVersion }}" defer></script>
   <script src="/star-rangers/js/search.js?v={{ build.assetVersion }}" defer></script>
+  <script src="/star-rangers/js/continue-reading.js?v={{ build.assetVersion }}" defer></script>
+  <script src="/star-rangers/js/key-nav.js?v={{ build.assetVersion }}" defer></script>
 </body>
 </html>

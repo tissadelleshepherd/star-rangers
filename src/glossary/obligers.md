@@ -7,11 +7,14 @@ revealed_by: s01e02c01
 id: obligers
 category: "Entities"
 short: "Sapient meta-dimensional predators (Class II). Feed on ambiguity, desire loops, and social debt. No Cascade standing."
+plain: "Obligers are sapient meta-dimensional predators, existing where the Conceptual and Etheric layers meet and feeding on what happens in material and social life. They present as obliging and feed on the obligations that creates: unresolved situations, wanting that is never pursued or let go, and debts that are never discharged. They use no force, only indirect suggestion and situations kept from resolving. After contact they leave a residue: a lingering sense of obligation, a drift in values, a faint loop of obsession."
 related:
   - "Gilded Saints"
   - "Boundary Zone"
   - "Etheric"
 tags: [obligers, predatory-entities, ambiguity, conceptual, meta-dimensional, sapient-monster]
+image: "glossary/obligers.jpg"
+image_alt: "Designed emblem card on a dark violet-black ground: the category Entities in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Obligers in pale serif capitals, with the line “Feed on ambiguity, desire loops, and social debt”"
 ---
 
 **Obligers** are sapient meta-dimensional predators — **Class II** in the [meta-dimensional beings classification](/star-rangers/lore/meta-dimensional-beings/). They exist at the intersection of the Conceptual and [Etheric](/star-rangers/glossary/etheric/) layers and feed on dynamics that occur in the Material and Social layers.

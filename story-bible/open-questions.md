@@ -73,16 +73,1752 @@ prose: *The tables Drey asks for*. One left as his own open direction:
 answered by standing rules. The 14 October worklist and the *Histories in
 their own voices* section are left as they stand.
 
+**Triage of 9 November 2026 (Fable).** The same pass over every line added or
+changed since 2 November, under the same rule. Two lines settled by
+recommendation, marked *settled by Fable 9 Nov 2026, his to overrule*: the
+Tír na nÓg *rarely align* clause left from the *Received* critic read (option
+1, a clarification resting on S01E00C13, applied to `planets/tir-na-nog.md`
+in the same PR), and the 14 October worklist's last line, the corps of the
+four non-humanoid Rangers (option a, the line's own *fill when a chapter or
+portrait needs one*). Five stale clauses closed against the repository:
+Vellire's owed See-also on `ollune.md` (landed with the entry, #1653); the
+two Slipwave codex covers (made 8 October, #1016); Saint Aoife's portrait
+(filed 3 September, to the merged brief); the headmate item's *one thing
+still open* (its two readings merged in #647, on the #547 precedent); and
+the trailer section's *still open there*, which names desktop tests, not
+decisions. No line met the bar for him. *Real astronomy in the record*
+stays his own direction, unmoved since 2 November. The 14 October worklist
+beyond its last line and the *Histories in their own voices* section are
+left as they stand.
+
+**Triage of 16 November 2026 (Fable).** The same pass over every line added or
+changed since 9 November, under the same rule. He ruled most of the week's
+points himself on 15 November. Eight lines settled by recommendation, marked
+*settled by Fable 2026-11-16, his to overrule*: the four optional lines of the
+early Season 1 read (each *leave it*); the Shepherd block for *Spent* (not
+added); the Accord's count in the Verdani history (a, a Codex claim);
+*human specialists* on `commissioned-standing.md` (literal humans, and it
+stands); and whether a Smart Pet's subsystem is a commissioned person (a
+marked absence). Five stale clauses closed against the repository: who made
+the Krenyi (his *"Keep it shut"*, #1861); the hub fly sentence (#1882); the
+two *eight centuries* (#1877 and #1882); the early-drafts issues #1747 and
+#1748; and two headings that still said *open*. No line met the bar for him,
+and nothing in `src/` changes. Left as he left them, none a decision today:
+the ring planet's three points (they wait on a chapter that goes to Corryn),
+the chapter that reveals Dún Rí's link, and *Real astronomy in the record*.
+The 14 October worklist and the *Histories in their own voices* section are
+left as they stand.
+
+**Triage of 23 November 2026 (Fable).** The same pass over every line added or
+changed since 16 November, under the same rule. He ruled nearly all of the
+week's points himself, most on the day they were raised. Three lines settled
+by recommendation, marked *settled by Fable 2026-11-23, his to overrule*:
+`verdani.md` gains nothing on the apron's supports, edge or tendrils (the
+sheet binds prompts only, on the Prismeri precedent of 19 October and the
+body rulings of 17 November); and the two points the seams audit noted for
+him, Season 9's report of a case told in Season 10 (no bridge, on his 3
+October ruling that the season is complete) and Shepherd's plural
+registration (an unwritten beat, not a continuity break). Five stale clauses
+closed against the repository: both options left by *On Assumption* (the
+watch's word kept, #1966; Lindahl's portrait filed, #1965); Rook-7's 406
+groups (#2026); the Tobble scene's *waits for his read* (#2025); and the
+whole-story read's count of repairs (44 applied, not 53; #2026). No line met
+the bar for him, and nothing in `src/` changes. Left as he left them, none a
+decision today: the three ideas he parked on 19 November, the companion life
+form on Ilenne, Maeve's thread, the rate of boundary effects (open by
+design), and *Real astronomy in the record*. Two more are desktop work on
+rulings already made, not decisions: the third attempt at the port picture
+(done 25 November 2026, `images.md` § 93) and the matching pass over the seventeen unrecorded files (done 25 November 2026: twelve placed as photographs and one as a card; of the last four he called three generated and the pink blossom dropped, `image-prompts.md`, *Matching pass over the seventeen*). The 14 October
+worklist and the *Histories in their own voices* section are left as they
+stand.
+
+**Triage of 30 November 2026 (Fable).** The same pass over every line added or
+changed since 23 November, under the same rule. He ruled nearly everything of
+the week himself, most of it on the day it was raised. Two lines settled by
+recommendation, marked *settled by Fable 30 Nov 2026, his to overrule*: the two
+choices the weekly flaw read of 29 November put to him while Fable's allowance
+was spent, when Rook-7 withdrew the grove model (a, the morning after, keeping
+the wording the 20 November read kept) and Syra's *three words* (a, *two
+words*; the filing and the title do not move). Both are repairs of a count or a
+day under the 25 August rule, and their phrases are owed as prose, so nothing
+in `src/` changes here. Seven stale clauses closed against the repository: the
+Season 15 and Season 16 focus lines that still read *proposed* (`focus.md`,
+#2173 and #2201); the Season 16 treatment's three readings (ruled as its
+choices 7 to 9); the thread-completion note's list of things *also his* (each
+ruled in its chapter's intake, 27 November); *Seasons 1, 2, 4, 5 and 8 stay
+open* (every thread now ends on the page); the 79 pictures (#2080, closed 24
+November); and *the desktop pass owed* on the seventeen files (applied 25
+November). One line extended: Fintan's letter, by S08E08's return slip. No line
+met the bar for him. Work owed and not a decision: a picture for *At Its Ends*
+(S05E00C03), the one chapter of 233 without one, and the placing clause for
+S01E02C02, which stays parked as prose to land awaiting his read. Left as he
+left them: the three ideas parked on 19 November, the companion life form on
+Ilenne, the rate of boundary effects, the early drafts, *Real astronomy in the
+record*, the 14 October worklist and the *Histories in their own voices*
+section.
+
 ---
+
+## *Patience First*: the published facts its season must land on — raised by Dermot 4 December 2026 (*"Add that to open-questions.md as a watch item"*) — a WATCH ITEM, nothing to decide; the mystery stays shut until its own season (*"Keep it shut until its own season"*, same day)
+
+Asked whether the *Patience First* terminus is a loose end, the answer was no: the record marks it as a sealed absence (Sen's *Marked Absences*), no chapter owes it (`thread-completion-2026-11-27.md`), and the founding arc closes on an open question that has grown larger and been paid for on the page (the charter's permanent line for all six, the Survey Corps letter of 2723). But some of the outcome is already published, and whenever that season is written it has to land on what the pages already say:
+
+- **Found in 2732 UCSD, crew alive** (`src/timeline/2714-patience-first-departs.md`, `src/lore/eden-space-habitat.md`, `src/codex/marked-absences.md`).
+- **Found by entities "not human, not Krenyi, and not mechanical — and who had been waiting for someone to arrive"** (`src/lore/eden-space-habitat.md`, its last paragraph).
+- **The full account is classified, and the public record says so**, a seal acknowledged as a seal (*Marked Absences*).
+- **Six crew on a ship departing Eden in 2714**, on Pitch's model, which had been confirmed only as far as the corridor's crossing point (the timeline entry's canon facts).
+- **Pages that point at 2732 and say nothing of it**: Adaeze Okafor's (*"says nothing of what she learned in 2732"*), the charter's line for all six as Kilbride reads it (S00E03C02), and the Survey Corps letter to the six families (S00E07C02), which promised no recovery and ruled none out.
+
+Not on the record, and not to be assumed before that season: where the terminus is, who did the finding, whether or when the crew came back to the Solar System, and what the families heard. A guess that any return would come back through the Eden Passage was raised in the same conversation and deliberately left unrecorded as canon. Check this list before any page touches *Patience First*, and before that season's treatment.
+
+---
+
+## Work, residence and photographers in the 29th century — `intake-2026-12-03-work-and-residence.md`, 3 December 2026 — three choices RULED 3 December 2026, as recommended
+
+Raised during the *Four Seconds* clip run (a crowd "as if mesmerised"): his words *"not everyone needs to a worker"*, *"people do need to earn their place if not already a resident"*, *"There is space for everyone but … not always"* in the habitat of first choice, and *"Are there photographers in the 29th century?"* Ten points settled by precedent (Fable); the three below put to him.
+
+1. What is expected of someone who takes no trade: **(a) nothing**; a life goes to what the person chooses, and none ranks below another.
+2. What "earn a place" usually means where a habitat asks it: **(a) by what you bring**, a trade, study or craft the habitat is short of, said openly; the common custom, each habitat free to differ. A place to live is never earned.
+3. The photographer's vocation: **(c) witness and craft, as one trade**.
+
+Work owed: the three `src/lore/` paragraphs listed in the intake (Fable's prose), and a crowd-staging line for the look skill (Opus).
+
+---
+
+## *Four Seconds* (S02E10C01) redrafted to his original idea — `intake-2026-12-03-s02e10c01-hatch.md`, 3 December 2026 — the redraft RULED (*"Yes, brief Fable"*); all eight readings RULED 3 December 2026 (*"Yes, as recommended"*): 1 to 6 and 8 as drafted (a), 7 (b), the paragraph cut; merged
+
+His direction of 2 to 3 December: Knopka and Lev follow Muffin down a service hatch too small for adults and most robots, Lev meaning the box for Knopka and catching Muffin instead, while the specimen drains the deck's power and inhibits made minds and Smart Pets and leaves Knopka unaffected, all within the existing physics. The chapter is redrafted on the mechanism Opus checked (a pocket of local physics disagreement; no new force; nothing named on the page). Open, each put as choices with a recommendation in the intake, all drafted as (a):
+
+1. Where the word is said: in the run and heard through the grilles (a), at the hatch mouth in sight (b), unheard (c).
+2. Whose box: the detective's carrier, taken in to fetch her rabbit (a), or Lev's own (b).
+3. Why Knopka follows: the warm (a), or the animal (b).
+4. When the pocket exists: only the three days on the walkway (a), or always and too small to log (b).
+5. Whether the stopped crowd comes before the chase: yes (a), or the chase ends on the walkway (b).
+6. Whether a stopped drone is seen on the page: two, seen from three viewpoints (a), or reported only (b).
+7. The readings returning to normal that evening: entered and not joined (a), or left out (b).
+8. Lev telling Bubochka that his cat is fine: kept (a), or struck (b).
+
+The carrier: **RULED 3 December 2026** (*"Keep the capsule"*): it stays the electrostatic holding capsule of 12 November, whose seal and charge are for the rabbit and never what holds the specimen, so the 15 November settlement stands beside it (intake, *What resisted*, 1). The clip prompt for this scene in `video-prompts.md` is stale against the draft and is left to the branch that holds it.
+
+## Weekly flaw read, S00–S01 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 29 November 2026* — both choices SETTLED BY FABLE 30 Nov 2026, each (a), his to overrule; their phrases APPLIED 30 Nov 2026 (#2245); the parked proposal APPLIED 2 December 2026 (#2268)
+
+Raised by the weekly flaw read (Opus readers, Opus verification). Every other finding of the week was either applied as a number or front-matter fix, or is parked for Fable as a one-phrase prose repair; both lists are in the critic-read record.
+
+1. **When Rook-7 withdrew the grove model (S01E03 and S01E04).** The model is first logged on the grove night (`s01e02c02.md:96,120`) and tabled at the pre-dawn debrief (S01E02C03). E03C03 (*"Last night Subject A asked me the question … before dawn"*, `s01e03c03.md:133`, the wording the 20 November read kept) and E04C01 (*"a model your own unit withdrew the next morning"*, `s01e04c01.md:54`) put the withdrawal the morning after. E03C02, the withdrawal itself, says *"the two-source boundary model I filed three days ago"* (`s01e03c02.md:120`) and *"lasted three days … a wasted three days"* (`:136`), with Galahad's *"three days ago"* (`:60`); E04C02 has *"withdrew it in the same file three days later"* (`s01e04c02.md:122`).
+   - (a) **Recommended.** E03C02 and E04C02 to the morning after: `:120` *"filed the night before last"*; `:136` *"lasted a day and a half"* and *"a wasted day and a half"*; `:60` *"two nights ago"*; E04C02 `:122` *"two days later"*. Keeps the ruled 20 November wording and E04C01. Prose, so drafted by Fable once his allowance resets.
+   - (b) E03C03 and E04C01 to three days: `s01e03c03.md:133` *"On Tuesday"*, its *"four days"* to *"six days"*, and E04C01 `:54` *"three days later"*. Reopens wording the 20 November read kept.
+   - (c) Leave it.
+   - **Settled by Fable 30 Nov 2026, his to overrule: (a).** It was put to him only because Fable's allowance was spent on 29 November, and it is not a dilemma: two pairs of passages give one event two dates, which the rule of 25 August 2026 lets a clarification mend (*a genuine error of arithmetic, chronology*), and the record itself picks the side. The model is logged on the grove night and tabled before dawn (S01E02C02, C03), the grove is two nights after the circle (the 29 November fixes, #2226), and E03C03's *"Last night … before dawn"* is wording his *"Yes, as recommended"* of 20 November kept. (b) reopens that wording and (c) leaves the contradiction standing. **One line of (a) is narrowed:** `s01e03c02.md:60`, *"The distinction had bothered him three days ago"*, is Galahad at the grove ritual remembering the failed circle, where he stood in S01E02C01 and which E03C01 puts three days back (`s01e03c01.md:34`, `:94`). It reads as correct and stands unless the drafter finds it means the grove. The other four phrases (`:120`, `:136` twice, E04C02 `:122`) are owed as prose; nothing in `src/` changes in this triage. **Applied 30 Nov 2026 (#2245):** the four phrases as worded in (a); `:60` read in context and left, since it is the failed circle.
+2. **Syra's "three words" are two (S01E00C05).** She writes *survives correction* (`s01e00c05.md:49`, `:83`), and the chapter counts it as *"three words"* seven times (`:12` description, `:69`, `:83`, `:85`, `:97`, `:99`, `:101`), as does `src/characters/syra.md:24`. Adair's *"He filed three words, *Reading, at the width of one membrane*"* (`src/characters/yusuf-adair.md:25`) is seven words, and `:99` calls his sentence *"no longer than hers"*.
+   - (a) **Recommended.** *"three words"* → *"two words"* at all eight places; Adair's page *"He filed three words,"* → *"He filed one line,"*; `:99` *"a sentence hardly longer than hers"*. *Survives correction* is the record's term everywhere, the canon_fact and the 2814 timeline entry included.
+   - (b) Make the filing three words: *residual survives correction* at `:49` and `:83`. The canon_fact and the timeline then quote a shortened form.
+   - (c) Leave it: the count is a refrain and is read as approximate.
+   - **Settled by Fable 30 Nov 2026, his to overrule: (a).** A miscount, mended as a clarification under the rule of 25 August 2026, on the precedent of the same read's *"nine minutes"* to *"nearly eight"* (#2226) and of the 20 November repairs (#2026). *Survives correction* is the chapter's title, its `canon_facts` line, the 2814 timeline entry and the term eight pages use, so (b) would move published canon to save a count; and the record counts its texts word by word (the same read found the counted texts of Season 0 clean), so (c)'s *approximate* has no other instance to rest on. The eight counts, Adair's *"He filed one line,"* and `:99` are owed as prose; nothing in `src/` changes in this triage. **Applied 30 Nov 2026 (#2245):** all as worded in (a), and Adair's page also has him countersign *"under her two words"*, since *"under them"* had lost its antecedent.
+3. **Proposal (the week's one improvement): a placing clause at the head of S01E02C02.** Nothing in the grove chapter says when it happens: it follows the dusk ritual (E02C01) with *"She had come immediately when he sent for her"* (`s01e02c02.md:50`), while E03C01's *"three days ago"* (`s01e03c01.md:34`, `:94`) puts the grove two nights after the circle. That unstated interval has produced three slips in two reads (20 November row 1, and this week's finding 1 and the *"three days ago"* fixed at `s01e02c02.md:100`). One derived clause at the chapter's opening, placing the grove night two nights after the failed circle, adds without moving anything, closes no shadow and states what the record already implies. It passes the four tests and touches nothing on the never-without-him list. **Parked for Fable** (allowance at 100% on 29 November; resets 1 December), to land **awaiting his read**. *Triage of 30 November 2026:* not a decision; it stays parked as prose, and the day chain it states is the one choice 1 is settled on. **Applied 2 December 2026** ([PR #2268](https://github.com/dermot-r-cochran/star-rangers/pull/2268), drafted by Fable 1 December, merged at his read): *"It was two nights since he had crouched beside a failed circle at the causeway."*, at the head of Galahad's third paragraph; the day chain was checked against E02C01 to E04C02.
+
+## What the century writes on — Dermot's four directions of 29 November 2026, raised during the chapter-picture runs (#2212 to #2217) — shape (1) drafted at his "Yes, draft it"; the name RULED 29 November 2026, verbatim "Record leaf" (#2220)
+
+His words, in sequence, while the Season 15, 16 and coda chapter pictures were filing: *"Filing cabinets are anachronistic"* (ruled and applied the same hour: the two Five-O frames re-made, `images.md` § 118); then *"What so many paper records in every situation?"*; then *"The paper records at the lighthouse made some sense but not sure if paper records are always needed"*; then *"An intentional decision to use paper records in the 29th century is fine but there may be digital technologies that blend the advantages of both."*; and then *"The environmental cost of transient paper records - they would not be used for temporary records or anything that would be wasteful of paper or other materials."*
+
+What the record already holds: the Sceir Light's Lights Board register, cellulose and centuries old, is load-bearing (S01E01C03 — the register predating the station is how the forty seconds was shown to be older than it); Orbital Five-O's stamped paper originals are published canon with their reason on the page (the original is the instrument of record, and S04E07C02's own canon fact is that the terminal still showed four after the fifth stamp was struck on the paper); and the station idiom everywhere else is already *matte, unlit leaves and bound logs, entered and countersigned* — a medium drawn like paper but never named as pulp. Nothing published says what that medium is.
+
+The choices, each his:
+
+1. **A glossary entry for the century's record medium** (name his; working handle *the record leaf*): a stiff matte leaf that takes a stylus and keeps its entries in the material itself — unpowered, unlit, readable by room light, legible for centuries — while each entry carries a seal an instrument can attest, so one sheet has paper's permanence and the digital's verifiability; displays remain working surfaces, never records. By his fourth direction the leaf is reusable: a working record is released back to blank when its entries are closed and carried over, so nothing transient costs material, and cellulose is never spent on anything temporary. Cellulose paper survives as heritage and ceremony (the Sceir register, the lodge's books), and an institution may still choose it deliberately as Five-O's Compact does, where an original must outlive every system that could display it. **Recommended**: it makes every filed frame and page true as it stands, changes no published canon, and gives the blend he named a place in the record.
+2. **Per-institution notes only** — a line on the Five-O, Threshold and Cnoc na mBeach pages each, no general entry.
+3. **Leave it undefined** and keep the staging rule alone: a sheet appears in a frame only where the chapter names one; otherwise the frame takes an act, not a document.
+
+Whichever he rules, the staging rule in (3) is now followed in the image register regardless (`images.md` §§ 114 to 118 already stage this way). **Drafting under (1) approved the same day** (his *"Yes, draft it"* to the wrap-up's question): the entry is drafted as `src/glossary/record-leaf.md` with its card and its Union Irish line (*Bileog Taifid*, Opus's, under the model split), and its pull request was held on the one decision still his, **the name**, and he ruled it the same day, verbatim *"Record leaf"* — the recommended candidate, the prose's own word; *working leaf* and *record sheet* declined. The entry merged as drafted (#2220). The entry's two new canon assertions are named in the PR: the per-entry attestable seal, and release-to-blank as a formal closing act — both derived from his four directions; the leaf/bound-log split preserves instrument-drift's *a written line is not recalibrated*.
+
+## The Five Islands cast pages, S13E02 to S13E07 — `intake-2026-11-29-five-islands-cast-catch-up.md`, 29 November 2026 — merged; eight choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
+
+Option (b) of choice 7 of `intake-2026-11-28-s13e08-pages.md`, which was ruled on (a), *leave the gap*, and asked for on 29 November (*"Yes please"*, to *the Season 13 cast pages*); it is also the pass choice 12 of the note below set aside. The pages of Wren, Bram Tollick, Oriel Fenwick, Osbern Kell, the Abbess, la Chapelle, de Courtney and Strozzi gain what the eight chapters of S13E02 to E07 establish, in time order, before each page's S13E08 material; Strozzi's is also brought through S13E08. No corrections and no status changes. The Accounting's name is on no page. No line of this file is answered by those chapters.
+
+1. How much each page takes (recommended: one paragraph or item to a chapter, as placed).
+2. Oriel's page and the day Wren sat beside her (recommended: the page keeps its distance; nothing of S13E07C01 on it).
+3. Strozzi's item and the word *photographic* (recommended: the rendering described, the word not printed).
+4. Strozzi's page through S13E08, against the ruling on choice 4 of the S13E08 pages intake (recommended: the drafted line, as placed).
+5. De Courtney's *"and nothing else"* and *"has forwarded no request"* beside her one request (recommended: leave both, and add the item).
+6. The Abbess's and Bram's pages and the coda (recommended: leave both at the end of the third year).
+7. Wren's two answers, *there isn't one* and *I have no name for it* (recommended: both, as placed).
+8. The pages around the cast: the Kingdom's page, *The Seat*, the thread page, the *Photographic Beings* entry (recommended: leave them).
+
+---
+
+## The Below the Roof cast pages, Episodes 3 to 7 of Seasons 11, 12 and 14 — `intake-2026-11-29-btr-cast-catch-up.md`, 29 November 2026 — merged; thirteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
+
+Option (b) of choice 11 of `intake-2026-11-29-s16-pages.md`, which was ruled on (a), *leave the gap*, and asked for in the session afterwards. The eight cast pages gain what the eighteen chapters of S11E03 to E07, S12E03 to E07 and S14E03 to E07 establish, in time order, before each page's Season 16 paragraphs: Nakagawa, Aravena, Ferrant and Egede above; Stone-First, Carried-It-Sleeping, Keeps-A-Hand-On-It and Went-Round below. Four corrections: Nakagawa's count under *something happened* is sixteen and not sixty-three; Keeps-A-Hand-On-It was the youngest for the thread's second season and most of its third; *the smallest* passed to the newest one in 2834 UCSD; and Aravena's `description` no longer says the dark is asked at the end of every working time since. No status changes, no page is made, and no image. No line of this file is answered by these chapters. The intake lists each change with the chapter line it rests on. Open, all his:
+
+1. The pass itself, against the ruling on choice 11 (recommended: as drafted, held for him).
+2. How much each page takes (recommended: one paragraph for the rest of each season; one item to an episode on Egede's page).
+3. Carried-It-Sleeping's page and shift 41 (recommended: each record under its own heading, and no sentence joining them).
+4. Nakagawa's count (recommended: *sixteen*, as corrected).
+5. The seasons for which Keeps-A-Hand-On-It was the youngest (recommended: *the second season below the roof and most of its third*).
+6. How long *the smallest* stayed true (recommended: the page says when the word passed).
+7. Aravena's `description` (recommended: *from then until the first knock*, in the past tense).
+8. Things thought, or said and not filed, on a page (recommended: each given as its owner's, marked not said or not filed).
+9. The old one at the edge of the amber (recommended: *the old one*, with no name, no page, and the thing said twice not given).
+10. Went-Round's page and Season 12, where Episode 1 is not on the page (recommended: Episodes 3, 5 and 7 only, as placed).
+11. The pages around the cast: *The Told*, Fliade, Pandoids, the thread page, the Survey Corps entry (recommended: leave them).
+12. The Season 13 pages, choice 7 of `intake-2026-11-28-s13e08-pages.md` (recommended: its own pass, on its own ruling).
+13. Aravena's fourth-year sentence on no longer stopping at the bottom of the passage (recommended: leave it).
+
+---
+
+## The pages after Season 16 — `intake-2026-11-29-s16-pages.md`, 29 November 2026 — merged; thirteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
+
+The pages pull request that the last choice of each Season 16 intake named. The eight cast pages are brought up to 2835 UCSD from the chapters: Nakagawa, Aravena, Ferrant and Egede above; Stone-First, Carried-It-Sleeping, Keeps-A-Hand-On-It and Went-Round below. Egede's years are corrected, S14E07's episode page no longer calls itself the thread's close *for now*, *The Told* gains the newest one's name, and five sentences on the Fliade and Pandoids entries are moved into the past. No page is made for the newest one, no image is made, and ten chapter images are owed. The intake lists each change with the chapter line it rests on. Open, all his:
+
+1. The four adults' status (recommended: *Active — on Fliade until the station was lifted in 2835 UCSD; the record does not say where since*, as placed).
+2. The status of the four of the Told (recommended: all stay *Active*, unchanged).
+3. Where the record places Egede (recommended: from the party's first day to the lifting in 2835, with no first year named).
+4. Carried-It-Sleeping's page and shift 347 (recommended: each record under its own heading, and no sentence joining them).
+5. Aravena's stop at the bottom of the long passage (recommended: on Aravena's and Nakagawa's pages, in the chapter's own words).
+6. The name *Slept-Through-It* outside its chapter (recommended: on *The Told* and on Keeps-A-Hand-On-It's page only).
+7. Keeps-A-Hand-On-It's `role` and `description` (recommended: *Once the smallest of the Told*).
+8. The present tense of the cast pages' openings (recommended: leave).
+9. The tense of the two lore entries (recommended: as placed, two sentences dated *From 2831 to 2835*).
+10. S14E07's episode page (recommended: *"The thread has one more season after it, Season 16, which is its last."*).
+11. The seasons between: the cast pages hold nothing of Episodes 3 to 7 of Seasons 11, 12 and 14 (recommended: leave the gap).
+12. Two new items under Aravena's *What the Record Does Not Carry* (recommended: keep both).
+13. What this pass did not do: the ten images, `scripts/extract-arcs.js` and two stale rows of `narrative-gaps-checklist.md` (recommended: leave each for its own occasion).
+
+---
+
+## S16E07, the last shift, the last entry, and a name — `intake-2026-11-29-s16e07.md`, 29 November 2026 — merged; eighteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
+
+The finale of Below the Roof's fourth season and of the thread, two chapters: *Who Was There* (S16E07C01, above, shift 382) and *Slept Through It* (S16E07C02, below). The knock of S16E06 is told from above and is the last. The junction is carried up, Aravena stops at the bottom of the long passage and says nothing, Ferrant seals the gravimeter, and Nakagawa's last entry closes its counts (319 knocks and stones, 163 darks, 241 handheld shifts) and ends on four names and where each stood. Below, the loud does not come down; the warm argues it; a telling of the up-people is put together with no middle; a name grows for the newest; and Stone-First goes up to the line. The season page, one sentence each on the Fliade and Pandoids entries and a timeline entry are in the same pull request. The intake lists every new fact with its contradiction search, both critic reads and exactly what was read. Open, all his:
+
+1. The newest one's name (recommended: *Slept-Through-It*, as drafted; alternatives *Was-Asleep-For-It* and *Slept-While-We-Listened*).
+2. The last shift's number (recommended: 382).
+3. Descents on the last shift (recommended: two, as on the six before).
+4. Whose viewpoint has Aravena's wait (recommended: Nakagawa's, going up ahead and not turning).
+5. How much Nakagawa recalls there (recommended: the interval's source and Aravena's unfiled reading, one sentence each).
+6. Ferrant's ground for the line that says who was there (recommended: the one thing she can give with no band on it).
+7. The entry's form (recommended: as drafted, four counts and four lines of names).
+8. The exchange over the room under the names (recommended: keep, as cut by the critic).
+9. *"A place left to a stranger is left until they ask"*, said below (recommended: keep).
+10. The small one's question about what the line is for (recommended: asked, not answered).
+11. The newest one's hand, open at Stone-First's stone (recommended: keep).
+12. C02's last lines (recommended: as they stand, with the critic's cut above them).
+13. Four smaller critic notes not applied (recommended: leave).
+14. The thread page's intro (recommended: no edit; it does not say the thread is open).
+15. The titles (recommended: *Who Was There* and *Slept Through It*).
+16. The season page says *fourth and last*, and the lore entries gain one sentence each with their tense left alone (recommended: as placed).
+17. What follows a ruling (recommended: one pages pull request; no page for the newest).
+18. The Below the Roof line in `narrative-gaps-checklist.md` (recommended: tick it once he has ruled; not ticked here).
+
+---
+
+## S16E06, the loud that comes down twice, and a knock like the others — `intake-2026-11-28-s16e06.md`, 28 November 2026 — merged; fifteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
+
+The sixth episode of Below the Roof's fourth season, one chapter below: *As It Does* (S16E06C01). No shift is stated. The up-people's loud comes down a second time in a working time, with things falling in it, and nobody comes to the crack. The warm argues it and settles nothing; Went-Round goes round it and comes out where Went-Round went in. The small ones put carrying into the game, both ways. The newest sleeps through a stone, a small one calls *the smallest is asleep*, and the old one by the seep says it after them. Then a knock, as on every time, and the loud goes up. The intake lists every new fact with its contradiction search and what E07 inherits. Open, all his:
+
+1. The title (recommended: *As It Does*, as placed).
+2. Whether the ones below announce themselves at the second coming down (recommended: no; a stone answers a stone, and none was set).
+3. Where Stone-First is for the second coming down (recommended: on the line, until the loud has gone up twice).
+4. Who says *the smallest is asleep* after the small one (recommended: the old one by the seep, in answer to another old one).
+5. Why the small one calls it (recommended: the newest's hand does not open at the stone).
+6. *"Is it another working time, then? With no stone in it?"* (recommended: asked, and not settled).
+7. Went-Round's own, that a thing for the people would come to the line (recommended: keep, as Went-Round's).
+8. The small one who says somebody could go and look (recommended: keep).
+9. Carrying, both ways (recommended: as drafted).
+10. A flagged line on what Carried-It-Sleeping carried (recommended: keep).
+11. *"Stone-First moved one place along, so that the next would have somewhere to go"* (recommended: keep).
+12. How much of the last knock is told (recommended: the whole knock in the season's formula).
+13. The loud after that knock (recommended: uncounted, which leaves E07 free).
+14. Length, about 2,640 words, and what follows a ruling (recommended: leave; one later pull request with Episodes 1 to 5's for cast pages, the season page and an image).
+15. The timestamp (recommended: *many tellings after two stood on the line*).
+
+---
+
+## S16E05, what is lifted, and the row that is not — `intake-2026-11-28-s16e05.md`, 28 November 2026 — merged; fifteen choices RULED 28 November 2026, as recommended (*"Yes, as recommended"*)
+
+The fifth episode of Below the Roof's fourth season, one chapter above: *What Is Lifted* (S16E05C01), shifts 376 to 379. Egede counts out the list of everything the party brought; every line is ticked or marked for the last shift. The junction's stones are the one count with no second column: Egede reads back the objection of shift 75, and Nakagawa enters the ruling again and does not argue it. Ferrant does not reset the gravimeter's band and closes its log as read. Egede names the class for the gap, owed since the turn of the fourth year. Nobody proposes a stone from the plain, and it is entered that nobody did. The intake lists every new fact with its contradiction search and what E06 and E07 inherit. Open, all his:
+
+1. The shifts (recommended: 376 to 379, printed; the last shift's number left to E07).
+2. The class for the gap (recommended: *Dark, attended*; the alternatives are *Dark, kept* and *Interval by event*).
+3. The timing of the note (recommended: it went into the fourth summary on time, with its class line marked *owed* and signed so).
+4. Whether the planetary desk replies (recommended: no reply; the notice of the run is all that comes).
+5. Ferrant's line about the band (recommended: *"Strike the afternoon"*, then a written correction of her line 1).
+6. How the log is closed as read before the last shift (recommended: closed in her file on shift 378, later evenings added; sealed on the last shift).
+7. The numbers of the stones (recommended: 314 and 316 printed; the handset's three numbers not).
+8. *"None, as far as a light held low reaches along the row"* (recommended: keep the qualification).
+9. Egede's not asking (recommended: as drafted, written down, with a line that nobody proposed any change to the knock).
+10. The second descent each shift, which binds E06 (recommended: stated, nothing itemised).
+11. Three flagged lines (recommended: keep all three).
+12. The title (recommended: *What Is Lifted*, as placed).
+13. The objection read back (recommended: read whole and not raised, with *"It remains"*).
+14. Length, about 4,060 words, and what follows a ruling (recommended: leave; one later pull request with Episodes 1 to 4's for cast pages, the season page and an image).
+15. Aravena's question about who comes after (recommended: asked once and answered with the window's line).
+
+---
+
+## S16E04, two returns and nobody to say whose — `intake-2026-11-28-s16e04.md`, 28 November 2026 — merged; fifteen choices RULED 28 November 2026, as recommended (*"Approved as recommended"*)
+
+The fourth episode of Below the Roof's fourth season, one chapter above: *Two Returns* (S16E04C01). It is the shift of S16E03 from the roof, shift 347. Aravena's light goes to the side and finds feet; the handheld has two upright shapes and two thermal returns; the gravimeter has nothing at that minute; the entry says two were present and one answered. The survey cannot say whose the second return was and enters no guess. The intake checks each of E03's fourteen points against the chapter and lists every new fact with its contradiction search. Open, all his:
+
+1. The shift (recommended: 347, printed, with 348 after it).
+2. How Aravena first sees the second one (recommended: by the light, having come out looking at the lamp).
+3. How far the light goes (recommended: as far as a light held low goes; not lifted).
+4. The second one's size (recommended: not fixed, by Aravena's *"I don't know"* and Ferrant's grading of the frames).
+5. Aravena's thoughts in the look (recommended: *who are you*, the smallest profile in the file, and *you are holding a light on a person*).
+6. A figure for the look (recommended: fifty-two seconds, against three or four).
+7. Where Ferrant is (recommended: at the station, reading the gravimeter before any frame).
+8. The question about what was said (recommended: Egede asks what and then who to; Aravena answers only which way; Nakagawa rules it out of the log).
+9. The entry's word for the second one (recommended: *the second*, with no noun).
+10. The count in the survey lead's column (recommended: not added to on 347, no figure printed).
+11. Egede's lifted lamp, refused, and Aravena's not asking (recommended: as drafted, with *"That was already longer than I meant."*).
+12. Scene 5, where the question for Four is nearest the page (recommended: keep; one flagged line).
+13. The title (recommended: *Two Returns*, as placed).
+14. The flagged line *"Once was looking. Twice would have been checking."* (recommended: keep).
+15. Length, about 3,950 words, and what follows a ruling (recommended: leave; one later pull request with Episodes 1 to 3's for cast pages, the season page and an image).
+
+---
+
+## S16E03, two on the line for one knock — `intake-2026-11-28-s16e03.md`, 28 November 2026 — merged; thirteen choices RULED 28 November 2026, as recommended (*"Yes, as recommended"*)
+
+The third episode of Below the Roof's fourth season, one chapter below: *For One* (S16E03C01). Carried-It-Sleeping asks Stone-First, with a stone moved first, to stand on the line for one knock, and is seen by the up-people's light. Nobody crosses, nothing said is carried, and neither side knows whose the old question was. E04 tells the same shift from above and is not drafted; what it must match is a section of the intake. Every new fact, its basis and the contradiction search are in the intake. Open, all his:
+
+1. Where Carried-It-Sleeping stands (recommended: an arm's length along the line on the side the row does not run, which is where the one not asked stood, noticed by both and said by neither).
+2. How the light finds the second one (recommended: by the look to the side it still makes at every knock; one flagged line on *chosen*).
+3. Why Carried-It-Sleeping asks, and Stone-First's question (recommended: two grounds, then *"Is it to see what they do?"*, *"A little"*).
+4. The thing said and the thing once asked of the dark (recommended: Carried-It-Sleeping remembers the old up-sound and cannot tell whether this is the same).
+5. The hum, known from the line by the one who carried it (recommended: keep).
+6. Stone-First's words on the line, the old scolding with what is different put in (recommended: keep, with the two sentences that name it; one flagged line).
+7. Why they looked this time (recommended: *"The first time I was behind them. This time I was in front."* *"It is all I was there for."*).
+8. That *the one not asked* is now true of two (recommended: not said on the page).
+9. The game's second one, who does nothing with the whole body (recommended: keep).
+10. Keeps-A-Hand-On-It counting the small ones for one working time, unasked (recommended: keep).
+11. The length of the looking (recommended: longer than a name, shorter than a short telling, not counted).
+12. The title (recommended: *For One*, as placed).
+13. What follows a ruling: cast-page lines, the season page's sentences and one image (recommended: one later pull request, with Episodes 1 and 2's).
+
+---
+
+## S16E02, three answers and a statement at grade — `intake-2026-11-28-s16e02.md`, 28 November 2026 — merged; thirteen choices RULED 28 November 2026, as recommended (*"Yes, as recommended"*)
+
+The second episode of Below the Roof's fourth season, two chapters above: *Read and Agreed* (S16E02C01) and *Entered Last* (S16E02C02). Three of Ferrant's four answers arrive, the station is asked to state continuing need at grade, and Nakagawa states none. No departure is shown and nothing at the line changes. Every new fact, its basis and the contradiction search are in the intake. Open, all his:
+
+1. Who asks the station (recommended: *the planetary desk*, named once as the desk the survey lead's column goes to).
+2. The date in the page and when the statement goes (recommended: *the last run of the year*, no day set, answered on the fourth morning by the relay).
+3. The window's line on the page (recommended: on the page, *not under review; it stands*).
+4. The instrument desk's reply (recommended: it accepts *not a fault* and asks the one question).
+5. Nakagawa's three lines (recommended: as drafted, with *no request from the people below, to come or to remain*).
+6. Aravena's answer (recommended: no, on three grounds, and then the want, named as one).
+7. Egede's third ground and the word *unasked* (recommended: made, graded, and not withdrawn).
+8. One flagged line on *lightest* in C02 (recommended: keep).
+9. Where the fourth answer is outlived (recommended: the empty bag in C01, and Ferrant's word to Aravena in C02).
+10. The numbers printed (recommended: shift numbers and the counts that follow, which bind E05 and E07).
+11. The titles (recommended: as placed).
+12. Egede's list (recommended: three ticks and a fourth line with an empty box).
+13. What follows a ruling: the season page's sentence, the years on Egede's cast page, cast-page lines and two images (recommended: one later pull request, with Episode 1's).
+
+---
+
+## S16E01, the bright one told down and *every time* — `intake-2026-11-28-s16e01.md`, 28 November 2026 — merged; thirteen choices RULED 28 November 2026, as recommended (*"Yes, as recommended"*)
+
+The first episode of Below the Roof's fourth season, two chapters below: *Someone to Tell* (S16E01C01) and *Every Time* (S16E01C02). Season 16 is registered and its focus line is in `focus.md`. Every new fact, its basis and the contradiction search are in the intake. Open, all his:
+
+1. Went-Round's reading and Keeps-A-Hand-On-It, who was also born after the stones (recommended: raised on the page and answered by the order of having, the stone first and *since* afterwards).
+2. Keeps-A-Hand-On-It's own reading left out of the telling (recommended: left out).
+3. Who asks *whose piece is that* (recommended: Keeps-A-Hand-On-It).
+4. A hearer who sleeps in the middle of a telling (recommended: asked and not settled).
+5. *Who was there?* asked for the newest one (recommended: Carried-It-Sleeping asks it).
+6. The small sound (recommended: not made).
+7. Stone-First's block and its close (recommended: as drafted).
+8. The word Went-Round does not say (recommended: *a thing that is done* said, the word withheld).
+9. One flagged line in C01 (recommended: keep).
+10. The titles (recommended: as placed).
+11. What the season's page says (recommended: *the fourth season*, with *last* kept off the page until the finale).
+12. The timestamps (recommended: Season 14's form).
+13. The strand lines in `focus.md`, and the later pull request for cast pages, two images and the checklist (recommended: keep, and one later pull request).
+
+---
+
+## Below the Roof, the fourth season — `below-the-roof-fourth-season-treatment.md`, 28 November 2026 — a treatment only; thirteen choices RULED 28 November 2026, as recommended (*"Season 16 approved as recommended"*)
+
+Written on Fable under section 6 of `thread-completion-2026-11-27.md` and his ruling of choice 9 there (the survey leaves). The survey's last shift from both sides, seven episodes and ten chapters, proposed as Season 16 and set in 2835 UCSD. No chapter is drafted and the season is not registered. The record of what was read, each proposed fact and the contradiction search is `intake-2026-11-28-below-the-roof-s16-treatment.md`. Open, all his, each set out with its alternatives and basis in the treatment's *Choices for him*:
+
+1. Why the survey leaves (recommended: Ferrant's third line is taken at its word, the station is asked to state continuing need at grade, and Nakagawa states none).
+2. What ends (recommended: the presence; the window stands, and the record does not say whether a party returns).
+3. The last knock (recommended: unchanged, and the Told are not told).
+4. A name for the newest (recommended: it grows in the finale from *"The smallest is asleep"*; the name put as choices in its chapter, candidate *Slept-Through-It*).
+5. What the bright one is used for (recommended: told down once to the newest, and nothing else).
+6. What is left on the line (recommended: the stones as set, and nothing else).
+7. The silent hour, read as Egede's failure mode of S14E04C01, and what it becomes (recommended: never met above; met below as the first working time with no loud; afterwards the line is kept, with no count and no rule).
+8. Aravena's question for Four (recommended: paid from below, by Carried-It-Sleeping standing on the line for one knock, and left from above).
+9. Ferrant's four answers (recommended: three arrive, one is outlived).
+10. Whether any adult's fate is said (recommended: none).
+11. What reaches the Archive (recommended: one revised sentence each on the Fliade and Pandoids entries and a timeline entry, at the finale).
+12. The number and the years (recommended: Season 16; 2835 UCSD throughout).
+13. The shape (seven episodes, ten chapters, five to a side).
+
+Also open: the proposed focus line and strand lines for the season, which are not in `focus.md`; and three readings of the owed list that the treatment had to take (the silent hour, Aravena's question for Four, and which four answers Ferrant is owed). **CLOSED 30 November 2026 (triage):** the focus line and both strand lines are in `focus.md`, approved with the season on 28 November and entered with S16E01 (#2201; `intake-2026-11-28-s16e01.md`, choice 13); the three readings are choices 7, 8 and 9 above, ruled with the rest. The sentence *"the season is not registered"* above is the treatment's state on the day it was written.
+
+## Solsta, a new people's world — `intake-2026-11-28-solsta.md`, 28 November 2026 — world written; every choice RULED
+
+The world's name: **RULED 28 November 2026**, *"Keep Solsta"*. The body plan: **RULED 28 November 2026**, plan C, the flank fans (*"Flank fans is fine"*), written up in `species-design.md`, *Solstavi*. The leg count: **RULED 28 November 2026**, *"Six legs"*. The head: **RULED 28 November 2026**, *"Keep the head"*. The people's name: **RULED 28 November 2026**, *"Solstavi"*. Plans A and B become smaller animals of Solsta, *"if relevant"*. The people page and its header are written and filed (*"Yes, file take 4"*). OPEN, his to cut: the page's two proposals (the homecoming custom, and *the eye is believed, and the fans are heard*); how the Solstavi were met and their standing, left unwritten. The carry of his 28 November quieter-politics line (*"public opinion carefully measured by AI systems"*) to the governance pages is DONE: #2202, merged 28 November 2026.
+
+## S02E13, Lev's cadet chapter — `intake-2026-11-28-s02e13.md`, 28 November 2026 — merged as #2189; nine choices, all RULED 28 November 2026 as recommended (*"Yes, as recommended"*); the page updates of choice 9 carried eight choices, all RULED 28 November 2026 as recommended (*"Yes, as recommended"*) in `intake-2026-11-28-s02e13-pages.md`
+
+One chapter, *Not Carried*, a coda that closes Undercover Pets. Lev is eighteen and a Cadet in the late summer of 2837, his corps and posting unstated, and whether either animal travels with him unsaid. Muffin is on Eden's pet register and still on its hazard register; Bubochka's certification is unsaid; Barsik is on the rail and his sheet is unanswered. The pages of Lev, Agent Barsik, Muffin, Bubochka and Zhulik are extended in their own pull request, with eight choices for him, each with a recommendation; whether Maud Okoro gets a page is one of them. One chapter image is owed.
+
+## S09E08, Varn's reposting — `intake-2026-11-27-s09e08.md`, 27 November 2026 — merged as #2181; seven choices, all RULED 27 November 2026 as recommended (*"Yes, as recommended"*); the page updates of choice 7 carried six choices, all RULED 27 November 2026 (*"Yes, both"*) in `intake-2026-11-27-s09e08-pages.md`
+
+Two chapters, *The Same Day* and *A Different Walk*, a coda to Young Star Rangers. Choice 1 is where Varn is sent: a watch that is not Eden's, on a station the prose does not name. The others are the sixteenth Deputy's name (none), how far the story is paid (not told), Smith's last word, Noah's *Iklix* to the tab, the titles, and the page updates. The pages of Iklix Varn, Zoe Smith and Noah Adeyemi are extended in their own pull request, with six choices for him, each with a recommendation.
+
+## S04E07, the end of the Threnody matter — `intake-2026-11-27-s04e07.md`, 27 November 2026 — merged as #2179; seven choices, all RULED 27 November 2026 as recommended (*"Yes, as recommended"*); the page updates of choice 7 carried eight choices, all RULED 27 November 2026 as recommended (*"Yes, as recommended"*) in `intake-2026-11-27-s04e07-pages.md`
+
+Two chapters, *Not Shown* and *Struck Late*. Choice 1 is the fact the piece turns on, what the Threnody result says: drafted as *nothing was taken*, with the stamp struck late by Halcyon's stores when they were asked. The others are why it took two years, Eden owing Antariksha a stamp, the pets' blocks, one line of Barsik's, the titles, and the page updates that wait on his ruling.
+
+## Critic read of #2159 — 27 November 2026, on Fable — point 1 RULED 27 November 2026; points 2 and 3 RULED 29 November 2026, each as recommended (*"All as recommended"*)
+
+A Benevolent Critic read of #2159 alone: `thread-completion-2026-11-27.md` and its entries in the gaps checklist, this file, `story-bible-summary.md` and `CLAUDE.md`. #2160 (*None Put*, S15E01C01) merged while the read ran and is the next read's. Every quotation, slot, count and date in the note was worked against the chapter, focus line, intake, treatment or draft it cites. The eleven choices were read for the accuracy of their stated basis only; they are his and are ruled.
+
+**The map holds as merged.** The eight focus lines are `focus.md`'s, word for word. 206 chapter files at `49481de5` is right, season by season, and so are 81, 25 and 42 for the three threads of more than one season. Each *Its end* names the right chapter, title and timestamp (S00E07C02, S07E01C03, S07E07C02, S02E12C01, S04E06C01, S10E07C02, S09E07C02, S13E07C01 and C02, S14E06C01, S08E07C01), and each quotation from a chapter is exact but one, mended below. Each owed item sits in the chapter the note gives it. In the approved farewell *"six years"* stands three times and *"thirty-eight years"* once, and in *You're Up Early* *"Six years"* once, as choice 2 says; six years from Mid-Autumn 2831 is about 2837, as 2(b) says; Lev Saunders is eight in 2827, so a cadet chapter near 2837 is ten years on. The outline's eight chapters, two approved and six to draft, add up, and nothing in it states a mechanism, numbers the interval, names who crossed beyond the ruled case, or settles a fact the record keeps for him.
+
+**Mended in `critic/read-2159-2026-11-27`**, six things, all in `story-bible/`:
+
+- **A quotation no chapter holds.** The outline's E02 row had *"my position has got worse"*. S07E05C01 has counsel say *"a High Captain who volunteers that her position has got worse"*, and Wender never says it of herself. The row now reads as the note's own *Owed* list does.
+- **Ten seasons for eleven.** Section 4 gave *"the Episode 7 finale that ten of the seasons have"*. Eleven end on Episode 7 (0, 3 and 6 to 14); the ten came from the checklist's 23 November line, which left Season 8 out.
+- **The checklist's head count.** It said 205 with Season 8 at seven, and #2159's own entry lower down said so and left it. A dated re-count now stands in front of it: 206 at `49481de5`, eleven seasons ending on Episode 7, and 207 in sixteen seasons since *None Put*.
+- **Two lines that still waited on him.** The checklist's Tissadelle and Below the Roof lines said *"Waits on his choices 1 to 8"* and *"Waits on his choice 9"* under a paragraph that says all eleven were ruled. They now say ruled.
+- **The unit's name.** The note said he *"is separately deciding whether the general unit keeps the name thread"*; the same pull request records *"Cycle agreed"*. It now says so.
+- **Who crossed.** *What the season must not do* says which members survived Dock Seven is undecided, while E04 gives the member Asteria a block in the siege by the 23 September ruling. One sentence names her as the one exception.
+
+The note also gains a short paragraph that lists the three points below and says none is settled there.
+
+Counter-critic (Opus, a separate agent, given the diff and each stated defect without this read's reasoning): 6 improvements landed; 1 change withheld; 0 regressions dropped. Withheld by its reader test: three sentences naming as his the fact each of three closing pieces turns on (what the Threnody result says; whose crowning it is and when; whether the spring brings anything back). It held that the note's *"named here so that none arrives by default"* belongs to the Tissadelle list alone and that `CLAUDE.md` already makes every such fact a choice in its chapter's PR. They were taken out. It also had one word of this read's own diff made exact: the checklist's 23 November count was right on its day and is *updated*, not *corrected*.
+
+1. **E03 names one point of view, and the gate asks two.** The outline's row reads *"E03 | Recovery, from inside | … | Tissadelle"*. `scripts/validate-content.js` fails a chapter whose `povs` has fewer than two entries, and its only exception is S01E00C02. So E03 cannot land as outlined. FLAW · technical · P2: nothing breaks until E03 is drafted, and then `npm test` does. (a) **Recommended:** Tobble carries a second block. The approved farewell already has him there (*"He had watched her not-ask twice through, at reading pace"*), the 23 October ruling lets two members of one system meet the rule, and he has a published block (S05E06C03), so no engine work is needed. The basis is the approved draft's own sentence. (b) A made figure carries it, as Season 6's interior chapters pair her with *Órla Shepherd (Human, as remembered)* or the made Wender. (c) E03 stays one viewpoint and joins the validator's exception list, which is an engine exception for him to grant. **RULED 27 November 2026**, his words: *"Yes, as recommended"*. (a): Tobble carries the second block in S15E03C01 *None Asked* (`intake-2026-11-27-s15e03.md`, choice 1).
+
+2. **E07 is placed word for word, and two of its sentences bear on E06C02, which comes before it.** In *You're Up Early* Tobble sees the ground stop leaning at a claim he has answered, and *"He had wondered whether it would; he had it on the record now that it did"*. The outline's E06C02 already has *"The claim that wears her face is declined, and has nothing to seat itself in"*. The same block says *"Nothing in here had learned to hold a zone. Nobody had come to teach them."*, and E06C02 has the avatar arrive *"to help what is stabilising"*, where the treatment has it minister *"until a Universal Authority stabilises"*. By ruling 1(a) of 23 September the siege's counterfeit and the shadow at the edge are two things, so the first pair may be two different refusals; neither pair is a contradiction yet, and either could become one in the drafting. UNSUPPORTED · creative entropy · P2. (a) **Recommended:** E06C02 is drafted so that E07's first times stay first. The counterfeit claims to be her and is declined, with no title claimed and the young ground not yet tested; the avatar's block has it arrive and watch, unseen by Tobble, with no teaching begun, which also answers the note's *"Who, if anyone, the avatar ministers to in the first days"* with nobody yet. The basis is that both drafts are approved word for word and the treatment is background, not a spec. (b) E06C02 follows the treatment in full, and the two sentences of *You're Up Early* are his to amend. (c) Leave it to the chapter's PR, unrecorded here. **RULED 29 November 2026**, his words: *"All as recommended"*. (a): E06C02 is drafted so E07's first times stay first — as *None Seated* (S15E06C02) already drafts it, so its intake's choice 8 is confirmed.
+
+3. **The member Asteria has no block where her ruled purpose falls.** The 23 September record gives her the third viewpoint because *"through her the visitor reads as Aoife without the record saying what it is"* and *"she sees the counterfeit fail personally where Tobble sees it fail structurally"*. The visitor arrives and the counterfeit is declined in E06C02, whose points of view are Tobble and the avatar; her only block is E04, before the founding, when there is no visitor. Below the contemplative tier E06C02 is then Tobble's alone. UNSUPPORTED · creative entropy · P3. (a) **Recommended:** she carries a block in E06C02 as well as E04. The visitor reads as Aoife as her experience, never in narration, so the note's *"let the avatar's identification into the general tier's text"* is read as binding narration and not a member's viewpoint. The basis is the 23 September record's own reasons. (b) As outlined: her one block is E04, and her reading of the visitor is not shown. **RULED 29 November 2026**, his words: *"All as recommended"*. (a): she carries a block in E06C02 as well as E04 — as *None Seated* already drafts it, so its intake's choice 1 is confirmed.
+
+**Noted, not decisions.** #2159's body still says *"Open decisions: do not merge"*; he ruled the same day and it merged on that, and a merged body is not edited. Section 6's *Shape and slot* and choice 11's basis still read as if choice 9 were open; they are the choices as put, and the heading over them says ruled. Choice 10 counts four single episodes after a season's last; S04E07 is a fifth, and of the four, S02E13 follows Episode 12, not a finale at Episode 7. The ruling does not turn on either. The checklist's *By thread* table is older than the 23 November episodes and was not touched. The note's list of facts the drafts must propose does not name the member Asteria's first line, which choice 7 says changes a line of 27 November.
+
+**Checked and found to hold as written, for the next read.** *"the line's last four beats are spread from E01 to E06"* follows the checklist's own list of the four (recovery, transformation, sacrifice, the founding), not the last four of the fourteen. S08's chapters carry `canon_facts: []`, so *"has none"* is right. The pov id `asteria` in S08E02C01 is Asteria Wessex's, so a new id for the member is needed, as choice 7 says. No letter from the Council follows S07E02C01 in Season 7, so Rook-7's prediction is unchecked; whether the annual review form of S07E07C02 counts as that letter is the drafter's to weigh in E02. *"thirty-eight years"* is the approved prose's count, and no page dates Tobble's arrival to check it against. The next read starts at #2160.
+
+## Thread completion — `thread-completion-2026-11-27.md`, 27 November 2026 — eleven choices, all RULED 27 November 2026 as recommended
+
+His words: *"Yes Option 1 - completion of each saga"*, read as each of the eight threads, Tissadelle's first. The note maps where each thread's arc ends and what is owed, proposes one closing piece per thread, and outlines a completion season for the Tissadelle arc that places the approved terminus farewell and *You're Up Early* word for word. Nothing is drafted. **RULED 27 November 2026**, his words: *"Yes, as recommended"*. Every choice below is settled on its recommended option, (a) throughout. The proposed focus line for Season 15 is not among them and stays *proposed* (**CLOSED 30 November 2026, triage:** approved 27 November with the finale, his *"Yes, as recommended"*, and in `focus.md`; `intake-2026-11-27-s15e07.md`, #2173). The choices as put, in the note's own numbering:
+
+1. The slot: a new Season 15 (recommended) or Season 7 continued.
+2. Years in the completion season: none in any timestamp (recommended), or dated.
+3. Its tier: general by registration, the avatar's block alone contemplative (recommended), or gated.
+4. When *the shape of the saga* goes public: with the season's last episode (recommended), with the terminus chapter, or never.
+5. The terminus mechanism: stays unwritten (recommended), or a chapter of his states one. Flagged, not decided.
+6. The farewell as one chapter in two scenes (recommended) or two chapters, and its title.
+7. The siege in this season, with the member Asteria's first lines (recommended), or held.
+8. Seasons 1 and 3's owed items: left to their own casts (recommended), or planned beside.
+9. Below the Roof: whether the survey leaves (recommended: yes, a fourth season, last in order).
+10. A coda episode after a finale (recommended) or a short season each.
+11. The order of the other seven threads.
+
+Also his, named in the note and put in each chapter's PR when drafted: what the Council did; whether Rook-7's prediction held; what a glossed page looks like and whether the book has a title; what Tobble sees the counterfeit do; what Kane does with the sheet; who the avatar ministers to; where Varn is sent; and a proposed focus line for the season, not yet in `focus.md`.
+
+**CLOSED 30 November 2026 (triage).** Each was put as a choice in its chapter's intake and ruled by him on 27 November, *"Yes, as recommended"*: the Council and Rook-7's prediction in `intake-2026-11-27-s15e02.md` (#2163); the glossed page and the book in `-s15e03.md` (#2166); the counterfeit in `-s15e04.md` (#2170); Kane's sheet and the avatar in `-s15e06.md` (#2172); where Varn is sent in `intake-2026-11-27-s09e08.md` (#2181, the station's name not carried); and the focus line with the finale (#2173). Nothing in this section waits on him.
+
+## Critic read of #2151 to #2157 — 27 November 2026, on Fable — all three points RULED 29 November 2026, each as recommended (*"All as recommended"*), and applied
+
+A Benevolent Critic read of the five pull requests merged since the last read (#2150): #2151 (the ruling on the read of #2132 to #2146), #2152 (the Pandoids lore page), #2153 (*The Shade at the Field's Edge*), #2156 (Pandoids and shadows) and #2157 (the extractor's row). #2155 is the release of 1.81.0 and #2154 is open and waits on him; neither was read. Every date, age, count and quotation was worked against the pages and chapters it rests on, and the leaf and the Pandoids page were read on a local build of the default edition.
+
+**All five hold as merged.** *The Shade at the Field's Edge:* the seventh harvest after the spring of 1216 is 1222 or 1223 AD (1422 or 1423 UCSD) according to whether 1216's own harvest is counted, and she is thirty-six or thirty-seven; the four evenings up to her walk down, with seven seen and two clouded in all, fit the nine; the annotation's *fourteen centuries* is about 1,400 years; its quotation from `membrane-shadows.md` is word for word; and nothing in the leaf or its two notes says more of a Shadow than that page and its glossary entry do. The well-house, the women of the house and the keeper of the book are *What Was Carried*'s. *Pandoids:* 2831, 2832, 2833 and 2834 UCSD agree with the chapters' own timestamps (the survey's first to fourth years); *The Body* is the body ruled on 17 November and the scale of 7 October, point for point; each sentence of *Shadows* rests on a line of S11E02C02, S12E01C01, S12E01C06 or S12E02C03, and S11E02C02's own canon fact already says the Pandoids are *wary of shadows*. The position line reads as #2151 says, in the one template that draws it, and `TECHNICAL-README.md` does not quote the old wording.
+
+**Mended in `critic/read-2151-2026-11-27`**, five things, none of them a sentence of the story:
+
+- **This file still said the leaf waited on him.** The section below read *"thirteen readings and six choices OPEN … the PR waits on him"*; the intake records his *"Yes, merge as drafted"* and #2153 is merged. Its heading and two phrases now say ruled, on the Brigid section's pattern.
+- **One picture carried two alts.** `chapters/s11e01c03.jpg` is the chapter's, the new Pandoids page's and the glossary's *The Told*. The glossary's alt said *"some sitting on the silt"*; the three who sit are on boulders. It now carries the chapter's alt.
+- **Five links that name the people led to the planet.** *Pandoid* or *Pandoids* in `the-told.md`, `teddy.md`, `nakagawa.md`, `habitable-for-whom.md` and `proposal-to-collar-the-anstolik.md` went to `/lore/planets/fliade/`. They now go to `/lore/pandoids/`. On the Told edition a lore page shows only its *In short* line, so Fliade's own link to the new page is not shown there, and the glossary's link was the edition's way to it.
+- **The glossary's closing pointer** now reads *"See Pandoids for the people and Fliade for their world."*
+- **`images.md` § 110** gains one line: two Houses of faith cards drawn since the redraw make twelve. The redraw's own counts stand.
+
+Counter-critic (Opus, a separate agent, given the diff and each stated defect without this read's reasoning): 5 improvements landed; 0 changes withheld; 0 regressions dropped. It judged none of the three points below a genuine dilemma and backed the recommended option on each; they are put because each changes what a page says or chooses among remedies.
+
+1. **Individual Four is *the one* in three places and *the fourth* in one.** `teddy.md`'s description says *"The one Pandoid the Fliade survey learned to tell from the others … logged as Individual Four"*; its body says *"Individual Four, the fourth Pandoid the Fliade survey learned to tell apart"*; the new page says *"The one individual the survey learned to tell from the others is logged as Individual Four"*, and `images.md`'s line for `teddy.jpg` says *the one*. Both sentences on Teddy's page date from its first draft (6 September 2026). No chapter numbers another individual: the adult on the line is *the one who answers*. A reader of the new page meets *the one* and *Four* in one sentence. UNSUPPORTED · creative entropy · P3. (a) **Recommended:** the number is the log's order of entry and Teddy is the one told apart; one clause on Teddy's page changes, to *"the fourth Pandoid the Fliade survey entered in its log, and the one it learned to tell from the others"*. The basis is three places against one, and the chapters. (b) Four are told apart and Teddy is the fourth: *the one* becomes *one* in Teddy's description and on the Pandoids page. (c) Leave it: the number is the survey's, and the record does not explain it. **RULED 29 November 2026** (*"All as recommended"*). (a), applied: Teddy's page now reads *"the fourth Pandoid the Fliade survey entered in its log, and the one it learned to tell from the others"*.
+
+2. **Aoife's own page does not carry the leaf.** `src/characters/saint-aoife.md`, *Known History*, has a hedged line for *The Apparition at Cill Aoife* and a See-also link to it, and nothing for *The Shade at the Field's Edge*, the one leaf entered at her own asking. *Brigid at the Thorn Well* is not linked there either. UNSUPPORTED · literacy · P3. (a) **Recommended:** one line on the Apparition line's pattern, *"Walked down at harvest to a dark figure at the edge of the house's lower field, said it was not what came on Muirenn's eve and declined to say what it was, by a leaf of the house's book entered at her own asking; the leaf's count places it at 1222 or 1223 AD (1422 or 1423 UCSD)"*, with See-also links to both leaves. Brigid takes a link and no line, since the road's telling of about 1300 is not an event of her life. (b) The two See-also links only. (c) Leave it: the lore page carries both. **RULED 29 November 2026** (*"All as recommended"*). (a), applied: the line and both See-also links on `saint-aoife.md`; *Brigid at the Thorn Well* a link and no line.
+
+3. **The Codex notice under a descriptive author line.** On the new leaf the notice reads *"it records what The keeper of the house's book at Cill Aoife, unnamed; entered at Aoife's asking, from what she told the house set down, by their own lights"*. 39 of the 112 author lines carry a semicolon and then how the text was made or carried, others a dash and the same, and four begin with an article. #2149 and #2150 each changed this template line for a few cases, and the last read noted the rest as *a separate proposal*. UNSUPPORTED · literacy · P3. (a) **Recommended:** the notice always reads *"it records what its author set down"*. It is one rule with no list of cases to keep, and the byline directly above gives the author line in full. (b) *"its author"* only where the line carries a semicolon or a dash, and the name otherwise. (c) Leave it. **RULED 29 November 2026** (*"All as recommended"*). (a), applied: `codex.njk` now always reads *"it records what its author set down"*.
+
+**Noted, not decisions.** The released entry for the leaf in 1.81.0 ends *"Readings and six choices await him."*, and #2153's title says *(awaits Dermot)*; he had ruled before either, a released section and a merged title are immutable, and this line is their correction. The alt that three pages now share for `chapters/s11e01c03.jpg` says all three sitters have their backs to the camera; the one at the right is in profile. It is the chapter's alt and was left whole. `habitable-for-whom.md` calls the Pandoids *"near-humanoid by frame"* where Fliade and the new page say the frame *"does not make them humanoid in the sense the record refuses"*; the two agree with the 7 October scale (just below the Krenyi) and are not in conflict.
+
+**Checked and found to hold as written, for the next read.** `revealed_by` on the Pandoids page is S11E01C01, the first chapter told from below, where Fliade's is S11E02C01, the first from above; each is right for its page, though #2152's body says they match. The Pandoids page's 2831 to 2834 dates beside a 2826 present follow Fliade's own, and the 24 November ruling that the present is the season's. *"left no mark in the silt"* in *Shadows* is S12E01C01's *"no stone and no mark"* at a seep its picture shows on silt. The leaf's *"On every one of the nine she drew the water at the hour it stood"* stands beside her walk down on the fourth evening, since the figure stood from before the woman first looked until the sun was under the hill. The extractor's Told row still cites Fliade for the frame, which Fliade still states. The next read starts at the first pull request after #2157 that is not this read's own, and takes #2154 when it merges.
+
+---
+
+## Saint Aoife encounters a Membrane Shadow — `intake-2026-11-26.md`, 26 November 2026 — DRAFTED on Fable as a Codex leaf (*The Shade at the Field's Edge*); RULED the same day: every reading and choice as drafted (*"Yes, merge as drafted"*), and merged in #2153
+
+His direction (*"St. Aoife encounters a Membrane Shadow"*), the second of his thirteenth-century tales. Drafted as a separate, second encounter in 1222 or 1223, entered in the house's book at her asking; the re-reading of the 1216 vision as a Shadow is rejected, with reasons, in the intake. Put to him, and each ruled as drafted:
+
+1. **The form.** (a) **Recommended, drafted:** the dark silhouette at dusk. (b) A Photographic Being by day. (c) A Caomhari-type presentation, which would need a canon change.
+2. **The teller.** (a) **Recommended, drafted:** the keeper of the house's book, in her lifetime, at her asking. (b) Brother Daire. (c) The road, about 1300.
+3. **The date.** (a) **Recommended, drafted:** the seventh harvest after the vision, 1222 or 1223. (b) No date. (c) Before the vision.
+4. **Two lines of hers that reach furthest** (*Near it the ground leaned*; *I do not think it is in our field at all, though I saw it there*). (a) **Recommended, drafted:** keep both. (b) Cut the second. (c) Cut the first.
+5. **A See-also on `src/lore/membrane-shadows.md`.** (a) **Recommended, drafted:** none, since the Archive note does not file the figure as a Shadow. (b) One additive link.
+6. **The title.** (a) **Recommended, drafted:** *The Shade at the Field's Edge*. (b) *What Stood at the Mearing*.
+
+The thirteen readings (she looks and does nothing to it, the seven answers, the old women's word *scáth*, her last thought, the 2826 annotation by M. Ó Fiaich, and an Archive note that files neither a Shadow nor a boundary zone) are listed in the intake, each confirmed by the same ruling.
+
+---
+
+## Critic read of #2147 and #2149 (26 Nov 2026) — on Fable — the one point RULED 29 November 2026 as recommended (*"All as recommended"*), and applied
+
+A Benevolent Critic read of the two pull requests merged since the last read (#2148 is that read). #2147 puts the rights line on the About page and in `CONTENT-LICENSE.md`; #2149 is the mechanical half of the weekly unit review of fellowshipoflight.org. The claims in both bodies and both changelog fragments were checked against the code and the registry, and against three local builds: the default edition before and after this read's fixes, and the comparative archive (`fellowshipoflight.site`).
+
+**#2147 holds as merged.** The About paragraph (`src/about/index.md`, `#rights`) is the wording #2145 records as approved, word for word. #2145's closing note says the address forwards and was tested from an outside account. The licence terms are untouched: the diff adds one paragraph to *Chartered Works* and changes nothing in the Fan Works Policy or the Creative Commons text. *"translation for sale"* agrees with the Fan Works Policy, which welcomes a non-commercial translation, and with the footer's *"A human translation offered as a fan work is welcome too"*. Nothing under `src/` takes advertising or asks for donations, so the sentence that says so is true.
+
+**#2149 holds as merged, with two things it left half done, both mended below.** The Official Editions page now agrees with the registry: all eleven addresses in `ALIASES` (`lib/editions.js`) are under *Alias addresses* with the right targets, every registered edition is listed, *The Comparative Archive* is `fellowshipoflight.site`'s own site name, and sciencefiction.site's line matches the 25 November rule (`referenceComplete`). *"This edition carries no chapters of this episode"* is never shown on the full site, since none of its 111 episodes and none of its seasons is empty; on the comparative archive build it shows on the six thread pages, and the season and episode pages, that shelf carries no chapter of, where it is true. The Reading Tiers link is local on every contemplative edition; on the comparative archive the local Church Space page lists the two Season 8 chapters that shelf carries. In `isCharacterPovIncluded` the chapter's tier gate and the chapter's own inclusion are both tested before the new route, so a page-less witness is carried only under a chapter the build carries.
+
+**Mended in `critic/read-2147-2149`**, four things, none of them a page of the story:
+
+- **Fifteen scene-viewpoint titles still showed a raw `&#39;`.** #2149 mended the chapter's title in `src/scene-pov.njk` and left the witness's label beside it. On the default build *"Bram Tollick (Human, the keeper&#39;s son at Casimor watch-post) — Scene 2 — The Names Go By"* was the browser title, and the same in the link-preview title and description, for Bram Tollick, Delegate Isren Farrowkin and Osbern Kell. The label now takes the same filter the chapter title took.
+- **The watch pages had the same fault.** `src/watch/watch.njk` was not in #2149's diff. *"The Up-People&#39;s First Stone (video)"* was a browser title, and ten watch pages showed `&#39;` in their search and link-preview descriptions. After both fixes no page of the default build carries a doubled escape.
+- **Four Codex notices still read as #2149's did before it.** *"it records what Traditional — no chapter claims first authorship; this text as set down for novice instruction set down"* (`the-reading-before-a-first-vigil`), and the same for the two other *Traditional —* entries and for *"Recorded from Sister Ione Marrec, at the Eden cadet commissioning"*. `src/_includes/codex.njk` now reads *"its author"* for those too. Each entry's byline still gives its author line in full.
+- **The filter's new route had no note and no pin.** `lib/content-filter.js` now says at the changed line why a witness with no page is carried and that the chapter decides first, and its header comment points there. `test/content-filter.test.js` pins what #2149's body claims: the page-less witness is refused under a chapter the build narrows out, and under one its tier gate hides.
+
+Counter-critic (Opus, a separate agent, given the diff and each stated defect without this read's reasoning): 4 improvements landed; 1 change withheld; 0 regressions dropped. Of the two points proposed for him it backed option (a) on the one below and advised against putting the other.
+
+1. **The rights line is not where a publisher or producer would look first.** Every page's footer says *"Released under the CC BY-NC-ND 4.0 licence"* and links the home page's Licence section (`src/index.md`, `#license`), which says *"for non-commercial purposes only"* and names one exception, fan works. The `/licence/` page and the README say the same. The line that says rights are available is the last paragraph under the About page's *Fan fiction* heading, and nothing links its `#rights` anchor. So the reader #2145 was written for meets a closed door at the place the footer sends them. #2145 named two placements, the About page and the licence file, which is why a third is his. UNSUPPORTED · literacy · P3. (a) **Recommended:** one sentence added to the home page's Licence section, in the approved words and promising nothing new: *"Publishing, translation for sale, audio, game, television, streaming and film rights are available by arrangement with the author: see Rights and adaptations."*, the last three words linking `/about/#rights`. The basis is where the footer leads, and the counter-critic backed it. (b) As (a), and give the About paragraph its own heading, *Rights and adaptations*, so that it does not sit under *Fan fiction*. (c) Leave it: the line is public in the two places he chose. **RULED 29 November 2026** (*"All as recommended"*). (a), applied: the sentence stands in the home page's Licence section, its last three words linking `/about/#rights`.
+
+**Withheld by the counter-critic, not decisions.** *#2149's changelog fragment* runs to 133 words and `check-changelog-length.js` warns on it; a trim to 120 that kept every fact was held as a change, since no reader of the site meets it and the check is a warning by design. *The licence file's sentence:* *"Publishing, translation for sale, audio, game, television, streaming and film rights are not granted by this licence"* sits in a file whose Creative Commons text grants non-commercial copying and sharing, and a qualifying clause was considered (*"Beyond the non-commercial sharing this licence allows and the fan works above, …"*). It is not put: the sentence follows *"Where the work is commercial … a real licence is required"*, and *publishing rights* and *film rights* are trade terms for commercial rights, so the paragraph already supplies the qualification. A later read need not raise either.
+
+**Noted, not decisions.** The Codex notice still reads awkwardly under a long descriptive author line (*"it records what Idrun Hesk, an Ilveth of Sardain, a sealer of a buried working floor; given in warmth, outside, at night, … with the receiving desk's note set down"*), which a prefix test cannot reach; a repair would be structural and is a separate proposal. *"No chapters published yet."* survives in `src/seasons/index.md` and in the plain reading plan of `src/start/index.md`; neither can be reached today, since every edition carries at least one chapter and the children's editions carry their starting thread. `CLAUDE.md`'s scene-POV paragraph still gives two routes to a viewpoint page, and the code now has three; the note at the line in `lib/content-filter.js` is the record. The Official Editions page names starquest.site and church-space.site by their edition labels (*StarQuest*, *Church Space*) and the comparative archive by its site name; each is the registry's own word for that edition.
+
+**Checked and found to hold as written, for the next read.** *"The story is not offered for sale on the site"* in the licence file, where the About page says *"here"*: the same sentence, re-pointed for a file read off the site. The rights paragraph's place in *Chartered Works*: an arranged commercial work is what that section's *"a real licence is required"* refers to. *Audio* and *game* in the list beside a Fan Works Policy that names neither: #2147's body records that the licence stays as it is and that a narrow standing permission is considered only once an enquiry shows one is wanted. The Reading Tiers link's test on the edition's tier, where the comparative archive carries only part of the thread: the local page is true to that shelf. The next read starts at the first pull request after #2149 that is not this read's own.
+
+---
+
+## Critic read of #2132 to #2146 — 26 November 2026, on Fable — RULED the same day: both points as recommended (*"As recommended"*)
+
+A Benevolent Critic read of the eleven pull requests merged from #2132 to #2146 (#2134 is the previous read; #2138 is the release of 1.80.0, read for its changelog only; #2142 and #2145 are not pull requests). It is weighted to *Brigid at the Thorn Well* (#2137), which he merged, so the leaf is read against the record and not rewritten, and to the record text of 25 and 26 November. The leaf was read whole against the *Life*, *What Was Carried*, the lore and character pages, the *Legend*, the abbey's *Champion*, `levrils.md` and `planets/drithane.md`. For the six reading-flow pull requests the claims in the changelog fragments and the two decision records were checked against the code, and three were checked on fianilchruinne.com, live.
+
+**#2137 holds against the record, and no line of it is touched.** Each thing the keeper sets against the road is the record's own. *"daughter of no house the record troubles itself to name"* is the *Life*'s to the word. *"She said the air folded* as *cloth folds"* is its *"folded as cloth folds, and did not tear where it folded"*. *I was shown. I was not healed.* is the wording of *What Was Carried*, which says *"Daire has them in the* Life*, with his confession that he did not understand them"*. The burial under the thorn, the well kept for the sick and nothing said of her that she had not said are that text's three askings, and the three refusals are the *Life*'s. Muirenn as *"the well's own patroness"* is the lore page's phrase. The dates agree: 1241 AD is 1441 UCSD by the fixed offset, as the *Champion* gives it; the fevers came *"in the autumn of 1241"* and her bed was in the well-house that winter, so a child of that house *"buried old the winter before this one"*, and a teller who *"had it from her mother"*, put the leaf about two generations on, about 1300 AD, which is what the Archive note and the lore page's new sentence say. The annotation's Levril sentences are `levrils.md`'s (*"the perceiver supplies one"*; an encounter *"tells a careful reader considerably more about the witness than about the Levril"*). Its three details are the three the *Life*'s own annotation rests on, M. Ó Fiaich's place and year match that annotation, and the Bríd System is *"named by its founders for Brigid of the hearth and the forge"*. The Codex reader test holds: the Archive note says in plain words that nobody in the *Life* names Brigid and that a second name settles nothing. The ending changes how the beginning reads: the leaf opens on *"The road was never asked"*, and the keeper's last mark finds that the road kept her one sentence word for word.
+
+**The record-side pull requests hold.** #2132 and #2136: twelve photographs and one card are thirteen of the seventeen, `provenance.json` now holds no `unrecorded` row, and no page references the dropped blossom picture. #2133 and #2135 apply the rulings as this file records them, and `referenceComplete`, `REFERENCE_DIR` and `watchClipFor` are where `CLAUDE.md` and `TECHNICAL-README.md` say they are. #2138's version agrees across `package.json`, the README and the changelog, and the tag `v1.80.0` is on its merge commit.
+
+**The reading-flow pull requests do what they say, with two faults, both mended below.** No chapter's short setting cue loses a year its timestamp gives (all 206 checked). The arrow keys stand aside in a field, with a modifier held and when another handler has taken the key. *Continue reading* keeps a path, a title and a code under the one key `fi:continue-reading` and sends nothing. The episode and season neighbours come from the build's own chapters, so an edition links nothing it leaves out.
+
+**What lands best**, quoted so that it is on the record, all from `src/codex/brigid-at-the-thorn-well.md`: *"She asked the house to say nothing of her that she had not said, and the house has not. The road was never asked."*; *"Then Brigid looked at her the way a woman looks at a loaf to see is it done. And she gave her nothing."*; *"She said the air folded* as *cloth folds. She did not say there was cloth."*; *"She carried water. So does everyone here."*; and the scholar's *"A costume that fits is evidence about the tailor."*
+
+**Mended in `critic/fixes-2026-11-26`**, seven things, none of them a page of the story:
+
+- **The arrow keys took Left and Right from a focused video player.** Chapters and journal entries carry clips with their own controls, where Left and Right seek. On the live site, Right on the focused clip of *The Character of the Light* (S01E01C03) opened *Station Time*. `src/js/key-nav.js` now stands aside on a video or audio player, and `test/key-nav.test.js` pins that and the cases the script already handled.
+- **Reading time counted the front matter on a Windows checkout.** `lib/reading-time.js` skipped front matter only where lines end in LF. On the desktop's CRLF checkout 204 of the 206 chapters read a minute or more longer than on the live site, by up to five minutes. It now skips both, with a test.
+- **The no-analytics record named the wrong host.** giscus's script loads from `giscus.app` (`base.njk`), not from GitHub; the entry below says so.
+- **The visual-novel record's *"79 owed"* was two days stale.** #2080 closed on 24 November and 205 of the 206 chapters carry a picture. His option is kept as it was put, with a dated correction beside it.
+- **This file still called the Brigid leaf open.** Its heading and two phrases now say what the intake does: ruled as drafted and merged by him the same day.
+- **The intake's readings still read as unconfirmed** above the ruling that confirms them. One status paragraph is added; the dated text is as it was.
+- **The title card's command of record could not be run.** Its backslashes were lost when it was written, leaving a stray control character in the output path. It now reads as the file's other commands do.
+
+Counter-critic (Opus, a separate agent, given the diff and each stated defect without this read's reasoning): 7 improvements landed; 0 changes withheld; 0 regressions dropped. Of the four repairs proposed for his points it passed one as the recommendation (point 1), held two as changes not shown to be better (point 2's fuller repair, and the reading pace on the children's editions) and advised against putting the fourth (the Archive note's century).
+
+1. **The where-am-I line counts from one where two episodes number from nought.** On *Nobody Present* the header reads *"S01E00C08"* and *"Season 1 · Episode 0 · Chapter 9 of 14 · about 12 min"*, under a breadcrumb that says *"Chapter 8"*. The line gives the chapter's position in its episode, which is right for every episode that numbers from one. Season 1's Episode 0 (C00 to C13) and Episode 2 (C00 to C05) number from nought, so on those twenty chapters one header gives two different chapter numbers. The line was built on his *"1 to 3 as recommended"*, and #2140's own example is *"Chapter 2 of 2"*, where the two agree. UNSUPPORTED · literacy · P3. (a) **Recommended:** word the position so that it is not a chapter number: *"Season 1 · Episode 0 · 9 of 14 in this episode · about 12 min"*. One template line, the same on every chapter. (b) Give the chapter's own number and the count: *"Chapter 8 · 14 chapters in this episode"*. (c) Leave it.
+
+   **Ruled 26 November 2026: (a)**, at his *"As recommended"*. The line now reads *"Season 1 · Episode 0 · 9 of 14 in this episode · about 12 min"* (`src/_includes/chapter.njk`).
+
+2. **At a season's end, Next follows the season number into another thread.** Under the cue *"Next season"*, the Season 1 page's new link is *"Season 2 →"*, to *The Desk That Called First*, and Season 12's is *"Season 13 →"*, to *The Names Go By*; a season's last episode page says *"Season 2 begins"*. Tissadelle Shepherd's Arc is Seasons 1, 3, 5, 6 and 7 and Below the Roof is 11, 12 and 14 (`lib/storyline-threads.js`), so on the canonical site a reader following one thread is sent into another's first chapter, and the link does not name the thread. A chapter's own Next link already crosses seasons the same way, and narrowed editions are not affected, since their links come from their own chapters. UNSUPPORTED · literacy · P3. (a) **Recommended: leave it.** The link says truthfully which season is next, each season page carries its *Part of* badge to the thread's own page, and the counter-critic found the fuller repair a change not shown to be better, beside a navigation he chose the same day. (b) Name the thread in the cue where the next season is another thread's: *"Next season · Undercover Pets"*. (c) As (b), and add a second link where the thread has a later season, *"Next in Tissadelle Shepherd's Arc: Season 3"*, derived from the thread registry with no new metadata.
+
+   **Ruled 26 November 2026: (a), leave it**, at his *"As recommended"*. Don't raise the season-end Next link again unless he asks.
+
+**Withheld by the counter-critic, not decisions.** *The reading pace on the children's editions:* *"about N min"* is worked at 230 words a minute on every edition, the two children's ones included; a slower figure there was held as a change, because no pace is on record for that reader and the figure already says *"about"*. *The Archive note's century:* adding *(AD)* to *"near the turn of the fourteenth century"* was dropped. The phrase cannot be misread beside *"two generations after her death in 1241 AD (1441 UCSD)"*, the neighbouring Aoife pages leave AD centuries unmarked (*"from the fourteenth century"*, *"a nineteenth-century transcription"*), and he confirmed reading 3 in those words. A later read need not raise either.
+
+**Noted, not decisions.** The released entry for the leaf in 1.80.0 ends *"Readings and four choices await him."*; he had ruled, and merged the leaf, under an hour before the release was merged, and a released section is immutable, so the sentence stands and this line is its correction. *At Its Ends* (S05E00C03) is the one chapter without a picture: it has no prompt of its own and no open `needs-desktop` issue. The Archive note's *"The record's one contemporary account is Brother Daire's"* reads in its sentence as the one account of the vision; *What Was Carried* is a contemporary account of her death, and the character page's older *"the one document that survives her"* predates that leaf. `TECHNICAL-README.md` names one `localStorage` key (`fi:presentation-mode`) and there are now two. `CLAUDE.md` still calls the header control *"Reading"*, which `TECHNICAL-README.md` records as renamed *"Text size"* on 10 October. The short lore page's *"Watch the ten-second clip"* is fixed text, true of the one clip it reaches today. In `key-nav.js` the helper is still named `typing` though it now covers a media player too.
+
+**Checked and found to hold as written, for the next read.** *"the fever year"* in the keeper's preface, where *What Was Carried* has fevers come *"most years"*: it holds as the house's name for 1241, the autumn *"more of the sick came to the well than the house could lie down under a roof"*. The teller's *"three things about herself"*, where the *Life* has *"It named things in me I had not named myself"*: the number is the teller's, and the keeper's mark covers it (*"She gave no words to what was said to her"*). *"she lived to be old"*, of a woman who died at fifty-five: the teller's, and the intake names it. *"the eve of her feast"*: the usage of *What Was Carried* and of the lore page. The annotation's *"which may be why the road's name held"*: it held on the road from a mother to her daughter, which is all the leaf shows. The Sentinel's *"Entered the record about 2750 UCSD or later"* beside *"Filed for centuries as a hazard beacon"*: ruled so on 25 November. The next read starts at the first pull request after #2146 that is not this read's own.
+
+---
+
+## Page analytics — asked by Dermot, 26 November 2026 (*"I am not sure if page analytics would be useful for me or if already collected. I almost hesitate on privacy alone to collect too much data on readers."*) — RULED the same day: option 1, no analytics (*"Option 1"*)
+
+What the site does, checked against the templates the same day:
+- No analytics or tracking script, no visitor counter, and no cookies set by the site.
+- The reading-mode setting and the *Continue reading* place live only in the reader's own browser (`localStorage`, per domain) and are never sent anywhere.
+- The one third party is giscus: on a page with comments its script loads from `giscus.app` (`base.njk`), which shows the discussion held on GitHub.
+- GitHub Pages keeps server logs it does not share with site owners.
+- The cPanel editions' hosting accounts may keep raw access logs or a built-in stats page. This was not checked from a cloud session.
+- Google Search Console shows only totals and needs no code on the site. The page-locking rule already relies on it, with comments.
+
+Options put to him (Opus, in session):
+1. **No analytics (recommended)**: Search Console and comments stay the only signals.
+2. Option 1 plus a short privacy note on the About page. This is a promise to readers, so it needed his yes.
+3. A cookie-free visitor counter (totals only), not recommended: it adds a third party for little that Search Console doesn't give.
+
+**Ruled: option 1.** No analytics, no counter and no privacy note. Don't propose analytics, a counter or tracking of readers again unless he asks. The privacy note (option 2) stays available if he asks for it.
+
+---
+
+## A reading, viewing or visual-novel scrolling mode — asked by Dermot, 26 November 2026 (*"Does the site need a reading, viewing, visual novel scrollimg mode or is it fine as it now?"*) — RULED the same day: option 1, as it is (*"Option 1"*)
+
+Three options were put to him (Opus, in session):
+
+1. **As it is (recommended), and finish the chapter pictures.** The site already has the header's reading switcher (Standard, Large print, Compact, Spacious), scene-by-scene reading, a picture on every chapter (79 owed, `needs-desktop` #2080; *corrected 26 November 2026 by the critic read of #2132 to #2146: #2080 closed on 24 November, 205 of the 206 chapters carry a picture, and the one without is* At Its Ends*, S05E00C03*), clips on their watch pages, and the Archive asides.
+2. An episode *picture trail* page: each chapter's filed picture in order, with its caption and a link into the chapter. It would use only pictures already filed, and each edition could have it or not.
+3. A visual-novel or scroll-driven mode: a frame per beat, so 600 to 1,200 more images. It would restructure the page, which goes beyond what a presentation mode moves (custom properties only). It would also tend to show what the prose withholds. If it were ever built, it would be a separate edition, not a mode.
+
+**Ruled: option 1.** No new mode. Visual readers are served by a picture on every chapter and the existing switcher. Don't propose a visual-novel or scrolling mode again unless he asks. Option 2 is not built and stays available if he asks for it.
+
+---
+
+## Aoife, the servant girl, and a vision called Brigid — `intake-2026-11-25.md`, 25 November 2026 — DRAFTED on Fable as a Codex leaf (*Brigid at the Thorn Well*); RULED the same day: choice 1 *"The road, as drafted"*, then every reading and choice as drafted (*"Yes, merge as drafted"*), and merged by him in #2137
+
+His direction (*"A servant girl Aoife sees a vision that she calls St. Brigid but later re-interpreted as perhaps being a Levril"*), then his choice *"A new telling"*: the *Life* keeps Muirenn, and a pilgrims' telling of about 1300, taken down in the house's book at Cill Aoife, names Brigid. Put to him, and each ruled as drafted:
+
+1. **Who says *Brigid*.** (a) **Recommended, drafted:** the road says it and Aoife is not quoted naming anyone. (b) The teller has the girl say it herself, with the keeper's mark carrying the correction.
+2. **The teller.** (a) **Recommended, drafted:** the road, taken down by a later unnamed keeper of the house's book. (b) A Currach Fleet ship-telling. (c) A later leaf of the river abbey's book.
+3. **The title.** (a) **Recommended, drafted:** *Brigid at the Thorn Well*. (b) *What the Road Says*.
+4. **The title card's family.** (a) **Recommended, drawn:** Houses of faith. (b) Presses, popular and folk sources.
+
+The eleven readings (the date near the turn of the fourteenth century, *servant* as the road's word, the wonder as the *Life*'s three details in Brigid's dress, the Levril reading as a second M. Ó Fiaich annotation of 2819, and the rest) are listed in the intake, each confirmed by the same ruling.
+
+## Critic read of #2127 to #2131 — 25 November 2026, on Fable — all three points RULED the same day, each as recommended (he picked the recommended option on each in a question dialog), and the two `CLAUDE.md` lines landed (his yes, "as written")
+
+*Applied in `rulings/critic-2127-2131`:* (1) a children's-tier short lore page keeps a link to its own clip's watch page where `lib/videos.js` registers one (`watchClipFor` in `.eleventy.js`, `lore-entry.njk`), so *Fliade* on The Told links `/watch/fliade/` again; (2) timeline entries join the upper-tier rule (`REFERENCE_DIR` in `lib/content-filter.js`, `test/reference-complete.test.js`); (3) left as it is, and the three properties' *"Duplicate, Google chose different canonical than user"* is read at the next Search Console sweep. The two lines are in `CLAUDE.md` as drafted, the first naming timeline entries after (2) and the second the clip link after (1); the first's sentence on timeline entries a carried character's bio links to is dropped, since all of them are now carried.
+
+A Benevolent Critic read of the four pull requests merged after #2126 that no read had covered: #2127 (the sightline port picture for *Teleportation Constraints*), #2129 (lore pages on the children's tier show the *In short* line only), and #2130 with #2131 (the general and contemplative editions carry every lore, glossary, Codex and character page). #2128 is the previous read. No chapter and no canon page is touched by the four, so the read went to what a reader sees: the picture was looked at whole and enlarged beside its alt and beside the chapter, and two editions were built from `main` and their pages read (told.fianilchruinne.com and fellowshipoflight.org), because the edition domains deploy overnight and were still on the morning's builds; fianilchruinne.com was read live at `0be7e070`.
+
+**#2127 holds, and nothing in it is mended.** The filed frame is its alt, element for element: the round dark floor, the low housing on the right, the lever on the right-hand wall, one unbolted port, the passage running back to a small square of light, and a wisp of dust inside the glass on the left that has not reached the centre. It is also the chapter's lane: Vale's *"manual optical channel routed through an emergency inspection port"*, with the plume that *"crosses it before the pulse completes"* still short of it (S01E02C04). The file carries its `trainedAlgorithmicMedia` tag. The list has one `third-party` row left, so the About page's *"One picture is neither"* and the licence's *"There is one such file at present"* are true as written. No Plates list and no timeline entry borrowed the stock picture, and the live page shows the new one.
+
+**#2129 does what was asked, on one more page than its account says.** The rule is keyed to the tier, and two editions sit at the children's tier. The built Told edition shows *Predatory Entities* in about 130 words and *Fliade* in about 90, each with its title, picture, line and note. No page links a heading inside either entry, so nothing lands on a missing anchor.
+
+**#2130 and #2131 do what they say.** The built Fellowship edition's own indexes link 200 lore pages (#2130 counted 201; this is the built lore index, counted by its links), 85 glossary entries, 110 Codex entries and 201 characters, and none of them is a placeholder (the eleven `noindex` pages under those sections are the old addresses' redirects). The tier gate holds: sciencefiction.site carries exactly the lore, glossary, Codex, character and chapter pages the canonical site carries, and nothing from the church-space thread. The young-adult and children's editions and the Codex site are as they were.
+
+**What lands best**, quoted so that it is on the record: *"This is the short version. The full Archive entry is written for older readers."* (`lore-entry.njk`, plain and unapologetic, in the child's register); *"a long-exposure abstract for a page whose first rule is a line of sight"* (`negative-examples/README.md`); and the alt's *"a faint wisp of dust drifting in from the left toward the line of sight"*, which says what the picture is for without saying it.
+
+**Mended in `critic-read-2127-2131`**, all of it record and documentation; no page a reader sees is changed:
+
+- **#2129's account named one page where the rule reaches two.** The template's comment called *Predatory Entities* *"the one lore page the children's edition carries"*, and the changelog entry ended *"Every other edition is unchanged"*. told.fianilchruinne.com is also at the children's tier and carries *Fliade* as well. Both now say so.
+- **The upper-tier rule was written down nowhere a maintainer looks.** His three rulings of the day (*"In short only"*, *"Yes, carry them all"*, *"Yes, characters too"*) were in code comments, changelog entries and pull-request bodies only. `TECHNICAL-README.md` gains one bullet in its `CHARACTERS`, `TOPICS` and `THREADS` section, the reference for what narrows an edition.
+
+**Drafted for `CLAUDE.md` and not landed.** That file steers every session, so the read does not add to it on its own motion; the two lines below passed the counter-critic and wait for his word (a yes lands them as written). Under the content filter's key behaviours: *"The general and contemplative reading editions carry every lore, glossary, Codex and character page their tier allows (Dermot, 2026-11-25, verbatim 'Yes, carry them all', then 'Yes, characters too'). `referenceComplete` in `lib/content-filter.js` sets it for a named reading edition at either tier: sciencefiction.site, fellowshipoflight.org and church-space.site. Tags no longer decide those pages there; chapters, journal entries and the homepage's newest lists still narrow by thread and tag, and timeline entries do too, save those that a carried character's bio links to. The default edition, the Codex site and the young-adult and children's editions are untouched, and the tier gate still holds over the rule."* In the lore-summary rule: *"On a children's-tier build a lore page with a `plain:` line shows only its title, picture and that line (Dermot, 2026-11-25, verbatim 'In short only', on Predatory Entities at undercover-pets.com), then a note that the full entry is written for older readers; the tags, the In the story line and the body are left out. So a lore page that tier carries needs a line that stands for the entry."*
+
+Counter-critic (Opus, a separate agent): 5 improvements landed; 0 changes withheld; 0 regressions dropped. Three landed in its wording, not the critic's: the bullet in `TECHNICAL-README.md` now says a carried character's bio still brings its timeline entries with it, #2129's changelog entry is shorter, and this section's third point no longer says every chapter was on all four hosts. It also passed the two `CLAUDE.md` lines, in the wording above.
+
+1. ***Fliade* on The Told is cut to its *In short* line too, and its clip went with the body.** His *"In short only"* was said of *Predatory Entities* on undercover-pets.com, and #2129 told him that was the tier's one lore page. On told.fianilchruinne.com the rule also takes *Fliade*, the world the edition's own thread is set on and the one link in its homepage's opening lines. The same reason holds there: the entry is about 1,750 words in the Archive's register (*Endoskelia*, the sapience clause), and its `plain:` line stands for it. What went with the body is the page's ten-second clip of the cavern. `/watch/fliade/` still builds on The Told and is in its sitemap, but no page there links to it now, where the rule is that every clip has *"a link from under its player"*. UNSUPPORTED · literacy · P3. (a) **Recommended:** keep the short page on both editions, and let a short page keep a link to its own clip where `lib/videos.js` registers one (today that is *Fliade* alone), so the watch page is reachable again. (b) Keep it exactly as built, clip and all left out. (c) Apply the rule on undercover-pets.com only, so *Fliade* keeps its full entry on The Told.
+
+2. **The upper editions still hide seventeen timeline entries.** fellowshipoflight.org and church-space.site are the complete view by the tier ladder, and after #2131 each still shows 28 of the 45 timeline entries, counting those a carried character's page links to (sciencefiction.site the same, where the canonical site shows 45). Five links on pages those editions carry still lead to *"not in this edition"*: the glossary's *Reclaimers* to *The Three-Era Framework Codified*; the Codex entry *Counted Twice, Answered Once* to three entries of 2806, 2822 and 2826; and *The First Party on Counterpane's Membrane* (2814) to its own sequel of 2815. #2131's count of nought was of lore pages. UNSUPPORTED · literacy · P3. (a) **Recommended:** timeline entries join the rule on the same three editions, on his two rulings of the day in the same direction; one word in `REFERENCE_DIR` (`lib/content-filter.js`) and the test that pins it. (b) Leave the timeline narrowed by tag and character. Either way the Journal stays as it is: three links on two lore pages (*Lúnasa* once, *The Common Manifold* twice) lead to Journal entries those editions leave out, and the Journal is narrowed on branded editions for a reason `lib/classify-content.js` records.
+
+3. **Three hosts now declare themselves canonical for nearly the same pages as fianilchruinne.com.** #2130 said church-space.site *"points at fellowshipoflight.org"*; it does not (`COMMUNION_FAMILY` carries no `ranksAt`, and `domain-strategy-and-duplicate-content.md` lists it as ranking at itself). After the two changes fellowshipoflight.org and church-space.site carry the identical set of content pages, each under its own canonical, and sciencefiction.site carries every page the canonical site does bar seventeen timeline entries and fifty-three Journal entries. Before, their lore sets were 64, 60 and 54 of about 200. The strategy's first test for a build is *"Its own page set"*. It also says there is no penalty for duplication, and it accepted this same state for the two contemplative houses on 20 August, when they shared 62 pages; every chapter the canonical site carries was already on the other three. UNSUPPORTED · technical · P4. (a) **Recommended:** leave it, and read *"Duplicate, Google chose different canonical than user"* for the three properties at the next Search Console sweep. (b) A page an edition carries only by the completeness rule, and not by its own tags or threads, takes a cross-domain canonical to fianilchruinne.com and leaves that edition's sitemap, so each house ranks for its own pages and the canonical site for the rest. (c) sciencefiction.site ranks at fianilchruinne.com outright (`ranksAt`), which gives up its own search presence.
+
+**Noted, not decisions.** The summary table of *What the Record Refuses* labels its link *Teleportation Limitations*; the page's title is, and always was, *Teleportation Constraints* (the slug keeps the older word). The short note has no style rule of its own (`.lore-entry__short-note`), and reads well as one unstyled line. `check-children-glossary.js` still reads the links in a lore body the tier no longer shows, so a glossary entry counts as linked from a page that now links nothing; harmless today. A comment in the church-space entry of `lib/editions.js` calls its hero *"the only character it carries with a portrait"*, which #2131 overtook; it is a dated comment and is left. § 93's own *passed and named* holds on a second look: at full size the passage's ribs read a little like a mirror tunnel, and the monthly picture pass may look.
+
+**Checked and found to hold as written, for the next read.** *"a small lever beside it"* in the alt (the lever is on the right-hand wall above and beyond the housing; *beside* is fair). The new row in `provenance.json` has no `record` field (82 of the 898 rows have none; it is the tagging tool's shape). § 93's *Proposed alt* differs from the filed alt (it is a dated line, marked *to be corrected to the filed frame*, and the page carries the corrected one). `fellowshipoflight.site` narrows as before and is still a subset of fellowshipoflight.org, so the `ranksAt` invariant holds where it applies. The next read starts at the first pull request after this one that is not a critic read or a release; #2132 and #2133 were open and unmerged when this was written.
+
+---
+
+## Critic read of #2118 to #2126 — 25 November 2026, on Fable — both points RULED the same day, each as recommended (he picked the recommended option on each in a question dialog), and applied
+
+*Applied in `rulings/critic-points-2026-11-25`:* (1) the Kernel page's sentence in *Where the Crime Lives* is the recommended one, with no account of trust named; (2) `src/lore/new-cotswolds.md` carries `era: historical`.
+
+A Benevolent Critic read of the eight pull requests merged from #2118 to #2126 (#2125 is the release of 1.79.0 and was not read), weighted to the two chapters they touch, *Nobody Present* (S01E00C08, its picture, #2120) and *Station Time* (S01E01C04, one line of Rook-7's log, #2124), and to the reader-facing lore copy of 24 November. Both chapters were read whole, with their neighbours (S01E01C01 and C03, S01E04C02, S01E06C01), and both new pictures were looked at beside their alts.
+
+**Rook-7's new line holds against the record.** *"Arrival log, item 6: an offset, not a rate, provisional"* is S01E01C01's item 6 (*"Provisional: the discrepancy is an offset, not a rate, at this resolution"*). Volumes one and two on loan with the receipt at the light, and volume three kept there, are S01E04C02's first canon fact. The loan is the arrival day's (S01E01C03 is that late afternoon), so a log written on the seventh day may cite it. Forty-seven watches are the forty-first, on the arrival night, and six more. *"all one way, and the corrections grow"* is what Syra reads in the register (S01E01C03). The glossary's *Instrument Drift* already says the relation between the offset and the hand corrections is not established, and the line asserts nothing past that. Two later passages now answer it without having been moved: Thorne's *"It's the one shore. Whether it's the one thing, nobody can say yet"* (S01E04C02) and Rook-7's *"The dock's pair part, reach forty seconds and hold"* (S01E06C01). The log's conclusion, *"the boundary-drift file now has a baseline"*, still reads, because the watch log is the only record of both instruments and the new line says the register measures another kind of quantity.
+
+**The rest holds as merged.** New Cotswolds: the 2380s UCSD and *"some three and a half centuries"* give the 2730s, after the Eden Passage of 2712 and beside the last hull's return ninety-one years before 2826; no other page that names the settlement gives a date. The *Cyborg* entry agrees with *Smart Pet* on the collar, the ban and the commissioning gate, and its fragment link resolves. No chapter, character page or Codex entry shows an uncommissioned mind found or running, so the Kernel page's *"No such find is yet on the record"* is still true, and Rook-7's page gives the same two cases the Kernel page gives. The psychopathy direction sits in `CLAUDE.md` only and agrees with both glossary entries. S01E00C08's alt matches its picture count for count (three open vanes, two dark ones, the sheet, two tendrils, three legs, three working limbs, the membrane, the knuckle, the eye). *The Morning Watch*'s alt matches its picture, and the picture is the chapter's *"a long rectangle of the morning that the day had not reached"*. `scripts/image-prompts.js --list` shows § 109 as done.
+
+**What lands best**, quoted so that it is on the record: *"I do not yet know how one becomes the other, or whether it does."* (S01E01C04); *"Detention settles where it is, not who keeps it."* (`ai-safety-kernel.md`); *"no government since will accept that answer, and none has found one clean enough to make the category ordinary"* (`cyborg.md`); and *"The fear is a risk all the same, because it is real in the people who hold it"* (`made-minds-and-the-ai-safety-archetype.md`).
+
+**Mended in `critic-read-2118-2126`:**
+
+- **A contradiction inside one paragraph of the Kernel page.** *Who Holds a Found Mind* said *"many found minds are neither"* malicious nor dangerous, in the same paragraph as *"No such find is yet on the record"*. The clause was the draft's; his sentence was *"An non-commissioned AI is not always malicious or dangerous but it would be detained anyway"*. The clause is cut, and the sentence is now his.
+- **A borrowed picture's alt.** The 2826 timeline entry *The Material-Support Compact Revisited* borrows S01E00C08's picture, re-filed in #2120, and still described the frame it replaced. It takes the chapter's current alt.
+- **One pronoun in that alt.** *"their tips reaching toward the Mnemari's lowered head"* followed the two tendrils, whose tips are behind the sheet; in the picture the tips are the two dark vanes'. It reads *"the vanes' tips"*.
+- **One spelling in the *Cyborg* entry.** #2123 added *"programmes"* to a paragraph that had *"programs"* twice. The entry's six are now *programme*, as *Smart Pet* and most of the record spell it.
+- **One paragraph break in the same entry.** The paragraph on why the rule was tightened had grown to about 440 words over four additions and turned from causes to scope. It breaks before *"Cyborgs are not outlawed."*; no word is changed.
+- **A changelog entry for #2124**, which merged without one.
+
+Counter-critic (Opus, a separate agent): 6 improvements landed; 0 changes withheld; 0 regressions dropped. Two landed in its wording, not the critic's: the Kernel clause is cut where the critic had reworded it, and the changelog entry says the register *"does not support it on the shore"*, as the log does. The next read starts at #2127.
+
+1. **The Kernel page names its own account of trust.** *Where the Crime Lives* now has: *"The record's own account of trust is built for exactly that: a belief held in proportion to what has survived, never closed, so that a good record is reason to rely on a machine and never proof of what it is."* It comes from his *"As indicated in my trust model"*. The second half is the grade applied to a case, which is how the theme is meant to reach a reader. The first half announces a doctrine by name, and no lore or glossary page carries an account under that name, so a reader cannot follow it; the 23 November rule is *"No page names the theme or argues for it."* UNSUPPORTED · creative entropy · P3. (a) **Recommended:** keep the application and drop the announcement: *"A good record is reason to rely on a machine and never proof of what it is: the belief is held in proportion to what has survived, and is never closed."* (b) Keep the sentence and link *account of trust* to the Codex entry *Standing Claims*, where the grades are set out, so the reference can be followed. (c) Leave it. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); the sentence now reads *"A good record is reason to rely on a machine and never proof of what it is: the belief is held in proportion to what has survived, and is never closed."*
+
+2. **New Cotswolds can now carry an era.** The page carries no era, and the contradiction #2118 mended was found while the lore pages were being dated. With #2118 the founding falls after 2712 UCSD and no later than the last hull's return, about 2735, and `known-in-story.md` says *"A bound is enough"*; a world humans settled takes its settlement. UNSUPPORTED · literacy · P4. (a) **Recommended:** `era: historical`. (b) Leave it undated, as a file the Archive *"declines to write in the present tense"*. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); `era: historical`.
+
+**Noted, not decisions.** *The Morning Watch*'s cloth hangs from the nearest hive's slot and has no white along its fold, where the chapter has it *"on the rail where he had hung it, stiff, white along its top fold"*; § 109 names the first, and the alt says only that it hangs over the rail. Four other pages spell the same noun *program*: `the-imperium.md` (twice), `military-space-command.md`, `robot.md`, and `jeeves.md` with `wendell-albercombe.md` (*welfare program*); a sweep for a mechanical pass. Rook-7's Codex log of the same week says the discrepancy was the *"same value observed on Days 2, 3, 4, 5, 6, 7"*, where the chapter's watch log runs 38 to 42 seconds; it holds as that log's own spot readings, valid for its author. On the Made Minds page *"the war's catastrophes"* names no war on that page; the Kernel page it links does.
+
+**Checked and found to hold as written, for the next read.** *"Behind them stands an older fear"* (`cyborg.md`; *them* is the revenants, as in the two sentences before). *"the central exhibit in at least one habitat's prosecution"* (`ai-safety-kernel.md`; it describes what a found mind would be, not a case). *"walks past all of them on paper"* beside *"every audit short of physical verification"* (an audit reads the certificate; the new paragraph is about a mind that runs). An *AI police assistant* on the Kernel page and *police robots* on Rook-7's (the first is his phrase, the second the page's own). The misspellings inside his quoted words in `CLAUDE.md` and the intake (verbatim, by the repository's practice).
+
+---
+
+## Critic read of #2084 to #2116 — 24 November 2026, on Fable — all three points RULED 25 November 2026, each as recommended (he picked the recommended option on each in a question dialog), and applied
+
+*Applied in `rulings/critic-points-2026-11-25`:* (1) *The Night Office* gives Psalm 130:6 in the World English Bible's words, checked against the WEB text, and repeats the verse's own second half; (2) the two era labels in `lib/known-in-story.js` say what they date, and `known-in-story.md` says so; (3) four pages lose their era, the Sentinel is recent, and the four concept pages were checked against the rule and none changed.
+
+A Benevolent Critic read of every pull request merged from #2084 to #2116, weighted to *The Morning Watch* (S08E01C02, #2088) and to the new reader-facing copy. Five Opus readers took the mechanical halves: three read all eighty chapters that gained a picture against their alt texts and filed notes, and two read the 200 lore pages that gained an *In the story* line against `known-in-story.md`. Each point they raised was checked on the page or in the picture before it was kept, and one was dropped there (the note on *Ask, and It Will Be Reviewed* names *the elders*, and so does the page). The default and church-space builds were made and the new copy read as rendered.
+
+***The Morning Watch* holds against the record.** Thirty-one years of reports and ten years on the hill are Fintan's page and *The Night Office*'s. The cloth, the smoker set down at dusk, the small weight the bee feels on the wood and the man *"expected at a post in the morning"* are all the first chapter's. Two below at first light, four at noon and at one, the wind gone north, the ten-degree figure and *"perhaps ten degrees"* at dusk agree with each other, and with *The Uniting*'s twelve degrees on the lodge wall. His three visits are the bee's three (*"Now it came at every light and leaned"*). *"Three months. It might be four"* is *The Uniting*'s *"every day for four months"*, and the entry he writes (*"Did not open"*) is the one that chapter quotes back. The left column's four lines are four. Psalm 147:16–17 is the World English Bible's to the word. It carries no canon fact, and its `povs:` match its blocks. The ending does what the endings rule asks: it changes how *The Night Office*'s last line reads, and he pays for the watch on the page.
+
+**The rest holds as merged.** Every changelog count in the fifteen picture pull requests is right, and every line their notes quote from a chapter is in that chapter word for word. The Serephine closed form's alt agrees with the chapter and the people's page. The Reading Plan lists twelve episodes on both builds, the church-space plan opens on *The Night Office*, Fintan's page there lists six viewpoint chapters with the new one second, and a chapter's structured data names its episode, season and series correctly. The clock pictures agree with each other (03:10:01 and 03:10:41 on the wall, 06:42:17 in the opening chapter). About 188 of the 200 *In the story* lines agree with their pages, and every era that rests on a date its page states is on the right side of 2750.
+
+**What lands best**, quoted so that it is on the record: *"A keeper who goes in after an answer on a morning like this one will have his answer, and it will be one he made."*; *"That was the day he had been expected at."*; *"He had only mistaken the post."*; and the bee's *"Nobody stayed in the warm and nobody stayed out of it."* (all S08E01C02). In the new copy: *"It needs nothing before it."* (the church-space Reading Plan, `lib/editions.js`) and *"Its people, the Pandoids, live in those deep caves."* (`src/lore/planets/fliade.md`).
+
+**Mended in `critic/read-2084-2116`**, each a single-answer correction:
+
+- **A borrowed picture's alt.** The 2826 timeline entry *Survey Team Arrives at Threshold Station* borrows S01E01C01's picture, re-filed in #2114, and still described the violet glow and the small readout. It takes the chapter's current alt.
+- **Five alts against the record's own pronouns.** *"his back"* for Chief Halvorsen is *"her back"* (S03E04C01). *"her"* for Iklix Varn, whose page says *they*, is gone from S09E04C01 and S09E06C01. *"a woman"* and *"her"* for Nakagawa and Aravena are gone from S14E04C01 and S14E07C01: the record gives neither a gender (`images.md`, *"None of the three records a gender for Aravena or Nakagawa"*), and their own portraits' alts never did. The filed notes in `images.md` follow.
+- **Three alts against their pictures.** S10E07C02's reader holds two leaves, as the chapter says (*"There were two leaves."*), not one. In S04E03C01 the two people face each other and three workers stand down the hall. In S07E06C01 the Cadet stands in the aisle and one block of benches is seen side-on.
+- **Three *In the story* notes that argued with their own pages.** *Catastrophic Failure in Fold Transit* no longer calls the Institute's physical account specialist, since the page says it is *"the reading most of settled space actually holds"*. *The Hyperfold Yield Combine* no longer gives the three readings of Dock Seven to the Corps and the Institute alone. *Halyx Relay Station* says the Survey Corps *liaison archive*, since the liaison office there is the Hegemony's.
+- **One era.** *The Seat* was *recent* over a custom kept *"since before the Kingdom's count of monarchs begins"*; it is *historical*, as the Kingdom's page is.
+- **Bare years.** Six notes, the rule file's example and the two era labels gain *UCSD* (*"Recent (about 2750 UCSD on)."*), by the dates rule.
+
+Counter-critic (Opus, a separate agent): 12 improvements landed; 0 changes withheld; 0 regressions dropped. The next read starts at #2117.
+
+1. ***The Night Office* (S08E01C01): one psalter, two translations.** The psalter on Fintan's table falls open at *"my soul waiteth for the Lord more than they that watch for the morning"*, and the chapter repeats *"More than they that watch for the morning."* That is the King James wording. In *The Morning Watch*, now the next chapter of the same episode, the same psalter gives *"He gives snow like wool, and scatters frost like ashes"*, and in *The Uniting* it gives *"Unless Yahweh watches over the city, the watchman guards it in vain"*. Both are the World English Bible, which is the record's convention for scripture. *The Night Office* was published in August, before the other two, and nobody slipped; the new chapter is what puts the two voices one page apart. UNSUPPORTED · creative entropy · P3. (a) **Recommended:** *The Night Office* takes the World English Bible's verse, *"My soul longs for the Lord more than watchmen long for the morning"*, and the repeated line becomes *"More than watchmen for the morning."*, which is the verse's own second half (the wording to be checked against the WEB text when it lands). *"He prayed for the watchers"* and *The Uniting*'s *"at the watchers and the morning"* still follow from it. (b) Leave it, as a chapter older than the convention, and record that here so no later read raises it again. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); the line now reads *"My soul longs for the Lord more than watchmen long for the morning."* and then *"More than watchmen for the morning."*, which is the World English Bible's Psalm 130:6 in its two halves, checked against the WEB text. *"how much watching for the morning a body could hold"*, *"He prayed for the watchers"* and the later chapters' *"at the watchers and the morning"* stand unchanged.
+
+2. **The *In the story* line: what "Recent" dates.** A lore page with an era now opens its line *"In the story: Recent (about 2750 UCSD on)."* or *"Historical (before about 2750 UCSD)."*, and goes straight on to how widely the subject is known. On the Cerebraun page it reads *"In the story: Recent (about 2750 UCSD on). Known to anyone who has read or been taught about it …"*, over an account of a people far older than that. The rule file says what is dated (*"when it entered the record"*, first contact for a people humans found); the label does not, so a reader can take the people themselves for recent. The same holds for the Federation's peoples and for every world found late. UNSUPPORTED · literacy · P2. (a) **Recommended:** the labels say what they date, *"Entered the record about 2750 UCSD or later."* and *"Entered the record before about 2750 UCSD."*; the front-matter values stay `recent` and `historical`, his words. (b) Keep his two words in the label and add the object: *"Recent in the record (about 2750 UCSD on)."* and *"Long in the record (before about 2750 UCSD)."* (c) Leave it; the note that follows often makes it clear. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); the labels are *"Entered the record about 2750 UCSD or later."* and *"Entered the record before about 2750 UCSD."* (`lib/known-in-story.js`, with the rule file's example), and the front-matter values are unchanged.
+
+3. **Eras that rest on no stated date.** `known-in-story.md`: *"A bound is enough ("decades after 2723"); a guess is not."* Three pages carry an era with no date or bound on them or on any page that names them: *Allocation Units of Cognition* (`ai-usage-credits.md`, historical), *Quern* (historical, on marker stones set *"generations ago"*) and *Boundary Zones* (recent, on a page that speaks of *"Older filings"*). Two worlds in the Hegemony's space are historical as well. *Meridian*'s page says of the human settlers' expedition that the record *"declines to fix the expedition's year"*, and the rule gives no era to a subject *"whose date the record says it does not hold"*. *The Sentinel* is historical on the Hegemony's own filing of about 2528 UCSD, where the rule's example goes the other way (*"the Federation's peoples are recent … however old their own histories"*) and the Hegemony and the Cerebraun pages are recent. FLAW · creative entropy · P3. (a) **Recommended:** apply the rule as written: the three undated pages and Meridian lose their era, and the Sentinel becomes recent with the Hegemony, its note keeping *"Filed for centuries as a hazard beacon"*. The same pass checks four concept pages whose eras lean on other pages (*Archecluster* and *Concordant Membranes*, recent; *Levrils* and *Commissioned Standing*, historical). (b) Keep them, and add to the rule that a world takes another people's date where the record holds one, which keeps the Sentinel historical and still leaves Meridian without a date. (c) Leave them. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); `ai-usage-credits.md`, `planets/quern.md`, `boundary-zones.md` and `planets/meridian.md` carry no era, and `planets/sentinel.md` is `recent` with its note as it was. The four concept pages hold under the rule and are unchanged: *Inside an Archecluster* is recent on the Counterpane first party of 2814 UCSD and the restatement at archecluster scope of 2816; *Concordant Membranes* is recent on the 2780 filing as Etheric interference and the 2819 grading; *Levrils* is historical on the *Life of Saint Aoife*, set down in 1216; *Commissioned Standing* is historical on the Kernel Accords of 2694 UCSD, whose gate it describes.
+
+**Noted, not decisions.** *The Morning Watch* has its prompt (`images.md` § 109) and no picture yet; generating it is a desktop step. It carries no `related:` list, as *The Night Office* carries none. Its bee says *"Before the cold it had come at dusk and stood off"* where the first chapter's bee opens *"The cold had come"*; it holds as hers, since her own block has already said *"It had been at the wood before."* Pictures that differ from their chapters, each already named in its filed note, with an alt that describes the picture honestly: S01E04C02 (the third volume shut, where the chapter has it open), S14E03C01 (Went-Round's back to the camera, where the chapter has *"Facing the shelving"*, after the edit that turned the figure), S11E07C01 (sitting, where the chapter has lying down) and S10E07C02 (a wooden floor in an iron hall). One reader found that Halvorsen reads as a man from behind in S03E04C01; the alt now says *her*, and a re-roll is his to ask for. Would-fix, none worth a decision today: S14E06C01's alt says *"stands alone"* with Aravena and Egede present in the chapter; Wender is *"grey-haired"* in S05E02C01's alt and *"short greying brown"* in three later ones; Smith's hair is *"grey shoulder-length"* in S10E06C01's alt and jaw-length and dark streaked with grey on her page; three alts call a Ranger's field dress a *"jacket"* (S01E04C01, S01E06C01, S03E05C01); *Trígrian*'s note calls its predator *"the standard teaching example"* under the *learned* label, where the page has Ranger induction; the notes on *Selvage* and *Threshold Station* each borrow a true fact from another page; the *Subsea Cable Warden Programme* page has a bare *"in 2724"* after its CE dates; and `images.md` § 106 quotes for S12E05C01 a phrase that is S12E07C01's.
+
+**Checked and found to hold as written, for the next read.** The two-clocks sentence on the church-space home page (his 27 October choice, `intake-2026-11-24.md`); *"the story's architect"* on the About page (his *"Yes, all as recommended"* of 24 November, with *author* still the byline); *"the church-space congregations and their elders"* in a lore note (the page's own words); the two Season 10 plates whose alts open *"A gouache and watercolour plate"* (they say the picture is painted); and the Reading Plan leaving every Episode 0 to the end (as *Begin here* does).
+
+---
+
+## Critic read of #2068 to #2083 — 24 November 2026, on Fable — all six points RULED 25 November 2026, each as recommended (he picked the recommended option on each in a question dialog), and applied
+
+*Applied in `rulings/critic-points-2026-11-25`:* one line each in S05E03C01, S06E07C01, S00E05C01 (with its episode index), S09E03C01 and S04E03C01, and two in S02E12C01, as each point below records. No count and no canon fact moved.
+
+A Benevolent Critic read of every pull request merged from #2068 to #2083, weighted to #2078's seventy-nine chapters and to *At Its Ends* (#2076). #2084, the Season 0 pictures, merged during the read and was not read. Seven Opus readers took the chapters thread by thread and did every sum they met against the record; each point they raised was then checked on the page before it was kept, and five of their firmer ones turned out to hold as written. **The eighty chapters hold.** Below the Roof's shift numbers run in order across its three seasons with no collision, from 41 to 288. Season 6's day numbers and weekdays agree. *Unswept*'s 212 crossings sum (26, 29 and 157). Kane's fifteen closures, his thirty years and the four-month file agree across *At Its Ends*, *As It Stands* and his page, and nothing in *Not Asked* contradicts them. Season 8's four verses are the World English Bible's to the word, and it carries no canon fact. Every `povs:` list matches its blocks. Read against the three rulings of 23 November: no chapter states the theme in narration; no conflict in them ends in punishment; and no present-day chapter runs on hardship. The record-side pull requests hold as merged: the archecluster and Made Minds pages now give the same instrument floor, and the counts in the gaps checklist and the summary are right from disk (205 chapters, 111 episodes).
+
+**What lands best**, quoted so that it is on the record: *"Nobody was out there. It was lit."* (S01E04C02); *"The board cannot pass what could not have failed."* (S00E06C01); *"Whoever wrote it had understood that the Ranger would always have three."* (S05E00C03); *"You cannot go round a thing you are lying in"* (S14E03C01); *"Rounding down is still rounding."* and Rook-7's answer, *"It is the kind that sounds like discipline."* (S07E07C01); *"A thing said twenty-six times by one mouth was not twenty-six people saying it."* (S13E04C01). *At Its Ends* ends as the endings rule asks: *"It was not answered. There was more of it than she had sent."*
+
+**Mended in `critic/read-2068-2026-11-24`**, each a single-answer correction:
+
+- **The changelog.** #2078 and #2079 merged after the release of 1.78.0 (#2077, tag `v1.78.0`), and wrote their sixteen entries under the released `[1.78.0]` heading. They are moved, unaltered, to `[Unreleased]`, and the released section is again what the tag holds, byte for byte.
+- **Season 5's renumbering.** Thirty-one link labels and one picture caption on lore, character, Codex and timeline pages still read *S05E02C01* to *C03* over links that now go to Episode 6, and *S05E02C01* is now *Returned to Its Terms*. They read *S05E06*. *As It Stands*, moved to Season 6, carried the tag `season-5`; it carries `season-6`.
+- ***Said Back* (S13E03C01).** Wren remembers the first evening, *"when she said \*Aldous\* and the keeper's son lost his voice"*. Bram lost it at the second name (S13E01C01: *"The second name is Mereth"*, then *"found that his voice had gone somewhere"*), and the finale remembers it so (S13E07C02). The name is now *Mereth*.
+- ***One on the Line* (S12E07C02).** Ferrant says *"Inside the band"*, and the chapter called it *"word for word what the instrument had said to this station for two years"*. The instrument's word was *nominal* (S12E02C02: *"the word it had said was \*nominal\*"*), which meant inside the band. *"word for word"* is cut, and the sentence is otherwise as it was.
+- **One season index and one episode index.** Season 10's said Episodes 2 to 6 run *"through the summer of 2828"*, and three of the five are dated spring; it now says *"the spring and summer"*. Season 14's Episode 3 said *"What the old one found is short"*, where the chapter turns on *"I did not find it."*; it now has the chapter's own description, *"What the old one says about finding it is short."*
+
+Counter-critic: 7 improvements landed; 2 changes withheld; 0 regressions dropped. The next read starts at #2084.
+
+1. ***Assume Stable* (S05E03C01): nineteen quiet hours, and a twelfth interval of three.** The chapter opens *"The star had been quiet for nineteen hours"*. The watch's eleven intervals follow: *"The longest had been fourteen hours and the shortest two and a half"*. No event is told before the scout leaves at dusk. The event then comes *"At three hours and four minutes"*, and his slate shows *"a twelfth in his own notation, three hours and four minutes, shorter than the one above it."* A quiet that had already run nineteen hours is longer than every interval on the slate, so the twelfth cannot be the shortest of them. It is the one chapter whose subject is reading intervals in their order, and a reader who does the sum the scout does will find it. FLAW · creative entropy · P2. (a) **Recommended:** cut the figure, with *had been* becoming *was*, so the line reads *"The star was quiet, and Sethka Ru did not hold that in its favour."* Every other figure and the canon fact stand. It removes the sum that fails; the three hours are then counted from his leaving, in *"his own notation"*, and no event at dusk is told. (b) Keep the nineteen hours and add an event at the station's dusk, so that he leaves on its heels and the three hours are a true interval; that is a new sentence of prose, drafted at his word. (c) Leave it. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); the chapter opens *"The star was quiet, and Sethka Ru did not hold that in its favour."*
+
+2. ***Matters Outstanding* (S06E07C01): which day Incident Report 001 closed.** Sen thinks: *"Incident Report 001 had been closed on a Day 47, in a late summer sixteen years gone, by a manager's note. Two days later a maintenance technician had logged the Dock Seven chronometers forty seconds apart again"*. In the Codex the report is *filed* on Day 47 with *"No further action required"*, Isern's log is Day 49, and the manager's note (*"Calibration issue. Report closed."*) is dated Day 52, three days after the log it is said here to precede; Pren Halvard's and Mera Soln's pages say the same. The record itself has two wordings: Sen's own 2826 note on the Day 49 log speaks of *"the Day 47 closure determination"*, and `concordant-membranes.md` puts the *"calibration issue"* closure on Day 47 too. FLAW · creative entropy · P3. (a) **Recommended:** cut *"by a manager's note"*. The Day 47 closure is then the report's own last line, which is what Sen's note calls it, and the two days and *"the log from after"* stand. (b) Move the chapter to Day 52 and the night-watch addendum of the same date, which rewrites three sentences. (c) Leave it. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); *"by a manager's note"* is cut and the sentence ends at *"sixteen years gone."*
+
+3. ***Not Examined* (S00E05C01): *"the name is shorter"*.** The captain of engineers says *"You'll have noticed the name is shorter than the one I was commissioned under … and the list of people we answer to is longer."* He was commissioned under the Military Space Command and toasts the Solar System Defence Command, which is the longer name, in words and in initials. The paragraph before has the right contrast already: the new crest hangs in *"a paler square of wall … where the old one had been larger"*. FLAW · creative entropy · P3. (a) **Recommended:** *"the crest is smaller than the one I was commissioned under"*, and the episode index's *"a shorter name and a new crest"* becomes *"a new name and a smaller crest"*. (b) Leave it, as an old officer's loose figure for a narrowed remit. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); he says *"the crest is smaller than the one I was commissioned under"*, and the episode index has *"a new name and a smaller crest"*.
+
+4. ***In Case Eden Wanted One* (S02E12C01): *shuttle*.** *"on the morning the shuttle left"* and *"She had copied them in on the shuttle"*, of the lift off Drithane. The 10 October rule keeps *shuttle* out of new writing for surface-to-orbit travel; S02E03C03's *"Then the shuttle went up"*, published before it, stands, and this chapter is remembering that same morning. UNSUPPORTED · creative entropy · P3. (a) **Recommended:** say it without the noun, *"on the morning she left"* and *"She had copied them in on the way home"*, which follows the rule and puts no new word on a children's page. (b) *Javelin* in both places, the record's word. (c) Leave *shuttle*, as an echo of the published chapter. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); *"on the morning she left"* and *"She had copied them in on the way home."*
+
+5. ***The Sixth Day* (S09E03C01): the plant's age.** Noah's mother says *"Twenty years and more I've watered that"*. In the finale Noah says of the same plant, *"I grew it from seed off this side the year I started school"* (S09E07C02), and his page has him nineteen or twenty in the spring of 2828. FLAW · creative entropy · P3. (a) **Recommended:** *"A dozen years and more I've watered that"*, which is true for any usual school age, and still fits *"longer than Smith had stood the watch"*. (b) Change the finale's line and keep hers. (c) Leave it. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); *"A dozen years and more I've watered that"*.
+
+6. ***Unswept* (S04E03C01): the sheet that does not grow.** Both boards carry *"The same twenty-seven lines"* when Larsen compares them. Alala then watches Halcyon's board for four evenings: *"On two of the four evenings she added a line."* After that the sheet is still the twenty-six crossings and HC-2290 (*"Those were the sheet, line for line"*; the canon fact; and in the next chapter *"The left was the twenty-six"*). FLAW · creative entropy · P3. (a) **Recommended:** keep every count and change what Alala sees, so that the metrologist reads down the sheet and initials it on two evenings and adds nothing; a clause of new prose, drafted at his word. (b) Let the sheet grow to twenty-eight, which moves the 212, the canon facts and the next chapter. (c) Leave it. **Ruled 25 Nov 2026, Dermot's pick of the recommended option:** (a); the two sentences now read *"On two of the four evenings she read down the sheet and initialled it. She did it openly, with the floor going past her, and added nothing."* Every count, both canon facts, *"A hand that initialled"* and the next chapter's *"The left was the twenty-six"* stand.
+
+**Withheld by the counter-critic, not decisions.** Two index edits were drafted and withheld. Season 10's *"Episode 7 closes the season months later"* stays: the finale's second chapter is dated autumn and its own index says *"some months after the inspection"*, so the line holds for the chapter that closes the season, though the first is a week on. Season 14's *"the old one who found the far side"* stays: the far side is Went-Round's figure for what the old one pointed to in S14E01C03, the drafted wording read as the old one doing the asking, and the old one's *"I did not find it"* is better met in the chapter than corrected in a summary.
+
+**Noted, not decisions.** *"They are all true. It depends what you ask them."* (S05E03C01) uses the two words the 23 November rule names. It is left, settled by Fable 2026-11-24, his to overrule: the rule bars settling a question of truth with *it depends*, and Sethka Ru has just said the opposite, that every figure is true; what depends is which true figure answers which question, which is the observer's complexity, shown. Checked and found to hold as written, for the next read: *"Forty lines taken and entered … Then line nineteen"* (S07E04C01; forty and the one she reads apart); *"every day since the thirtieth"* (S10E06C01; the thirty-first is the first of them); Rook-7's *"nine weeks of that"* (S06E07C01; its arrays had the signal from the first day, and only the field log starts at the nineteenth); a new stone *"a hand from Stone-First's feet"* beside a growing row (the picture ruled on 20 November, option (a)); and Nakagawa *"had not noticed"* handing the interval back (S14E04C01; S11E02 has the survey lead know what the interval measures, not that the order returned it). Would-fix, none worth a decision today: Went-Round's *"This is the first that has"* another side (S12E05C01) beside the one Stone-First showed in S12E03C01; *"had not heard the warm make it since before the seep"* (S12E07C01) beside the small sound at *"I don't fit"* (S12E01C05); S11E03C01's canon fact gives *every time since* to Went-Round where the prose gives it to the old one by the seep; S14E07C02's canon fact says every small one knows every telling, with a newest in S14E05C01 who *"did not know a word of it"*; S06E06C01's canon fact says *sixty days* on the list for a survey listed *"since the second day"*; Season 6's index puts Episodes 3 to 6 *"in the ninth week"*, and Episode 3 is the fifty-fifth day; Season 0's index calls the letter *"the first reply they have had"* where Adaeze had nine form replies (S00E02C01); Wren's reciter *"came across from Vellamar"* (S13E07C01) where her page and S13E03C01 have her taught on Vellamar; and Beatrix Kilbride's page says Renner and Dez *"are named nowhere else"*, which S00E03C02 and now S00E06C01 overtake.
+
+---
+
+## Seven episodes per season, and a finale for each resolved season — Dermot's direction of 23 November 2026 (*"A finale episode for each fully resolved and completed season, or a new episode for each season without a finale yet"*, then *"At least 7 episodes per season"*) — DRAFTED the same day on Fable, reviewed by Opus; one structural choice RULED the same day (Season 5: *"Last Stand stays last"*), every other choice settled by recommendation, his to overrule
+
+Seventy-nine chapters; every season now has at least seven episodes, Episode 0 counted. The pull request lists each draft, what it commits the story to, and each call Opus settled. Opus cut two things against the drafters' recommendations, both on the *marked absence* rule: a change in the Dock Seven signal after the account was sent (S07E07), and Krenyi perceiving what holds the edge (S07E07); and changed three: la Chapelle's contact with Wren (S13E07, cut), *owed* to nobody's stone (S12E05, cut), and Tobble's viewpoint block inside the interior (S06E05, replaced by a made-Órla block).
+
+Left open by the drafts, for later chapters to respect, none needing a ruling now:
+
+1. **Season 8: the letter Fintan sends in *Anything to Go*.** Its addressee, contents and any reply are unrecorded. Recommended (applied): unnamed until a chapter needs it. **EXTENDED 27 November 2026** by S08E08 (#2183, his *"Yes, both"*): the spring brings back the post's return slip, signed in the addressee's own hand, and no letter. Who the addressee is, what the letter says and whether an answer comes stay unrecorded (`intake-2026-11-27-s08e08.md`, *What no assertion says*).
+2. ~~**Season 14: Ferrant's continued attendance** after *Returned Unopened* is pending her side's answer.~~ **ANSWERED 28 November 2026** by S16E02 (#2203): on shift 318, in the survey's fifth year, the boundary side accepts her first line, reads and agrees her third, refers the second ground to the planetary desk with the survey lead's request, and has her remain in attendance on her statement until that desk has answered (S16E02C01). It does not say whether the need in her second line is real. She leaves with the station on shift 382 (S16E07C01). Her letter of the third year is not answered, and no ruling on it is in the record.
+3. ~~**Season 9: when the Corps posts Varn on** is open; the finale says Varn will tell Noah the day it happens.~~ **ANSWERED 27 November 2026** by S09E08 (#2181): the early winter of 2828, by one printed leaf that gives no reason, to a watch that is not Eden's; Varn tells Noah at the hour of the same shift (S09E08C01). The station's name is not carried, by his ruling on choice 1 of `intake-2026-11-27-s09e08.md`.
+4. **Season 13: the name** Wren climbs for stays unheard; the door stays open, and the instrument stays off both records.
+5. ~~**Seasons 1, 2, 4, 5 and 8 stay open**, with no finale; the next episode of each is unwritten.~~ **ANSWERED 27 to 29 November 2026** by the thread completion (`thread-completion-2026-11-27.md`): Season 2 by S02E13 (#2189), Season 4 by S04E07 (#2179), Season 8 by S08E08 (#2183), and Seasons 1 and 5 with their thread in Season 15 (finale S15E07, #2173). Every thread now ends on the page. What Seasons 1 and 3 still owe their own casts is left to them by his ruling on choice 8 of that note. *(Closed by the triage of 30 November 2026.)*
+6. **The 79 chapters have no picture yet** (**DONE:** all 79 filed, `needs-desktop` #2080 closed 24 November 2026; closed here by the triage of 30 November 2026). Their prompts were written the same day (`images.md` §§ 94 to 108, Fable, reviewed by Opus; none needed a physics prompt); generating them is a desktop step. Each section's *Left for Dermot's eye* names the picture choices he has not seen, chiefly the first picture of the Serephine closed form (§ 99), Fliade's surface (§ 105) and the survey station's inside (§ 106).
+
+---
+
+## Kane's answer, *At Its Ends* (S05E00C03) — the weekly Fable pass of 23 November 2026, stage 3 — DRAFTED same day on Fable, choices named in the PR, his to overrule
+
+The next chapter of Tissadelle's middle under the 18 October ruling (option A), and the third chapter of Season 5's Episode 0, where it introduces Galen Kane. Late winter 2830: Kane ends a passage at a colony seating its first council, the mandate ends mid-ceremony, and he answers the letter of *Not Asked* from the back of the hall without saying when. Early spring: the answer reaches the post, Shepherd reads the withdrawal bill and sends an open request for the file of his four-month passage. Eight readings settled at Fable and recorded in `intake-2026-11-23.md`, last section. Nothing in it met the bar for him. **Three things left as options, none blocking:**
+
+1. **The three things the clause is made of.** Kane's letter says a leaving he trusts was *set down beforehand*, *by somebody who was not me*, and visible to *the whole hall*. It is a character's position in his own voice, as Wender's one instruction is in *Not Asked*, and the narration draws nothing from it. It also sits close to the theme of knowing when to persevere. (a) **Recommended: keep it**; Shepherd does not adopt it and the chapter ends with the question unanswered. (b) Cut that paragraph to its first sentence, *So I am the wrong man to tell you when*, and let the file be the whole answer.
+2. **The four-month file.** She has now sent for it, on the record. What it holds, and what Kane decided, are still not carried. (a) **Recommended: leave it shut** until he asks for the chapter in which she reads it; nothing drafts it unprompted. (b) Make it the next chapter of the middle. (c) Rule that it stays unread on the page for good, and let a later chapter show only that she has read it.
+3. **The chapter's picture.** It has none, so the page is pending under the 15 November rule. (a) **Recommended:** a prompt in the next image pass, the emptied hall and a man writing on the back bench, the frame already on his page turned round. (b) Borrow `galen-kane.jpg`, which shows the same kind of hall. *Triage of 30 November 2026:* still owed, and work, not a decision. On `origin/main` at `e076b283` this is the one chapter of 233 with no picture; `images.md` holds no prompt for it and no `needs-desktop` issue names it. (a) stands as settled on 23 November. The prompt is Opus's to write since the model split of 29 November (#2225), to be read beside the roster-office frame, as `images.md`'s note on the Frontier Corps' roster office asks, and generating it is a desktop step.
+
+## Critic read of #2064 and #2066 — 22 November 2026, on Fable — point 1 RULED 23 November 2026 as recommended (*"As recommended"*), and applied
+
+A Benevolent Critic read of the two pull requests merged after #2063. Both hold. #2064's paragraph on `orbital-compute-complexes.md` was read against the cavern-constraint page, *Boundary Zones*, the Threshold and Eden pages, Xenon's and Lumbarian's pages and the 15 November ruling against microscopic machines. Each step is one of theirs: the Etheric texture loud near a boundary, drift with position, a quantum machine failing where a classical one works. It gives no figure and no remedy, and it moves nothing. It also sits well beside Threshold's eleven years of filing the forty seconds as a hardware fault. The Sultans link is as ruled. #2066's cut leaves the Journal entry ending on *"and can still be answered"*, at about 1,140 words, inside its band. Mended in `critic/fixes-2026-11-22-late`: #2064's canon extension gains its changelog line; the 22 November intake's *Edge reasoning* heading says its three points are ruled; and the intake records the cut with his *"Yes, cut it"*. Counter-critic: 3 improvements landed; 3 changes withheld; 0 regressions dropped. The next read starts at the first pull request after this one.
+
+1. **Whether the cut becomes a standing line for Journal drafts.** A Journal entry is drafted in his first person, and #2063's draft said *"I owe Tolkien a great deal, as almost everyone who writes in this genre does"* with nothing in the record behind it. The read of #2063 checked the entry's claims about the Unfounded and about Tolkien's books, and did not check that one. (a) Add one line to CLAUDE.md's Journal rule: a sentence that says what he owes, admires, has read or intended is a fact about him, checked against his recorded words and left out where they do not hold it (recommended: one line, and both the next draft and the next read would then catch such a paragraph); (b) leave it, the intake's record of the cut being enough. **Ruled 23 Nov 2026, Dermot's *"As recommended"*:** (a); the line is in CLAUDE.md's Journal rule.
+
+**Withheld by the counter-critic, not decisions.** The body of the *Edge reasoning* entry below still opens its list with *"Open:"* under a heading that says all three are ruled; other ruled entries keep their body as the record of what was put to him, so it is left. A See Also line from *Boundary Zones* to the new paragraph was drafted and withheld: the ruling was *"yes, narrowly"* and named its page, and no reader of *Boundary Zones* meets a fault without it. It stays a would-fix for the day a chapter at a boundary station turns on its hardware. A paragraph of guidance drafted for the intake became point 1 above.
+
+**Noted, not decisions.** The paragraph's *"It does not correct the drift, which nothing aboard can"* stands beside *Boundary Zones*' Type I, *"predictable correction cycles"*; its own Continuity Note has the exact wording (*"does not remove the drift"*), and the paragraph is left. The Sultans link is the only Codex page in the table's *Where it is written* column, as ruled. #2066's reason, *"science fiction, not epic fantasy"*, is the pull request's wording; the 19 September direction (*Epic fantasy as a reading*) stands, and the intake says so. His recorded words on *The Lord of the Rings* are in the intakes of 6 and 19 September and 18 October, for whoever takes up point 1.
+
+---
+
+## Critic read of #2057 to #2063 — 22 November 2026, on Fable — point 1 RULED 23 November 2026 as recommended (*"As recommended"*), and applied
+
+A Benevolent Critic read of the three pull requests merged after #2062: #2057, #2061 and #2063. #2064 was open and was not read. The three hold. #2063's *The Ring Without the Hand* was read against `src/glossary/unfounded.md`, *The Borrowed Silhouette* and CLAUDE.md, and every claim it makes about the Unfounded is one of theirs: the one-line test (*the founded one can answer you*), the deadwood figure and its one edge, the borrowed purpose, *not refused but unanswered*, the animals, false empathy, no maker, no chief, starved and never destroyed, and no counter-move that works twice. It quotes nothing from Tolkien or the series, names no work as more than fiction, runs to about 1,170 words, and its photograph's alt describes the frame. #2057's extension moves nothing on the orbital complexes page (one clause added to the summary, one section and one Continuity Note added), and it agrees with the cavern-constraint page's *a habitat's resident intelligence, a ship's mind* and with the Made Minds page's third bound. #2061 was checked against the files, not for taste: the nine cards' categories, titles and lines are their pages' own words and the nine alts describe the cards; Dock Seven's readouts are 03:10:01 and 03:10:41 at full size, forty seconds apart, as the Day 49 log has them; the eighteen pages that carried the twelve files are all accounted for; the four figures say only what their sections say (the Cascade's spine, branches and three registers; the membrane page's table; the five phases; the two Core Profiles); and the eleven files' XMP tags match their rows in the provenance list. Mended in `critic/fixes-2026-11-22-eve`: the Journal entry's caption gains *Ireland*, as the other fifty captions have; its photograph gains its row in `images.md` § 54 and its record pointer in the provenance list; and the comment on the fellowship Plates entry for *Dryadic Trees*, which still described the lichen picture, now says what the plate shows. Counter-critic: 3 improvements landed; 0 changes withheld; 0 regressions dropped. The next read starts at the first pull request after this one.
+
+1. **The fellowship Plates page shows a picture he has not seen as a plate.** `lib/plates.js` names pages, not files, and takes each plate's picture from its page. The fellowship list has carried `/lore/dryadic-trees/` since his approval of 7 November, for *"Cup lichen along a split edge: the small living thing at the anchor point"*. #2061 replaced that stock picture with the Marsh Causeway grove by day, so the plate changed with it; § 93's search of `plates.js` looked for file names and did not find it. (a) Keep the plate with the grove (recommended, on the registry's own design, whose header says a re-filed picture *"reaches the Plates page by itself"*, and because the grove is the record's own picture of the trees where the lichen was stock; the comment's reason is then rewritten to the grove); (b) take *Dryadic Trees* off the fellowship list, leaving nineteen, since the reason it was chosen went with the lichen; (c) put another page in its place, which needs a Fable proposal and a contact sheet. **Ruled 23 Nov 2026, Dermot's *"As recommended"*:** (a), the plate stays with the grove; the comment in `lib/plates.js` now gives the grove as its reason.
+
+**Noted, not decisions.** The *Edge reasoning* entry below still says *"nothing in `src/` changes until then"*, though the page wording landed with #2057's second commit; #2064 has that entry open, so it is left to that pull request. The About page's *"One picture is neither"* and the licence's *"There is one such file at present"* stay one picture short of true until the port picture lands, as the read of #2047 to #2053 already records (it landed 25 November 2026, and both are now true as written). At full size the grove shows eight stems, by night and by day, and two of the left three rise from one base and read as one forked tree, so *seven trees* holds in both alts; § 93's *"the same seven trunks"* is the looser wording, and the monthly pass may look. Two dated lines in `images.md` (under S01E02C02 and S01E03C02) still call the lore page's picture a macro of lichen on dead wood; § 93 overtook them. In the Journal entry, *"the Rings were gifts from a fair stranger"* holds for the Seven and the Nine and compresses the rest, and *"coordinating with anything"* is wider than the glossary's *"with one another"*; both are his prose, neither misleads, and both are left. For later picture swaps: search `plates.js` by page URL.
+
+---
+
+## Edge reasoning as a general principle — `intake-2026-11-22.md`, 22 November 2026 — all three points RULED the same day: 1 *"Yes, keep them narrowed"*; 2 and 3 *"Yes, both"* (Sultans not named as the reason; a narrow boundary-zone reason for robust hardware)
+
+Dermot, verbatim: *"Edge AI as a general principle in my story, reducing reliance on data centers, LLMs, frontier models or advanced chips"*. Read as: made minds think where they are used, never in a central machine everyone consults, on hardware a settlement can make and mend. Open: (1) confirm the reading, keeping the orbital compute complexes with a narrowed role (archive, simulation, traffic, the quantum queue; not where minds live), recommended over retiring them; (2) whether the Twelve Sultans are named as the historical reason; (3) whether a boundary-zone reason for robust hardware is wanted. Page wording is Fable's: *What They Do Not Hold* on `orbital-compute-complexes.md` (#2057, with the boundary-zone paragraph in #2064) and the central oracle entry on `what-the-record-refuses.md`.
+
+---
+
+## Critic read of #2055 to #2060 — 22 November 2026, on Fable — point 1 RULED 23 November 2026 as recommended (*"As recommended"*), and applied
+
+A Benevolent Critic read of every pull request merged from #2055 to #2060. #2057, an intake still open, was not read. The five hold. #2055's release edits no released section: the two entries it trimmed were still unreleased, and the tag is cut. #2056 records *"Keep it unclaimed"*, and its limits agree with the Combine page and the 18 August intake. #2058's § 93 was read against the pages it plans for: the twelve files head eighteen pages and nothing else in `src/` or `lib/` names them; each of the nine epithets is in its page; every device has the family the section says it has; the four diagram plans say only what their sections say (the Cascade's three registers and two matrix exceptions, the membrane page's table of what crosses, the five phases, the two designs' Core Profiles); and the queue lists the three prompts as pending. #2059's clip AB quotes the page and § 93 exactly, its arithmetic is right (0.1 to 0.4 seconds is 2.4 to 9.6 frames at 24 fps), and clips T and V are as it says. #2060's memorandum agrees with the Combine page, the chapter and the two Dock Seven accounts: *open water* is S05E02C03's own phrase, the duty cycle is the Institute's, an aperture opened *at the start of the summer* is the page's four months before Dock Seven in Mid-Autumn, the table is right to the unit (0.9 to the powers 5, 10, 20 and 40, and their inverses), and the card's alt describes the card. Mended in `critic/read-2055-2026-11-22`, all in `story-bible/`: § 93 gave the Threnos-Ω card's file as `lore/universes/threnos-omega.jpg`, where the file, the page's `image:` and the card script all have `lore/threnos-omega.jpg`; § 93's grove entry called `chapters/s01e02c02.jpg` an edit of his *Birch Avenue in Winter* and the day frame *his photograph, altered by a generative tool, twice*, without § 61 of 16 November, and it now cites § 61 where it describes the frame; its quotation of S01E02C04's inspection port is now the chapter's words; and the 22 November intake's pointer to the 18 August intake names § 16, since ten subsections of that file are headed *Live after this*. The next read starts at the first pull request after this one.
+
+1. **Is the grove's frame his photograph altered, or a generated picture?** The provenance list has `chapters/s01e02c02.jpg` as `edited-ai`, with the note *His Birch Avenue in Winter as the plate; the trees later edited toward s01e03c02*. `images.md` § 61 (16 November) says of the same frame: *"The photograph is no longer in the frame, and the plate credit is withdrawn."* His plate is five slender birches; the filed frame has `s01e03c02`'s seven old trunks on one plate of roots, and the night, ground, pools and stones it kept *from the filed edit* were made by that first edit's own prompt (*Change the hour, the ground and the surroundings*, § 58), not photographed. The list defines `edited-ai` as *his frame altered by a generative tool* and `generated` as *made by a generative model*, and here the two part: by descent the frame is his plate altered twice, and by content nothing of the photograph is left. It matters now because § 93's grove by day is an edit of this frame, clip AB starts from that, and the day frame is tagged in the file when it is filed: `compositeWithTrainedAlgorithmicMedia` on the first reading, `trainedAlgorithmicMedia` on the second. (a) By content: re-list `s01e02c02` as `generated`, its note still saying where it began, and file the day frame as `generated` (recommended, on § 61's own words, and because of the two labels it is the one that claims less; one row in the list and one line of § 93); (b) by descent: keep `edited-ai` for both, and add to the list's definition that a frame descended from his plate keeps the label when none of the plate remains; (c) leave the row, and decide only the day frame. Until he rules, § 93 keeps `edited-ai`, the row of the frame it is edited from, and the stage 2 pass is not held. **Ruled 23 Nov 2026, Dermot's *"As recommended"*:** (a), by content. `chapters/s01e02c02.jpg` and `lore/dryadic-grove-by-day.jpg` are listed `generated`, their notes saying where they began; the day frame's XMP tag is rewritten to `trainedAlgorithmicMedia`, and § 93's provenance line says so.
+
+**Noted, not decisions.** `images.md` § 60's count (15 November) still calls *The Grove at the Fault Line* an edit of his photograph that keeps its trees; § 61 overtook it the next day, and it stands as a dated line. § 93's second route for the grove, and the fallback under *Then the day*, go back to his birch plate, which § 61 judged no edit could make the grove's seven; whether that route stands is the stage 2 pass's to say, and the entry now carries § 61's sentence beside it. *The half-beat* (S05E02C01's clip in `video-prompts.md`, not yet run) holds the leaves *for half a second*, where the Dryadic Trees page gives 0.1 to 0.4 seconds and puts the Boirinn hollow *inside the marker range*, and clip AB's judging line now calls more than half a second a second gust; its figure wants bringing inside the range before that clip runs. The *Boundary Zones* picture keeps the Season 1 banner's two identical clocks, which the 13 November intake let stand as written, while the Lúnasa brief of 19 November draws a repeater as a bare panel: one look at Dock Seven, another on Lúnasa, and nothing to decide unless a frame ever shows both walls. The counter-critic withheld two of this read's sentences as first written, one that said the grove's look *started from his frame* (§ 61: the look is `s01e03c02`'s) and one that would have set a rule for the second route; both landed in a shorter form that says only what § 61 says.
+
+## Critic read of #2047 to #2053 — 21 November 2026, on Fable — point 1 RULED 22 November 2026 as recommended (*"Yes, as recommended"*) and APPLIED the same day, bar one picture (`teleportation-limitations`, two rounds failed; filed by a third round 25 November 2026, `images.md` § 93); point 2 RULED 23 November 2026 as recommended (*"As recommended"*) and APPLIED 25 November 2026 (`image-prompts.md`, *Matching pass over the seventeen*)
+
+A Benevolent Critic read of every pull request merged from #2047 to #2053. The seven hold. #2047 applies the three rulings as ruled, and both healed banners were read enlarged: no seam, and their alts still describe them. #2048's rule reaches only unclassed elements written straight into the page; chapters, lore and timeline entries wrap their text and are untouched. #2049's Voss now has his portrait's face and a level look, and the chapter's alt needed no change. #2050 rests the worker's hand and the post is gone. #2051's tool and #2052's list were checked against the record: 816 files and 816 entries, the eight counts sum to 816, all 146 commit hashes in the record pointers resolve, and the chapter frames made from his plates are listed `photograph` or `edited-ai` as `images.md` records it. #2053 records the tools from his own words and invents no prompt. Mended in `critic/read-2047-2026-11-21`: the record pointer of `lore/trigrian-triple-sunset.jpg` named the retired `firefly-prompts.md` and now names `image-prompts.md`; `import-image.ps1` left to its default at `-Finish 0` rewrote a file already listed as generated or edited into a photograph, and now leaves the entry as it is (`tag-provenance.js --keep-listed`, two tests); in CLAUDE.md the sentence *"It meets the rule above as a set, not as one story"* is back beside the set, where #2047's prologue clause had parted them; #2053's changelog entry, which sat under no heading, has one. The next read starts at the first pull request after this one.
+
+1. **Twelve lore pictures are stock, and the site says they are his.** The list files twelve pictures as `third-party`: `lore/boundary-zones`, `competing-designs`, `concordant-membranes`, `cosmic-cascade`, `creative-entropy-framework`, `dryadic-trees`, `ensemble-multiverse`, `physics-comparison`, `quantum-space-harmonics`, `teleportation-limitations`, `threnos-omega` and `universe-overlap-and-folding`. All came in with commit `903fdda4` of 13 July (*"Sourced and licensed 87 unique Adobe Stock images"*), and no asset number, licence or credit was ever recorded. They head eighteen lore, glossary and timeline pages. The About page says *"One picture is neither"* and `CONTENT-LICENSE.md` says *"There is one such file at present"*, both meaning the JWST nebula, and `lib/media-structured-data.js` names only that one. So each of the eighteen pages publishes image data naming him as creator and copyright holder under CC BY-NC-ND. (a) Replace the twelve in one pass, as the last four stock banners were on 17 November (recommended, on that precedent and the standing stock policy; all but `dryadic-trees` are subjects no camera can reach, so a diagram, an emblem card or a generated picture; Opus with Fable prompts, desktop; the About page and the licence are then true as written, and until the pass lands the pages go on crediting him); (b) keep them and stop claiming them: add the twelve to `THIRD_PARTY` with a plain stock credit and correct the two sentences, which needs the licence record, if one can be found; (c) leave it, on the commit's word that they were licensed. **Ruled 22 Nov 2026, Dermot's *"Yes, as recommended"*:** (a), the twelve replaced in one pass on the 17 November precedent. Stage 1, what replaces each and how, is written in `images.md` § 93 (Fable, the same day): three become pictures (`boundary-zones` the two Dock Seven chronometers, `teleportation-limitations` the inspection port and its optical lane, `dryadic-trees` the Marsh Causeway grove by day, an edit of the frame made from his birch photograph); nine become emblem cards (`competing-designs`, `concordant-membranes`, `cosmic-cascade`, `creative-entropy-framework`, `ensemble-multiverse`, `physics-comparison`, `quantum-space-harmonics`, `threnos-omega`, `universe-overlap-and-folding`); and four of the carded pages also gain a diagram drawn from their own text (the Cascade, the membranes, the creative-entropy curve, the two Worldwright designs). Nothing is generated, drawn or filed yet: stage 2 is an Opus desktop pass, and until it lands the eighteen pages go on crediting him. Options (b) and (c) are not taken. **Applied 22 Nov 2026 (stage 2, Opus, desktop):** eleven of the twelve replaced as § 93 planned: nine emblem cards, the four diagrams, Dock Seven's clocks (the banner's own 16:9 take) and the grove by day; the old files are in `negative-examples/`. `teleportation-limitations` failed two rounds on the lane through the port and stays as stock, its `third-party` row kept and its credit added to `lib/media-structured-data.js`, so no page names him as its creator; the About and licence sentences are true again when it goes. **Still open on this point:** a third attempt at the port picture (record and likely cause in `images.md` § 93), on the same ruling.
+2. **The seventeen files the list calls `unrecorded`.** #2052 left eighteen as his to answer, #2053 settled the clip from his words, and nothing indexed the rest here. Eight are the flower macros and the highland and Boirinn frames that `images.md` § 6 (10 August) calls his own as a set, without naming each file. (a) A desktop pass first matches the seventeen against his archive on the desktop and the portfolio, lists each match as `photograph` with its card file, and brings him only what it cannot place (recommended: a match needs no answer from him); (b) he answers all seventeen from one contact sheet; (c) leave them unrecorded, since the list already says so honestly. **Ruled 23 Nov 2026, Dermot's *"As recommended"*:** (a). **Applied 25 Nov 2026:** twelve matched as `photograph` with their source files (five from the cameras, seven from the phone), `star-rangers-academy.jpg` recorded as a `card`, and the last four settled by him the same day: the two Aldera kitten pictures and `five-layers.jpg` generated, `pink-blossom-macro.jpg` dropped as neither provably his nor needed (`image-prompts.md`, *Matching pass over the seventeen*).
+
+**Noted, not decisions.** Three files carry Adobe's own tag (`boirinn-uplands-waterfall`, `highland-summit-snowfields`, `moorhen-wetland`: `trainedAlgorithmicMedia`) where the list says `edited-ai` and `tagged: false`; each entry's note says why. A generated picture filed unfinished for the first time, with no `-Provenance`, is still listed as a photograph, and only the printed reminder guards it. About half the generated entries have no `tool`, though the record names one for some (the three generated banners, § 91).
+
+---
+
+## Critic read of #2040 to #2045 — 21 November 2026, on Fable — all three points RULED the same day, each as recommended (*"Yes, as recommended"*), and applied
+
+*Applied in `critic/rulings-2040-2026-11-21`:* (1) CLAUDE.md's Episode 0 rule now says an Episode 0 may also be a single prologue, as S04E00 and S05E00 are, and still introduces some of the season's people; nothing published changed; (2) the small figure in the tug channel and the kneeling worker's metal fitting with its red rag are healed out of `hero/orbital-five-o.jpg`; (3) the bird over the sea is healed out of `hero/church-space.jpg`. Both heals are by hand from the same frame, nothing generated, and are recorded in `images.md` § 91. No alt text named any of them, so none changed.
+
+A Benevolent Critic read of every pull request merged from #2040 to #2045. The six hold. #2045 applies the three rulings as ruled, and the chamber paragraphs now match the chronicle's Scene Three object for object (tatami, lanterns, lacquered walls, the jaguar, the river stones, the candles, the mirror at the north, the stones struck and singing). #2042's sentence is the wording Dermot approved and agrees with `what-the-record-refuses.md` (*Magic — refused as a category*). #2044 links the eight main addresses and leaves the aliases plain. The six banner alts of #2043 were read against their frames, and each describes its frame. Mended in `critic/read-2040-2026-11-21`: the Below the Roof banner's alt says *one of the Told, a Pandoid* on the thread page and the Season 11 page, whose own text says only *Pandoids*; `images.md` § 91's heading no longer says *nothing generated*; the changelog records #2042, #2044 and #2045, which merged without an entry. The next read starts at the first pull request after this one.
+
+1. **The Episode 0 rule and the two prologues.** CLAUDE.md now says a season's Episode 0 *"is a set of short stories each introducing some of that season's people"* (#2040). S04E00 and S05E00 are each one two-chapter story, and their indexes call themselves *"The prologue to Season 4"* and *"The prologue to Season 5"*. Neither the rule nor its intake names them. Nothing published breaks; what is open is what a third chapter in either would have to be. (a) One clause in CLAUDE.md: an Episode 0 may also be a single prologue, as S04E00 and S05E00 are, and it still introduces some of the season's people (recommended; both already do, S04E00 the man who can use the notice and S05E00 the mentor, so nothing published changes); (b) leave it unsaid, and let the next chapter in either raise it; (c) reword the two indexes as introductions. **Ruled 21 Nov 2026, Dermot's *"Yes, as recommended"*:** (a); the clause is in CLAUDE.md beside the Episode 0 rule.
+2. **The Orbital Five-O banner has a very small figure in the tug channel.** In `hero/orbital-five-o.jpg`, left of centre and behind the kneeling worker, a grey figure stands in the channel at about a third of her height, so it reads as a child or a toy; and her hand is on a present-day metal fitting with a red rag. § 91's *Passed and named* list has neither, and the prompt asked for adults only. (a) Leave the frame and add both to § 91's list; (b) heal the figure and the rag out by hand, as the boats were healed out of the photographs (recommended; two small areas, Opus, desktop); (c) file round-2 take 2 instead. **Ruled 21 Nov 2026, Dermot's *"Yes, as recommended"*:** (b); both healed by hand from the same frame (`images.md` § 91).
+3. **The Church Space banner has a dark blur over the sea at the lower right.** In `hero/church-space.jpg` it is a bird near the lens, out of focus; at banner size it reads as a mark on the picture. (a) Leave it, as a real bird in his photograph; (b) heal it, as the dust spot in the same frame was (recommended, on that precedent). **Ruled 21 Nov 2026, Dermot's *"Yes, as recommended"*:** (b); healed by a clone from the sea beside it (`images.md` § 91).
+
+**Noted, not decisions.** The Young Star Rangers banner shows one bar on the collar tab where S09E01C02 has *"Three bars"*, and no number on the hatch where the chapter gives it one; § 91 names both as passed, and at banner size neither can be read.
+
+---
+
+## Critic read of #2025 to #2038 — 21 November 2026, on Fable — all three points RULED the same day, each as recommended (*"As recommended"*), and applied
+
+*Applied in `critic/rulings-2025-2038`:* (1) `environmental-technology-design.md`'s chamber paragraphs, heading and description now say only what the chronicle's Scene Three shows, river stones restored (a clarification; the chronicle holds them, so #2025's note that no source does was wrong); (2) `images.md` § 92 records that the three frames predate the long row; (3) Sorcha Shepherd's page reads *Lost in between, with no wreck*.
+
+A Benevolent Critic read of every pull request merged from #2025 to #2038. The 44 single repairs of #2026 hold, and the arithmetic re-derived (Below the Roof's shifts, S02E08–E09's nights, S04E02's quarters, S01E01C03's groups, the S01E03 days, Voss's and Wender's dates) agrees. The ruled points are applied as ruled. Passages that land best include S12E01C06's *"a stone moved for you is not yours to move"*. Mended in `critic/read-2025-2038`: S12E01C01 now has the row of knock stones beside the two stones (canon_fact and scene 5, #2027's own wording); Kattik's page dates the line *that shift*; Pelagos Minor's *policy-triage* is *policy-tragedy*; *lately* struck from S12E01C06.
+
+1. **The lore page credits the chronicle with more than it shows.** `src/lore/environmental-technology-design.md` says the room holds *"both the fabricated and the ancient"*, but the chronicle's Scene Three shows only tatami, lanterns, lacquer, candles, a hand mirror and a circle of river stones. (a) Leave it as ruled; (b) keep the credit and bring the two sentences down to what the telling shows, restoring the river stones (recommended, about three sentences on Opus); (c) cut the section and its `plain:` sentence. Also: #2025's note that no Codex entry holds the river stones is wrong; the chronicle does.
+2. **Three filed frames show the line without the row.** S12E01C02, S14E01C03 and S14E01C04 show two to four stones where the text now has fifty to a hundred and fifty. (a) Leave the frames, with one line in `images.md` that they predate the 20 November ruling (recommended); (b) edit the row into S12E01C02 and S14E01C03, alts to follow.
+3. **Sorcha Shepherd's page keeps *eleven hours from anywhere*.** #2026 took the phrase out of S05E02C03; the eleven hours are Wender's distance, not anything the clan was told. (a) Strike the clause: *Lost in between, with no wreck* (recommended); (b) leave it as the clan's own bad arithmetic.
+
+**Noted, not decisions.** The whole-story read's heading says 53 repairs applied; the count is 44 applied, 7 already fixed, 2 left (S03E01C04's classifier, S02E01C02's screen glow). S10E01C06's *"Re-baseline finding noted"* reads as the Starwarden's word and stays.
+
+---
+
+## Season 1 Episode 0 reads as three stories — put to Dermot 20 November 2026 (Opus), from his *"Season 1 Episode 0 reads as three apparently unrelated short stories"* — Decision 1 RULED 20 November 2026: the stories are introductions by design (*"several unrelated stories to introduce various characters"*, then *"Option (a) is fine"*), so only the episode index says so, after the Founding Era of Season 0 (*"So Season 0 is the Founding Era and Season 1 introduces some of the characters"*); framing sentence approved (*"Approved"*) and merged in #2033. No joining scene, no chapter prose changed; options 2 and 3 not taken. Decision 2 RULED 21 November 2026: (a) (*"Yes"*), made general (*"That would be the general rule for episode 0 of any season if needed"*): a season's Episode 0 is introductions to some of its people and holds its side-lights; in CLAUDE.md
+
+Full read in `intake-2026-11-20-s01e00-one-story.md`. The three: Dún Rí (C00–C03), the wreck (C04), readings at the edge (C05–C13). The join is the theme of all fourteen endings, what a record keeps and leaves out, plus the forward links to Season 1. The index names only time.
+
+1. **The repair.** (1) one paragraph on the episode index naming the join, including that Aldera's road resumes in Episode 2 and C04's Karla is C09's Senior (recommended, Opus, no chapter touched); (2) an appended closing chapter S01E00C14 in Benedek Rónai's POV at the 2826 archive pass (Fable; the runner-up); (3) an Archive companion page in every chapter's `related:`.
+2. **What Episode 0 takes from now on.** (a) still the side-light slot, each new chapter reaching the named join (recommended); (b) closed at its present count or C14; (c) as now.
+
+## Critic read of #2004 to #2023 — 20 November 2026, on Fable — all five points RULED the same day, each as recommended (*"Yes, as recommended"*), and applied
+
+*Applied in `critic/rulings-2026-11-20-evening`:* (1) CLAUDE.md now says *The Dark-Down*'s Drithane scenes open on a custom; (2) one sentence in S06E01C01, drafted on Fable, *"Why she needed one this morning she could not have said."*, and S00E03C01's *"to reach that desk"*; (3) the lore page's ritual section re-attributed to *The Flight of Aldera: A Chronicle of Dún Rí*, the river stones and the orbital station dropped since no source holds them; (4) both notes say *read and kept*; (5) a note under clip O. The two tag re-scales stay a desktop step, and the clip re-run waits for Grok.
+
+A Benevolent Critic read of every pull request merged from #2004 to #2023 (#2022 was open and is not in it). The three new seam scenes, *Out of Range*, #2021's fixes and the new pictures hold; the passages that land best include S06E01C01's *"It was owed if he was there. If he was not, it had cost her two words."* Mended in `critic/fixes-2026-11-20-evening`: *fourth family member to sit across* on Voss's and Okafor's pages (now *to reach* the desk, as #2021 made the chapter); S01E00C00's timeline entry moved to Mid-Autumn with the collared alt; the seams audit's tally (125 chapters, 117 seams); and a note at the head of `critic-read-2026-11-20-whole-story.md` marking the rows #2021 already did or superseded.
+
+1. ***The Dark-Down* no longer opens on a custom.** Muffin's door is now the first scene of S02E03C01, the chapter CLAUDE.md names as the model of an episode opening on a custom. (a) Keep the scene and reword the CLAUDE.md sentence to *whose Drithane scenes open on a custom* (recommended, one clause); (b) move the block to the end of S02E02C01; (c) drop the scene for the audit's one-clause gloss in C02.
+2. **Tobble scene: her checking comes before its reason.** S05E02C03 has her not yet wondering; S06E01C01's scene 1 already runs a full test (*"She had no baseline"*). (a) One sentence of hers saying she cannot say why she checks today (recommended); (b) leave it as instinct ahead of reasons. Also in the Voss scene, `s00e03c01.md:36` still says *"The fourth family member to sit across from him"*; recommended: *"to reach that desk"*, as the chapter and pages now say.
+3. **Elvira's ritual in the Archive's voice.** `src/lore/environmental-technology-design.md` places her ritual, a bronze jaguar and river stones on an orbital research station, which no chapter supports. (a) Re-attribute the section to the chronicle in one clause (recommended, the lore/codex boundary); (b) cut it and its `plain:` sentence; (c) leave it.
+4. **The three seam scenes are live while two notes say they wait for your read.** `intake-2026-11-20.md` and the seams note say *awaiting his read*; all three merged at 17:23–17:27. (a) You confirm, and both notes say *read and kept* (recommended); (b) they stay marked unread though live.
+5. **Aldera's collar.** The tags in `s01e00c00.jpg` and the S01E00 hero are about twice the size of C03's; scaling them by hand is settled as a desktop step. The S01E00C00 clip poster shows no collar. (a) Note under clip O that it predates the ruling and re-run it when next at Grok (recommended); (b) leave it.
+
+**Noted, not decisions.** Scene-POV addresses key on the scene ordinal, so a new first scene in a locked chapter would re-point its threads; give an inserted scene a stable id when a locked chapter first needs one. Elsha Rootkin's alt says *grey-brown* for a hide that reads pink-grey.
+
+---
+
+
+## Whole-story read for technical flaws and minor gaps — 20 November 2026, on Fable — all five choices RULED 20 November 2026 (1 and 2 under *The knock stones on the line* below; 3 to 5 his *"Yes, as recommended"*, applied); the single repairs APPLIED the same evening (his *"Yes, apply them"*): 44 applied, 7 already fixed by #2021, 2 left on in-story readings (#2026; this heading said *53*, the number put to him, until the triage of 23 November 2026)
+
+`critic-read-2026-11-20-whole-story.md` holds the read: 58 findings across all 125 chapters, each with its cheapest repair, one already in the continuity-seams list. Five need his choice and are set out at the head of that file: the stones on the line in Below the Roof (and, following from it, whether the knock goes through the squeeze), the false zero's age in S10E01, the sixth morning in S02E08, and how long a Board season is. The rest are single repairs (a number, a word, a clause, a timestamp) and none changes canon.
+
+**Ruled 20 November 2026**, his words *"Yes, as recommended"*, for items 3 to 5: the false zero loses its duration (S10E01C04), the test closes on the seventh morning with her sixth object (S02E08C01, and Priya's page), and Nuala's page counts the seasons since the movement as *"seven and eight"*. Items 1 and 2 were ruled the same day as option (a) of the knock stones entry. No line defining a Board season's length was added.
+
+---
+
+
+## The knock stones on the line — put to Dermot 20 November 2026 (Opus), from the continuity slips — RULED 20 November 2026: option (a), applied
+
+Raised in `intake-2026-11-20-continuity-seams.md`, under *Slips found in passing* and *The slips, checked and fixed*. Two commitments in Below the Roof cannot both stand as written, and no record decides between them.
+
+**The up side.** The party has knocked before every shift since shift 64, the first stone (S11E02C03). Each time Aravena carries a stone of the upper levels through the squeeze and sets it on the line, a hand from the feet of the one who answers. The stone is *set down and left* (S12E02C01, S14E02C01 to C03; the log of S14E02C03). By shift 234 that is 171 stones.
+
+**The deep side.** The line keeps four stones (S12E01C06; S14E01C01 to C04, in the prose and the canon_facts): the up-people's first, worn smooth; Stone-First's answer; nobody's, at the edge; and the up-people's newest, a hand from Stone-First's feet. A stone moved for you is not yours to move, so Stone-First moves none of them.
+
+**Why no counting reading closes it.**
+- *Newest* does name one of a series. In S14E01C04 it is that working time's stone.
+- So the earlier stones must be somewhere. No page says where, and the deep side's own rule means none of the Told may move them.
+- S12E01C02 alone puts the routine knock at the squeeze, *not through it*, with the stone set *on their side*. That would keep the line at four, but in the same year S12E02C01 has the stone set on the line every shift.
+
+**The choices.**
+
+- **(a) The stones stay and lie along the line (recommended).** Both published rules already lead here: the up side sets the stone down and leaves it, and the deep side never moves a stone moved for it.
+  - The four stay as the four the Told name: the first, the answer, nobody's and the newest. The knock stones between the first and the newest lie in a row along the line.
+  - About six count passages gain one clause each: S12E01C06, and S14E01C01 to C04 in the prose and canon_facts where they say *keeps its four stones*. S12E01C02's two *to the squeeze … on their side* become *through the squeeze … on the line*.
+  - No event changes. The cost is that the picture of exactly four stones at Stone-First's feet becomes four named stones beside a row.
+- **(b) The routine knock stops at the squeeze.** S12E01C02 stands, and the stones pile up on the up-people's side, where the Told do not count them.
+  - The up-side chapters change instead: S12E02C01, and S14E02C01 to C03 in their prose, canon_facts and the S14E02C03 log, where the stone is set on the line a hand from the feet. So does the deep side's S14E01, where the smallest comes out of the crack and kneels on the line.
+  - This touches the most published lines. It also undoes the closeness that S14E02C03's telling depends on.
+- **(c) Each knock takes the last stone back.** Aravena lifts the previous shift's stone and carries it up to the junction, where the stones are picked. This keeps Nakagawa's principle that nothing of the party's stays, and gives the deep side exactly four, with *newest* changing every working time.
+  - It needs a reason the first stone was never taken back, which no page gives. That reason would be new material.
+  - It also needs a deep-side answer to the up-people moving a stone that was moved for Stone-First.
+  - The S14E02C03 log's *set down and left* changes.
+
+**Recommendation (a).** It is the only choice that follows from both rules as published, and its edits are clauses, not events. The open pull request for this question changes no chapter.
+
+**Ruled 20 November 2026, option (a).** Dermot, verbatim: *"(a) Stones stay in a row"*.
+
+**Applied.** Each count passage gains one clause, in its own block's voice, that the four are the four the Told name and the up-people's older knock stones lie in a row along the line, each where it was set. S12E01C02's routine knock moves through the squeeze onto the line. No event and no character's act changes.
+
+- `src/seasons/s12/e01/s12e01c02.md`:
+  - description: *the line has three stones on it now* → *… now besides the up-people's row of knock stones*;
+  - canon_facts: *The line now carries three stones: the up-people's, …* → *… three stones besides the row of the up-people's knock stones, each where it was set: the up-people's first, …*;
+  - prose, the routine knock (twice): *comes to the squeeze, not through it, and sets a stone down on their side* → *comes through the squeeze and sets a stone down on the line*, and *came to the squeeze and set a stone down on their side* → *came through the squeeze and set a stone down on the line*;
+  - prose: *with the two stones, one each side of the place where the feet had stopped* gains *and the up-people's knock stones in a row along the line, each where it was set down*, and *its three shapes of feet* gains *and the knocker's*;
+  - prose: *The silt held the three shapes it had held since the small one stood there* gains *and the knocker's*, since the knock now stands on the silt;
+  - prose: *So there were three stones on the line now* gains *besides the knock stones in their row*.
+- `src/seasons/s12/e01/s12e01c06.md`: canon_facts, *a fourth now, the up-people's newest, beside Stone-First's answer* gains *and the up-people's older ones in a row along it, each where it was set*; prose, after *a stone moved for you is not yours to move*: *Their older ones, in a row along the line, each where it was set down, for the same reason.*
+- `src/seasons/s14/e01/s14e01c01.md`: canon_facts, *keeps its four stones* gains *and the up-people's older ones in a row along it, each where it was set*; prose, *the four stones at Stone-First's feet* gains *and the up-people's older ones in their row along the line*, and *the four stones on it* gains *and the up-people's older ones in their row*.
+- `src/seasons/s14/e01/s14e01c02.md`: canon_facts, *The line keeps its four stones* gains *and the up-people's older ones in a row along it, each where it was set*; prose, after *The up-people's newest, a hand from Stone-First's feet*: *Their older ones, in a row along the line, each where it was set down.*
+- `src/seasons/s14/e01/s14e01c03.md`: canon_facts, as in C02; prose, the same sentence after the same inventory.
+- `src/seasons/s12/e01/index.md`: the episode summary, *The line has three stones on it now* gains *besides the up-people's row of knock stones*.
+- `src/seasons/s14/e01/s14e01c04.md`: canon_facts, as in C02; prose, the same sentence after *stood for a telling*.
+
+Left as they stand: S12E01C03's *between the three stones*, *three stones up there now* and *three stones on it, the up-people's and the answer and the one that was nobody's*, which read as the three named stones once C02 says the row lies besides them; the other *the four stones* mentions in S14E01C02 and C03, each in a chapter whose inventory now names the row; the up-side chapters (S12E02C01, S14E02C01 to C03), which already set the stone on the line and leave it; and the story-bible treatments and image prompts, which are working papers.
+
+## Aldera's collar in 2822 — raised 20 November 2026 with S01E00C02's new picture — RULED the same day: option 2 (*"Option 2"*), then changed the same evening to option 1 (*"Option 1"*, *"Yes, switch to 1"*), applied
+
+*Out of Range* (PR 2001) gives Aldera, in 2822, *an ordinary household locator tag on a pet collar*, giving fixes *since the spring*. The pictures of her in 2822 say otherwise: `images.md` § 55 rules **"No collar"** for S01E00C00 (*Below the Bells*, early autumn 2822, before she leaves), the Episode 0 hero's alt in `src/seasons/s01/e00/index.md` says *"with no collar"*, and S01E00C03 (*Carraig Bán*, the dawn after the quay) draws her with none. Against that, `characters/aldera/field-photo-02.jpg` already shows the kitten in a boat's bow *with a black collar*. The § 55 rule was written to keep the agency's collar out of 2822, before the chapter gave her a household one. The new C02 picture shows no cat, so it does not decide this.
+
+1. **Edit the frames to the chapter.** C00 and the Episode 0 hero gain a slim plain collar with a small tag (not the agency's grey collar of `aldera.jpg`), and the § 55 rule becomes *a household collar, never the agency's*. C03 is edited the same way, so she keeps it until the agency's replaces it.
+2. **As 1 for C00 and the hero, and she loses it before Carraig Bán.** C03 stays bare, with one line in the record (and, if wanted, in C03) that the collar came off between the quay and the rock; the field photo in the boat is then her last frame wearing it.
+3. **A line only, the frames left as they are**: she lost the collar after Carraig Bán. Every frame after that is consistent, but C00, the hero and C03 are all set before the loss and still show her bare, so this stands only with a reading that she was not wearing it in them, or with 1's edits as well.
+
+No option was recommended in the file; in chat Opus recommended 2, on the basis that it is the only option consistent with every filed frame (the boat photo wears it, C03 is bare and calls her *a limping stray*) and fits C01's *No hand to claim her*. **Ruled 20 November 2026, his *"Option 2"*.** S01E00C00 and the Episode 0 hero now show a slim black collar with a small round grey tag (Gemini edit, collar pasted back onto the filed frames), both alts say so, `images.md` § 55 now reads *a household collar, never the agency's*, and Aldera's page says she had lost it by Carraig Bán. C03 is unchanged; no line was added to its prose. **Changed the same evening to option 1** (his *"Option 1"*, then *"Yes, switch to 1"* when told option 2 was already applied): C03 now shows the same collar and tag (the same edit and paste-back), its alt says so, and Aldera's page says she kept the collar until the agency's replaced it.
+
+---
+
+
+## Critic read of #1978 to #2002 — 20 November 2026, on Fable — all four points RULED the same day, each as recommended (*"Yes, as recommended"*), and applied
+
+A Benevolent Critic read of every pull request merged from #1978 to #2002 (#2001 was still open and is not in it). What was mechanical is mended in `critic/fixes-2026-11-20`: *Correctly Formed* (S00E02C03) is linked from Solano's page, the 2719 hearing's timeline entry and *Bound In Behind It*; the two films' withdrawal is dated 19 November, the day #1994 merged, in place of the 20th (the released 1.74.0 changelog line keeps its date, since released sections are not edited); and `set-readouts.py --track` now fails a take with a frame its fit could not track, where before it kept the last warp and could report *holds*. These four are his.
+
+1. **The Fellowship's reading of *intrinsic* (`intake-2026-11-20.md`, first section).** *Ruled 20 November 2026, his "Yes, as recommended": (a), the reading is kept. The paragraph on the page stands as published, and the intake records the reading as confirmed.* Opus read his *"intrinsic rather than enforced"* as what an act makes of the person who does it, and the paragraph on `src/lore/fellowship-of-light.md` is published that way. (a) Keep the reading (recommended: it is the only one that sits inside the Cascade's no-moral-cosmology invariant; the other reading is karma as mechanism). (b) Overrule it, and the paragraph is rewritten to his reading.
+2. **The two withdrawn films' Journal pages.** *Ruled 20 November 2026, his "Yes, as recommended": (a), applied. Where it stands is cut on both pages and One question left open on Lúnasa, both descriptions say the film was withdrawn, and Where it departs is kept.* `src/journal/lunasa-a-film.md` and `nothing-taken.md` open with the withdrawal note but still say, under *Where it stands*, *"It is fine as a Journal impression"*, and the Lúnasa page keeps *"One question left open… I have not decided it"*, which this file closed on 19 November; both `description` lines still say *filed here as an impression*. They are unlisted and noindex, but the addresses are public and the voice is his. (a) Cut *Where it stands* on both and *One question left open* on Lúnasa, reword both descriptions as withdrawn, keep *Where it departs* (recommended, about six lines). (b) Put the same lines in the past tense. (c) Leave them.
+3. **Clip M's recording unit.** *Ruled 20 November 2026, his "Yes, as recommended": (a), applied. One line under clip M in `video-prompts.md` says the unit is one of the other two observers'; no page or caption changed.* The new caption on S00E02C02 and in `lib/videos.js` says *"a recording unit held in the back row of the gallery"*, while the chapter has Solano holding the floor, Solano's portrait alt has other delegates behind her, and C03 has her at the witness table. (a) One line in `video-prompts.md` that the unit is one of the other two observers', no page changed (recommended). (b) Drop *in the back row* from both captions. (c) Leave it.
+4. **General Krast's dress.** *Ruled 20 November 2026, his "Yes, as recommended": (a), applied. One line under her entry in `images.md` records a general officer's dress as slate. It binds prompts only, and no published page or picture changed.* `images.md` § 88 fails a take for *"navy tunics, not the Command's olive-grey"*, but Krast is *blue-grey* in S00E02C02's alt and clip M's prompt and *slate* on her page, in the same room two days apart. (a) Record a general officer's dress as slate, binding prompts only (recommended, one line in `images.md`). (b) Re-tint the C02 frame. (c) Leave it.
+
+**Noted, not decisions.** `src/video/README.md` still says *"Dermot filed them"* after it was rewritten to one film; Drey's tunic is *brown-grey* on her page and *olive-grey* in C03's alt; and, older than this read, S00E01C02 has *"three more monitoring officers"* beside *"two colleagues"* (fixed to *three colleagues* on 20 November 2026, `intake-2026-11-20-continuity-seams.md`, *The slips, checked and fixed*), and clip letters X, Y and Z are reused in `video-prompts.md`.
+
+## Elvira and Syra look alike — raised by Dermot 19 November 2026, RULED the same day: (1), a reader-only echo (*"As recommended"*)
+
+The likeness in the S01E03C05 frame and the two portraits stays a visual echo that S01E03C06's reveal makes legible. No page or character remarks on it, and there is no recognisable Krenyi face (it would hand Syra the instrument C05 says she lacks). Kinship between the two was not taken up: it stays an unruled possibility, his to raise, tied to Elvira's marked-absent origin. Full record: `intake-2026-11-19.md`, last section.
+
+## Three ideas from a chat on robotic exploration and contact — raised 19 November 2026, parked by Dermot the same day (*"Park them"*) — all three OPEN, each waits on a page or chapter that needs it
+
+A chat on Opus about the real-world future of autonomous probes, fusion vessels and conflict with distant civilisations was read against the record. Most of it the record already holds: fusion as the ceiling (`src/lore/the-fusion-ceiling.md`), no faster-than-light signal (`src/lore/ftl-mechanics.md`), decisions made nearest the boundary (`src/lore/star-rangers-decision-and-communication.md`), the Kernel's freedom to think and bounds on acting, arithmetic before words (`src/codex/xenolinguistics-handbook-failure-modes.md`), the Federation already there when the Rangers came to make first contact, and opposition from misreading rather than malice. Three ideas were not in the record. Nothing on a page is changed; any drafting goes to Fable.
+
+1. **Stars no corridor reaches.** Corridor availability is finite (`ftl-mechanics.md`), so a star with no admissible corridor and no fold route could be reached only below light speed, on fusion. A made mind sent there would be out of reach for decades, and keeping to the Kernel with no one able to check it is the restraint that makes it a person (the hyper-intelligence ruling of 29 October 2026). Undecided: whether such stars exist in the record at all, and whether anything has been sent.
+2. **Braking early as a courtesy.** At a tenth of light speed every kilogram carries about 4.5 × 10¹⁴ J, roughly 108 kilotons of TNT, so a fast arrival reads as a threat whatever its intent. Slowing down early and in plain view would be the clearest signal of peaceful intent physics allows, and could be a kept custom. It holds only if some arrivals are at real speed; the record does not say how fast a vessel leaves a corridor or a fold.
+3. **Foreign code is studied, never run.** A made mind analyses what another people sends but does not execute it, and keeps its own deciding parts out of reach of anything received. It would extend the Kernel to contact, and could sit beside the Ten Failures in the Xenolinguistics Handbook. Undecided: whether it is already implied by the Kernel's first invariant, or needs saying.
+
+**Kept out, by the trope default of 20 August 2026:** the dark-forest argument, berserker probes, relativistic kill vehicles, self-replicating probes, and a non-interference directive by its familiar name. If the energy of a fast arrival ever appears, it is implied, never shown (the tone guardrail). Real project names (Daedalus, Starshot) do not enter the record.
+
+## The body of the Verdani — three options put to Dermot, 19 November 2026 — RULED: A, the apron
+
+**Ruled 19 November 2026.** Dermot, verbatim *"A, the apron"*. Recorded in `species-design.md`. **Started and done the same day** (`species-design.md`, *The study round on A, and what it started*): one study round, `isren-farrowkin.jpg` re-made, the S01E00C08 frame re-made and filed, the apron's attractors named in `images.md`. Neither filed frame shows the hem; every take that showed an edge of her body failed the critic's first rung, and a frame of the hem would want a blockout, which is his to ask for. ~~Still open: whether `verdani.md` says anything of the supports, the edge or the tendrils (below).~~ **It gains nothing, settled by Fable 2026-11-23, his to overrule** (below). Point 4 of the critic read above (Elsha Rootkin's card) can now take its device from the apron.
+
+Dermot, verbatim: *"Yes, sheet first"*, to designing a Verdani body sheet before another attempt at the S01E00C08 picture. The Verdani had no body section; the body lived in `verdani.md` and in Isren's portrait prompt, and a low body on legs kept coming back as a tortoise or a snouted quadruped (`images.md` § 61). The options, what each rests on, and ten study frames are in `species-design.md`, *Verdani — the body, as options*; the sheet is `negative-examples/verdani-body-options-2026-11-19.jpg`. Nothing on a page or in a filed frame is changed. All three keep the filed look (the hide, the vanes, the beads) and one way of facing: the vanes nearest a person fold half closed and bend to them while the rest stay on the light.
+
+- **(A) The apron.** The hide runs down to the ground all round and lies on it in a loose hem; the many supports are short pads underneath, never seen. Two or three thin tendrils among the vane roots hold a sheet up to the vanes and write. Isren's portrait is re-made; the other four Verdani frames hold.
+- **(B) The stays.** Eight to ten long stays of hide run out along the ground like guy lines, and the two nearest the work lift to hold it. Isren's portrait is re-made.
+- **(C) The pillars.** The filed body written down: a mound on eight short columns, the sheet on the floor. No frame is re-made.
+
+**Recommended: (A).** The basis: it is the only one whose studies drew no Earth animal (six takes of six, two from the side at knee height, the view the Isren picture needs), where B drew an octopus twice and C a footstool and a tortoise; its support answers both things the page gives the body to contend with, a gust and a frame of turgor; and it changes no written line. What it costs: it is not yet clean (knee-high it leans toward a sack, flatter it becomes a slab), the tendrils are on no page, and Isren's portrait is re-made. A stands without the tendrils if he would rather leave the writing part unsaid.
+
+**A second thing, whichever he picks:** whether `verdani.md` should say anything of the supports, the edge or a writing part. It is published canon and is not touched here. **Unchanged, settled by Fable 2026-11-23, his to overrule.** The page already says the body is *"low-slung and multiply supported"*, which the apron fits, so nothing published is wrong and no reader is missing a fact a page relies on. The pads, the hem and the tendrils stay in `species-design.md` and bind prompts only. Two precedents: the Prismeri sheet's figures (settled 19 October 2026, *The Prismeri body sheet* below: they stay the sheet's working basis and do not enter `src/`, on *explain the epistemology, never invent the fact*), and the body rulings of 17 November for the Told, the Chthonari and the Mnemari, each of which wrote the body in `species-design.md`. The tendrils would be new canon. The first chapter or page that needs a Verdani to write, or to be seen at the hem, proposes its sentence in its own pull request.
+
+## Critic read of #1906 to #1977 — 19 November 2026, on Fable — point 2 DONE the same day; the rest RULED 20 November 2026, each as recommended (*"Yes, as recommended"*); point 6 applied, and the picture points 1, 3, 4 and 5 DONE the same day
+
+A Benevolent Critic read of every pull request merged from #1906 to #1977. What was mechanical is mended in the read's own pull request. These six are his, because each accepts or re-makes a picture, or adds to a page he ruled on. No picture or ruling changed for any of them.
+
+1. **The hill's hive (Cnoc na mBeach).** *DONE 20 November 2026, (a): Dermot, 20 November 2026, verbatim *"Yes, as recommended"*. The lore frame's and Fintan's hives are now the chapter frame's rounded single piece, by edits of the hives only (`images.md` § 89).* His *"Yes, both"* of 17 November gave the hill one hive, and #1921 edited two frames toward it. The three frames still show three hives: `lore/cnoc-na-mbeach.jpg` has today's two-box hive with a lid; `chapters/s08e01c01.jpg` has rounded seamless single pieces on a stand; `characters/brother-fintan.jpg` has squared boxes under overhanging lids. (a) The chapter frame's seamless rounded piece is the hill's hive, and the other two are edited to it (recommended: it is the furthest of the three from today's hive, and § 70 drew it so on purpose). (b) Fintan's lidded squared box is the hive, and the other two follow. (c) The three stay, and *one look* is withdrawn. `images.md`, the Cnoc na mBeach entry.
+2. **Ulessa's neck in S01E00C08.** *Done 19 November 2026, with the re-made picture: the frame filed in the apron round (`images.md` § 61) draws the neck in two lengths with one heavy knuckle, and three working limbs; its alt says* jointed. *It came with the new frame, not by a neck-only edit, so (a) is met by other means.* The re-file of #1927 brought her head down to Isren and lost option A's jointed neck, ruled the same day: the frame draws one short smooth arc with no knuckle. (a) A neck-only edit pasted back, as #1915 did for the portraits, and the alt then says *jointed* (recommended: it is the one Mnemari frame a reader meets inside the story, and the next prompt built from it would bring the arc back). (b) Passed and named as it is. Either way it can ride with the next attempt at this picture, which waits on the Verdani body sheet (*The body of the Verdani*, below).
+3. **The shadow's hand in S12E01C06.** *DONE 20 November 2026, (a): Dermot, 20 November 2026, verbatim *"Yes, as recommended"*. The arm and hand are healed out of the shadow and the body's shadow kept; the alt never named the hand (`images.md` § 89).* The Told's shadow at the lower right has an arm held out and a splayed hand that the figure does not have. (a) The arm and hand are healed back to lit silt by hand and the body's shadow is kept (recommended: the shadow carries the chapter, since the dark shape has none, and the hand reads as a stock horror image in a children's-tier thread). (b) Passed and named.
+4. **Elsha Rootkin's card.** *DONE 20 November 2026, (a): Dermot, 20 November 2026, verbatim *"Yes, as recommended"*. The Verdani card is redrawn with a new device, **vanes**, from the ruled apron (a low band running out at both sides, vanes above it turned one way), and both pages' alts follow (`images.md` § 89).* Her page borrows `lore/verdani.jpg`, which draws a head over an arched body, and `src/lore/verdani.md` says *"A Verdani is not humanoid"*. The card is older than the borrow. (a) The Verdani card is redrawn with a device that is not a figure, his choice of device, and both pages' alts follow (recommended; it waits on his pick in *The body of the Verdani*, below, since the device should come from the ruled body). (b) Elsha's page takes a plain title card until she has a portrait.
+5. **The ~2817 timeline entry's picture.** *DONE 20 November 2026, (a): Dermot, 20 November 2026, verbatim *"Yes, as recommended"*. The ~2817 entry takes `lore/counterpane-archecluster.jpg`, with nobody in it, since every filed photograph of the shelter has a person in it; the ~2780 entry takes `glossary/etheric.jpg` (`images.md` § 89).* *Counterpane: the first revisit* carries `chapters/s03e02c03.jpg`, a frame of 2829 with Tissadelle in it, and a timeline page has no caption to say the picture is borrowed. (a) It takes a picture with nobody in it (recommended). (b) It stays, since the entry's own text names the 2829 revisit. The same question in a smaller form: the ~2780 entry, *Boundary readings filed as etheric interference*, carries the cover of the 2811 Boundary Monitoring Protocol, which its own text dates decades later; `glossary/etheric.jpg` names the entry's subject, or it stays.
+6. **Instrument Drift, the paragraph of 18 November.** *Ruled 20 November 2026, his "Yes, as recommended": (a), applied. One sentence is added at the end of the Example paragraph of `src/glossary/instrument-drift.md`; the paragraph of 18 November is unchanged, word for word.* *"It keeps the corrected value and loses the difference"* stands in the paragraph just above the Dock Seven chronometers, which have shown the difference for eleven years. A careful reader may ask how both hold. (a) One sentence is added, derived from the page's own account of the reset: the wall shows the difference as it stands now, and after each recalibration shows none until it returns, so it keeps no line of what the difference was. (recommended). (b) It stays as ruled, with *to some extent* carrying it.
+
+**Noted, not decisions.** Vellire's filed portrait turns toward a craft that is not in the frame (`images.md` § 86); four older card alts leave out the words on the card (The Archive, the Boundary Monitoring Protocol, Verdani, Levrils); Season 0 Episode 2's intro now reads *2715-2719 UCSD. A hearing…*, which can be taken as a hearing four years long; and the watch page of *The Long White Trail* calls it an impression of Lúnasa, which the ruling of 19 November has made nearer the truth than it was.
+
+## Two films rethought, *Lúnasa* (D7) and *Nothing Taken* (D2) — Dermot's direction of 19 November 2026, briefs written the same day on Fable — point 1 RULED the same day: (b), behind one proof shot; both films WITHDRAWN 19 November 2026; points 2 and 3 briefed as recommended, his to overrule
+
+Dermot, verbatim: *"Whereas 'Nothing Taken' and 'Lunasa - a film' need a rethink, please."* And of the model: *"The Up People's First Stone fit the text as well as being watchable."* Both rethinks are in `video-prompts.md`, each under its film's entry as *Rethink, 19 November 2026*, with judging lines written first, the place fixed and the film cut into 10-second segments. Nothing has been generated, and no filed cut or Journal entry is touched until he picks.
+
+**1. *Lúnasa*: retire it, or rebrief it on the record's own station.** *Ruled 19 November 2026, his* "As recommended"*: (b), behind one proof shot. The wall shot with its digits is made first, alone; if the forty seconds cannot be put on screen exactly, the film stops at one clip and (a) stands. With it, the Journal entry's open question closes (the film's station is the record's Lúnasa), and a chained remake of D1 waits until this film has been seen. Rough cut 3 stays filed until the new cut is chosen.*
+
+Read from frames, the filed cut explains a launch in six places, draws the ring as an arch of lamps from the ground and as a row of dots ruled across the globe from orbit, and has nobody and no voice in it. It also remakes the three images of *The Long White Trail*, which he likes as it stands and which the record moved toward on 19 November.
+
+- **(a) Retire D7.** No new film. *The Long White Trail* stands as the film of Lúnasa and the ring. D7's entry is marked retired. Rough cut 3 and its Journal entry stay as the record of an experiment, with one sentence added pointing to the Trail, unless he would rather they came down. It costs nothing and risks nothing.
+- **(b) Rebrief it from inside.** One room on Lúnasa in 2826, the clock room as `src/lore/lunasa.md` now has it: the standard with its violet behind a sight port, the repeater of Threshold's time beside it, one officer seen from behind, and the Earth small in a port. The standard turns the hour, and forty seconds later by the film's own running time the repeater turns it. Three sentences of the page are heard once each. The digits are set in the cut by script, never generated, so the forty seconds are exact. It costs three stills, nine clips and a small extension of `scripts/set-readouts.py`. The brief is written in full.
+
+**Recommended: (b), behind one proof shot.** The basis: it takes nothing from the Trail, so the two no longer compete; the clock room entered the record the day this was written and no film shows it; and the forty seconds have no film set in the record's present. Its one real risk is the digits. So the wall shot with its digits is made first, alone. If the forty seconds cannot be put on screen exactly, the film stops at one clip and (a) stands.
+
+If he picks (b), two things close with it: the Journal entry's open question (the film's station is the record's Lúnasa, since it is made from that page alone), and whether a chained remake of D1 is wanted, which waits until this film has been seen, because the two share their central image.
+
+*Withdrawn 19 November 2026, his* "Remove both" *and* "Likewise for Nothing Taken unless the replacement is much better"*. The D7 rethink was cut and its narration dropped, and then neither it nor rough cut 3 was kept. The D2 rough cut is withdrawn too, with no replacement made. Both Journal entries are unlisted, and all three cuts are negative examples. A D2 replacement is filed only if it is much better. See D2 and D7 in `video-prompts.md`.*
+
+**2. *Nothing Taken*: does the film carry a voice?** Briefed as (a).
+
+The 29 October brief has no narration. In the filed cut the hinge is not legible: the door reads as an ordinary door, open.
+
+- **(a) The title exchange and two of her sentences,** each once: *Is anything missing.* / *No.* at the door; her form's line over the hinges, *One door. Opens outward; hung inward. No damage. Duration pending.*; and the chapter's last line over the empty doorway, *The instrument had a tolerance. The door did not.* Her lines are taken from one clip so that they are one voice.
+- **(b) Dialogue only,** as before. The hinge then has to be read from the picture alone.
+- **(c) Her two sentences only,** with no exchange at the door.
+
+**Recommended: (a).** The basis: the three films he likes each carry a plain voice, every word here is the chapter's, and one sentence said aloud is what makes a viewer look at the hinges.
+
+**3. *Nothing Taken*: the leaf standing out from the wall, or lying flat on it.** Briefed as (a).
+
+- **(a) Standing straight out into the yard,** at a right angle to the wall, touching nothing. It is the only position in which the hinges on the room side and the leaf outside can be in one frame, and it is nearer the chapter's *"holding there in the still air"*.
+- **(b) Flat against the outside wall,** as the 29 October brief has it. A still can hold it, as 15 November showed, but it cannot be seen from the room and reads from the yard as a door folded back.
+
+**Recommended: (a).** The chapter gives no angle, so this is staging and not canon. The fallback if a still cannot draw it is a block model of the doorway, named in the brief.
+
+Settled in the brief without a question, and named here so that he can overrule them: the house is the one in the chapter's filed picture (`chapters/s01e00c11.jpg`), and the pale block house of the 15 November stills is retired; the lane and the front step are not shown; his line at the gate is not heard; she carries no case.
+
+
+## The body of the Told — four options put to Dermot, 17 November 2026 — RULED: B on A's coat
+
+**Ruled the same day.** Dermot, verbatim: *"B on A's coat (Recommended)"*. The
+ground-listener's face on A's coarse coat and proportions is now the body of
+every Pandoid (`species-design.md`, *The body of the Told — ruled 17 November
+2026*). It replaces his flat face of 7 September 2026 and ends the second
+warm's difference of face. The four portraits and Season 11's six frames
+showing the Told were brought to it (`images.md`, 17 November 2026). The
+entry below is kept as the record of the choice.
+
+His *"As recommended"* of 17 November 2026, to running a body design pass
+like the Mnemari one: the Told read as plush bears, sloths or soft toys,
+nearer an animated film than a photograph, in all four filed portraits and in
+Season 11's frames. A people's designed body is his decision (CLAUDE.md,
+*Never without Dermot*), so nothing is changed. What is written about the
+body, the options, the fact each would change, the attractor each risks and
+what the studies showed are in `species-design.md`, *The Told — Body: options
+put to Dermot, 17 Nov 2026*; the sheet is `told-body-options-2026-11-17.jpg`
+in the working folder (not in this repository).
+
+- **A:** the same round, earless, flat-faced body with a real coat and real
+  proportions (small head, small eyes, coarse uneven hair, bare pads).
+  Changes no written fact. Lost the toy; read as a sloth and a yeti.
+- **B (recommended, on A's coat and proportions):** the ground-listener.
+  The whiskered face he agreed for a second warm on 19 October, very small
+  eyes, broad padded hands and feet. Changes no page; changes the filed face
+  and ends the difference between the two warms. Lost the toy and stayed
+  gentle; reads as a large marmot or mole.
+- **C:** the mantle. Thick hair on chest, shoulders and back, bare creased
+  skin elsewhere. Changes *thick fur*. Read as a troll or a cloaked man.
+- **D:** the standing boulder. No separate head, a coat hanging straight
+  down. Changes the outline. Read as a film creature.
+
+**Basis of the recommendation:** B on A's coat is the only combination whose
+second-round takes lost the toy without becoming a sloth, an ape or a human;
+its face comes from the dark and the senses the chapters give; he has agreed
+that face once. **No option passed the Earth-animal rung outright**, B fails
+it most mildly, and that is said in the design note. A alone is the least
+change if the flat face of 7 September matters more than the reading.
+
+## Does *a child is pictured grown* reach the young of the Told? — raised in `images.md` § 74, put to Dermot 17 November 2026 — RULED: (a), every people
+
+**Ruled the same day.** Dermot, verbatim: *"Every people (Recommended)"*. The
+rule reaches the young of every people. `teddy.jpg` and
+`keeps-a-hand-on-it.jpg` were re-made as grown adults, `image_alt` saying
+*grown*, and each page's text keeps what the record says. Recorded in
+`images.md` Conventions. CLAUDE.md's paragraph is his to change and was not
+edited; it now reads wider in practice than its human examples. The entry
+below is kept as the record of the choice.
+
+The rule (CLAUDE.md, 15 November 2026): *No generated or composited image on
+the site has a child as its subject*, from his *"All characters were children
+or young once so an adult portrait is fine even if the character appeared in
+a chapter as a child"*. The audit that made it remade four portraits of human
+children and did not name `teddy.jpg` (Individual Four, *the youngest* in
+Season 11) or `keeps-a-hand-on-it.jpg` (*the smallest of the Told*). Season
+11's frames were made so as not to depend on the answer. It is a choice about
+what the site depicts and never a content rating.
+
+- **(a) Recommended: it reaches every people.** Both portraits are re-made
+  grown, at the adult build, `image_alt` saying *grown*, or the page stands
+  without one; each page's text keeps what the record says. Basis: the rule's
+  words name no species and his sentence says *all characters*; Season 11's
+  frames already took this reading; the record has Carried-It-Sleeping no
+  longer among the small ones by S12E01C02, so a grown portrait of that one
+  is already true; and both portraits are due to be re-made under whichever
+  body he picks, so the answer costs no extra frame now.
+- **(b) It is a rule about human children.** A non-human people's young may
+  be pictured as the record has them; both portraits stay as subjects and are
+  re-made only for the body.
+- **(c) It reaches only a character the record states is a child.** The
+  survey's page says of Individual Four that *smaller is the fact* and *young
+  is a guess*, so `teddy.jpg` stands as a smaller person; Keeps-A-Hand-On-It,
+  whom the chapters call the smallest and born after the two stones, is
+  pictured grown or not at all.
+
+## A smaller companion life form on Ilenne with the Mnemari study's disc head — Dermot's idea, 17 November 2026 — OPEN, waits on a page or chapter that needs it
+
+Kind, size, body, name and what *companion* means are all undecided; built by the people-body-design loop when needed. `story-bible/intake-2026-11-17.md`, last section.
+
+## Whether boundary effects have really increased since the 21st century — raised and ruled by Dermot 17 November 2026 — the rate itself stays OPEN by design
+
+Ruled: detection and exposure explain the rise in reports; a flexure's address is fixed and its depth may vary slightly. Left open on purpose: whether the rate itself has changed (the Archive has no baseline). Never to be settled by a measurement in the record's present without him. `story-bible/intake-2026-11-17.md`.
+
+## The hand-kept ledger near the boundary, and the Sceir Light's clock in 2826 form — raised by Dermot 16 November 2026, read 17 November 2026 on Fable — point 1 RULED 18 November: (a) with (b) applied; point 2 PART-RULED: the timekeeper is the keeper, the movement mechanical and not electronic; its readout form RULED 19 November: (a), the character movement with a readout
+
+*Ruled 18 November 2026 (`story-bible/intake-2026-11-18.md`), his* "Pulled to agree" *and* "The keeper herself"*: a digital device near a boundary is pulled toward agreement and loses the difference; the keeper reads, sets and writes the time by hand from a mechanical movement; `src/glossary/instrument-drift.md` carries the clarification. Open: how the movement shows its time to the second.*
+
+*Ruled 19 November 2026, his* "As recommended"*: (a). The clock is the light's own timing movement, a plain closed housing in the lantern under the lamp, mechanical, with one small matte, unlit readout and no dial. It is proposed, not canon: it binds prompts and films only, until a chapter or a page needs the clock described.*
+
+Dermot, verbatim, on the register shown in the film *The Character of the Light* (`src/journal/the-character-of-the-light.md`): *"Strangely the hand written paper ledger in the video might actually be more robust to boundary effects than digital recording devices, although I am still not convinced about the need for analogue clocks or other old-fashioned time keeping devices."* The sentence holds two questions. Each is read against the record and put once, as options. Nothing below is canon, and no page in `src/` changes until he chooses.
+
+**1. Is a hand-kept ledger more robust near a boundary than a recording device?**
+
+*What the record says of instruments.* Nothing near a boundary is broken.
+
+- `src/glossary/instrument-drift.md`: *"This is not a malfunction. The instruments are each accurate for their specific positions."*
+- `src/lore/boundary-zones.md`: *"Local instruments measure correctly relative to their position."* Of Threshold: *"the drift is not an error in the instrument and there is nothing in the instrument to correct"*.
+- `src/lore/lunasa.md`: *"Neither clock is wrong: the gap is the reading."*
+
+No page has a boundary corrupting a store, stopping a recorder or altering a log. The station's incident reports, Rook-7's logs and the boundary post's minute log (S01E00C11: *"The column the post logged on the minute"*) are all trusted as written.
+
+*What the record says of its two hand-kept records.* Two hand-kept records carry what the station's own logs lost: the register shows a disagreement older than the station, and the watch log holds both readings on one line.
+
+- The Sceir Light's register (S01E01C03). Its columns: *"Date. Signal received. Clock reads. Correction applied, in seconds. Initials."* Rook-7 on why it is worth reading: *"Completeness is not a property the Board required, specified, or inspected for. It is a by-product of a maintenance obligation that happens to have been discharged in writing for two hundred and seventeen years by people who were not being asked anything."* And: *"the survey's search of the archive was a search of records created to answer questions. This record was not."*
+- Shepherd's watch log (S01E01C04, `canon_facts`): *"the series is the only continuous record of both instruments on the station before the 2826 boundary survey's own logging."* The station's own maintenance log, beside it, *"records the corrections and not the readings they corrected"*.
+- What routine did to the reading (`src/lore/threshold-station.md`): *"A recalibration re-derived the repeater's link corrections until it matched station time, which treated the gap as the repeater's fault; within two days it was back."*
+
+So the record already gives the hand-kept line an advantage, and gives the reason. The line holds two readings side by side, written down before either was corrected. It is initialled, and nothing re-synchronises it afterwards. One further point is reasoning and not the record: lines entered down a page keep their order without any clock. A device that keeps one time, or is set to a reference, records the corrected time and loses the difference. The advantage belongs to the practice. It says nothing against the instruments' accuracy.
+
+*What the record does not say.* It never makes the material the reason.
+
+- One of the two records is not paper. Shepherd's log is *"two thin rigid grey leaves lying open and flat, joined by a narrow hinge"*, written with *"a slim dark stylus"* (S01E01C04, `image_alt`). That is the display of `src/lore/what-the-record-refuses.md`: *"a thin rigid sheet or a bound set of them"*, and *"The object is not paper"*.
+- The Board's register is never called paper either. Its *"very poor pencil"*, *"ballpoint"* and *"printed slip pasted in"* make it so. It is old: 217 years in 2826, so opened in 2609 UCSD (2409 CE). It has been kept in one form since: *"a column that had asked the same five things for better than two centuries was not improved by a sixth"* (S01E00C10).
+- The form in S01E00C11 is filled in by hand because of whose it is: *"The form was the Union's, by the agreement, with the Corps' columns on the back."* The chapter does not say paper, and gives the boundary no part in the choice.
+
+**In one sentence:** the robustness of a hand-kept comparison is already implied by the record, twice, as a matter of practice; the robustness of paper as a material, against a boundary effect that harms digital devices, is not in the record and would be new canon.
+
+- **(a) It stands as a reading, and no page changes.** The advantage is the hand-kept line's: two readings set down side by side before correction, initialled, in order. The material follows the keeper. It is paper where the book is old and the Lights Board's, and leaves and a stylus where the record is the Corps'. A prompt or a film may show either near a boundary and needs no further reason. Recording devices near a boundary stay accurate and trusted.
+- **(b) As (a), and one clarification goes on a page.** `src/glossary/instrument-drift.md` gains three sentences after *What is observed, and what is not established*, for example: *"The two records that carry the discrepancy beyond the station's reports were both kept by hand: the Sceir Light's register, whose corrections run one way and grow, and a cadet's watch log, which holds both chronometer readings on one line. Neither was more accurate than the station's instruments. Each set two readings down side by side before either was corrected, and a written line is not recalibrated."* It is a clarification under the canon rule, since both chapters already show it. It does not relate the corrections to the offset, which stays not established (his pick of 10 November).
+- **(c) Paper itself resists the boundary, and digital stores do not.** This is a new boundary effect, on stored records. It contradicts the three sentences quoted above, so `instrument-drift.md`, `boundary-zones.md` and `lunasa.md` would change. It puts Rook-7's logs, the station's eleven years of incident reports and the post's minute log in doubt. It needs a mechanism for why ink survives what a memory does not, and the record supplies none. And it gives the Corps a protective measure that works every time, against *"nothing acquires a repeatable answer"* (`CLAUDE.md`). It is a canon change and his alone.
+
+**Recommended: (a).** The basis is the record. Two chapters already show the advantage and name its reason, the reason is not the material, and the station's own hand log is already in the century's form. (b) is a fair next step if he wants the Archive to say so; it passes the four tests for a derived extension. (c) is the only reading in which his sentence is about paper as a material. It costs three pages and opens a question the record keeps shut: what a boundary does, beyond what the instruments read.
+
+**2. What is the Sceir Light's clock, in 2826 form?**
+
+*His doubt has a precedent.* On Dock Seven's chronometers, 6 November 2026 (`story-bible/video-prompts.md`, *Incident Report 001*): *"Why would the even be using analogue clocks?"*, then *"Yes"* to atom columns with one set of digits. They are now sealed housings with a sight port and a matte, unlit readout (`story-bible/images.md`, `hero/season-01.jpg`). `src/lore/what-the-record-refuses.md` names *"a wall of dials"* as a period object. The film's brief (D5) still drew the light's clock as *"a plain old mechanical wall clock with a dial and hands"*, and the reading of 16 November kept it as *"the record's own old object"*. He had it taken out of the stills. The Journal entry says: *"What that clock looks like in 2826 is still an open question."*
+
+*What the two chapters say of it* (S01E00C10 and S01E01C03).
+
+- It is *"a clock that timed the character"*, and it is the Lights Board's.
+- It has a movement, replaced four times in the register's 217 years. The last was fitted *"in the cold with the lamp out for a day and the glass stopped down"*. So the movement is part of the lamp's works, up in the lantern, and not a clock on the wall of the room below.
+- The lamp turns: *"the lamp went round over all of it regardless, two and dark, two and dark"*.
+- It is read and set: the column *"Clock reads"*; *"she had set the clock that morning"*; *"a clock that was keeping the Board's time to the second"*.
+- It is mechanical: *"exactly what a mechanical clock in a damp stone tower on a coast does"*.
+- Its early corrections are *"two and three seconds a year"*.
+
+*What they do not say.* Neither chapter, nor Nuala Beirne's page, gives it a dial, hands, a face, numerals, a pendulum, weights, winding or a tick. The dial was the brief's.
+
+*The arithmetic.* A year is 365.25 × 86,400 = 31,557,600 seconds, and three seconds in a year is about one part in ten million. A wheel-and-pendulum clock in a damp tower gains or loses seconds in a week. So the chapters' own figure already describes a far better movement than the dial clock the brief drew.
+
+- **(a) The character movement, with a readout.** The clock is the light's own timing movement: a plain closed housing in the lantern, under the lamp. It turns the lamp through its character and keeps the Board's time as it does. That it does both is read from the lines above, and is not stated. It is mechanical, as the chapter says: moving parts that wear and are replaced. Its time shows on one small matte, unlit readout to the second, as on Dock Seven's chronometers, and the attendant sets it by hand. It has no dial, hands or pendulum, and nothing on it glows. It is not an atom column, for two reasons in the record. The Board never needed one: the light is *"accurate to the standard it was inspected against"*. And the corrections went unread for two centuries because a small drift is what such a clock is expected to have; an atomic standard needing seconds would have been an alarm. The reason for a movement of its own, where a signal could drive the lamp, is a reading too: the Board's register records the light's fixes *"as a formality against instrument failure"*, and a light that held its character only while a signal reached it would be what Beirne calls *"a favour"*. No page changes. D5's brief and the 16 November reading take a dated note, and the room stills stay as he has them, with no clock.
+- **(b) The dial stays, as the Board's kept old object.** This is the 16 November reading: one plain dial clock, kept and going, with strokes for numerals. It is the form he took out of the stills and still doubts, and the arithmetic is against it.
+- **(c) It stays a word.** No form is recorded, and every film and picture keeps the clock out of frame, as rough cut 1 does. The cost: a made object that a prompt leaves unnamed arrives in its stock form, which is the dial, and the man in the film goes on asking about a clock no shot can show.
+
+**Recommended: (a).** The basis is the two chapters, which give a movement, a lamp that turns and a reading to the second, and no dial; his ruling of 6 November for readouts over dials; and the arithmetic. It is proposed, not canon. It binds prompts and films only, until a chapter or a page needs the clock described.
+
+Notes with no decision in them, for a later read.
+
+- The inspector times the character against *"a watch set at the Board that morning"* (S01E00C10). The watch has no stated form either, and it is left.
+- S01E01C03, seen in passing. Rook-7 *"counted four hundred and six groups"* at *"Fifteen seconds, group to group"*: 406 × 15 = 6,090 seconds, which is 1 hour 41.5 minutes. The chapter gives the party about an hour at the light, from *"an hour and fifty of the falling"* at the door to *"another fifty minutes"* at the end, and an hour holds 240 groups. If it is a slip, it is one of arithmetic, which the canon rule lets be fixed. ~~It is left for a later read and for him.~~ **Closed: the whole-story read of 20 November 2026 found it (row 4) and #2026 fixed it at his *"Yes, apply them"*. The chapter now has *"one hundred and six groups"*, which is 26.5 minutes, inside the hour.**
+- Which way the corrections run stays unnamed (Nuala Beirne's page, *What the Record Does Not Hold*). Nothing in this entry relates the corrections to the forty seconds.
+
+## How peoples observe, understand and keep track of time — raised by Dermot 18 November 2026 — a NOTE, nothing decided, used when a chapter or Codex entry needs it
+
+Dermot, verbatim, after the Sceir Light ruling: *"which other peoples are the best natural timekeepers? Humans tend to invent technology to work around their own natural limitations"*, then, reframing it: *"in what way to other people observe, understand and keep track of time?"* No ranking: the record ranks no people as better at anything. What the published pages already hold, quoted; lines in brackets are readings, not the record.
+
+**What each watches.**
+- Serephine Dunekin (`src/lore/serephine-dunekin.md`): exposure windows; *"They experience it as what time is."*
+- Verdani (`src/lore/verdani.md`): light is their budget, so *"haste costs them metabolically"*.
+- Convened (`src/lore/the-convened.md`): Aphel's long dark and short bright season; *"the close of the season comes back to the day"*; a person exists only in a working the bright season holds. (Time is when a person is.)
+- Ollune (`src/lore/ollune.md`): shoals in adjacent bands pass *"on a fixed cycle, briefly, predictably, and years apart"*.
+- Prismeri (`src/lore/prismeri.md`): the facet band *"reads the sky overhead"*; Full Wings sense fold-corridor geometry directly. (Nearest to the Survey Corps' pulsar ephemeris, `src/lore/timekeeping-and-the-common-record.md`.)
+- Pelagene (`src/lore/pelagene-littoral.md`): ashore, slowly drying; *"a clock nobody else on a station is running"*.
+
+**Pace.**
+- Veyr (`src/lore/veyr-basaltborn.md`): *"entirely willing to wait for a reading to settle"*.
+- Ilveth (`src/lore/ilveth.md`): a slow, cold, dark world; the first survey party was watched *"from horizon distance for three days"*.
+- Krenyi (`src/lore/krenyi.md`): centuries-long lives; their age registers *"within a year"*.
+- Mnemari (`src/lore/mnemari.md`): no natural upper bound on lifespan, and episodic memory not lost to time.
+
+**Record and memory.**
+- Ollune: chemical markers *"persistent enough to be examined days later by someone who was not present"*. (The only other people with a written record that holds still, as the Sceir register does.)
+- Mnemari: memory that does not fade. (A living ledger.)
+- Ovruhn (`src/lore/ovruhn.md`): each knows roughly how every other within reach is, and *"a fact dies with its last keeper"*. (An oral record whose risk is loss, not correction.)
+- The Told (`src/glossary/the-told.md`): their intervals are converted into UCSD and not described.
+- Humans (`src/lore/humans.md`): every date is converted into the human count, *"so old a courtesy"*. (Fits his point: humans build the instrument for the sense they lack.)
+
+**Not in the record.** Any people's own calendar beyond the rule that a reckoning is converted, not replaced; how the Told, Chthonari, Cerebraun or Meridian Sapients experience time; whether any people would read Dock Seven's forty seconds differently from a human. Each is new canon, raised when a chapter needs it. Any of the above that reaches a page goes through the usual checks; none changes the 18 November ruling, since a body's sense of time reads its own position like any instrument (`story-bible/intake-2026-11-18.md`).
+
+## The day she assumes the post, *On Assumption* (S03E03C02) — the weekly Fable pass of 16 November 2026, stage 3 — DRAFTED same day on Fable, choices named in the PR, his to overrule; both options CLOSED 18 November 2026 (the word kept, #1966; the portrait filed, #1965)
+
+The next chapter of Tissadelle's middle under the 18 October ruling (option A), and the second chapter of Episode 3. Late autumn 2829: the post's Chief Ranger, Emeka Lindahl (new), has held it thirty-three days; Shepherd reads the log standing, assumes the post in one line, does not sign *received as stated* under his initial on the state sheet, and takes the Starwarden's middle watch, which he had been standing with his own. Readings settled at Fable and recorded in `intake-2026-11-16.md`: the beat; a Shepherd viewpoint that says nothing of where she came from, so *Received*'s canon fact stands; the slot; the new Chief and his name; the watch's word *the dead Starwarden*. Nothing in it met the bar for him. **Two things left as options, neither blocking:**
+
+1. **The watch's word, *the dead Starwarden*.** *Not Asked* (S05E00C01) has Wender sit *"in a dead Starwarden's chair"*, while *Spent*'s canon fact says the post's Starwarden had *gone up*. The new chapter answers it in the story: the post's watch calls any Starwarden who has gone up *dead*, since she does not write back and is not to be asked. (a) **Recommended: keep it**; it makes the two chapters agree and costs one paragraph. (b) Cut the paragraph and change *dead* to *departed* in *Not Asked*, a clarification of published prose and so his. (c) Cut the paragraph and leave *dead* as a figure of speech. **Closed: (a) stands.** The critic read of #1890 to #1905 put the word to him, and at his *"As recommended"* of 18 November 2026 it was italicised where the chapter introduces it (#1966), so the paragraph is kept as published.
+2. **A portrait for Emeka Lindahl.** His page has none and no body is stated. (a) **Recommended: leave it** until a second chapter uses him. (b) State a body and write a portrait prompt now. **Dermot, 18 November 2026: *Run, no heritage*.** The readings in `images.md` § 87 are approved with no ancestry named; two takes and one edit were run and ~~a pick waits on his eye, nothing filed~~. **Closed: filed at his pick the same day (#1965; `images.md` § 87), and his page no longer borrows a picture.**
+
+## The Chthonari body — four options put to Dermot, 17 November 2026 — RULED the same day: A
+
+**Ruled 17 November 2026.** Dermot, verbatim: *"A: the sole (Recommended)"*,
+and on the summary word, *"Outsider's loose term"*. The body is written in
+`species-design.md`, *Vessik and the Chthonari — Body: the sole (ruled 17 Nov
+2026)*; `chthonari.md` keeps *insectoid* and *insect-like* only as what
+off-worlders first called them, with the record's outline beside them. The
+owed second study round was run the same evening with blunt tips and no rim
+seam, and the four crew portraits and the two Season 10 frames were re-made
+on the A body; **none was filed**, because every take read as a toy, leather
+or cast metal (rung 3), and some limbs as fingers (rung 2), so the filed
+frames stay until a route to a living finish is found (`images.md`,
+*Chthonari body A, applied*). The entry below is kept as the record.
+
+
+His *"As recommended"* of 17 November 2026, to a body design pass: every
+filed Chthonari frame reads as an Earth beetle at a thumbnail, and the Season
+10 fix pass found no framing that avoids it (`images.md` § 72). A body is his
+decision (CLAUDE.md, *Never without Dermot*), so nothing is changed and
+nothing is filed. What the page says of the body, what is only the
+generator's, the options, the fact each would change, the attractor each
+risks and what the studies showed are in `species-design.md`, *Vessik and the
+Chthonari — Body: options put to Dermot, 17 Nov 2026*; the sheet is
+`chthonari-body-options-2026-11-17.jpg` in the working folder (not in this
+repository); the prompts are in `image-prompts.md` under the same date.
+
+- **A (recommended): the sole.** One flat disc with no head or sections,
+  lying on its lower carapace, which is how it hears; six limbs from the rim
+  like spokes, the pair nearest the work lifting to strike or write. Changes
+  no written fact of the body. Lost the beetle in the blockout studies; a
+  crab or a turtle's shell is still too near, and a second round is owed.
+- **B: two whorls.** A spindle with no top or underside, three limbs round
+  each end; four stand and two rise to work. Strains *built low*. The least
+  like any Earth plan and the hardest to draw: three of six takes miscounted
+  the limbs.
+- **C: the striker.** One wedge, four short gripping limbs, two long arms
+  ending in blunt strikers. Read as a made tool in both takes.
+- **D: paved hide.** The present plan with plates set in hide. Still a
+  beetle; not offered.
+
+**A second question rides on any of A, B or C:** whether *insectoid*
+(`chthonari.md`, description and opening) and *insect-like* (its `plain:`
+line) stay as an outsider's loose word or go. Published prose, his.
+
+**A pick starts** a Chthonari body section, a second study round on the
+pick, and then the six filed frames and the S10E01C05 frame brought to it.
+
+## The Mnemari head and neck — four options put to Dermot, 17 November 2026 — RULED the same day: A
+
+**Ruled 17 November 2026.** Dermot, verbatim: *"Head pick A"*. The jointed neck
+carried folded, the head as written. `species-design.md` point 3 now reads
+*long, jointed neck, carried folded* in place of *long, curving*; the risks A
+named (a lamp arm, an elbow, a fourth leg) are under *Traps closed*; `ulessa.jpg`,
+`osune.jpg` and `s01e00c08.jpg` were brought to it the same day (`images.md`).
+Nothing below is open.
+
+His *"Design pass (C)"* of 17 November 2026: the re-filed head has the written
+details, and the outline of a long smooth neck with a blunt wedge head still
+reads as a sauropod or a llama. A body is his decision (CLAUDE.md, *Never
+without Dermot*), so nothing is changed. The options, the facts each would
+change, the attractor each risks and what the studies showed are in
+`species-design.md`, *Mnemari — Head and neck: options put to Dermot, 17 Nov
+2026*; the sheet is `mnemari-head-options-2026-11-17.jpg` in the working folder (not in this repository).
+
+- **A (recommended):** a jointed neck carried folded, built like the legs;
+  head as written. Changes one word, *curving*.
+- **B:** a short neck and a deep head under the arch; she lowers herself by
+  letting her feet out. Nearest the hippo trap.
+- **C:** the written neck with a broad flat disc of a head, an eye at each
+  edge. Most distinctive; reads as a ray.
+- **D:** no separate head, the neck ending blunt. The generator would not
+  hold it.
+- **Or:** keep the filed head, or ask for a merge (C's head on A's neck is
+  undrawn).
+
+A pick re-makes point 3 of the body and brings `ulessa.jpg`, `osune.jpg` and
+the S01E00C08 terrace frame to it. No image was filed in this pass.
+
+
+## Left by the critic read of #1857 to #1873 — recorded 15 November 2026 on Fable — all three RULED the same evening, each as recommended
+
+The read of the afternoon's pull requests changed six phrases on four pages, each a correction (`CHANGELOG.md`). Three things it found need his word, so each is put once, as options. Nothing below is canon.
+
+**1. The cyborg sentence on *Made Minds*, beside the ban on a carried subsystem.** *Ruled 15 November 2026, his "As recommended": (b), applied on the page.* `src/lore/made-minds-and-the-ai-safety-archetype.md`, *Where Each Attaches* (#1859, from his sentence of 15 November): *"An enhanced animal or a cyborg is an evolved mind supported by a made mind."* Two older pages do not allow that of a human cyborg. `src/glossary/cyborg.md`: a cyborg is *"a living being, human or animal, carrying physical cybernetic modification to the body itself"*, *"a distinct category"* from Smart Pet, the category that covers an AI cognitive subsystem. `src/glossary/smart-pet.md`, *Why an Animal, and Not a Person*: *"No human in the Concord carries an AI cognitive subsystem on or in the body"*, and the gate *"has never passed one"* (`src/lore/what-the-record-refuses.md`, *The AI in the glasses*, says the same). So a person with a made arm has no made mind supporting them, and the sentence gives them one. For an animal it holds of a Smart Pet. The page's *enhanced animal* is defined nowhere: the glossary's two terms are *Smart Pet* and *cyber-enhanced*.
+
+- **(a) Leave it.** *Made mind* is read loosely in that one sentence, as the made part.
+- **(b) Narrow the sentence to what the gate allows.** *"A Smart Pet is an evolved mind supported by a made mind. A cyborg is an evolved mind in a body with made parts, and the parts are no mind."* His sentence stays verbatim in `CLAUDE.md` and the intake.
+- **(c) He means it as written:** a cyborg does carry a made mind. That lifts the ban for a human cyborg. It is a canon change on three pages, and his alone.
+
+**Recommended: (b).** The basis is the record: the ban is stated flatly on two pages and the cyborg entry agrees with them, and (b) moves none of the three. The intake's open point, whether the supporting mind is a commissioned person, then concerns the collar subsystem only.
+
+**2. Aldera's collar has no disc.** *Ruled 15 November 2026, his "As recommended": (b), the disc is added at the next image round and not before.* `src/glossary/smart-pet.md`, *Where the Subsystem Lives*: *"The one external mark is the plain disc that hangs from the collar, which is the certification mark and, for an agency animal, the badge as well"*. Barsik's portrait shows it (*"a plain round tag on his collar"*), and Bubochka's page has *"the badge under her collar"*. The portrait edit of #1870 asked for the opposite (`image-prompts.md`: *"replace the dangling metal ring and tag with nothing"*, *"no buckle, no tag, no ring"*). The filed frame shows a bare grey band from the front, where a hanging disc would be seen. The frame before the edit had a ring and tag, and they went with the implant.
+
+- **(a) Leave it.** The frame is his pick of the same day, and a disc can lie in the fur under her chin.
+- **(b) One more edit of the filed frame** adds a small plain matte disc hanging from the band, as on Barsik's, and the alt text names it. It is a desktop step.
+- **(c) The glossary sentence is loosened** so that the mark may sit inside the band.
+
+**Recommended: (b), at the next image round and not before.** The basis is the record: the glossary sentence is the older one, it allows no exception, and the disc is her badge. (c) would change a page to fit a picture.
+
+**3. The Journal's *eight centuries*.** *Ruled 15 November 2026, his "As recommended": (a), applied on the entry.* `src/journal/science-with-more-than-one-example.md` (24 October) is built on the figure: *"what does a civilisation eight centuries from now know that we do not?"*, *"eight centuries of science"*, *"Nobody in 1226 could have predicted the calculus"*, *"Eight centuries is the distance from the first universities to quantum mechanics"*, *"would have had eight centuries to accumulate"* and *"A setting eight centuries ahead"*. By the dates rule the present is 2626 CE, six centuries from the day the entry was written. The read corrected the same slip on two lore pages and left this entry alone. One of its sentences is a comparison that six centuries does not fit: six centuries before quantum mechanics is 1325, long after the first universities. So the repair needs a new sentence, and the Journal is his voice.
+
+- **(a) Six throughout.** *Six centuries* in the four plain places, *1426* for *1226*, and the comparison rewritten: *"Six centuries is the distance from the first printing presses to the present day."*
+- **(b) As (a), with a comparison of his own** in place of that sentence.
+- **(c) The entry stands as dated, with one closing line:** *"A note on the count: the record's present, 2826 UCSD, is 2626 CE, which is six centuries from this entry and not eight. The argument does not depend on the figure."*
+
+**Recommended: (a).** The basis is the dates rule (*"say six centuries"*) and arithmetic: printing from movable type in Europe dates from about 1450 CE, 576 years before 2026. Nothing else in the essay leans on the number.
+
+Notes with no decision in them, for a later read.
+
+- `src/lore/commissioned-standing.md` keeps *"supervision of adult humans"* and *"no adult human reports to it directly"*. That is his wording of 2 November (`intake-2026-11-02.md`, section 7), and it is read as literal humans, as Xenon's *human specialists* is in point 5 of the entry on the intake's open points, below. No page says whether a made mind may manage an adult of another people.
+- Five lore pages write *twenty-first century* with no *CE*: `crisis-centuries-terran-wildlife.md`, `star-rangers-safety-corps.md`, `subsea-cable-drones.md`, `civilisation-comparison.md` and one row of `what-the-record-refuses.md`. The dates rule asks for the label where a sentence sets that century beside the record's present, as the first of these does (*"by 2826 UCSD … a twenty-first-century photograph"*). None misleads alone, and a sweep is a job of its own.
+- `src/lore/cosmic-cascade.md` has a Fellowship chapter that *"has said Overfold for eight centuries"*. That is a span inside the record, and it stands.
+- The prompts in `images.md` and `image-prompts.md` that say *eight centuries from now* are the record of what ran, and are left.
+- The last section of `intake-2026-11-15.md` (#1875, merged while this read was landing) lists *Embodied Cognition* as holding *cyber-enhanced animals* among the lawful embodied minds. That phrase linked to the Smart Pet entry and is now *Smart Pets*, as the rest of the page has said since #1870. The intake is not edited, and its finding stands: nothing on that page conflicts with cyborgs being rare and certified.
+- `test/index-grouping.test.js`, `lib/index-grouping.js` and `scripts/extract-peoples.js` still accept the species string *Cyber-Enhanced Cat*, which no page has held since #1870. It does no harm.
+- `video-prompts.md`: the re-staged *Four Seconds* prompt was read in full against *A child is pictured grown* and holds. The D2 and D7 chains were checked for a child in any frame (none), for the year, and for their own counts (nine segments and ten takes; seven stills and fifteen segments). Their prompts were not read shot by shot. #1873 read D7 against the record the same day.
+
+
+## One Lúnasa or two, the neat ring, and the coastlines from orbit — raised by Dermot 15 November 2026, read the same day on Fable — all three RULED the same evening, each as recommended; applied in `video-prompts.md`
+
+Dermot, verbatim: *"it was originally meant to be the same Lúnasa station but if they have diverged too much then one or both could be renamed"*; then *"Would all Earth satellites and stations fall neatly into one ring in the 29th century?"* and *"Would the earth's coastlines have changed as seen from orbit?"* Each is answered from the record and from plain physics, and put once, as options. Nothing below is canon, and no name is coined.
+
+**1. One Lúnasa or two.**
+
+*Ruled 15 November 2026, his "As recommended": (a), one station; the two dated notes are in `video-prompts.md`, and points 1 and 2 under D7 close.* *The record's* (`src/lore/lunasa.md`, in canon since 13 November at his pick): a Survey Corps station in Earth orbit that keeps the reference time Threshold is checked against. Its time comes down to the shore by link. *"The forty seconds belong to the shore, not to the station in orbit."* Its shape, size, orbit and crew are *"not on file"*.
+
+*The film's* (`video-prompts.md`, *The ring, if a film shows it* and brief D7; `intake-2026-10-30.md`): *"one bead of the ring"*, *"one of the majors"* (a spinning habitat 1.5 to 2 km across), *"a habitat station of the ring and not a stand-alone station"*, at geostationary height, reached by a javelin from a coastal rail and then a second craft. It *"never has the forty seconds"*.
+
+*Where they agree,* which is further than the note under D7 allowed:
+
+- Neither has forty seconds of its own.
+- D7 shows the station as *"a plain silhouette with a soft edge"*, its form never resolved, which is what *not on file* asks for.
+- Geostationary height fits both figures on the lore page. A clock there runs about 47 microseconds a day fast against one on the ground (*"microseconds a day"*). The link's light-time is 0.12 to 0.14 second to any shore that can see it (*"a fraction of a second"*). At the Moon's distance it would be 1.3 seconds, which is not a fraction.
+- A geostationary station hangs over one shore, which a standing time link wants. A low station would be in view for a few minutes in each pass.
+
+The page does not state the orbit, and this entry does not either.
+
+*Where they differ* is the station's kind, and nothing else. The film papers make Lúnasa a civil habitat, one of 360. The record makes it a Corps station. The ring itself cannot be the record's as laid out: near-Earth space on the page holds the Compact's five habitats and New London (`src/lore/habitat-threshold.md`), not 360 large ones.
+
+- **(a) One station.** The film's Lúnasa is the record's, drawn inside a ring that stays the film's own. Two lines of `video-prompts.md` take a dated note (the preamble's *one bead of the ring*, and D7's *the ring with Lúnasa as one bead of it*): on screen Lúnasa is a Survey Corps station keeping its place in the ring's line, not one of the ring's habitats. The 30 October intake's *one of the majors* is answered by the record of his choice, since an intake is not edited. No still and no segment changes, because none names the station or resolves it. `lunasa.md` changes nothing: *"The film's other particulars did not come with it"* stays true of the ring. Points 1 and 2 under D7 close.
+- **(b) Two stations, and the record's keeps the name.** The name stands on nine published pages. The film's station is named nowhere on screen, so it needs no new name, and the brief can call it *the station ahead*. Only the film's title and the same two lines change. The title is his. One is proposed under the `language-design` skill's rule that a name means what it says: *Going Up*, the record's own words for the direction (`CLAUDE.md`: *"Going up is by ascent javelin"*). No station name and no Irish form is coined.
+- **(c) Two stations, and the film keeps the name.** The record's station is renamed: nine pages, a migration-map row, a sweep, his own Journal addendum of 13 November, and a new name that only he can give. No page is locked, so it can be done.
+
+**Recommended: (a).** The basis is his own sentence (*"originally meant to be the same"*) and the reading above: the ring diverged from the record, and the station did not. If he would rather the film made no claim on the record's station, then (b). (c) undoes his pick of 13 November for the sake of a film that has not been made.
+
+Not put as an option: whether `lunasa.md` should ever state the orbit. The figures allow geostationary height and do not require it. The page keeps the orbit off file, and it stays there until he says.
+
+**2. Would everything fall neatly into one ring?**
+
+*Ruled 15 November 2026, his "As recommended": (b), one slow point, tried only after the arc has held, recorded under D7.* No. A ring is one orbit: one height, in the plane of the equator. The job picks the orbit.
+
+- A close view, a short signal delay and an arriving javelin all want low orbit, a few hundred kilometres up.
+- Nothing above 81° of latitude can be seen from geostationary height, so watching the poles takes an orbit that passes over them.
+- Flat gravity is found at the Lagrange points, and at two of them a station keeps its place without fuel.
+
+Today most working satellites are in low orbit, and only some hundreds sit at geostationary height.
+
+The record agrees, and its own traffic is not in a ring:
+
+- the Compact's five habitats, *"from high Earth orbit out to Eden at the Earth–Sun L2 point"* (`src/lore/orbital-habitats-compact.md`);
+- New London and the Umbral Moon at Earth–Moon L5;
+- the Survey Corps' watch at Earth–Moon L4 (Edvin Thorsby's page) and the fold-staging zone at Earth–Sun L5;
+- low orbit, since *"A javelin's job ends at a stable parking orbit"*.
+
+The record has no ring at all. Its look was fixed on 30 October for films only.
+
+A true dawn sky would hold a little more than D7 shows. A craft in low orbit is in sunlight before the ground is, as the ring is, so twilight is when it shows. At 400 to 1,000 km up it crosses 3 to 8 degrees of sky in ten seconds, six to sixteen moon-widths: slow, and plainly moving. Traffic at middle heights and at the Lagrange points does not visibly move in ten seconds.
+
+- **(a) The sky stays as written,** the arc alone. D7's physics notes gain two sentences saying what else a true sky holds.
+- **(b) One slow point.** In the first terrace take, one small steady point of light crosses a few degrees of sky, clear of the arc. It also shows that the arc is still, which a take with nothing moving in it cannot show. The cost: still 1's *"no satellite streak"* and segment 1's one motion are rewritten, and the point may come back as a streak or drag the arc with it (D7 fails a ring that *"moves across the sky"*). It is tried only after the arc has held in a take, and dropped after two failed takes.
+- **(c) A few points,** in more than one take.
+
+**Recommended: (b).** The basis is the physics and the record's own parking orbits. It is one point and not a few, because the chain gives each take one motion.
+
+**3. Would the coastlines have changed, seen from orbit?**
+
+*Ruled 15 November 2026, his "As recommended": (a), and the white-cap judging line is added under D7.* Some have changed. The record holds a climate history, unpublished: `story-bible/earth-2826.md` (20 October; his *"A"* for the note, and *"Yes, agreed"* on its two open items). Its figures are proposed, not canon. The present is 2626 CE, six centuries on, not eight. The sea stands about 3 m higher, in a band of 1.5 to 4.5 m, and is still rising slowly. Arctic sea ice is gone in late summer. Greenland's edge has drawn back tens of kilometres. The coasts were *"rebuilt to ride water rather than resist it"* (`src/lore/climate-repair-and-terraforming.md`) and never restored. So deltas and low coasts have moved by kilometres, and rocky coasts by very little.
+
+From the ring almost none of it shows. In still 6 the earth is about 200 pixels across at 720p, a third of a pane that fills most of the frame's height, so one pixel is about 60 km. A coast that moved a few kilometres is under a pixel. The largest drowned delta land is a few pixels, often under cloud. The Arctic lies on the globe's edge, squeezed to a sliver. The orbit prompts name no coast and no ice (*"blue ocean and white cloud"*), so they already agree with the note.
+
+- **(a) The orbit shots follow `earth-2826.md`, and stand as written.** One line is added to their judging: a take fails if it draws a broad white cap across the top of the globe, since the film is set in late summer.
+- **(b) As (a), and the ground shots carry the higher sea,** where it can show: older stonework drowned at the foot of the causeway, from the note's own picture vocabulary.
+- **(c) Earth's sea level and ice go on a page now:** one paragraph on `climate-repair-and-terraforming.md`, the note's own smallest step.
+
+**Recommended: (a).** The basis is the arithmetic, and the note's rule that nothing is published from it until a chapter set on Earth needs a figure. (b) is a fair second round. (c) waits for that chapter.
+
+Note with no decision in it, for a later read. `src/lore/ascent-javelins.md` says *"after eight centuries"*, and the Journal's *Science With More Than One Example* speaks of *"eight centuries from now"*. By the dates rule the present is six centuries from our own time. Both were seen in passing and are left as they are. **Closed 16 November 2026 (stale):** both now say six. `ascent-javelins.md` was corrected by the critic read of #1857 to #1873 (#1877), and the Journal entry at his ruling (a) of 15 November (#1882).
+
+## The Fable read of the eight early Season 1 chapters (#1747) — 15 November 2026 — the dilemma RULED the same day: A (Dermot's *"A: short attachment"*); the four optional lines SETTLED BY FABLE 2026-11-16, each *leave it* (his to overrule); nothing open
+
+Six of the eight stand. S01E02C05 has a proposed clarification and a one-sentence cut (#1872). Full read: the Fable report of 15 November, summarised here.
+
+- **Galahad's earlier visit to the grove (S01E02C02), a dilemma — RULED 15 November 2026: A** (Dermot's *"A: short attachment"*). The line now reads *"seven years ago, on a short attachment to this shore between stations"* (#1872); nothing else in the chapter moves. *"He had been to the grove once before, seven years ago, on his first posting to a boundary-proximate station."* The grove is 1.3 km from Threshold, so this puts his first boundary posting on this shore in 2819, against S01E01C03's *"Twelve years of boundary postings"* and his page (joined 2814, six stations *"a very long way out"*, transferred to Threshold in 2826). Choices: **A** keep the visit and the seven years and change only the occasion, e.g. *"on a short attachment to this shore between stations"* (recommended: it moves the fewest recorded facts); **B** his first boundary posting was here, and his page and S01E01C03 change; **C** the warning reached him second-hand and he was never at the grove; **D** leave it.
+- **S01E02C02's closing paragraph**, *"Whatever had used those three centuries to get comfortable was still here. The question was what they were going to do about it."* Fable proposed ending the block on *"Someone had known."*; the counter-critic withheld it as a change, since `canon_facts` carries the three centuries. Options: cut it, or leave it (recommended).
+- **S01E01C01:** one clause naming the hatch clock as the repeater of Lúnasa's standard. Options: add it, or leave it (recommended; the 13 November audit left chapter prose as written).
+- **S01E02C03:** cut Rook's *"explanation is responsibility"* note, which restates Syra's block. Options: cut, or leave it (recommended).
+- **S01E03C01:** four words noting Elvira heard the model that morning. Options: add, or leave it (recommended).
+- **The four optional lines above (S01E02C02's closing paragraph, S01E01C01, S01E02C03, S01E03C01): settled by Fable 2026-11-16, his to overrule: leave each as written.** None is a dilemma: no two commitments clash, and each is a taste call on published canon that stands. The basis is the record. His rule of 13 October 2026 is that he approves only what resolves a genuine dilemma and otherwise accepts the recommendation, and each recommendation here was *leave it*. The canon rule allows an edit to a published chapter only as an extension, a clarification or a dilemma, and a cut for economy is none of the three. The counter-critic had already withheld the first as a mere change, and the 13 November audit left chapter prose as written. The eight chapters' rows in `early-drafts-review.md` need nothing further from this read.
+- **S01E02C05's "three nights ago"** may read as *last night* if the episode is one day. Left; either reading stands.
+- **ANSWERED 15 November 2026 by Dermot**, verbatim: *"Aldera's AI collar subsystem and harness would have sensors and I am not sure why I would have implied otherwise"*. Her page now says the subsystem and its harness carry sensors, which is where her figures come from, and that her noticing stays her own. Raised as: **For the Opus lane:** Aldera's page says the collar is *"Not for sensing"*, yet her logs file a 3:7 ratio (bound in S01E02C03's `canon_facts`) and a four-percent pressure figure. No implant is implied; one sentence on her page (she registers, the subsystem writes the figure) would close it.
+
+## The *Four Seconds* clip, re-staged — written 15 November 2026 on Fable — both points RULED the same evening, each as recommended
+
+The prompt owed by point 8 of *The open points of `intake-2026-11-15.md`* (below) is written: `story-bible/video-prompts.md`, *A clip for* Four Seconds, *Re-staged 15 November 2026: the walkway is the subject*. Two parts of 10 seconds. The stopped crowd is the subject, seen from Barsik's bin at knee height; Lev is a small soft figure at the far end, seen only from behind, who never turns. The 3 November prompt is kept under it, marked superseded. Nothing is generated. Two things the ruling and the chapter do not settle:
+
+1. **Whether the one spoken word survives.** *Ruled 15 November 2026, his "As recommended": (a), the word stays.* The chapter: *"No," Lev said. Out loud. In front of everybody.* The ruling fixes the picture and says nothing of the sound. **(a)** The word stays, heard small and clear from the far end, uncaptioned; the silent wording is the fallback if a take letters it, adds speech or gives it to an adult. **(b)** Nobody speaks, and the stillness, the cook's one laugh and the walking carry it. **Recommended: (a).** The basis is the record: the rule is about what is pictured (*"No generated or composited image on the site has a child as its subject"*); the same day's read left *Before the Close* as written with a child's voice from off frame, and his "As recommended" accepted that; and with the walkway as subject the word is what the crowd heard, without which the frame shows a crowd stopping and starting for no reason a viewer is given. For (b): the voice is the one thing in the clip that is the child's alone. Both wordings are in the section.
+2. **Where a kept take is filed.** *Ruled 15 November 2026, his "As recommended": (a), Lev's page.* The 3 November notes name no page, and nothing needs deciding until a take is kept. **(a)** Lev's page, in its *Four Seconds* section. **(b)** Muffin's page, since the stopped walkway is what the specimen does. **(c)** The chapter's own page, which no clip has used. **Recommended: (a)**, since his request was *"The scene where Lev catches Muffin"* and every filed clip sits on the page of the thing it shows (`lib/videos.js`).
+
+Settled from the record in the section, with no decision in them: the carrier is now the low seamless case of his 12 November sentence (*"a hyper-sealed electrostatic holding capsule not an ordinary catbox"*), not the 3 November capsule with a lattice end; and the galley door is out of frame, since Knopka's block has the warm coming out at the bottom of a door, which is air and not light.
+
+
+## Muffin's energy, and a home for the ring planet — the Fable read of 15 November 2026 — Muffin SETTLED BY FABLE 15 Nov 2026 from the record (his to overrule), nothing put to him; the ring planet's home RULED the same evening: (d), the Carillon, authorial only
+
+The read asked for by the last two sections of `intake-2026-11-15.md`, where it is written out in full with its figures. Nothing in `src/` changes and no name is coined. This entry indexes what was settled and puts the one choice that is his.
+
+**Muffin. His words:** *"Muffin feeds more on electromagnetic energy and other forces, including brain energy"*, then *"Muffin does not read or even perceive minds."* **Settled by Fable 15 Nov 2026, his to overrule**, each a reading of what stands:
+
+1. **Energy, not matter and not information.** *"Nothing here eats, and nothing here reads a mind"* (`src/lore/predatory-entities.md`) stands, and a thing can absorb energy from a source while learning nothing about it.
+2. **No new force.** *Electromagnetic energy* is heat, light and the fields of equipment and bodies. *Other forces* is read as the other forms of energy physics already has, plus the Etheric coupling the lore page already names, which is a constraint and not a force. No psychic energy and no quantum effect.
+3. **The small yes stays the source.** The collapse makes the disturbance the pattern exploits (the lore page, unchanged). What is gained is the ordinary electrical and chemical energy of the nervous system that gave up the refusal, passed by a local weak coupling of the kind `mathematics-of-the-etheric-layer.md` allows, which can pass energy and cannot make any. It is at most about 0.2 joule for one small yes, and the person would otherwise have shed it as heat.
+4. **No mind perceived.** A person is to Muffin what its page already says Barsik is: *"a door that has never once opened"*, or one that has. This holds on the filing and on Barsik's reading alike, so the 5 August reservation is untouched.
+5. **The arithmetic is a bound and nothing more.** A thousand small yeses a day would supply about two thousandths of a watt, several thousand times short of a cat's 10 watts. His sentence names brain energy as one source among others, and the page shows the specimen at the warm-air outlet. What its presence costs is a fact about its body, which he left unrecorded (**A**), so no figure for Muffin is written anywhere.
+6. **"No remedy" covers a battery and a field.** This is the point the intake asked the read to settle, and the record settles it: the corollary of 30 October is general (*"a counter-move a competent officer can run twice"*, *"instruments register without conferring leverage"*, *"The entry it must never gain is a remedy"*), and point 3 of the hub-fly settlement below applied it to a diet. A power cell, heater, lamp, field coil or screened room never becomes a way to feed, sate, lure, hold, starve or repel the specimen, and no meter becomes a way to manage it. The specimen may be found in warm or powered places, as a cat is, logged both ways. The one counter is still the refusal, person by person.
+7. **Read narrowly, and off the pages.** His answer names Muffin and is not extended to the other modes. No page changes until a chapter makes either statement known.
+
+**The ring planet. His words:** *"A jovian planet whose satellite rings consist of electromagnetic particles that interact like neurons"*; *"Not linked"*; *"The ring would be a 'natural' or evolved mind, not engineered at the material level"*; and for its home, *"That planet could be The Sentinel"*, *"or a planet in the Meridian system or else a new star system"*.
+
+**Settled from physics, in the intake.** The ring is built from real things: charged ring dust, a planetary magnetic field that sweeps through it, dusty plasma that organises itself, and Saturn's spokes. A patch of ring can gather charge, fire at a threshold, send the pulse along field lines and recover, as a neuron does. The one step past observation is that the traces each firing leaves add up to pathways that learn. It needs no new force and no quantum effect. A ring the size of Saturn's has about as many kilometre-wide patches as a brain has neurons, and thinks sixty thousand to four million times more slowly. It sends no dreams, and the record does not know it is a mind until someone in the record establishes it.
+
+**What decides how the homes are put.** The record already has a ringed gas giant whose rings pulse in patterns: the Carillon, fifth planet of the Corryn System (`src/lore/planets/corryn.md`), whose *"apparent sentience is a live question and stays one"*. It was drafted from his own block of 26 July 2026, in which the system was *"The Meridian star system"* and the planet was *"The Sentinel … a massive gas giant with its complex ring system"*; both names collided with the Halyx System's, and on 18 August they became Corryn and the Carillon (`intake-2026-07-26.md`, section 4). So two of his three homes may be the Halyx worlds as published, or his own ringed giant under its first names. The read does not choose. His three are put first, as the intake read them, and the Carillon is added as a fourth because his names point at it and each of his three meets it.
+
+- **(a) The Sentinel, of the Halyx System as published.** It touches `src/lore/planets/sentinel.md` (*"a small, airless world"*, *"geologically inert and biologically empty"*, a pulse from *"Something beneath the Sentinel's surface"*), its filed image, its clip and watch page, its plate (`lib/plates.js`: *"An airless plain with a receiver listening to the ground"*), Meridian's page (*"a small, lifeless world"*), the chapters of S03E01 and the Sentinel's timeline entries. Above all it touches the reserved question: *"The Prime Ganglion's office recorded the reason against the Sentinel file and reserved the authorship question to itself"* (S03E01C04), which Essaran's filing and the Long Shelf's comparison both leave open. It has two forms. *The Sentinel is the gas giant:* a jovian planet is not small, airless or inert, so the page, picture, clip and plate are rewritten or withdrawn, a change to published canon that is neither extension nor clarification. No page is locked, so it is his to make. *The Sentinel is a moon of the ringed planet:* the page then stays true word for word, and plain physics supplies the link, since a giant's turning field drives periodic currents inside a conducting moon (it is how Europa's buried ocean was found). But the filed frame shows Meridian as a disc in the Sentinel's sky, which puts the Sentinel beside Meridian and not out at a giant. Either form answers the authorship question, with *nobody's hand*. That is the intake's shape (c): his to open, in a season of its own, and under the endings rule the answer would have to change how Season 3's beginning reads.
+- **(b) Another planet of the Halyx System.** No page says how many planets Halyx has, so an outer ringed giant can be added as an extension. It needs a reason three centuries of Hegemony survey and the chapters of S03E01 never remarked it. The honest one is the Sentinel's own: a giant planet's radio is ordinary, and it was filed as noise. That repeats *Filed Under Noise* in the same system. It also presses on the reserved authorship without touching it: given a patterned ring and an unexplained patterned pulse in one system, a reader will join them, and so will the Long Shelf's analysts, whose city *"is also an instrument"*. Plain physics keeps them apart, since across the distance between planets a ring's fields are far too weak to drive anything beneath another world's surface. So (b) needs a sentence saying no connection is established, or it becomes (a) by degrees. It needs a name, which is his.
+- **(c) A world in a new star system.** It touches no published page. It needs from him the names of the system and the planet, where it lies and in whose space, and who has seen it. Its cost is the Carillon. The record would hold two ringed giants with patterned electromagnetic rings: one whose sentience the page keeps *"a live question"*, and one that is a mind by his ruling. The second answers the first by resemblance, unless the two differ in a way a page can state (for example, no boundary zone near the new one).
+- **(d) The Carillon, of the Corryn System. Not one of his three as the intake read them; added from the record.** It needs no new world, system or name. It touches `planets/corryn.md` (*"The record does not adjudicate that belief"*; *"Nothing about a boundary zone is known to produce a mind"*; *"That proximity accounts for the system's electromagnetic behaviour, and for nothing else"*; *The Dreams*), `what-a-mind-is-carried-by.md` (*"Whether a boundary zone can produce a mind is not established and not ruled out"*), *Beside the Ringing* and Inner Turn's page, the Spiralites, the Halvern Combine's interference, and the Frontier Transformation Protocols' sapience clause, which would have a second party at Corryn. It can be held two ways. *Authorial only*, as the Krenyi's origin was this morning: his ruling is recorded here, no page changes, and the record goes on not adjudicating, because nobody in it has established anything. The boundary sentences stay true, since on this physics the mind comes from the ring and not from the flexure. *Opened in prose:* a chapter takes the Corps to Corryn, the determination is made by radio at the ring's pace, and the page is revised with `revised_by`; *"and for nothing else"* would then take a clarification. Either way the corrections of 18 August bind: the boundary confers no sentience, and the ring sends no dreams and no distress signal. One thing already on a page fits it. In *Beside the Ringing* the Spiralites' rule for who is somebody is *"It keeps a count"*, and Inner Turn says of the ringing, a few paragraphs earlier, *"It keeps the count."* The author draws no conclusion from the two, and neither does the desk.
+
+**Recommended: (d), held as authorial only until a chapter goes to Corryn.** *Ruled 15 November 2026, his "As recommended": (d). No page changes; the record goes on not adjudicating until a chapter takes the Corps to Corryn. Still left with it: one person or a people, and whether the record comes to know.* The basis is the record, not a preference. It is the world his own block of 26 July describes and two of his three names once named; it adds no world, system or name; it contradicts no published sentence; and it leaves the Sentinel's authorship shut and Season 3 whole. If he means a world distinct from the Carillon, then **(c)**, with the difference from the Carillon stated. **(b)** only if he wants the Halyx System to carry two unexplained signals. **(a)** only as a season that opens the authorship question.
+
+**Left with the choice, and not decided here:** whether the ring is one person or a people, and what standing follows; whether the record ever comes to know it is a mind; and its name, if it is not the Carillon.
+
+
+## The open points of `intake-2026-11-15.md`, and three left by the critic read of #1851 to #1856 — recorded 15 November 2026 — points 1 to 4 and 7 RULED the same evening, each as recommended; point 5's remainder SETTLED BY FABLE 2026-11-16 (two readings, his to overrule) and its third part closed as answered; nothing open
+
+The critic read of the day's six pull requests (children pictured grown, no cosmic AI superintelligence, the hub fly, no microscopic nanobots, the trades, Lumbarian and Xenon) changed one clause in `src/` (point 7). It found that the intake leaves points open and that none of them had reached this index, so they are listed here first, each with where it was raised. Three points of the read's own follow. Each is put once, as options.
+
+**Indexed from the intake.**
+
+1. **What *"prevented, by design"* means** (second section; #1852). *Ruled 15 November 2026, his "As recommended": (a), the reading stands.* His words: *"So feared AI apocalypse is prevented, by design, by the AI Safety Archetype"*. It is filed on `src/lore/made-minds-and-the-ai-safety-archetype.md`, *What Does Not*, as: nearly every maker converges on the archetype, and three bounds already in canon (the Cascade, the Levrils, no faster-than-light signal) stop a failure that slips through from growing to that scale; *"Nothing here reaches down to hold a kernel shut"*. **(a)** The reading stands. **(b)** He meant more, that something in the Cascade itself keeps made minds safe: *Convergence, Not Enforcement* on that page and *"never enforcement"* in `src/glossary/ai-safety-archetype.md` would then change, which is a canon change and his alone. **Recommended: (a).** It moves nothing, and `src/lore/what-the-record-refuses.md` already says *"There is no rogue superintelligence arc and no robot uprising"* and *"no omniscient machine-god either"*.
+2. **Other archeclusters and formclusters** (same section). *Ruled 15 November 2026, his "As recommended": (a), both stay marked absences.* His question: *"What could happen in other formclusters or archeclusters with different constraints?"* The intake lists what canon settles. Two things it leaves: whether the no-faster-than-light-signal limit holds outside this archecluster, and whether the catastrophe is prevented in an archecluster whose makers do not converge on the archetype. **(a)** Both stay marked absences. For the second, the page's *Scope, and the Prediction* already says so of another archecluster's makers (*"exactly the kind of fact the scope ladder says our record cannot yet contain"*); for the first, no page says anything yet. **(b)** He rules that no made mind has cosmic reach anywhere the Cascade orders, on the Cascade bound alone, and leaves the rest absent. **(c)** He rules that another archecluster may hold what this one cannot, as ground for a later season. **Recommended: (a)**, until a chapter needs one of the others.
+3. **Microdrones, and the size of a repair robot** (third section; #1854). *Ruled 15 November 2026, his "As recommended": (a), as read.* Read there, not decided: *surgical microdrones* stay, *micro* meaning small and not microscopic; a repair robot is *small, and visible*, with no size set. **(a)** As read. **(b)** He sets a size or a comparison for a repair robot. **(c)** Microdrones go as well. **Recommended: (a).**
+4. **Which trades are never replaced** (fourth and fifth sections; #1854, #1855). *Ruled 15 November 2026, his "As recommended": (a), no other trade named until he names one.* The page names the stonemason, who was there already, and domestic repair, which he named. **(a)** No other trade is named until he names one, as the `CLAUDE.md` rule already says (*"Name no other trade in prose until he does"*). **(b)** He names a short list now. **Recommended: (a).**
+5. **Where the line between made and evolved falls** (seventh and eighth sections; #1857 and #1859, which this read does not cover). Indexed as raised there. Two of the three points the seventh section left were answered the same day (#1859): enhanced animals and cyborgs are *"an evolved mind supported by a made mind"*, and the Krenyi are a third case that is authorial only and stays off every page. What is left: Xenon's *"human specialists still certified on his generation"*, kept as literal humans; whether the made mind that supports an enhanced animal or a cyborg is itself a commissioned person, which the eighth section says is not specified; and that section's own open point, whether a page should ever say who made the Krenyi or a character come to know it, *"Left shut until he says"*. *Triage 16 November 2026 (Fable), the three parts in turn:*
+   - **Xenon's *human specialists*: settled by Fable 2026-11-16, his to overrule: the phrase stands, read as literal humans.** It is on `src/lore/commissioned-standing.md` (*"the small number of human specialists still certified on the classic generations, Dr. Falkorian among them"*). The *Evolved minds* rule changes *human* only where it stands in for "not a made mind", and says *human* means humans only. Here it names who those specialists are, and the one the page names is human. The critic read of #1857 to #1873 read the same page's *"adult humans"* the same way. Nothing is edited.
+   - **Whether the made mind that supports a Smart Pet is itself a commissioned person: settled by Fable 2026-11-16, his to overrule: a marked absence, and no page says.** His ruling (b) of 15 November took the cyborg out of the sentence, so the question now concerns the collar subsystem only. The record holds that the subsystem is Kernel-compliant and certified before it is activated (`src/glossary/smart-pet.md`), and says nothing of its standing as a person. The basis is *mark the absence; do not explain it*, and his ruling of the same day on point 2 above (both stay marked absences until a chapter needs one). Giving it standing, or refusing it, would be new canon and his alone.
+   - **Who made the Krenyi: closed 16 November 2026 (stale).** He answered it on 15 November: *"Keep it shut"* (`intake-2026-11-15.md`, eighth section, *Answered*; #1861; `CLAUDE.md`, *Evolved minds*). No page, narration or codex states their maker, and no character comes to know it.
+
+**Left by the read.**
+
+6. ~~**Whether *"a human touch"* stands after the *evolved* ruling.**~~ *Ruled 15 November 2026, his* "As recommended": **(b)**, applied on the page. Was: `src/lore/civilisation-comparison.md`, *Enough, and Nothing Wasted* (#1855): *"Domestic repair is one such trade: it often wants a human touch, with advanced tools and robotic assistants to hand."* The section speaks of everyone in settled space (*"nobody in settled space goes without what survival needs"*). The same afternoon `CLAUDE.md` gained *Evolved minds* (#1857): *"Use it wherever prose would otherwise write* human *for 'not a made mind';* human *means humans only."* #1857 changed *human engineers* on Lumbarian's and Xenon's pages and did not touch this sentence. Read under the new rule it says a home's repairs want a human, in a Chthonari settlement as on Earth. **(a)** Leave it: *a human touch* is an idiom and his own words, on a page built around three human centuries. **(b)** Apply the rule, one phrase: *"it often wants an evolved person's touch, with advanced tools and robotic assistants to hand."* **Recommended: (b).** The sentence is the Archive's, about all of settled space, and his own sentence stays verbatim in `CLAUDE.md` and the intake, as *alien* did on 1 November.
+7. **Tír na nÓg's hovering drones** — *Ruled 15 November 2026, his* "As recommended": the Tír na nÓg clarification stands, and the drones in Earth's preserves stay as written, **(a)**, since watching a preserve is their job. Was: *settled by Fable 15 Nov 2026 on his ruling of 8 September, his to overrule*, with one part left open. `src/lore/planets/tir-na-nog.md`, *Settlement Character* (the sentence #1854 edited), said the world *"follows the design register already documented across the Union's biosphere worlds"*, with *"drones that hover at the edge of notice rather than announcing themselves"*, and sends the reader to *Environmental Technology Design* *"for the general pattern this world exemplifies"*. That page, *Biosphere Planets*, says of the same worlds: *"Nothing announces itself as a machine, and nothing hovers."* The general page lost its hovering drones on 8 September at his *"biosphere drone clarification - option 1 accepted"* (`intake-2026-09-08.md`, fourth and sixth sections). That day's check of the record's drones did not list this sentence, and it had stood since. No filed image rests on it: the two Tír na nÓg frames that carried a drone were removed on 10 November. The sentence now takes the general page's own clause, a clarification on his option 1: *"…small repair robots doing their upkeep out of sight, and the ground systems doing the rest from where they already stand."* If he would rather Tír na nÓg kept its drones, the sentence needs the job that world gives them, which is his to name. **Ruled 15 November 2026, his "As recommended": (a), the preserve drones stay.** Was still open: `src/lore/crisis-centuries-terran-wildlife.md`, *Three Centuries of Stewardship*, keeps *"drones that hold station at the edge of notice"* in Earth's preserves, in a sentence that claims the same register. **(a)** Leave it: watching a preserve is a job a fixed system cannot do from the ground, so those drones have their reason. **(b)** The clause goes, as on the other two pages. **Recommended: (a)**; the 8 September ruling refused a drone with no job named, not drones.
+8. ~~**The *Four Seconds* clip.**~~ *Ruled 15 November 2026, his* "As recommended": **(b)**, re-staged with the walkway as subject and the boy small, far off, back to the lens. The clip was never made, so nothing on the site pictures him; the revised prompt is owed in `video-prompts.md` before anything runs on Grok (the `grok-clips` skill). **Written the same day** (*The* Four Seconds *clip, re-staged*, above). Was: `story-bible/video-prompts.md`, *A clip for* Four Seconds, is unmade, and its subject is Lev at about eight (his request: *"The scene where Lev catches Muffin"*). `CLAUDE.md`, *A child is pictured grown*: *"No generated or composited image on the site has a child as its subject"* and *"Film prompts follow the same rule before anything is generated."* The intake's first section names this prompt and says such a prompt is revised first. It has not been, and the read marked it *not to be run as written*. **(a)** The clip is not made, and the chapter stands without one. **(b)** It is staged again with the walkway as its subject (the crowd stopped, then moving), the boy a small figure at the far end with his back to the lens, which is the rule's *"at a distance, not the subject"*. **(c)** A back view with no face is read as outside the rule. **Recommended: (b)** if he still wants the clip, otherwise (a); (c) would be a second reading of a rule made the same day. *Before the Close* (D4), the other prompt the intake names, is read as already inside the rule and is left as written: *"No human face is ever shown"*, and the child is a hand at the table, a voice from off frame and the place the camera lies.
+
+Notes with no decision in them, for a later read. #1853 filed the hub fly frame under *What Lives Near the Axis* without the sentence change the section below recommends for that pull request, so that point is still open as written there, and its *"Until then"* has passed: the frame's alt text says *"in the weightless hub of a habitat"*, directly under the sentence that gives the turn as the fly's reason. **Closed 16 November 2026 (stale):** he ruled (c) the same evening and #1882 applied it; the page now reads *"with the fans in a hub that does not turn and with the turn in the light spaces beside it"*. Lev's grown portrait prompt (`images.md`, `lev.jpg`) sets the frame *"in the year 2826"*; he is about eight in 2827 UCSD, so at thirty the year is about 2849. Nothing in the filed frame or its alt text carries a year, and the prompt is the record of what ran, so it is left; a later round should drop the year. Wren's entry there says the portrait shows her *"at about thirty"*, where the round 2 prompt asks for thirty-five and the filed frame is noted as mid-thirties. § 52's heading still reads *"owed to no page yet"* beside *"generated and filed"*, and its *No page carries it yet* paragraph is history, answered by the entry's last bullet. The four grown portraits of #1851 are recorded in `images.md` and have no entry of their own in `image-prompts.md`, where the hub fly has one; Lev's older entry there is now marked superseded and points to `images.md`.
+
+
+## Can Muffin eat hub flies and similar? — raised by Dermot 15 November 2026, ANSWERED from the record the same day on Fable; five points SETTLED BY FABLE 15 Nov 2026 (his to overrule); one kept shut under the 5 August 2026 ruling, with the shapes opening it would take
+
+Dermot, verbatim: *"Can Muffin eat hub flies and similar?"* Answered from the record. Nothing in `src/` changes, no name is coined (*the hub fly* is still the working label of `images.md` § 52), and nothing below is canon beyond what the pages it cites already state.
+
+**The short answer.** No, in every sense in which a fly could matter to it. A fly cannot feed Muffin, cannot nourish it, and cannot stand in for the deck's small yes or draw it away from one. Whether its body eats anything at all, in the ordinary sense, the record has never said, and that stays shut.
+
+**What the record holds.**
+
+- *What feeds it.* `src/characters/muffin.md`, *What It Actually Does*: *"Muffin does not take food. It is given food, all day, by people who did not mean to and would have said they were only being nice."* `src/lore/predatory-entities.md`: *"Nothing here eats, and nothing here reads a mind"*, and *"Read feeds on throughout as exploits the disturbance produced by."*
+- *What has no yes to give.* Thrum, on Muffin's page: *"a vessik has no apparatus for perceiving charm, so there is nothing to work with, nothing is attempted, and nothing is recorded."* The collies, a canon fact of S02E03C02: *"A working collie's reading gives Muffin nothing to work with."* Knopka, in S02E10C01, goes on looking at the wall of the box.
+- *What it has been given, and what became of it.* A bit of a roll, a glove (*"which is not even food"*) and the end of somebody's tea (S02E10C01; `src/characters/lev.md`). In Knopka's block of the same chapter, the saucer by the galley door *"had had something in it yesterday. Not today."* No chapter, page or Codex entry shows anything eaten, and none shows Muffin hunt, catch or take anything. Agent Barsik's paper disputes the class and not the pattern: *"I am not disputing the feeding pattern, which is textbook."*
+- *Where the fly lives.* `src/lore/habitats-and-the-worlds-beneath-them.md`, *What Lives Near the Axis*, states hub life of a spinning habitat in general and names two hubs, Antariksha's and New London's. It is *"the rings' own life, moved inward"*, and hub lineages *"differ from their ring cousins in how they hold on"*. No page places a fly of either kind on Eden.
+- *Eden's shape.* A spin ring carrying the residential and commercial decking, and radial spoke-cars to *"the low-gravity hub: docking, cargo transfer"* (`src/lore/eden-ring-rail.md`); the glossary's spoke car runs from *"the hub, where ships dock and weight is near nothing"*. Everything the record shows of Deck 7 has full weight: a saucer on the floor, a walkway, sixty-one articles set down.
+
+**Settled by Fable 15 Nov 2026, his to overrule.** Each is a reading of what stands. None adds a fact to a page.
+
+1. **A fly gives Muffin nothing to feed on.** What the pattern exploits is the small yes given because no would have been rude. A fly holds no yes and no manners, so it is Thrum's case again: nothing to work with, nothing attempted, nothing recorded. Precedent: Muffin's page on Thrum, and the collies' canon fact.
+2. **A fly gives it no nourishment either, on either reading of what it is.** As filed, a lamb-mask, the lore page answers: nothing here eats. On the reading Barsik's paper argues, an animal of about a cat's order, the page's species line still files it as meta-dimensional, and `src/lore/meta-dimensional-beings.md` says such a being *"has no from"*. It shares no record with Earth's web, which is what the fly belongs to. Dermot's ruling of 1 November 2026 (*Nothing preys on or infects across biospheres*) leaves the meta-dimensional predators' own feeding untouched, because it is a rule about biology. Its reason reaches this question exactly as far as biology is in it: *"Predation needs a usable body"*, and a fly's tissue *"gives a hunter nothing its metabolism can spend"*. Both readings give the same answer, so this point does not lean on the classification and does not move it.
+3. **No substitute, no bait and no remedy.** A fly, a mite or anything else of the rings never becomes a way to feed the specimen instead of the deck, to sate it, to distract it or to draw it off. Precedent: the corollary of 30 October 2026, *nothing acquires a repeatable answer* (`CLAUDE.md`: *"The entry it must never gain is a remedy"*). A diet that kept it from the galley door would be a counter-move a competent officer could run twice. The one counter the record holds is the refusal, which *"works person by person, as it always has"*.
+4. **Could the two meet?** Eden has a hub, so the general statement on the habitats page reaches it as it reaches any spinning habitat. Which kinds Eden's hub holds is a fact about that hub's upkeep, and no page gives it. By the ecology note's own rule (*"Antariksha's and New London's own pages would take a sentence each only if a chapter is set in their hubs"*), Eden's page gains nothing until a chapter is set there. Muffin's known ground is all on the ring: the galley approach, the walkway, the laundry, a family's quarters two decks down. The hub fly does not live there. What could be met on a ring deck is its ring cousin, which the page implies and places nowhere. So a meeting is possible in Eden's geometry and is nowhere on record. In a picture, a fly at a galley door also has *Places are well kept* against it (`images.md`, 11 October 2026), since it reads as dirt.
+5. **The drafting rule until he opens the question below.** Muffin is not shown hunting, catching, chewing or swallowing anything, and is not shown unable to. A fly near it may be watched or ignored, as a cat watches one, and the behaviour is logged the way Barsik logs the rest: as reading *"equally well as an animal decompressing and as nothing of the kind"* (S02E03C03). Precedent: the ruling of 5 August 2026 (`story-bible-summary.md`, *Muffin: a character page about a disputed mind*), under which chapters log both readings without deciding; the page's *"Muffin does not take food"*; and the tone rule, since a cute predator given a literal catch is the monster the thread has so far declined to draw.
+
+**Kept shut, and his alone to open: does Muffin's body eat at all?** *Ruled 15 November 2026, his* "As recommended": **A**, leave it unrecorded. *Then opened by him the same day:* *"Muffin feeds more on electromagnetic energy and other forces, including brain energy"*; recorded in `intake-2026-11-15.md`, *What Muffin feeds on: energy, not food*, with three seams awaiting a Fable read, and nothing on a page yet. *Read the same day:* the three seams and the battery-or-field point are settled in *Muffin's energy, and a home for the ring planet*, above; point 3 of this section covers a power cell, a heater and a field as it covers a fly. Before that: the 5 August reservation stays in place, and the question stays his to open in a season of its own. The page says it is given food and never says the food is eaten. An eaten roll would be a datum for the animal reading. A roll never eaten would be one for the filing as the lore page states it. Either is a fact about what it is. The 5 August 2026 ruling reserves *"anything that would force the classification"* as ground *"shut until Dermot opens it in a season of its own"*, so no session settles it. The first place a chapter will press on it is the family's quarters, where a kept animal has food put down for it. The shapes it could take, put once so the choice is ready:
+
+- **A. Leave it unrecorded (recommended; this is the record today).** Things are given, and a saucer that held something yesterday is empty today. Nobody in the record saw which way. The absence is marked and not explained. It costs nothing and keeps both readings whole.
+- **B. It eats as an animal eats, and the eating is not the feeding.** A chapter may show it take the roll, and it might snap a fly out of the air as a cat does, to no effect on what it does to a deck. This adds a fifth observation to the four on its page and moves Barsik's argument forward. Points 2 and 3 still hold: nothing it eats nourishes the pattern, and nothing it eats is a remedy. It would be shown once and lightly, at a child's or an animal's eye level.
+- **C. It takes nothing in.** What it is given is left, and housekeeping clears the saucer. This confirms *"Nothing here eats"* for this specimen, leans toward the filing, and is the most unsettling of the three: a deck that for nine months fed something that never ate. It needs a witness who noticed the saucer, and it sits nearest the tone rule's edge.
+
+**Recommended: A**, on the 5 August ruling, on *mark the absence; do not explain it*, and because no chapter yet needs the fact. If he opens it, B before C, since B stays inside the thread's *cute, cool and clever*.
+
+One seam, with no decision in it. Whether the specimen has ever been in Eden's hub turns on where the receiving dock is. It was passed down the loading chain at Eden twice, out and home (S02E03C02 and C03), and the glossary puts docking at the hub. The chapter has Barsik on *"the gantry above the receiving dock"* with the dock emptying below him, which reads with weight. The record does not say which, and nothing here needs it to.
+
+
+## One point left by the critic read of #1845 and #1846 (life near a habitat's axis) — recorded 15 November 2026 — RULED the same evening: (c), applied
+
+The critic read of the hub-life work landed repairs in two story-bible notes (`ecology-design.md`, *Habitat axes*; `images.md` § 52) and changed nothing in `src/`. One point on the published page is Dermot's. A pull request body is not a record, so it is put here once, as options.
+
+1. **Why the fly keeps to surfaces in a hub that does not turn.** *Ruled 15 November 2026, his "As recommended": (c), applied on the page.* `src/lore/habitats-and-the-worlds-beneath-them.md`, *What Lives Near the Axis*, says *"in the non-rotating hub, as in New London's Spire, nothing weighs anything"*, and in its next paragraph *"The one a resident notices is a small fly, which keeps close to surfaces because open air near the axis carries it off with the turn."* The reason given is the turn. The ecology note derives it for the light-weight band of the turning parts (*"a flier there is steered by the turn"*), and there the sentence holds as written. The two hubs the page names do not turn (`new-london-space-habitat.md`: *"a central non-rotating hub"*; `antariksha.md`: *"joined at the non-rotating hub"*), and the hub fly prompt (`images.md` § 52) sets its frame in the Spire. So the page gives no reason for the fly's habit in the place the picture will show it. The seam shows most once that frame is filed under the heading (#1847). **(a)** Leave it: *near the axis* is the section's phrase for the whole light zone, and the sentence is true of the turning part of it. **(b)** Locate the turn and add no fact: *"…because open air near the axis, where the habitat still turns, carries it off with the turn."* **(c)** Give the still hub its reason from the paragraph's own first sentence, *"air stirs only where fans stir it"*: *"…which keeps close to surfaces because open air carries it off, with the fans in a hub that does not turn and with the turn in the light spaces beside it."* **Recommended: (c), in the pull request that files the hub fly frame**, with the physics checked on Opus, since (c) asserts a cause the page does not yet state. Until then (a) costs nothing.
+
+Notes with no decision in them, for a later read. The ecology note reasons from *"a hub that has been occupied for four to six centuries"*; the oldest hub the record dates is New London's, about four and a half centuries (the 2380s UCSD to 2826), and the page's *"Several centuries"* is safe either way. The same bullet gives a fly *"hundreds or more"* generations in that time, which is a floor: a small fly breeds many times a year. § 52's desktop step keeps the chosen frame in `image-out/` until a page carries it, while #1847 says it can be filed under the new heading; the desktop run follows the issue. The prompt's *"few fine specks of dust"* are there as evidence of weightlessness; a round in which they read as dirt fails under *Places are well kept*.
+
+
+## Four points left by the critic read of #1843 and #1844 (the local bulk) — recorded 14 November 2026 — all four RULED 15 November 2026, each as recommended
+
+The critic read of the bulk ruling's pages landed four small repairs and left four points that are Dermot's. A pull request body is not a record, so they are put here once, as options. Nothing was changed in `src/` for any of them. The ruling itself (`intake-2026-11-14.md`) is not in question; each point is a seam between it and a page or rule that stood before it.
+
+1. **Which bulk the documented neighbours sit in, and whether one bulk holds the work of several Worldwrights.** *Ruled 15 November 2026, his "As recommended": (a), applied on `local-bulk.md`.* `src/glossary/local-bulk.md` says *"A Worldwright sets a bulk's floor and authors its membranes into it, which is how one Worldwright comes to author many primary membranes"*, that gravity reaches a neighbour through the bulk the two share, and that *"no crossing between bulks is confirmed"*. The neighbours whose gravity registers here are each under another Worldwright: `universes/tir-tairngire.md` (*"a primary universe under its own Worldwright, independent in design and lineage"*), `universes/si-gaoithe.md` (*"unrelated to Tír Tairngire in design, lineage, or Worldwright"*), `meta-dimensional-beings.md` (*"native to an adjacent universe under its own Worldwright"*) and `membrane-shadows.md` (*"Primary universes are independently authored by separate Worldwrights"*). Both sites open transient gravity tunnels, and the Caomhari cross bodily. So either those universes share the home bulk, and a bulk is not one Worldwright's alone, or they sit in other bulks and their crossings are crossings between bulks. The pages say neither, and #1843's new link sends a reader of *Tír Tairngire* straight to the question. **(a)** They share the home bulk: one sentence on `local-bulk.md` saying a bulk may hold the work of more than one Worldwright, the documented neighbours among them, and that the record does not say which Worldwright set the home bulk's floor (a marked absence). **(b)** One bulk, one Worldwright: the neighbours are in other bulks, and the between-bulks scale must then carry gravity and the tunnels, which reopens the two-scale reading. **(c)** Leave it unstated. **Recommended: (a).** Every neighbour page already needs it, it agrees with `local-bulk.md`'s own *"each authored or derived on its own account"*, and it moves nothing.
+2. **Whether a bulk fixes the count of dimensions or the whole split, and where the scope ladder files it.** *Ruled 15 November 2026, his "As recommended": (a), one sentence on the scope page's Membrane rung.* `src/lore/the-scope-of-physical-law.md` files the split at membrane scope: *"Membrane. Universe-scoped, Worldwright-selected: the physical constants, the compact-dimension split, and with it the admissible particle and force spectrum… Another Worldwright authors a different split and gets a different spectrum, so that variation is membrane-scoped by construction."* The canonical guide's *Scope of Physical Law* entry says the same. The new pages say *"The floor belongs to a bulk, not to one membrane: every membrane in a bulk shares its count"* (`ensemble-multiverse.md`) and *"Every membrane in a bulk has the same dimensional floor, because the floor is the bulk's count. The home bulk's is eleven: three extended dimensions, seven compact and one of time"* (`local-bulk.md`). The ladder's rule is that a fact is filed at the widest structure it is a fact about, and it has no rung for a bulk. *Floor* can be read as the total alone or as the three numbers. **(a)** The bulk fixes the whole split: the scope page's Membrane rung keeps the constants and the spectrum and gains one sentence saying the split is set for the bulk and shared by every membrane in it; six levels stay six. Under this reading Tír Tairngire's different admissible spectrum is a difference of constants on the home split. **(b)** The bulk fixes only the total: how the ten dimensions a membrane has divide between extended and compact stays each membrane's, the ladder stands as written, and `local-bulk.md` says *count* where it now lists the three numbers. **(c)** A seventh rung for the bulk. **Recommended: (a).** It is the plain geometry (membranes spaced along one direction share the other ten, and with them which are wound small), and it is what `local-bulk.md` already says.
+3. **Four people of our time are named on a lore page and a glossary entry.** *Ruled 15 November 2026, his "As recommended": (a), the names are out of both pages and the Journal keeps them.* `CLAUDE.md` (23 September): *"Lore and glossary pages keep the Archive's in-world voice and name nobody from our century; the Journal carries real-world notes and attributions for them."* #1844 names Petr Hořava and Edward Witten (*For a Reader Who Knows the Physics* on `post-eleven-dimensional-manifold.md`, and *Where the physics stops* on `local-bulk.md`), and Hugh Everett and Max Tegmark (the lore section). Before it, no lore or glossary page named anyone from our time. He asked for the section (*"A reader familiar with physics might ask about this"*, then *"Yes, both"*); the intake does not record a word from him on names. *The Third Sum Rule* in the Journal already carries all four, with references, and the section links it. **(a)** Keep the section and take the four names out of both pages, leaving the theories and the dates (*the picture of 1996, with a brane at each end of the eleventh dimension*; *the many-worlds reading*; *the four-level scheme of multiverses*), so the Journal carries the attributions as the rule says. **(b)** Keep the names in the lore section as the rule's one stated exception, written into `CLAUDE.md`, and take the pair out of `local-bulk.md` so the exception is one section. **(c)** Leave both pages. **Recommended: (a)**, on the rule's own words and its worked example (*The Free Lunch and the Fence*).
+4. **Whether the home bulk *holds* a very large number of membranes, or *may*.** *Ruled 15 November 2026, his "As recommended": (a), *holds* stays.* His words: *"There could still be a very large number of membrane-universes inside the same local bulk."* The glossary entry, the guide and the lore page's opening say *may hold* or *can hold*. One sentence asserts it of the home bulk: *"That the home bulk holds a very large number of membranes is the record's, not a result"* (the lore section). **(a)** Leave it: the sentence marks what the record adds to what the models merely allow, and the pull request he merged is titled *one bulk holds many membranes*. **(b)** *may hold*, matching his *could* and the other pages. **Recommended: (a).** It is recorded because it is the one sentence that says it of the home bulk.
+
+Notes with no decision in them, for a later read: the lore page's second paragraph still says *"Every universe in the Grand Ensemble is seated in it"*, the phrasing the migration map retires in favour of *every universe the record has reached* (it stood before #1844); `worldwright.md` does not yet say a Worldwright sets a bulk's floor; and *The Third Sum Rule* keeps *"its rule that only gravity registers across a narrowed one"*, which the lore section now gives as *gravity is the only force to register*.
+
+
+## Dún Rí and the fifth island — 13 November 2026 — RULED as authorial intent only
+
+*"Dun Ri on or near the fifth island of The Kingdom, on Earth or another planet with a human colony"*, and *"As recommended"* to keeping it in the story bible. Dún Rí is on or near the Kingdom's fifth island; on Earth (Then, minutes later, verbatim: *"The mention of old kings and the Boyne already implies Earth"*.). `dun-ri.md` now says Earth; the fifth-island link stays off every public page until a chapter shows it. Full note: `intake-2026-11-13.md`, last section. **Open:** which chapter reveals the link; his to ask for.
+
+## The Codex art slate and the in-story fantasy — 10 November 2026 — DRAFTED same day on Fable and merged the same day; ACCEPTED by his merges, choices as drafted, his to overrule; confirmed by his answer of 11 November 2026, *"Yes, agreed"*
+
+Nine Codex entries were drafted on Fable on 10 November and merged that day. Until this section the only record of his directions and of the choices in them was four pull request bodies and the changelog. A pull request body is not a record, so they are put here once. Nothing in `src/` is changed by this section.
+
+**The fantasy.** Dermot's direction, verbatim: *"An in-story fantasy fiction that rejects all known 20th century or medieval tropes but includes unique or 29th century concepts"*. Drafted as *The Hour Nobody Had* (`src/codex/the-hour-nobody-had.md`, #1778), by a new in-world author, Merrin Aldwater, who has a character page. No intake section was written that day, and the changelog names the direction without quoting it, so this is its place in the record.
+
+**The art slate.** Eight numbered pitches for Codex entries, made in session on 10 November and not filed. All eight were drafted at his words: *"Yes, 1, 4 and 7"* (#1780: *Twice, and a Remainder*, *The Verb That Was Left*, *Nobody in Anybody's Light*), *"Yes, draft them"* (#1781, pitches 5 and 3: *The Wall That Said One Thing*, *The Part Not Played*) and *"Yes please"* (#1783, pitches 2, 6 and 8: *It Weighs Nothing*, *A Standing Rate*, *Two Blocks and Four Strokes*). Nothing of the slate is left undrafted. Each entry is Cultural Record, valid for its author, tagged `codex-art`, with no `canon_facts`.
+
+**What the merges settle.** Each of the four pull requests said it was not merged, or not for merge, until he had read it, and each was merged on 10 November. The same question was put to him about *The Seat* and answered on 11 November (the section below). These four are read as that answer reads #1760: each merge accepts the pages with their choices as drafted, and each choice is still his to overrule. The critic read first settled this on his precedent; **he confirmed it on 11 November 2026: *"Yes, agreed"***. Each choice below stands as drafted and stays his to overrule. The changelog entries that say *proposed* are left as written.
+
+**The choices that reach past their own entry.** The full lists are in the pull request bodies; these are the ones a later page could trip on.
+
+1. *The Verb That Was Left*: that Union Irish regularised the verb *téigh* at all, with the forms *théigh* and *níor théigh*; Gráinne Ní Chathail's account of why the old past left speech; and her reading of her own rule as silent on what is not a gap. All three are hers and filed as hers, and `src/lore/celtic-union-of-planets.md` is untouched. If he would rather the Union kept *chuaigh*, the entry does not stand as drafted.
+2. *It Weighs Nothing*: a second posting for Ilse Varga, aboard a Corps carrier at Cirrane in 2822 UCSD. Her page now says *two postings*.
+3. *A Standing Rate*: a body of metal kept across one seam on Nerath and held in turns, and a small one grown for Vela of the Seam when she asked to go into air. Her page now says *two documents*.
+4. *The Part Not Played*: that Mnemari music exists, and that in one gathering a piece is never played again; the first piece was played on Ilenne a little before Ulessa was first requested, which the record's conversion puts shortly before 2626 UCSD, with no year set.
+5. *The Wall That Said One Thing*: a second sitting with Idrun Hesk, and that she was taught by an older sealer she does not name. Her page still lists how a sealer comes to the work among the things the record does not carry, and that sentence is left as it stood.
+6. *Nobody in Anybody's Light*: that the Tidewrights' Guild keeps its keepers' season notes open and the Federation record carries them in a rendering. Meril Duskkin's page now reads *no account of his own in his own words but one*.
+7. *Twice, and a Remainder*: the square-cut room and the teaching floor's translating set, placed in no named settlement; Euclid named once in the desk's note, under the Codex citation rule.
+8. *Two Blocks and Four Strokes*: a new author, Nkem Fairlie, with a character page; the Compact's schedule office and its public inspection returns; and one ring's meaning of *household*, whoever sleeps behind one pressure door.
+9. *The Hour Nobody Had*: Merrin Aldwater and Second Watch Press; a general fiction shelf in Eden's library; and the fifth band, which the story never explains.
+
+## Two points left by the critic read of #1741 to #1768 — recorded 10 November 2026; both answered 11 November 2026
+
+The second critic read of 10 November landed its mechanical fixes and left two points that are Dermot's. A pull request body is not a record, so they are put here once, as options. Nothing was changed in `src/` for either until he answered. **Both answered 11 November 2026**, in one reply, verbatim: *"Options and recommendations accepted"*.
+
+1. **Two Journal entries now disagree about whose the ideas are.** *Who Thought of It* (`src/journal/who-thought-of-it.md`, 26 July) says *"Every idea in this universe is mine. Not "mine after editing" — mine at the point of invention"*, lists *"The premise. The characters. The plot. The theology. The names."*, and says of the machine's share *"A great deal, and none of it is ideas."* *Questions a Researcher Might Ask* says *"The ideas are mine."* The section added to *The Long White Trail* on 10 November says *"the forty seconds were never my idea"*, and `prose-needs-your-voice.md` grades Rook-7's name, Station Kelvar and the bootstrap's figures as most likely the tool's (a reading, open to his correction). The Journal's readers are critics, reviewers and peer authors, and the site's disclosure of how it is written is load-bearing for them (`CLAUDE.md`). **(a)** A dated section on *Who Thought of It*, as *The Long White Trail* got one: the ideas are his, and some particulars, the forty seconds first among them, were the first tool's choices, which he ratified. **(b)** Change *The Long White Trail*'s *"never my idea"* to *"never my choice"*, on the provenance note's own distinction (the idea of a small, stable wrongness is his brief's; the number is the tool's), and leave *Who Thought of It* as it is. **(c)** Leave both. **Recommended: (a)**, with (b) beside it if he wants the distinction kept. It is his first-person account, so no wording is drafted here. **Answered 11 November 2026: (a)** (his *"Options and recommendations accepted"*). *Who Thought of It* gains a dated section, *Added 11 November 2026: ideas and particulars*, under the 26 July text, which is not edited. The section says only what the record already holds: the 10 November provenance rulings (`intake-2026-11-10.md`), `prose-needs-your-voice.md`, the counts in `early-drafts-review.md` as they now stand (16 his idea and words, 20 his idea in M365 Copilot's wording, 3 not remembered) and *The Long White Trail*'s own section. It is drafted for him in his Journal voice and is his to reword. (b) is not taken: *The Long White Trail* is unchanged.
+2. **What his merge of #1760 settles.** The Seat's pull request said *"Do not merge: new canon, waiting for Dermot"*, and he merged it on 10 November. The section below still says *the PR waits for him*, its twelve choices still read as open, and the changelog still says *proposed*. **(a)** The merge accepts the page with the twelve as drafted, his to overrule, and the header below is changed to say so. **(b)** The page is up and the twelve stay open, each to be answered. **Recommended: (a)**, the pattern the weekly drafts already follow (*choices named in the PR, his to overrule*). Nothing in the section below is edited until he says which. **Answered 11 November 2026: (a)** (his *"Options and recommendations accepted"*). His merge of #1760 on 10 November accepts the page with the twelve choices as drafted, each still his to overrule. The header and opening of the section below now say so, `intake-2026-11-10.md` carries a dated note, and the changelog has a new entry (the *proposed* entry sits in the released 1.65.0 section, which is not edited). `src/lore/the-seat.md` carries no status wording and is not touched.
+
+## The Seat and standing-beside — direction approved by Dermot 10 November 2026; carrier RULED the same day (*"The Five Islands"*); redrafted on the Casimor watch-post (`src/lore/the-seat.md`); ACCEPTED 10 November 2026 by his merge of #1760, the twelve choices as drafted, his to overrule (his answer of 11 November 2026)
+
+`intake-2026-11-10.md`, *Inherited plurality*. The carrier is settled: the
+Kingdom of the Five Islands, centred on the Casimor watch-post. The twelve
+choices that follow were accepted as drafted by his merge of #1760 on
+10 November 2026 (his answer of 11 November, above), and each is still his to
+overrule. Each was drafted at its least committal reading, with a
+recommendation where one exists.
+
+1. **Seats beyond the watch-post.** Drafted as not yet said: only the watch is
+   on the page (recommended until a chapter needs more). The other shapes:
+   reeves, the Sisterhood or the Old Houses keep seats too.
+2. **More seats at the post than the keeper's.** Drafted as not yet said.
+3. **The Kingdom's law on a keeper's system.** Drafted as not established as
+   of this edition: the Common Council holds the day-to-day law and no case is
+   on file. The page does say the Kingdom counts one keeper and the watch
+   settles between two which one a court letter has reached; that sentence is
+   new and his to strike.
+4. **The Concord's joint-responsibility rule.** Drafted as having no bearing:
+   one sentence says it is the Concord's and does not run on Krilzat. The other
+   shapes: say nothing of it, or let the delegation's Rangers carry it as their
+   own yardstick.
+5. **What the delegation holds.** Drafted as nothing: it has not been to
+   Krilzat and has filed no reading. The other shape: a note at the lowest band
+   of its register, unpublished, from what the court has said on Vellamar.
+6. **A never-fronted member holding the seat.** Drafted as not yet said.
+7. **Names.** *The Seat*, *standing-beside*, *the cup* and *the name said once*
+   are the Archive's renderings and working names. The seat's own name in the
+   watch's speech is not carried, because the watch *keeps no names* in the
+   chapters; the page calls it *the keeper's seat*. The placeholders *Midwatch*
+   and *the Door* are gone. No Union Irish (the Kingdom is not the Union) and no
+   glossary entry.
+8. **Plural *by upbringing*.** The page says the keepers' family is plural by
+   upbringing and reports nothing bodily. The other shape: say nothing of how.
+9. **The elder who dies before the name is said.** Drafted as not yet said.
+10. **Standing-beside by someone not born at the post.** Drafted as not yet
+    said. *On service rather than blood* would allow it.
+11. **The cup and the bread.** The page reads the keeper's wife giving Wren
+    bread without asking her name (S13E01C01) as the post meeting a guest the
+    way it meets its own children. His to confirm or strike.
+12. **Bram.** `bram-tollick.md` now says his father's system and his
+    grandmother's hold or held the seat, and that the record has not been told
+    whether anyone in him answers to it. The record elsewhere calls Bram *the
+    keeper* (the delegation's log in S13E02C02, the treatment). And in
+    S13E01C02 his father says *"I am the keeper"* and *"You keep the door.
+    Decide."* The page does not read that as the name said once. Whether it
+    was is his.
+
+## Three wording points left by the 9 November critic read (#1737) — recorded 10 November 2026 by the critic read of #1736 to #1740; all three answered
+
+The weekly critic read of 9 November left three wording points for Dermot. They were named in the body of #1737 and nowhere else, and a pull request body is not a record (`CLAUDE.md`, *Work that needs the desktop*; this file takes a line whenever something is left undecided). The second is put here once, as options; the first and third are already answered. Nothing is changed in `src/` or in the two story-bible files concerned.
+
+1. **The Young Star Rangers focus line's *one of fourteen*** (`focus.md`, the `young-star-rangers` edition line; `edition-reader-profiles.md`, Young Star Rangers, *Loses them*). Season 9 counts fourteen Deputies before Varn and makes her the fifteenth (S09E01C01, *the fifteenth Deputy the Corps had handed her*; S09E01C05, *Fourteen Deputies before this one* and *In fifteen Deputies*). **(a)** *one of fifteen* in both places; **(b)** leave it, read as one more of the kind the fourteen were. **Answered 9 November 2026, before this was recorded: (b), leave it** (his *"As recommended"* to the critic read of #1726 and #1728–#1734, PR #1735): *one of fourteen* stays, because Smith's own line in S09E01C05 carries the fifteenth Deputy. Corrected 10 November 2026; the answer had been kept only outside the repository. Nothing is edited.
+2. **Tír na nÓg's *rarely align, about once a year*** (`src/lore/planets/tir-na-nog.md`). The 9 November triage settled the clause as it now stands (option 1, in the *Received* section below: both words can stand for a shadow transit), and the same day's critic read recommended dropping *rarely*. Two passes disagreeing over one clause is a taste call, so it comes to him once: **(a)** leave it as the triage settled it; **(b)** *The two align about once a year, on a day the local almanacs never quite agree on*. **Answered 13 November 2026: (a), leave it** (his *"Leave as it stands"*). **Recommended: (a)**, because the triage's reading is on the record with its reason, and (b) would leave *the rare Conjunction* standing elsewhere on the same page and *rarely align* in the survey note. **Answered 10 November 2026: (a), leave it** (his *"Yes, do all"* to the recommendation): the clause stands as the triage settled it.
+3. **The reader profile's *a year*** (`edition-reader-profiles.md`, Young Star Rangers, *Wants*). Answered, not open: `intake-2026-11-09.md`, *Young Star Rangers: a month, not a year*, keeps it on purpose, *because it describes what the reader comes for, not what the page promises*. Recorded here only so that it is not raised a third time.
+
+## The Verdani history, Ruvel Swardkin — the weekly Fable pass of 9 November 2026, stage 3c — DRAFTED same day on Fable (the line read as a position spoken), choices named in the PR, his to overrule
+
+The Verdani line of the *Histories in their own voices* series below, the
+first unticked line on 9 November. Drafted as
+`src/codex/counted-twice-answered-once.md`, the fifteenth entry of the
+series, with its author's page `src/characters/ruvel-swardkin.md`, grounded
+only in `verdani.md`, `planets/verdance.md`, `greenward-habitat.md`,
+`the-guest-ring.md`, `federation-of-sentient-beings.md`,
+`cross-biosphere-taxonomy.md` (*Verdani taxonomy classifies by symbiont*),
+the four Verdani character pages, S01E00C08 *Nobody Present*, the three
+Verdani timeline entries of the dated frame (~2806, 2822 and 2826 UCSD) and
+the ruled Verdani sections of `species-design.md`, `mind-design.md` and
+`civilian-dress.md`, with the rest marked absent in a *What the Record Does
+Not Carry* section. The portrait prompt is `images.md` § 51, filed 18 November 2026 (§ 85);
+the title card is made.
+
+**Why Fable and not Opus.** The line names *the Fourfold Accord, one Verdani
+position made from four governments, argued from specifics, counted in local
+years*. Read against the planet's page, the Accord is a council that
+*convenes* when an outside power requires a single Verdani position, has *no
+authority over internal law* and keeps no office that files anything; its
+product is a position, and a position argued from specifics by four seats and
+given by one is a telling with an argument in it, not a report. So the entry
+is the position as spoken, by one named delegate, with the other three seats
+visible in it by what each would not leave out and what each kept out. The
+Cerebraun line, by contrast, named *the Hegemony's filing* and went to Opus.
+His, or Opus's, to read the other way; if the line is read as a filing, the
+entry stands as the Accord's spoken position and a written one is not owed.
+
+Settled by recommendation under the dilemma-only rule, each his to overrule:
+**the author** (a delegate of the Aurelin Herdlands, the one of Verdance's
+four countries with nobody on record after the 25 and 26 October fills gave
+the fens Meril Duskkin and the terraces Tavin Ledgekin; a delegate because
+the line's voice is the Accord's, and the Accord's voice is a seat's; not
+Isren Farrowkin, on the Mhoren-not-Vhen pattern, and because her page places
+her at the assembly in 2826 UCSD and the Concord's seat at the sitting is left
+unnamed for that reason); **the name** (*Ruvel Swardkin*, coined, a personal
+name and a kinstrain name in the order the people's page gives, *Swardkin*
+a fourth kinstrain name on the *and others* clause as *Ledgekin* was, with no
+meaning asserted; the alternatives are *Ruvel Hoarkin* or *Ruvel Wendkin*, or
+a name he gives); **the pronoun** (*she*, the translation default the
+record's other Verdani take; nothing new); **the mode** (the position given
+aloud and taken in the working rendering, since the record describes no
+channel of Verdani speech and Isren speaks in C08; given at an orbital trade
+platform, which the people's page gives Verdance, with the reader asked up
+and not down, so that no Ranger is placed on Verdance's surface and the
+Greenward protocol is neither extended to the Corps nor tested); **the
+frame** (`library: "Survey Archive, Threshold Station"`, the Sevrane pattern,
+since a rendering is held; the asking carried through the Federation record,
+as for the Ollune, and treated on Verdance as an outside asking, which is the
+Accord's own mandate on the planet page); **the four seats on the page** (by
+seat and never by name, since the record names no delegate but Isren; each
+seat's insistence a specific of its ground, water, held rights, the roof's
+light cost, the routes, never a temperament, under `species-design.md`'s
+*use them for texture, not for temperament*); **the count** (the Accord
+counts from the Federation survey's coming, *because a count begins where
+counting becomes necessary*; the four countries' own counts and the Accord's
+age before contact left as *before*; the second year and the ninth year
+given, the present year declined on the Stonewake seat's asking, and no
+Accord year set beside any event the record dates, so the Krenyi and
+Prismeri precedent holds and nothing fixes a conversion of Verdance's years);
+**the double count** (the people's page's two catalogued species given from
+the steppe side, the author being *the kind it counted twice*; what the
+survey made of the fens and the terraces is the author's reading, marked so
+by the desk); **membership** (the ninth year's yes argued as four questions,
+light, law, what came back, whether a thing joined could be left; the fit
+*close to seamless* explained from the Verdani side and the record's date for
+membership left unfixed); **the ring** (the Accord *did not sign*, never
+objected, never asked, both kept side by side; the Republic's wish for the
+water, the Concord's silence on the roof and the Herdlands' watch on the
+routes given as the sitting's askings, valid for the author; *twenty years*
+quoted as the record's count and no local count set beside it); **the light
+read from outside** (Isren's stake given as the Concord's seat's asking, the
+assembly's decision left where C08 leaves it, since the Accord was not in
+that room); **the one in the Corps** (Elsha Rootkin named by corps and
+lineage only; which country the Corps was asked in by left with that country,
+the author adding nothing, so the *not established* in `species-design.md`
+stands); **the four gaps** (the Understory's bonding restriction, the
+Drylanders, the Dominion's revenue and the Waystation Compact's seats each
+named as left out and not filled, under the Accord's own no-internal-law
+mandate and the Marked Absences rule); **the title** (the survey that counted
+them twice and the Accord that answers once); **the ordinal** (fifteenth, the
+fourteen numbered entries counted on 9 November).
+Not asserted: any date in any reckoning the Archive can convert; Verdance's
+contact or membership year; the Accord's founding or its age at contact; a
+conversion of Verdance's years; which delegate held the Concord's seat; how
+the Accord picks the seat that speaks (*turn*, the author's word); what the
+Herdlands herd; what the assembly decided in C08; the ring's view of
+anything; a Verdani language channel; a Verdani age or lifespan; any chapter.
+Nothing in the entry moves the reciprocal instrument's ~2806 UCSD or the
+*twenty years* on `greenward-habitat.md` and `the-guest-ring.md`.
+**One option left for him, not blocking, (a) recommended:** the Accord's
+count from the coming is the author's and the Accord's; **(a)** it stays a
+Codex claim, valid for its author, and `planets/verdance.md` is not touched;
+**(b)** the planet page takes one clause under *The Fourfold Accord* saying
+the Accord dates its own sittings from the Federation survey's arrival, an
+extension derived from the entry. (a) is recommended because the planet
+page's Accord section is the Archive's and the count is a people's own
+reckoning, which the record files beside its own and never adopts
+(`timekeeping-and-the-common-record.md`, *No Galactic Calendar*).
+**Settled by Fable 2026-11-16, his to overrule: (a).** The count stays a
+Codex claim, valid for its author, and `planets/verdance.md` is not touched.
+The precedent is his ruling of 9 October 2026 (no galactic calendar; in
+`CLAUDE.md`'s words, *a year is always somebody's year*) and the Codex rule that an entry is never the story asserting a fact.
+(b) stays available as an extension if a chapter set on Verdance needs the
+Accord's reckoning on the planet page.
+
+---
+
+## The word asked for her first command, *Spent* (S03E03C01) — the weekly Fable pass of 9 November 2026, stage 3 — DRAFTED same day on Fable, choices named in the PR, his to overrule
+
+The next chapter of Tissadelle's middle under the 18 October ruling (option A, below), Season 3 being still the checklist's second gap, and the first chapter of a new Episode 3 under the 5 November rule. Autumn 2829: a fold-approach post falls open on Wender's line, the lists carry a Chief Ranger with no department since the spring, the desk that keeps the lists asks Arashobal for a word, and Arashobal gives the material part of the summer and the Dock Seven fact she kept a year, and renews her own mark against a post in the same reply; Wender reads the name on her line, is not asked, adds nothing, and does not go out. Shepherd holds no viewpoint, so *Received*'s canon fact that the record does not say where she was posted before the late autumn stands untouched. Six readings settled at Fable and recorded in `intake-2026-11-09.md`, last section: the beat; the heads; the post on Wender's line; the lists' mark; the slot as Episode 3; the title. Nothing in it met the bar for him. **Left as an option, not blocking:** whether a short Shepherd block on the hull out to the post is ever added to the chapter; recommended not, since the chapter's point is that she is in none of its rooms. **Settled by Fable 2026-11-16, his to overrule: no Shepherd block is added.** It is not a dilemma, and the recommendation stands under his rule of 13 October 2026. The record gives two more reasons. *Received*'s canon fact says the record does not say where she was posted before the late autumn, and a block on the hull would press on it. And the chapter is merged, so a new viewpoint is new material that waits to be asked for.
+
+## The early drafts, reviewed — raised by Dermot 10 November 2026, OPEN (work, not a ruling)
+
+His direction, verbatim: *"Every in those early drafts should be subjected to a critical review and reevaluation"*. The worklist is `early-drafts-review.md`: 100 pages first written before 3 July 2026, each ending as stands, clarify, extend, a dilemma for him, or a prose pass for Fable. The issues are #1746 (Opus), #1747 (Fable's read of the eight chapters) and #1748 (desktop: the full 27 May brief, not found on GitHub, and the tool behind each of his 39 pages, answered 10 November; see the review's Scope). What reaches him is each dilemma, as choices. *Triage 16 November 2026 (Fable), stale clauses closed:* #1747 closed on 15 November with the Fable read (the section above; its one dilemma ruled A, #1872), and #1748 closed on 11 November. #1746, the Opus lane, is the one still open, and it is work.
 
 ## A theme and title for the trailers — raised 5 November 2026, RULED 6 November 2026
 
 His *"A, A"*: the late note and the closing title, one core varied by thread, on
 trailers only (`music-prompts.md`, *A theme and title for the trailers: ideas*).
-Still open there: whether Director takes a supplied track or lettering, and how
-a theme is joined to a film outside it. Two supplied recordings stand as candidates
+~~Still open there: whether Director takes a supplied track or lettering, and how
+a theme is joined to a film outside it.~~ Two supplied recordings stand as candidates
 beside the chosen theme, 6 November 2026, and which passage of them, if any, is
-usable waits on his hearing them (same section).
+usable waits on his hearing them (same section). *Triage 9 November 2026
+(Fable):* the three unknowns in that section (whether Director takes a
+supplied track or lettering, whether anything joins a theme to a film outside
+it, fresh take or edit for a variation) are tests on his desktop with the
+tools, not decisions; nothing here waits on a ruling, only on his ear and a
+run. Nothing has been generated.
 
 ## Episodes as self-contained stories — raised by Dermot 5 November 2026, RULED the same day: option (a), *"New episodes, reviews"*
 
@@ -177,13 +1913,17 @@ lifespan; the Ollune language beyond the record's handful of words; the
 courier's name or corps; any chapter. Not done: no chapter; no portrait
 prompt (owed in `images.md` from the Ollune body of 20 October, on Ilyare's
 prompt of record); no title card (the card tools need `sharp` or the `.ps1`,
-neither to hand); one See-also clause on `ollune.md` (an extension).
+neither to hand); ~~one See-also clause on `ollune.md` (an extension)~~ —
+**closed 9 November 2026 (stale)**: the clause landed with the entry in
+#1653 (`ollune.md`, *See also*, *For the history as the Ollune themselves
+cry and mark it*). The prompt and the card are still owed, desktop steps,
+not decisions (triage 9 November 2026).
 
 ---
 
 ## The seventh revisit home, *Received* (S03E02C04) — the weekly Fable pass of 2 November 2026, stage 3 — DRAFTED same day on Fable, choices named in the PR, his to overrule
 
-The next chapter of Tissadelle's middle under the 18 October ruling (option A, below), Season 3 being still the checklist's second gap. Late spring 2829: the seventh Counterpane revisit home, the bench signed over at the Survey Corps Standards Office's receiving door on Earth, the general operations department ending on that signature by its order's own terms, Shepherd leaving before the finding, Halvorsen not sitting on the audit, and nine days later the seventh confirmation at the width of one membrane. Seven readings settled at Fable and recorded in `intake-2026-11-02.md`, last section: the beat (the audit at home over the roster winter); Shepherd leaving rather than waiting; two established POVs and nobody new; fourteen names; the department ending at the receiving signature; nine days; Halvorsen's last line. Nothing in it met the bar for him. **Left for him there, not blocking:** the Tír na nÓg *rarely align* clause from the stage 2 critic read, two options, (1) recommended. The 19 October worklist's Counterpane line is struck below as paid before it was written.
+The next chapter of Tissadelle's middle under the 18 October ruling (option A, below), Season 3 being still the checklist's second gap. Late spring 2829: the seventh Counterpane revisit home, the bench signed over at the Survey Corps Standards Office's receiving door on Earth, the general operations department ending on that signature by its order's own terms, Shepherd leaving before the finding, Halvorsen not sitting on the audit, and nine days later the seventh confirmation at the width of one membrane. Seven readings settled at Fable and recorded in `intake-2026-11-02.md`, last section: the beat (the audit at home over the roster winter); Shepherd leaving rather than waiting; two established POVs and nobody new; fourteen names; the department ending at the receiving signature; nine days; Halvorsen's last line. Nothing in it met the bar for him. ~~**Left for him there, not blocking:** the Tír na nÓg *rarely align* clause from the stage 2 critic read, two options, (1) recommended.~~ — **(1), settled by Fable 9 Nov 2026, his to overrule**, and applied in the triage PR: `planets/tir-na-nog.md` now reads *The two rarely align, about once a year, on a day the local almanacs never quite agree on*, a clarification under the 25 August rule resting on the published chapter (S01E00C13, *it would do for a year, and then it would do again*; *the next one was in a year and some days, and did not agree with itself about the days*). Not a dilemma: *rarely* and *about once a year* can both stand for a shadow transit, the page's *the rare Conjunction* is untouched, and the Sen's-years precedent does not apply, since the chapter is a Fable draft merged under *his to overrule* and the page is the Archive's, not his approved prose. The 19 October worklist's Counterpane line is struck below as paid before it was written.
 
 ## The tables Drey asks for, 2711 to 2720 — raised 2 November 2026 by the Benevolent Critic read of #1635–#1639, RULED 6 November 2026: A (Dermot's *"Yes, all five"*); both figures in `bound-in-behind-it.md` now read 2719, and her tenure line stands
 
@@ -2793,11 +4533,34 @@ same rule:
   card is made; Mhoren's portrait was filed 23 October 2026 from round 2 of
   `images.md` § 28, cropped to keep the legs out of frame. The section
   *The Ovruhn history, Mhoren* at the top of this file records the choices.
-- [ ] **Verdani** — `src/lore/verdani.md`, `src/lore/planets/verdance.md`,
+- [x] ~~**Verdani** — `src/lore/verdani.md`, `src/lore/planets/verdance.md`,
   `src/lore/greenward-habitat.md`, `src/characters/isren-farrowkin.md`.
   Voice: **the Fourfold Accord**, one Verdani position made from four
   governments, argued from specifics, counted in local years. Mind the open
-  question below on the reciprocal instrument's year.
+  question below on the reciprocal instrument's year.~~ — **drafted
+  9 November 2026** (Fable, the weekly pass, stage 3c; the line read as a
+  position spoken, not a filing, since the Accord convenes and its position
+  is argued and given, and a council with no authority over law files
+  nothing): `src/codex/counted-twice-answered-once.md`, by Ruvel Swardkin,
+  the Aurelin Herdlands' delegate to the Fourfold Accord
+  (`src/characters/ruvel-swardkin.md`), the fifth Verdani the record names
+  and the first of the steppe, not Isren Farrowkin. The Accord's one
+  position, made in a sitting of its four seats at the Archive's asking and
+  given aloud by her to a Survey Corps reader at an orbital trade platform,
+  the reader asked up and not down; `library: "Survey Archive, Threshold
+  Station"`, the Sevrane pattern. A history argued from what each seat would
+  not leave out and marked where each seat kept something out: four lights,
+  the Accord before anyone asked, the survey that counted them twice and the
+  second year in which it stopped, the ninth year's yes, one seat and eleven
+  years of losing by less, the ring the Accord did not sign and has not
+  asked, the light read from outside, one of theirs in the Corps, four gaps
+  marked, and no year. Every interval in Verdance's years in the Accord's
+  count from the coming; the present year declined, and no count set beside
+  any date of the record's, so the reciprocal instrument keeps its ~2806 UCSD
+  on the timeline and the entry fixes no conversion. Title card made; the
+  portrait prompt is `images.md` § 51, filed 18 November 2026 (§ 85). The section *The
+  Verdani history, Ruvel Swardkin* at the top of this file records the
+  choices.
 - [x] ~~**Prismeri** — `src/lore/prismeri.md`, `src/lore/planets/prismere.md`,
   `src/codex/plates-of-the-prismeri.md` (a human naturalist's plates),
   `src/characters/isserith.md`. Voice:
@@ -3296,7 +5059,7 @@ Dermot asked, 14 October 2026: *"Any other people groups that seem under represe
 - [x] ~~**An Ovruhn Ranger**: `ovruhn.md`, *In the Corps*, describes Ovruhn Rangers in structural survey, search, acoustic watch and disaster mass care; the one named Ovruhn, Vhen, is a chorus keeper on Thavren. This line is the Corps half of the Ovruhn entry's *"any Corps character"*.~~ **Filled 24 October 2026** (Fable, by the daily Fable fill; the section *An Ovruhn Ranger, Rhuven* above records the choices): Rhuven, Field Officer, Survey Corps, Meteorology Branch, the acoustic observer of a world with weather the record does not name, posted alone, 2826 UCSD (`src/characters/rhuven.md`; portrait prompt `images.md` § 34, not generated). The acoustic-watch line of the four was taken because it is the one the record already gives a branch and a doctrine (`star-rangers-survey-corps.md`, the Meteorology Branch's locally posted observers); which corps holds search and rescue, and which the Ovruhn mostly join, stay not established.
 - [x] ~~**A Prismeri on a Corps posting**: guild astrogators do Survey Corps fold-route confirmation under the compact, and Prismeri contracts name *Ranger liaison postings*, but no Prismeri individual is on record (the *Federation peoples* Prismeri line above is the people as a whole; this one is the posting). Whether such a posting is a Ranger or a seconded guild member is choice 4 in that section. **Choice 4 was ruled A on 14 October and narrowed 29 October 2026** (Dermot, verbatim: *"Only the Academy would needed seconded or external faculty as instructors but would create a conflict of interests and neutrality if used for General Operations or Special Missions"*; `species-design.md`, choice 4): the line is fillable either as a sworn Prismeri Ranger on a field posting, or as a seconded guild member teaching at the Academy, never as a seconded member on a general operations or special purpose mission. Notes above that call choice 4 open are stale on this point.~~ **Filled 29 October 2026** (Fable, by the daily Fable fill; the section *A Prismeri instructor at the Academy, Essarith* above records the choices): Essarith, a Full Wings reader of an astrogation guild of Prismere, seconded under the compact as an instructor at the Survey Corps' college of the Academy, in the piloting and navigation school, 2826 UCSD; on the Corps' rolls as the guild's, not a Ranger, no rank and no tab (`src/characters/essarith.md`; portrait prompt `images.md` § 45, not generated). The Academy shape was taken over a sworn Ranger because every Prismeri off-world line on record is a guild reader under contract (the contracts' *Ranger liaison postings*, the readers who come back in *Two Points in One Life*) and no page has any Prismeri enlist; `prismeri.md` gains the ruling's sentence as an extension. A sworn Prismeri Ranger stays open, named absent on the page, and would be a field posting under the ordinary ladder.
 - [x] ~~**A Verdani in or beside the Corps**: Verdani need only full-spectrum light, which Ranger vessels already carry, and Isren Farrowkin sponsored the Survey Corps data-sharing proposal, but no Verdani Ranger is on record.~~ **Filled 25 October 2026** (Fable, by the daily Fable fill; the section *A Verdani Ranger, Elsha Rootkin* above records the choices): Elsha Rootkin, Deputy Officer, Survey Corps, Ecology Branch, on the planetary survey crew of a Survey vessel the record does not name, on a watered world it does not name, 2826 UCSD (`src/characters/elsha-rootkin.md`; portrait prompt `images.md` § 42, not generated). *In* the Corps rather than beside it, since a secondment is the shape choice 4 below reserves for the Prismeri and the record gives the Verdani no compact instrument for one; the Ecology Branch because its *habitable for* is the question the people's light budget already asks. One option is left for him in that section, the strain colour, with the canopy belt recommended.
-- [ ] **The corps of the four non-humanoid Rangers on record**: Mira of Brine, Qiren Tal, Sethka Ru and Suvra Kel each have a role and no corps or rank on their pages; fill when a chapter or portrait needs one, on the Veyr precedent of one plain seated tab until then. — **Skipped 2 November 2026 and brought to him as options** (Fable, by the weekly pass; the last unticked line on this list). The line's own trigger has not fired: only one chapter names any of the four, S05E01C01 *Refusal to Certify*, tagged Safety Corps, and `species-design.md` (*In the Corps*, Veyr Basaltborn) reads that tag and still marks Qiren Tal's corps and rank *not established*, as it marks the other three; all four portraits are filed, Mira's and Qiren's with the plain tab by the 12 and 13 October rulings and none showing a corps colour; and the Rhuven fill of 24 October kept the four as they are, deriving nothing back onto them. Settling a corps now would settle what the record keeps open: which corps holds search and rescue (Suvra Kel) and which holds an environmental surveyor (Mira of Brine) are both *not established* in `species-design.md`. So an existing Ranger's corps and rank is a canon fact the record reserves, not a gap a page can fill. Options: **(a)** leave the line as written, the plain tab until a chapter or portrait asks, and read this list as worked through with this line held rather than open; **(b)** derive the one corps the record attaches to any of the four, Qiren Tal in the Safety Corps on the chapter's tag, rank still blank, and leave the other three not established; **(c)** rule all four, corps and rank, by his word. **Recommended: (a)**, because the line already says when it is to be filled and nothing has asked yet, and (b) would read a chapter tag as a posting.
+- [ ] **The corps of the four non-humanoid Rangers on record**: Mira of Brine, Qiren Tal, Sethka Ru and Suvra Kel each have a role and no corps or rank on their pages; fill when a chapter or portrait needs one, on the Veyr precedent of one plain seated tab until then. — **Skipped 2 November 2026 and brought to him as options** (Fable, by the weekly pass; the last unticked line on this list). The line's own trigger has not fired: only one chapter names any of the four, S05E01C01 *Refusal to Certify*, tagged Safety Corps, and `species-design.md` (*In the Corps*, Veyr Basaltborn) reads that tag and still marks Qiren Tal's corps and rank *not established*, as it marks the other three; all four portraits are filed, Mira's and Qiren's with the plain tab by the 12 and 13 October rulings and none showing a corps colour; and the Rhuven fill of 24 October kept the four as they are, deriving nothing back onto them. Settling a corps now would settle what the record keeps open: which corps holds search and rescue (Suvra Kel) and which holds an environmental surveyor (Mira of Brine) are both *not established* in `species-design.md`. So an existing Ranger's corps and rank is a canon fact the record reserves, not a gap a page can fill. Options: **(a)** leave the line as written, the plain tab until a chapter or portrait asks, and read this list as worked through with this line held rather than open; **(b)** derive the one corps the record attaches to any of the four, Qiren Tal in the Safety Corps on the chapter's tag, rank still blank, and leave the other three not established; **(c)** rule all four, corps and rank, by his word. **Recommended: (a)**, because the line already says when it is to be filled and nothing has asked yet, and (b) would read a chapter tag as a posting. — **(a), settled by Fable 9 Nov 2026, his to overrule**: a week on, nothing has asked; the line's own *fill when a chapter or portrait needs one* is the 14 October worklist rule, and the 19 October triage's standing (*worklists and items he deferred in his own words are left as he left them*) answers it. Nothing in `src/` changes; the list reads as worked through with this line held, and the four stay *not established* until a chapter or portrait asks.
 
 **The wider scales: lore with no prose** (added 19 October 2026 at Dermot's *"other concordants, membrane-universes, archclusters, formclusters and mathematical regimes"*, then his option (a)). A count on main that day: *Concordant* appears on 95 Archive pages and in 6 chapters, all of them the Solar System's own; the four universe pages under `src/lore/universes/` appear in no chapter; *archecluster* is on 36 pages and in 4 chapters, none set outside the local one. Each line below is prose (Fable's: a chapter, or a POV block in one) set at or reaching that scale, grounded only in its pages, with the rest marked absent.
 - [x] ~~**Another Concordant**: no page names one besides the Solar System's (`solar-system-concordant.njk`, `concordant-membranes.md`). A chapter that meets one needs a name first, and a name is a canon decision, so this line is skipped and brought to him as options until a page supplies one.~~ — **RULED 28 October 2026: a Concordant Zone is written by its universe's name, *Deadwater's Concordant*, and carries no proper name of its own** (Dermot, verbatim *"Option 1: Deadwater's Concordant, zones named by their membrane"*, of three options drafted on Fable; the other two were *Comhréir na nDaoine Maithe*, the Union's word for Tír Tairngire's zone, and *Filinesse*, the Caomhari's). **The line's premise was wrong, and is corrected here:** the Solar System Concordant is the civil compact of 2543 UCSD, restyled the Concord in 2790, not a Concordant Zone (`solar-system-concord.md`: the Solar System sits *inside* one and is *not a small Concordant*), so the record named no zone at all, the home one included. Every zone edge inside our own universe lies a horizon or more away (`boundary-zones.md`, `concordant-membranes.md`), so the only zones a chapter can meet are a neighbouring universe's, and Deadwater's is the one a person can reach, by its single certified fold route, QSH never having worked there (`universes/deadwater.md`). Grounding: the registry *names what it meets* (`archecluster.md`); the record already writes *Tír na nÓg's own Concordant* (`universes/tir-tairngire.md`); and *there is no unclaimed interior* (`concordant-membranes.md`), so Deadwater's staged system lies in one zone. Commits the record to: a zone takes its universe's name in the possessive, never a proper name, because no observer can bound one from inside; our own zone stays unnamed, as the local archecluster does. Leaves open: how many zones any universe holds, and every zone edge. Nothing in `src/` changes until a page or chapter needs the phrase; the prose half of the line is now ready for Fable, set in Deadwater. — **The prose half paid 28 October 2026 by S01E00C12 *Left Blank*** (Fable, the same evening): the Deadwater platform's twenty-first return, early spring 2826, with a *Zone* line new on the sheet, in the POVs of the platform's Section Lead Agnete Solvang and Field Officer Benedek Rónai of the Archive Branch only; the platform leaves the line for the Archive, and the Archive on Threshold writes *Deadwater's*, the first zone other than the local one written into the record, by its universe's name and with no proper name, while the home sheets' lines stay blank. Seven readings settled at Fable, his to overrule (`intake-2026-10-28.md`): the phrase entering by the registry and not by a survey; 2826 and the S01E00 slot; two new named people with no pages yet, Sen's desk not used; the line left blank by the platform and filled at the Archive; the Medical Corps' column as initials with no word; Solvang at term with no reason given; the home lines blank, never *the local*. Both options left open there were taken on the recommendation: character pages for the two, `src/characters/agnete-solvang.md` and `benedek-ronai.md` (PR #1570), and the possessive convention as a paragraph of `src/glossary/concordant.md`, *How the record writes one*, citing the chapter (PR #1570; the stale *left open* corrected 2 November 2026).
@@ -3368,7 +5131,7 @@ recommended** (*"Approved"*): the body points extended into
 `src/lore/cerebraun.md`, and Sohrel's portrait re-rolled and filed (§ 13 of
 `images.md`).
 
-## Engineering as the writing method, a Journal entry — raised 11 October 2026, SETTLED BY FABLE 14 October 2026 (draft after a trigger; drop if none by 30 November 2026)
+## Engineering as the writing method, a Journal entry — raised 11 October 2026, SETTLED BY FABLE 14 October 2026, CLOSED 30 November 2026 (dropped at the drop date)
 
 Noted in `ideas.md` (*Engineering as the Writing Method*) at Dermot's choice,
 *Option 1, note it for later*. Nothing is drafted. Fable drafts it, since
@@ -3416,6 +5179,16 @@ session with the capacity for it (a Journal entry, not this triage's work),
 with the worked cases now plentiful (every daily fill since 19 October names
 the choices it settled in its PR body); the 30 November 2026 drop date stands,
 and if no draft exists by then this section closes with that reason.
+
+*30 November 2026: closed, dropped.* No draft exists at the drop date, so
+this section closes as Fable's 14 and 26 October readings set out (Dermot
+may reopen it). The core argument has since reached the Journal by another
+route: *The Same Discipline at a Different Desk* says why a career in
+software engineering is not set aside when the work is a story, and treats
+the gates as contracts. Model routing and who approves whom, the one part
+no published entry carries, stays in `CLAUDE.md` and needs no essay unless
+a later lesson calls for one. The `ideas.md` note stays as the record of
+the idea.
 
 ## The four polities' populations — raised 10 October 2026, RULED same day (*Option 1, Celtic Union has better diplomatic ties the the Federation and Hegemony*)
 
@@ -4039,13 +5812,13 @@ stamped on 30 August 2026". The two unpicked options are closed.
 
 ## The burnt-out leader direction — raised 26 August 2026
 
-`intake-2026-08-26.md` records the direction verbatim (rejecting the
-corrupt-politician trope; the burnt-out leader claimed as ground Dermot
-identifies with) with a canon survey showing the corpus already holds it. The
+`intake-2026-08-26.md` records the direction (rejecting the
+corrupt-politician trope; the burnt-out leader claimed as ground the story
+may write from inside) with a canon survey showing the corpus already holds it. The
 theme section is in `ideas.md`; a distilled line proposed into
 `life-lessons.md`. Three readings await his confirmation:
 
-- ~~**"can identity with"** read as a typo for *can identify with*.~~ —
+- ~~**A typo in the original wording** read as the obvious word.~~ —
   **confirmed, settled by Fable 19 Oct 2026, his to overrule**: a typo reading, mechanical, with no other
   plausible expansion.
 - ~~**The rejection's scope** read as a *trope* rejection (corruption never
@@ -4056,7 +5829,7 @@ theme section is in `ideas.md`; a distilled line proposed into
   engine of a leader or major figure; minor corruption in minor or supporting
   characters permitted as texture. Both qualifiers load-bearing; recorded in
   full in `intake-2026-08-26.md`.
-- ~~**"I can identify with"** read as licensing interiority — burnt-out
+- ~~**The identification** read as licensing interiority — burnt-out
   leadership writable from inside as a POV position, generalised per
   `life-lessons.md`'s rule (the structure enters the work, the circumstances
   don't).~~ — **confirmed, settled by Fable 19 Oct 2026, his to overrule**: it rests on `life-lessons.md`'s
@@ -4964,8 +6737,10 @@ be found without reading 1,300 lines.
   by design. `images.md` records the Eden Reeves and the Threshold Reeves as
   deliberate twins, the same model on two deployments, the second's figure
   further along; the difference is the point and is in both alt texts.
-- **A headmate of Tissadelle — RULED 3 September 2026, drafted, one thing
-  still open** (intake
+- **A headmate of Tissadelle — RULED 3 September 2026, drafted, ~~one thing
+  still open~~ nothing open (closed 9 November 2026, stale: the two readings
+  flagged for the *Asteria* subsection were in #647, merged 3 September, so
+  they are confirmed as drafted, on the 19 October #547 precedent)** (intake
   2026-08-24, detail in `images.md`'s Open work). Dermot supplied a generated
   portrait (blue-haired woman, night forest), reassigned in-session from
   "Asteria the Sage" to "a headmate of Tissadelle", destination "codex art".
@@ -5011,6 +6786,11 @@ Raised 20 August 2026, when a check found that **none of the five files in
 `src/audio/` has a prompt recorded anywhere** — the Prismere failure repeated in
 a medium nobody was watching. `music-prompts.md` now carries the briefs; these
 are the parts it could not decide.
+
+**Footer theme music removed 15 November 2026** (Dermot, *"Remove it"*;
+`music-prompts.md`, top). The four `.wav` themes, *Rotational Hum* and the
+Told's theme left `src/audio/` with the player, so the theme items below are
+history: the WAV-to-m4a transcode follow-up is moot and owes no desktop step.
 
 - ~~**Do the four edition themes get regenerated?** Their prompts are gone, so a
   regeneration is a *new* track under an existing label, not a recovery — a
@@ -5077,17 +6857,20 @@ but larger, because nothing in the toolchain looks at `src/video/` at all.
   only the container goes; restorative work, first tier. *Follow-up, a
   desktop step:* extract the frame at full size and the audio to `.m4a`,
   swap the page's embed, remove the `.mp4`. Not done in the triage.
-- **Two Slipwave videocasts filed 7 October 2026, three things open.**
+- **Two Slipwave videocasts filed 7 October 2026, ~~three~~ two things open.**
   `src/codex/odonata-raise-your-banners.md` and `src/codex/borrow-the-angle.md`
   carry Dermot's two music videos with their captioned lines as the only
   confirmed text. Open and his: **which session** they belong to (the entries
   and `slipwave.md` leave it unstated); **the full lyric sheets**, which close
-  the transcriber's gap when supplied; and **the two codex covers**, owed from
+  the transcriber's gap when supplied; ~~and **the two codex covers**, owed from
   `make-codex-cover.ps1` so the Slipwave card set stays whole (a
-  `needs-desktop` issue). If he rules them dock-era with Shepherd, her page's
-  *two dock-circuit recordings survived* line needs an extension. *Triage
-  19 October 2026:* the session and the lyrics are inputs only he holds, not
-  a choice to settle; the covers are a desktop step. Left as his.
+  `needs-desktop` issue)~~ — **closed 9 November 2026 (stale)**: both cards
+  were made 8 October 2026 (`src/images/codex/odonata-raise-your-banners.jpg`,
+  `borrow-the-angle.jpg`, closing #1016) and matched to the set on 11 October,
+  before the 19 October triage called them a desktop step. If he rules them
+  dock-era with Shepherd, her page's *two dock-circuit recordings survived*
+  line needs an extension. *Triage 19 October 2026:* the session and the
+  lyrics are inputs only he holds, not a choice to settle. Left as his.
 - **Two newly identified recordings need canon homes** (identified 20 August
   2026). The 3:49 is **Slipwave**, which makes a fourth recording by a band whose
   catalogue `slipwave.md` already characterises — *a handful, most incomplete or
@@ -5105,7 +6888,11 @@ but larger, because nothing in the toolchain looks at `src/video/` at all.
   `StarRangers_3` files and a re-wrap of the existing Ballad, all 854×480
   still-over-audio. Recorded in `music-prompts.md`; each needs its tool and
   prompt pasted in, and a decision about whether it is site furniture or an
-  in-universe recording with a named author. *Triage 19 October 2026:* the
+  in-universe recording with a named author. *21 November 2026:* the tool is
+  settled for the Codex files, *Paper Galaxies* and the Ballad among them
+  (Dermot: *"They were made using MyTunes app for Android phones"*), and their
+  prompts are not owed, since *"The original prompts were not saved"*: the
+  entries stay unrecorded for good. The four with no home are untouched. *Triage 19 October 2026:* the
   prompts are his to paste; of the four without a home, none is in the
   repository, so the furniture-or-recording question arises only when one is
   filed, and the filing PR puts it. Not a decision now.
@@ -5125,11 +6912,15 @@ but larger, because nothing in the toolchain looks at `src/video/` at all.
   20 August 2026: reframed, not adopted.** Keep the concealed face, which is
   canon reasoning rather than styling; take the card's night, star field,
   moorland and red hair. Merged brief in `images.md` and
-  [`prompt-sheet.md`](prompt-sheet.md) 1.7. **Still open:** the portrait does not
+  [`prompt-sheet.md`](prompt-sheet.md) 1.7. ~~**Still open:** the portrait does not
   exist yet — the card cannot be cropped into one (479 px art region, title
   burned across her shoulders), so it needs generating at 1200×675. *Triage
   19 October 2026:* a generation item for his desktop (`images.md`,
-  `saint-aoife.jpg`, the merged brief), not a decision.
+  `saint-aoife.jpg`, the merged brief), not a decision.~~ — **closed
+  9 November 2026 (stale)**: `src/images/characters/saint-aoife.jpg` was
+  filed 3 September 2026 with the 28 August batch, to the merged brief (night,
+  the thorn well, red hair, the face turned down and in shadow), and the
+  character page's alt describes it. Nothing open.
 - ~~**Is low-gravity shuffle dance canon?** The 26 July intake marks it as not
   existing in canon; a supplied Grok clip depicts it, in full gravity. If it is
   to be established, the microgravity is the whole of what makes it worth
@@ -5499,8 +7290,8 @@ and register unchanged). Open:
 
 - ~~**Its face.**~~ — **ruled 3 September 2026: a second young-adult edition
   on a subdomain**, registered as `young-star-rangers` on
-  `young.fianilchruinne.com` (starquest palette for now; a palette of its own
-  is open). ~~The cPanel side — subdomain, clone, two-key `deploy.conf` — is
+  `young.fianilchruinne.com` (starquest palette until ~~a palette of its own
+  is open~~ **its own, `watch`, 9 November 2026**). ~~The cPanel side — subdomain, clone, two-key `deploy.conf` — is
   still to do.~~ **Live 7 September 2026**: the subdomain and `deploy.conf`
   block had existed since 3 September on the fianilchruinne.com clone, but
   that account's autopull cron had never run, so nothing deployed there
@@ -5806,6 +7597,10 @@ the portrait's tab, adopt the system on the page.
 
 ## The shadow at the edge — `intake-2026-09-05.md` — what it is RULED 6 September 2026
 
+**PUBLISHED 27 November 2026 as S15E07C01 *You're Up Early*** (`intake-2026-11-27-s15e07.md`), word for word, as the finale of Season 15; the bodies were compared with the draft and are identical. Its ten choices — the title, the season of the year in the timestamp, the four seams with Episodes 1 to 6, the note quoted in the `canon_facts`, the `related` list, the wording of *the shape of the saga*, and the season's focus line — were **RULED 27 November 2026**, his words: *"Yes, as recommended"*, all ten on (a) as placed; the focus line is approved and in `focus.md` (this line said OPEN until 29 November, two days after the ruling). What the thing is and whether it ever leaves stay unsaid on the page.
+
+**A second chapter, S15E07C02 *Consistent With*, DRAFTED 1 December 2026 and OPEN for his read** (`intake-2026-12-01-s15e07c02.md`), at his direction of 29 November, *"Tobble's conclusion about the visitor"*. Tobble enters, as his own finding, that what stands at the edge is consistent with a seed shed at the dock; the member Asteria reads it and does not sign it; the record still does not say what it is or whether it leaves. Open for him: whether *the visitor* meant the thing at the edge (as drafted) or the avatar of S15E06C02; the title; and the readings numbered in the intake.
+
 Dermot, 5 September 2026: a lingering shadow tries to invade Tobble's
 noögenic universe by assuming Tissadelle's appearance and form, but behaves
 in a way the real Tissadelle never would have; two stills and a clip
@@ -6015,6 +7810,15 @@ meta-dimensional fauna*) and realized on the Combine and fold-transit pages.
 ~~That the rival organisation is the Hyperfold Yield Combine, and that the name
 here means Dock Seven~~ — **both confirmed the same day, twelfth section:
 *Hypefold Combine and Dock 7 confirmed*.**
+
+## The Hyperfold Yield Combine's origins — `intake-2026-11-22.md` — CLOSED
+
+~~Whether an origin names who stood behind the Combine~~ — **ruled 22 November
+2026, verbatim *"Keep it unclaimed"*: no origin names its owners, and the page's
+two open points stay shut.** ~~Whether to draft the investor prospectus~~ —
+**drafted the same day at his *"Draft the prospectus"*, as
+`src/codex/hyperfold-offering-memorandum.md`; its choices are listed in the
+intake, his to overrule.**
 
 ## Vigil and the Gendarmerie, compared — `intake-2026-09-10.md`, second and third sections — nothing open; one marked absence (the *OPEN* label corrected 2 November 2026)
 
@@ -6332,6 +8136,8 @@ siege below the questing layer*. **Still open:**
   such a POV block on the contemplative rung, as *Asteria's Night* already
   does with her counsel block (`tier: "contemplative"`). Nothing is drafted.
 - What Tobble sees the counterfeit do, the tells, beyond wearing her face.
+- **DRAFTED 27 November 2026 on Fable as S15E04C01 *None Admitted*** (`intake-2026-11-27-s15e04.md`), the part of the siege before the founding, from Tobble and the member Asteria (POV id `asteria-headmate`). Its thirteen choices, the tells among them (choice 1) and Asteria's own ground (choice 6), were **RULED 27 November 2026**, his words: *"Yes, both"*, all thirteen on (a) as drafted; *Shuttle* kept at his *"Keep shuttle, merge"*. The chapter names no class and no mode.
+- **DRAFTED 27 November 2026 on Fable as S15E06C02 *None Seated*** (`intake-2026-11-27-s15e06.md`), the part of the siege after the founding, with S15E06C01 *None Further* beside it for the outside. Its twelve choices were **RULED 27 November 2026**, his words: *"Yes, as recommended"*, all twelve on (a) as drafted. Points 2 and 3 of *Critic read of #2159* were drafted on their recommended option (a) and carried as choices 8 and 1 — the visitor ministers to nobody yet and is not seen by Tobble, and the member Asteria carries a block — and his 29 November *"All as recommended"* on that read confirms both. The visitor's POV id is `telearch-avatar` (choice 10).
 
 ## Aoife the slave girl, champion and prophet of a hidden Fellowship — `intake-2026-09-27.md` — RULED same day
 
@@ -6414,6 +8220,11 @@ recommended), when it lands on the page (a cadet chapter around 2837
 recommended), and whether either animal travels with him (unruled).
 **Ruled the same evening, verbatim *Approved*:** all three as recommended.
 Nothing open until a thread reaches the year.
+**ANSWERED 28 November 2026** by S02E13C01 *Not Carried* (#2189): in the
+late summer of 2837 he is eighteen and holds Cadet standing. The corps
+stays unstated and the animals stay unsaid, by his rulings on choices 3 and
+4 of `intake-2026-11-28-s02e13.md`. His page carries it as of
+`intake-2026-11-28-s02e13-pages.md`.
 
 ## The first chapter outside the local archecluster, and Aoife's death — `intake-2026-10-05.md`, second section — APPROVED same session
 
@@ -6650,6 +8461,8 @@ His direction that *genetic disorders can often be treated and cured during preg
 
 (A) The three published *cosmetic nanites* (environmental technology, Terran wildlife, Tír na nÓg) stand as bounded, non-replicating upkeep, with surgical microdrones for medicine; recommended, no page changes. (B) *Nanite* leaves the record and the three pages are revised to drones.
 
+*Superseded 2026-11-15* (`intake-2026-11-15.md`, third section): *"No microscopic nanobots but small mini-robots for repair would be possible."* The three pages now say *small repair robots*, at his choice of the swap.
+
 ## ~~Mixed calendars in *Civilisation Comparison* and the Aoife lines~~ — `intake-2026-10-13.md` — RULED same day (*Yes please*: (A), labelled, one explanatory sentence; *The Warm-Edge Correlation* left in its author's voice)
 
 The table's columns are the 13th and 21st centuries (CE, the USC scholars' own notation before adoption) and the 29th (UCSD); in CE the present is the 27th, so the table reads an 800-year gap that is 600. The Saint Aoife page, Breanainn Ó Sé and *The Warm-Edge Correlation* set *a thirteenth-century holy woman* beside *a twenty-ninth-century* taxonomist or station the same way. (A) Label the columns and phrases with their calendars, *29th century UCSD (27th CE)*, and add one sentence in the page's own voice that the framework was built in CE and extended in UCSD; recommended, a clarification. (B) Re-key the page to CE throughout (*27th century*). (C) Leave the notation and only add the sentence, the mix itself being the in-world artefact.
@@ -6760,8 +8573,84 @@ Raised by the Fable draft of the Director briefs: the 2815 Codex documents (`inc
 
 ## The orbital ring and Station Lúnasa — `intake-2026-10-30.md`, 30 October 2026 — RULED the same day, all three as recommended
 
-Dermot described the ring from *The Long White Trail* as a chain of thousands of habitat stations, a beaded arc low in the southern sky that never moves, with Station Lúnasa one bead among them; the reading puts it at geostationary height. Dermot, verbatim: *"1a, 2a, 3a as recommended".* **Commits the record to:** nothing. The description is the settled look of the ring on screen, for a remake of the film and for Director briefs and image prompts. On screen it circles Earth, seen from an Irish bay, and Lúnasa there has no forty seconds, which stay at Threshold's Dock Seven. **Leaves open:** whether the record ever gets an orbital ring, which waits for a chapter that needs one.
+Dermot described the ring from *The Long White Trail* as a chain of thousands of habitat stations, a beaded arc low in the southern sky that never moves, with Station Lúnasa one bead among them; the reading puts it at geostationary height. Dermot, verbatim: *"1a, 2a, 3a as recommended".* **Commits the record to:** nothing. The description is the settled look of the ring on screen, for a remake of the film and for Director briefs and image prompts. On screen it circles Earth, seen from an Irish bay, and Lúnasa there has no forty seconds, which stay at Threshold's Dock Seven. **Leaves open:** whether the record ever gets an orbital ring, which waits for a chapter that needs one. **CLOSED 19 November 2026:** Dermot's *"Take the ring"* commits it to the record at geostationary height with Lúnasa one station in it, not a polity (*"No polity"*); a repeater of Threshold's time on Lúnasa's wall shows the same forty seconds there (`intake-2026-11-19.md`, `src/lore/lunasa.md`).
+
+## Maeve and the 2840s watch — `intake-2026-11-19.md`, 19 November 2026 — RESERVED, a future thread
+
+The narrator of *The Long White Trail* joins Lúnasa's watch as the new Deputy in 2841, rises to Chief over fifty years on many stations, and remembers from a terrace above Carrigbawn's bay in 2894, with Starwarden Ciarán Doyle commanding in 2841. Dermot, verbatim: **"A future thread"**. **Commits the record to:** nothing in `src/` until a chapter is written; no character pages for Maeve or Doyle. **Leaves open:** which thread carries her, when it is written, and whether the film's other particulars (her wristband's ring time, *Brightwater*'s passenger in 2894) come with it.
 
 ## How famous Tissadelle Shepherd is in-world — `intake-2026-11-06.md` — RULED the same day, option 1
 
 Dermot asked whether she is a famous Star Ranger, a typical one the story follows as an example of a career, or a bit of each. Three options were put: (1) known inside the Corps, not famous outside it, recommended; (2) typical in reputation; (3) publicly famous. Dermot, verbatim: *"Option 1, record it"*. Recorded as a clarification on `src/characters/tissadelle-shepherd.md`, *Character Notes*.
+
+## Why the survey went to Pelagos Minor, and the seams audit — `intake-2026-11-19.md`, 19 November 2026 — settled by Fable 19 Nov 2026, his to overrule
+
+Raised by the continuity scene added to S01E03C03 (*New POV scenes for continuity between chapters*). Three readings are settled by recommendation and named in the intake: the purpose of the journey is left unstated (the alternative is that he names the tasking); the bridge is a fourth scene of C03 and not an opening to C04; and the movement order carries three names, Vale's among them. Two points from the audit are noted for him and are not decisions yet: *Stand Where You Like* (S09E01C05) reports a case the reader meets only in Season 10, which follows it; and Shepherd's plural registration, stated on her page and Tobble's, is shown in no chapter. **Both settled by Fable 2026-11-23, his to overrule, as the audit's own list of rejected candidates reads them (`intake-2026-11-19.md`).** No bridge is written into Season 9: he ruled it complete in itself as the corridor season on 3 October 2026 (*"Agreed"*), a bridge would retell Season 10, and the order of reading is the season's design. The registration is an unwritten beat that no chapter leans on, not a continuity break; it waits on a chapter he asks for, as *Tissadelle's system in 2825* above does. Never without him: any reason for the journey that ties Pelagos Minor's atmospheric fault to a boundary.
+
+## Optogenetic pain relief with a made-mind regulator — `intake-2026-11-19.md`, 19 November 2026 — PROPOSED, settled by recommendation, his to overrule
+
+Dermot's idea of chronic pain management through optogenetic treatment and AI regulators, drafted as a planning note. Settled by recommendation: held in the story bible until a chapter needs it; the patient holds the dial and the regulator proposes, limits and refuses only on a warning pain; ordinary in Concord medicine; the term *optogenetic*, his correction. **Never without him:** which character, if any, uses it first.
+
+## Tobble across the Season 5 to 6 seam (S06-1) — `intake-2026-11-20-continuity-seams.md`, 20 November 2026 — RULED 20 November 2026, option 1
+
+The continuity-seams audit found three seams that need a bridging scene; two are settled by recommendation, his to overrule. This one is his: Season 5 ends with Tobble in the made world, and no interior chapter of Seasons 6 or 7 names him. Choices: (1) a new first scene of S06E01C01 in which she reaches for him and cannot tell him from her memory of him (recommended); (2) he answers, once, which then needs bridges in later interior chapters; (3) no scene now, the absence recorded as deliberate.
+
+**Ruled by Dermot, 20 November 2026, verbatim:** *"She can't tell him apart"*. Option 1. The scene is drafted as a new scene 1 of S06E01C01 ~~and waits for his read~~ (**read and kept**: his *"Yes, as recommended"* of 20 November 2026 to point 4 of the critic read of #2004 to #2023, applied in #2025); what it commits to and the three readings chosen in it are in the intake, *Ruled, 20 November 2026: S06-1, option 1*.
+
+## Messenger pigeons and Smart Pet pigeons — `ideas.md`, 1 December 2026 — RULED 1 December 2026, way 2; team open
+
+Dermot's idea of *"Messenger and Smart Pigeons and Doves"*, drafted as a planning note with nothing written to `src/`. Recommended order: a kept custom of lofts and racing on a Union world first; a Smart Pet pigeon (a certified harness within about 22 g) second; a pigeon post only where the record already gives a reason not to use a channel. **Never without him:** any use near a boundary (birds failing to home there would explain a shadow by observation). *Dove* is avoided for anything new because of the Turquoise Dove.
+
+**Ruled by Dermot, 1 December 2026, verbatim:** *"A Smart Pet pigeon if a useful addition to the team"*. A Smart Pet pigeon may join a team where it is useful; nothing is drafted until a chapter gives it that job. **Still open, his:** which team, and its first chapter.
+
+## Competition across biospheres — Dermot in conversation, 2 December 2026 — RECORDED; DESIGNED, settled by Fable 3 December 2026, his to overrule
+
+His point: rewilding does not work well without weeding (the Killarney rhododendron). The 1 November rule bars predation and infection across biospheres, not competition, so an introduced producer may crowd out a native one, or the reverse, without breaking it. Recorded as *Competition is not barred* in `ecology-design.md`, *Purpose and rules*; nothing is written to `src/`. **Was open, Fable's to design (his only if it becomes a dilemma):** whether any settled world carries such a case, which world, and what was planted.
+
+**Settled by Fable, 3 December 2026, his to overrule.** One world carries a case: Aethelrock. Its page is the only one that puts a native producer on the land (*"a mosslike cover on the granite"*) beside an Earth sward in the open. What was planted is proposed as heather, sown by the founding generations as winter keep for the flocks. It seeds above the grazing fence onto the granite and shades out the cover one bush at a time (about 2% of open light under a closed bush, then an inch of raw ground a century over the rock). An edge nobody pulled would stand about thirty metres above the fence after eight generations. The clans noticed it themselves in the fourth generation, and the people who walk the marches pull the seedlings by hand each season. The design and its figures are in `ecology-design.md`, *Aethelrock*, with the answer and a table of the other worlds under *Competition is not barred*. **Precedent:** the 1 November ruling as read on 2 December (competition is not barred); the 3 October 2026 ruling that *nothing native was cleared*, read as what the founders did on purpose, which the case keeps; *A singular exception stays singular*, since the heather takes nothing from the cover and Aethelrock stays not compatible; and the Thavren and Meridian sections of 31 October, the earlier world sections designed on Fable. **Commits the record to:** nothing. No page says any of it; the plant becomes canon only when a chapter walks a march and the page takes one sentence. **Leaves open, not his unless a chapter asks:** a date for the noticing, which clans walk their lines, and any Ridgemoot business. **Never without him:** the other direction, a native producer overgrowing colony ground, whose remedy would be pulling up native life; and any case on Tír na nÓg, where invasion stays unestablished.
+
+## Design and emergence in evolution — Dermot in conversation, 2 December 2026 — RECORDED; RULED 2 December 2026, option 1
+
+He asked how far evolution is the Cascade's direct design and how far it is emergent. The answer, read from published lore and recorded at his request as *Design and emergence* in `ecology-design.md`, *Purpose and rules*: the design tiers fix possible forms and the recurring patterns; which lineage arises, each mutation and extinction, is emergent, lawful selection; the record's method cannot measure the split; the Krenyi and Tír na nÓg stay the only cases of direct authorship, both kept off the pages. Nothing is written to `src/`.
+
+**Was open:** whether any tier ever acts on biology below the level of archetypes (for instance through the Subtle Influence). **(1) Recommended: leave it unestablished**, as `cosmic-cascade.md` already does, with the devotional readings filed under their authors. **(2)** Rule that no tier does, which would close a question the page deliberately leaves to the traditions.
+
+**Ruled by Dermot, 2 December 2026, verbatim:** *"As recommended, leave it unestablished"*. Option 1. Nothing is open.
+
+## An icy moon biosphere: Caldra — Dermot, 3 December 2026 — DESIGNED by Fable the same day; RULED the same day
+
+His direction, verbatim: *"Ask Fable to design an icy moon biosphere."* Designed for Caldra, the record's one icy moon, as a new *Caldra* section in `ecology-design.md`, by the method of that file's *What Earth's deep sea shows about dark worlds*. Nothing is written to `src/`, and nothing in `planets/caldra.md` or the people's settled body is changed. **Proposed:** the oxidant is made inside the moon by radioactive decay, mostly of potassium dissolved in the ocean, and held as a trace of dissolved oxygen, as sulphate and as rust; the vents give far more fuel than it can burn, so life is limited by its oxidant; the whole biosphere runs on about forty megawatts, crowded into a few square kilometres of floor; phosphorus, held by the rust, is the limiting nutrient; each vent leaves an oxidant shadow downstream, so the upstream face is the one worth having. Five field names are proposed (*seam-film*, *plume-stander*, *film-cropper*, *lee-sifter*, *rust-turner*). The people stand at the first level by their settled body, and one vent mouth is about one body's living. **Open, his, as choices in `ecology-design.md`, *Open items for Dermot*:** item 2, how to read *"everything alive on Caldra lives in that metre"* (A recommended: where life lives and grows, with dormant bodies in transit allowed); item 3, the oxidant's origin (A recommended: radiolysis inside the moon); item 4, whether the people burn the fuel in their own tissue or keep producers (A recommended: leave it not established). **Opus's check of the figures:** done the same day; the arithmetic agrees, and the literature values still want a source. **Commits the record to:** nothing until a chapter is set on the floor.
+
+**Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A on all three: the metre is where life lives and grows, with dormant bodies in transit allowed; the oxidant is made inside the moon by radioactive decay; whether the people burn the fuel in their own tissue stays not established. Nothing is open. Nothing reaches `src/` until a chapter needs it.
+
+## A scene on Caldra's floor — Dermot, 3 December 2026 — DRAFTED by Fable the same day; RULED the same day
+
+His direction, verbatim: *"Ask Fable to draft a scene on Caldra's floor"*, with his two choices: a story-bible draft with no slot or canon commitment, and survey crew only. Drafted as `scene-draft-above-the-silt-line.md`: three new minor people in a pressure craft, a chimney falling at the tide's quake, and a banded broken face counted and left unexplained. Caldra's people are not shown or hinted at. Nothing is written to `src/`.
+
+**Open, each put in the draft's header with a recommendation:** (1) whether Caldra's *survey* is the Star Rangers Survey Corps (recommended: yes), a polity's survey, or left unnamed; (2) whether the scene sits after the survey's first finding of life (recommended, as drafted), is that first finding, or sits after it with a year fixed; (3) whether the per-field, per-tide *lamp allowance* is kept (recommended) or struck as more protocol than `caldra.md` supports.
+
+**Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A on all three: Caldra is surveyed by the Star Rangers Survey Corps; the scene sits after the survey's first finding of life, which stays untold; the lamp allowance stays. The slot is still unfixed, and nothing reaches `src/` until a season wants Caldra. Nothing is open but the slot.
+
+## A second scene on Caldra's floor — Dermot, 3 December 2026 — DRAFTED by Fable the same day; RULED the same day
+
+His direction, verbatim: *"Ask Fable to draft a second Caldra scene."* Drafted as `scene-draft-a-little-further-along.md` on the first draft's terms (story-bible draft, survey crew only, his three rulings of the same day applied). The same three people return to field nine on dive forty-four: the broken face is filmed over, a new mouth has opened nine metres down-fault on the craft's old station, the old mouth sounds lower, and the ground under the craft's own legs proves to be fallen, banded chimney. What a band pair measures and whether the dark laminae were alive stay not established. Caldra's people are not shown or hinted at. Nothing is written to `src/`.
+
+**Open, his, put in the draft's header:** the **sampling line**. The dive plan grants one sliver from the fallen top of chimney C where it lies outside the metre; the new mouth has put that piece inside a metre and the Principal lets the line lapse. **(A) Recommended: keep it as drafted.** **(B)** Strike the sampling line, so no page ever holds the possibility of a sample. **(C)** Let a sliver be taken, its reading left to the Science Corps and never shown; this keeps a standing promise of an answer, which the shadow rule argues against.
+
+**For Opus:** the header's table of computed and physical details, checked by Opus the same day; and the first draft's lamp-allowance arithmetic, which was out by about an hour and a half, corrected the same day to *forty minutes* at the move.
+
+**Ruled by Dermot, 3 December 2026, verbatim:** *"Yes, as recommended"*. Option A: the sampling line stays as drafted, and the dive plan, not the Principal, withdraws the sample. The slot is still unfixed, and nothing reaches `src/` until a season wants Caldra. Nothing is open but the slot.
+
+## How a Ranger's standing is proved where news is slow — Dermot in conversation, 3 December 2026 — RECORDED; DESIGNED by Fable the same day; APPROVED the same day
+
+`intake-2026-12-03-credentials.md` and `credential-design.md`. **Decided:** short-lived signing keys, because revocation travels at courier pace; renewal by threshold signing among Planetary Representatives; in a sparse region a Ranger acts under an expired key, logged for review. **Open, his, as choices in `credential-design.md`, *Open questions*:** the threshold (per region with a Corps-wide floor of 2, recommended); the key lifetime (a multiple of the region's renewal round trip, recommended); who reviews the log (the Ranger's own corps, the Provost Corps where conduct is disputed, recommended); what an expired key may do (all its certifications cover except signing another person's credential, recommended); other peoples' schemes (not established, recommended); a public page (not until a chapter needs it, recommended). Also open: whether renewals are signed on a schedule or on request, and what a *region* is. **Opus's check of the figures:** done the same day; the arithmetic agrees at one light-year per day. **Commits the record to:** nothing until a chapter needs it.
+
+**Approved by Dermot, 3 December 2026, verbatim:** *"Approved"*, on draft PR #2310. Every recommendation stands, including Fable's two choices as written in the note. Nothing is open. Nothing reaches `src/` until a chapter needs it.
+
+**Added by Dermot the same day, verbatim:** *"The mathematics behind Cryptography would be universal up to the mathematical regime of a Metawright"*. Recorded as the derived section *How far the mathematics reaches* in `credential-design.md`. The theorems hold across the Metawright's regime, which machines can exist depends on the physics, and only the courier-carried pad's security holds wherever the mathematics does. Nothing is open.
+
+**Added by Dermot the same day, verbatim:** *"Counterpane's correlations are stronger than quantum"*. An extension of `src/lore/counterpane-archecluster.md`, *The Other Kernel*, by one sentence. No published sentence changes. Across the Counterpane boundary, device-independent key exchange fails, and key exchange proved from no-signalling alone holds, as does the pad (`credential-design.md`). Nothing is open.
+
+## A second discrepant archecluster, weaker than quantum — Dermot in conversation, 3 December 2026 — RULED the same day; year and kernel open
+
+`intake-2026-12-03-credentials.md`, decision 6, and `credential-design.md`, *A second discrepant archecluster, weaker than ours*. **Ruled:** an archecluster whose correlations are weaker than our kernel's exists, and it is discovered after 2837 UCSD (his *"Option 1, after 2837 with the year open"*). Nothing published changes. When the chapter that discovers it lands, the two pages that call Counterpane *the one other archecluster* are revised to *the first*, with `revised_by`. **Open, his, when a chapter needs it:** the year; which weaker kernel ((a) real-number, found by a short three-source residual, or (b) classical-like with no Bell violation; no recommendation yet, since the chapter should decide); and whether fold transit reaches it.

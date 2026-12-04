@@ -8,6 +8,8 @@ institution: "Star Rangers Survey Corps, Fliade survey"
 description: "A prospectus for fitting Anstolik herds with detection collars against unauthorised taking, filed complete with the survey lead's refusal to countersign it: the instrument walks toward the deep networks on a schedule nobody sets, and its most confident output on Fliade would be a Pandoid."
 location: "Fliade survey working file, unnumbered; copy lodged with the Survey Archive, Threshold Station, at the countersigning officer's request, 2832 UCSD"
 tags: [fliade, anstolik, pandoids, survey-corps, first-contact, animal-welfare, ai-safety-kernel, instrumentation, working-paper, star-rangers]
+image: "proposal-to-collar-the-anstolik.jpg"
+image_alt: "Designed codex title card in the house navy palette, with teal accents and a mark of a ringed cross-sight: the category line Working Papers, ruled lines, and the title A Proposal to Collar the Anstolik above the subtitle Refused at Countersign, the line Star Rangers Survey Corps, Fliade survey, and the names Toma Egede and Hesper Nakagawa."
 ---
 
 *A note on what this document is. It is a proposal that was not adopted, filed complete with the objection that stopped it, at the request of the officer who raised the objection rather than the officer who wrote it. Neither half is the Archive's voice. The first is what a capable instrument specialist believed, in good faith, could be built; the second is what the survey lead believed it would do once built. They are filed together because a refusal kept without the thing it refused teaches nobody anything, and because the proposal is the better document with the refusal attached.*
@@ -64,7 +66,7 @@ The doctrine is that nothing stays on the surface that the planet would keep if 
 
 ### 2. The instrument walks downward
 
-The herds range the surface plains **and the upper cavern levels**. The [Pandoids](/star-rangers/lore/planets/fliade/) hold the deep networks. Where the upper levels stop and the deep networks begin is not surveyed, is not going to be surveyed, and cannot be, because surveying it means going down there — which is the thing this survey has spent its entire window declining to do.
+The herds range the surface plains **and the upper cavern levels**. The [Pandoids](/star-rangers/lore/pandoids/) hold the deep networks. Where the upper levels stop and the deep networks begin is not surveyed, is not going to be surveyed, and cannot be, because surveying it means going down there — which is the thing this survey has spent its entire window declining to do.
 
 So state plainly what the programme does. It carries a recording instrument an unknown distance toward a people who were never asked, aboard an animal nobody can recall, on a schedule set by the animal.
 

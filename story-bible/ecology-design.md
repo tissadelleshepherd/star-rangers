@@ -51,6 +51,15 @@ what returns the remains. Never start from an animal.
    - **Chemistry**: reduced matter meeting an oxidant, such as hydrogen,
      sulphur compounds or metallic iron meeting oxygen, water or other
      oxidised matter. Producers that live on this need no light at all.
+     The fuel and the oxidant must both be supplied, and on a dark world
+     the oxidant is the harder half (see *What Earth's deep sea shows*,
+     below). **Radiolysis** is one source of both that needs no star
+     (derived, real physics, added 2026-12-03). Ionising radiation splits
+     water into hydrogen and oxidants such as hydrogen peroxide and oxygen,
+     and turns sulphide into sulphate. The radiation can come from
+     radioactive decay in rock or from a giant planet's radiation belts
+     striking a moon's ice. It is still chemistry, not a sixth source:
+     radiation is what makes the reactants.
    - **Geothermal heat.** Heat is a habitat, not a meal. Uniform warmth can
      keep a solvent liquid and speed every reaction, but no organism can eat
      it. What a warm spring offers as food is the chemistry its water
@@ -83,6 +92,70 @@ what returns the remains. Never start from an animal.
      more than one star, from a star's flares, or from weather that keeps no
      period. A world's season is whichever of these dominates, and several
      worlds below have no tilt season at all.
+
+### What Earth's deep sea shows about dark worlds, and what it does not
+
+Added 2026-12-03 at Dermot's *"As recommended, option A"*, after his
+observation that deep-sea life is a clue to how life might develop on cold
+outer-system planets and moons with very little sunlight. Every point is
+**derived** from real biology and planetary science. None is about a world in
+the record. The record holds one dark-ocean biosphere, Caldra
+(`src/lore/planets/caldra.md`), and its section below applies this method to
+it; any other is **not established**.
+
+- **What it shows** (derived). Chemistry can be the base of a food web.
+  At hydrothermal vents and cold seeps, microbes build food from sulphide,
+  methane and hydrogen, and animals are built on them. The commonest body
+  plan there **houses its producers instead of hunting for them**: the vent
+  tubeworm *Riftia* has no mouth or gut and lives on bacteria kept in its
+  own tissue. Vents need not be volcanic. The Lost City field in the
+  Atlantic runs on serpentinisation, seawater reacting with olivine-rich
+  rock and releasing hydrogen, which is the nearest Earth case to an icy
+  moon's ocean floor. Enceladus's plumes carry molecular hydrogen, silica
+  grains that imply hot water meeting rock, and phosphate, all consistent
+  with that chemistry.
+- **What it does not show: the borrowed oxygen** (derived). Earth's deep
+  sea is not independent of the Sun. Most vent chemosynthesis, *Riftia*'s
+  symbionts included, oxidises its fuel with dissolved oxygen, and that
+  oxygen was made by photosynthesis at the surface. Most of the rest of the
+  deep sea lives on *marine snow*, organic matter falling from the lit
+  water above. An ocean under ice has neither. So a vent community's size
+  on Earth is **not evidence** for the size of one under ice, and a writer
+  should not borrow its density.
+- **The fully independent cases are small** (derived). Without borrowed
+  oxygen, producers are left with weak reactions (methanogenesis, hydrogen
+  with carbon dioxide, yields little energy per reaction) or with an
+  oxidant made locally. Earth's clearest dark-independent case is the deep
+  rock biosphere: *Desulforudis audaxviator*, found about 2.8 km down in a
+  South African gold mine, lives on hydrogen and sulphate made by
+  radiolysis, close to an ecosystem of one species. Europa may have a
+  larger supply, since Jupiter's radiation makes oxidants in its surface
+  ice. Whether ice turnover carries them down to the ocean is not known.
+- **What follows for a dark ocean** (derived, the pyramid above applied).
+  It is energy-poor, so its webs are short (two levels, perhaps three).
+  Life clusters in **oases** around vents or wherever the oxidant arrives,
+  separated by near-empty water and linked by drifting young, as Earth's
+  vent fields are. Cold slows metabolism, so growth is slow and lives
+  long: some seep tubeworms live for centuries. A large animal there is
+  rare, slow, or both.
+- **Senses** (derived). In Earth's deep water the working senses are
+  chemical, pressure, touch and flow, with light made by the animals
+  themselves. On a world that never had sunlight, eyes are not to be
+  assumed. A sense for the faint glow of hot vents is possible: the vent
+  shrimp *Rimicaris* carries a light-sensing patch on its back that may
+  detect it.
+- **The trap** (derived, the attractor rule below). The deep sea is
+  vivid, so a dark-ocean creature drifts toward an anglerfish, a giant
+  isopod or a tubeworm. Name it by what it does and build it from its
+  world's chemistry, and borrow from the deep sea only its *constraints*:
+  little energy, borrowed or local oxidant, oases, slowness. Never borrow
+  its animals.
+
+**What a page would need.** A world whose life is built on this, written
+with its energy source, its oxidant's origin and its recycler named, as the
+sections below do for the worlds the chapters use. Designing one is
+world-building design and so Fable's; the chemistry and energy figures are
+checked on Opus.
 
 ### The Earth-animal attractor rule, for named fauna and flora
 
@@ -123,6 +196,179 @@ and on Sen's doctrine an explained gap invites the record to defend a guess
 forever. Nothing in any other section may become a second Earth-like web,
 however close a likeness runs.
 
+### Competition is not barred (Dermot, 2 December 2026)
+
+Dermot's point in conversation, 2 December 2026: rewilding does not work well
+without weeding, because a plant brought in on purpose can crowd out what was
+there. The Irish case is *Rhododendron ponticum*, planted in Victorian
+demesnes, which shades out the ground layer of Killarney's oakwoods and stops
+the oaks regenerating. He asked for the cross-biosphere side of it to be
+recorded here.
+
+- **The 1 November ruling bars two relations, not every relation** (reading
+  `src/lore/what-a-life-is-built-from.md`, *Nothing Hunts or Infects Across
+  Biospheres*). Predation needs a body the hunter's metabolism can use, and
+  infection needs a shared record. **Competition needs neither.** Two
+  organisms that never touch each other's chemistry can still want the same
+  light, water, ground or mineral. So an introduced organism may crowd out a
+  native one, or the other way round, without breaking the rule.
+- **A producer is the likely competitor** (derived, real ecology). An
+  introduced animal can live only on food its metabolism can use, which on
+  most worlds means the colony's own crops, so it never meets the native web
+  as a rival. An introduced producer needs only light, water and minerals,
+  which every world offers. A colony's crop, hedge or garden plant escaping
+  the holdings, or a native producer overgrowing the colony's ground, is the
+  case to expect. Shading, root space and drawing down a scarce nutrient (the
+  limiting nutrient above) are the ways it happens.
+- **Where it cannot happen** (derived). On ground whose native life had no
+  producer, such as Winterbourne's bare downs before the founders, there is
+  nothing to crowd out. On Tír na nÓg the case is already open: the section
+  below notes that a compatible web is *"open both ways to invasion"*, and
+  that whether invasion has happened is not established.
+- **Nothing is asserted.** No page says that any world has such a case, and
+  this section adds none. Whether a settled world carries one, which world,
+  and what was planted are world-building design questions, and so Fable's,
+  under the four tests in `CLAUDE.md` for extending canon. A case gives the
+  record an ecological cost of settlement that is not predation or disease. A
+  remedy is fine at that level: weeding is gardening, not a counter-move to a
+  shadow.
+
+**The question answered (Fable, 3 December 2026; his to overrule).** One
+settled world carries a case: **Aethelrock**. What was planted is proposed as
+heather, sown by the founding generations as winter keep for the flocks. It
+seeds above the grazing fence onto the granite, and there it shades out the
+native *mosslike cover*, one bush at a time. The clans noticed it themselves,
+and they pull it by hand on the seasonal march walk. The whole design, with
+its figures, is the *Aethelrock* section below. Nothing is written to `src/`,
+no page says any of it, and the four bullets above stand as recorded.
+
+Three points the design derives. Each holds on any world that is not
+compatible.
+
+- **An introduced producer outside the fence has no enemy but its own**
+  (derived from the 1 November ruling, read from the other side). Nothing
+  native can eat it, and nothing native can infect it. On Earth an escaped
+  plant gains by leaving some of its grazers and diseases behind. Off Earth it
+  leaves all of them, except what the colony carried. So only the colony's own
+  stock, the climate and the ground hold it.
+- **The plant that leaves the holdings is the one that needs least** (derived,
+  real ecology). Crops and sown grass need fed ground, and they stay on it.
+  The escapee is whatever in the colony's sward was built for poor ground.
+- **Withdrawal is not restoration** (derived; his point about rewilding).
+  Ground a colony stops using does not go back to the native producer on its
+  own. The introduced plant is freed there first, because the stock that held
+  it has gone. Giving ground back means weeding it for as long as the seed in
+  it lasts.
+
+**Why Aethelrock, and no other world yet** (derived, each row from its page).
+A case needs a native producer on the record, an introduced producer in the
+open, and ground where the two meet.
+
+| World | Native producer on the record | Introduced producer in the open | Reading |
+| --- | --- | --- | --- |
+| Aethelrock | *"a mosslike cover on the granite"* | The sward, the flocks and the arable on every clan's ground | Carries the case: the only page with both, side by side |
+| Winterbourne | The page logs the native biosphere as marine, and the downs as *"bare rock under a crust of nothing taller than a lichen"*; what the crust is, is not stated | The whole downland web | Not used: the bullets above rule it out, and its page says *"nothing native was cleared to make room"* (see the note under this table) |
+| Tír na nÓg | A whole web | Mixed fields and countryside | Invasion there is not established, and stays so |
+| Kernowek Reach | None named; a native animal whose food is not established | *"Engineered ground-cover scrub"*, planted on purpose along the ridge roads | The nearest second candidate, and not designed: there is no native producer on the record to be crowded, and the scrub sits inside a deliberate reclamation |
+| Drithane | None named | *"agriculture runs under glass"*; grazing range between the valleys | Nothing to derive a case from |
+| Ynys Wydrin | *"a biosphere too chemically unlike ours for direct human agriculture"* | None: the crops are under domes, and the open is unbreathable and frozen | No ground where the two meet |
+| The Kingdom of the Five Islands | Which life is native is a mystery the page keeps | Engineered soil and micro-flora | Never: a case would say which is which |
+| Saltmere, Thalassa, Quern, Mars | None named | None stated on native ground | Nothing to derive a case from |
+| Aspenar, Sentinel | None: no native life | Not applicable | Cannot |
+| Titan | A marked absence | Not applicable | Stays a marked absence |
+
+**The other direction is not designed.** A native producer overgrowing colony
+ground would make the remedy the removal of native life. The ruling behind
+Aethelrock's and Winterbourne's farming paragraphs, 3 October 2026, was that
+*"nothing native was cleared"* (`intake-2026-10-03.md`). A case that needs
+native life pulled up would set that ruling against the colony's own ground,
+which is a question for him and not a design choice. None is proposed.
+
+**How *cleared* is read here** (settled by Fable, his to overrule). The ruling
+is about what the founders did on purpose. A plant that spread by itself at a
+margin, was noticed, and is pulled by the clans' own hands clears nothing on
+purpose. The case keeps the ruling, and the weeding is how the clans keep it.
+
+**A mismatch noted, not settled** (3 December 2026). The 2 December bullet
+above reads Winterbourne's downs as ground whose native life had no producer.
+The 3 October intake calls *"Winterbourne's lichen crust"* new native life,
+with Aethelrock's cover *"the minimum a breathable atmosphere needs"*, and
+the page has the turf set into the chalk's mantle with nothing native cleared.
+Whether that crust is a producer the turf now lies over is a reading for Opus
+or for him. It does not change the Aethelrock answer, and Winterbourne is not
+used here.
+
+### Design and emergence: what the Cascade authors in a biosphere (Dermot, 2 December 2026)
+
+Dermot asked, 2 December 2026, how far evolution is caused by the Cascade's
+direct design and how far it is emergent. He asked for the answer to be
+recorded here. It is a reading of published lore, recommended by Opus and his
+to overrule; it adds nothing to `src/`.
+
+**What the record states:**
+
+- **Design fixes possibility, not the branch.** The Design Structure tiers
+  *"define possible forms"* and turn archetypes into *"physical admissibility
+  windows"*, and design *"fixes what *can* happen without fixing which branch
+  the present settles on"* (`src/lore/cosmic-cascade.md`, *Design Structure*
+  and *Through, Not As*). A cosmology *"authored to its foundations"* still has
+  *"an open future"* (same page).
+- **Acts above the Celestials arrive as lawful outcomes,** *"with nothing left
+  over that names the actor"*, and the page allows no magic (same page).
+- **Design's visible trace is convergence:** *"recurring pattern classes
+  across distinct civilizations"* (same page). Lookalike species across
+  biospheres are *"convergent design or coincidence, never branches of one
+  line"* (`src/lore/cross-biosphere-taxonomy.md`), so the record keeps both
+  explanations of one likeness and picks neither.
+- **The method cannot measure the split.** A timeless stratum's influence
+  inside time is *"precisely the kind of thing its invariant-only inference
+  method would be structurally unable to detect"* (`cosmic-cascade.md`, *The
+  Subtle Influence*).
+
+**The reading (derived):**
+
+| Level | Designed or emergent |
+|---|---|
+| Physical law, chemistry, the forms a life can take | Designed: the admissibility windows |
+| Forms unrelated biospheres keep reaching | Read as design, with coincidence never ruled out |
+| Which lineage arises on which world, each mutation, each extinction | Emergent: lawful selection inside designed limits |
+
+So the Cascade is the opposite of a gardener. It sets the ground, the climate
+and what can grow, and then does not weed. Selection in a biosphere is
+undirected in the sense the term *evolved mind* needs (`intake-2026-11-15.md`,
+seventh section): nothing in a lineage's record was chosen by anyone.
+
+**The exceptions stay singular** (`CLAUDE.md`, *A singular exception stays
+singular*). Direct authorship of a lineage appears in two places only, both
+kept open on the pages:
+
+- The Krenyi, made by a higher power as authorial truth only and a shut
+  mystery (`intake-2026-11-15.md`, *Enhanced animals, cyborgs and the
+  Krenyi*). The pages keep their origin unrecorded.
+- Tír na nÓg's near-Earth web, whose cause the record leaves in six theories
+  (*The Tír na nÓg exception*, above).
+
+No third case is to be added, and no page says either is a case of design.
+
+**Working consequences for this file and for prose** (derived):
+
+- An ecology here is built from its energy source by real ecology, never by
+  appeal to a designer. A section that needs a tier to explain an organism has
+  gone wrong.
+- A likeness between biospheres may be called convergence in the Archive's
+  voice. Only a Codex author or a character may call it design, in their own
+  voice.
+- An extinction, a plague within one world or a failed lineage is nobody's
+  verdict. The Cascade encodes no reward or punishment
+  (`cosmic-cascade.md`, the invariants).
+
+**Ruled unestablished** (Dermot, 2 December 2026, verbatim: *"As
+recommended, leave it unestablished"*; `open-questions.md`): whether any tier
+ever acts on biology below the level of archetypes, for instance through the
+Subtle Influence. The record neither asserts nor denies it, as
+`cosmic-cascade.md` already does, and the devotional readings stay filed under
+their authors. No page, Archive narration or ecology section says either way.
+
 ---
 
 ## The order of the worlds
@@ -144,6 +390,8 @@ beside.
 | Trígrian | 0 | 0 |
 | Thavren | 1 (S01E03C04, its people in Rhuven's block; added 31 October 2026) | 0 |
 | Meridian | 4 (S03E01 C01–C04, the Halyx Relay Station; the Long Shelf by its channel) | 0 |
+| Aethelrock | 0 (one timeline entry, 2824 UCSD; added 3 December 2026) | 0 |
+| Caldra | 0 (added 3 December 2026) | 0 |
 
 The four worlds at one chapter are all named in the same assembly scene, so
 they are ordered as the direction listed them. Trígrian has no chapter, and it
@@ -155,6 +403,12 @@ Meridian was added on 31 October 2026, when
 its people got a body section in `species-design.md` and the sweep found this
 file carried the world only in the closing table; its four chapters are all
 set on the relay station, and the sea is reached only by its channel.
+Aethelrock was added on 3 December 2026 with no chapter at all, because the
+question *Competition is not barred* left open needed a world and its page is
+the one that fits; the count is at that date.
+Caldra was added the same day, also with no chapter, at Dermot's direction
+to design an icy moon biosphere: it is the record's one icy moon, and its
+page names a fuel and leaves the oxidant unnamed.
 
 ---
 
@@ -1320,6 +1574,953 @@ Archive's own voice first. Nothing is changed in `src/` by this section.
 
 ---
 
+## Habitat axes — life near the weightless line
+
+Added 14 November 2026 at Dermot's direction, verbatim: *"Space dwelling low
+gravity life forms"*, then *"Option 1, habitat microgravity life"*, choosing it
+over true vacuum dwellers, which the Undersong Belt's traps already refuse
+(*Space creatures in the void*, above). Drafted on Opus. This is the one
+section of the file that is not a world: its subject is the weightless and
+light-gravity zones every spinning habitat in the record already has, and what
+can live in them. Marked derived or proposed as everywhere else, and nothing
+here is canon. Part of it reached a page the day it was written: *What a page
+would need*, below, says what the page now states, and that much binds.
+
+### What the record says
+
+- New London's hub, **The Spire**, is *"non-rotating"* and carries
+  *"administration, docking, and zero-gravity manufacturing. The Spire is the
+  only part of the habitat where nothing weighs anything, and by long
+  convention it is also the only part where nothing is preserved"*. The Thames
+  Canal's water *"crosses the hub weightless and enclosed"* under pump
+  (`src/lore/new-london-space-habitat.md`). The habitat was there *"more than
+  three centuries"* before 2712 UCSD (same page).
+- Antariksha's hub is *"weightless and works around the clock"*, a foundry
+  for fibre, crystals and lattices *"that cannot be made well under
+  gravity"*. Its cylinders are 1,200 m across and turn about 1.2 times a
+  minute for Earth-standard weight at the floor (`src/lore/antariksha.md`).
+- A generation ark is *"a long dull spine with a wide patched drum amidships
+  built to turn about the ship's axis"*, on a transit *"measured in decades"*,
+  carrying a company that *"expected to be born, to live, and to die aboard"*
+  (`src/lore/the-generation-ark-era.md`).
+- A habitat's environment is *"engineered end to end … spin gravity, light
+  and its period"*, and *"the species a habitat supports is a fact about the
+  habitat"* (`src/lore/habitats-and-the-worlds-beneath-them.md`).
+- Precedent for lineages drifting apart without anyone intending it: Earth's
+  urban generalists are *"now old enough as distinct populations that field
+  taxonomists debate incipient subspecies status"*
+  (`src/lore/crisis-centuries-terran-wildlife.md`).
+- Off-world Ollune in freefall *"can sleep without being held"*
+  (`src/lore/ollune.md`). The Chthonari body is built for *"negligible
+  gravity"* (`src/lore/chthonari.md`). Both are peoples, not habitat life, and
+  are noted here only as the record's other low-gravity bodies.
+
+### What it derives
+
+- **Low gravity is a band, not a point** (derived, real physics). Spin weight
+  falls in proportion to the distance from the axis. In an Antariksha
+  cylinder (radius 600 m, about 0.126 radians a second), the floor has
+  about 0.97 g, a point 62 m from the axis has a tenth of a g, and 6 m from it
+  a hundredth. Every spoke, lift shaft and end-cap wall crosses that gradient.
+  So "microgravity life" means the hub and a skin of light-weight zones around
+  it, not the hub alone.
+- **Near the axis, sideways forces rival weight** (derived). The Coriolis
+  acceleration on anything moving at 1 m/s is about 0.25 m/s² at any radius.
+  At a tenth of a g that is a quarter of the weight. A dropped thing near the
+  axis does not fall straight, and a flier there is steered by the turn. Life
+  in the light-weight band would be shaped by that, not just by lightness.
+- **The air does not move unless something moves it** (derived, real
+  physics). With no weight, warm air does not rise and dense air does not
+  sink. Exhaled carbon dioxide and a leaf's own water vapour pool around
+  whatever made them. In the weightless zone every living thing depends on
+  forced air, and the habitat's fans and ducts are its weather. Where the air
+  stalls, nothing lives.
+- **Water clings instead of pooling** (derived). It forms films and drops held
+  by surface tension, on cold surfaces, in condensate lines and on filter
+  media. The wet places in a hub are its plumbing: New London's canal crossing
+  and the life-support condensate are where hub life would start.
+- **Its food is the rings' leakage** (derived, the same reasoning as the
+  Undersong Belt: what does it live on?). A hub has lighting but no soil and
+  no crop. What reaches it is what the habitat's own life sheds: skin, fibre,
+  dust, spores and organic traces carried in the air and water that pass
+  through on their way between rings. The base of a hub's food web is
+  microbial film on wet surfaces, fed by that traffic.
+- **Earth-origin life is what lives there** (derived). The rings carry Earth's
+  web (or a people's own, in a habitat of theirs), and nothing else is aboard
+  to adapt. So the rule *Nothing preys on or infects across biospheres*
+  (`src/lore/what-a-life-is-built-from.md`) is untouched: this is one
+  biosphere's life moving inward, not anything new arriving.
+- **What real weightlessness has already shown** (real science, for the
+  reasoning only, never quoted in the Archive's voice). Bacterial biofilms
+  grown in orbit took shapes they do not take on the ground; fungi grew in the
+  condensate and behind the panels of long-occupied stations; a flowering
+  plant went from seed to seed in orbit, its roots steering by touch, water
+  and light with no gravity to follow; fruit flies bred over several
+  generations; honeybees built comb; orb spiders spun irregular webs at first
+  and better ones within days; small fish mated and produced young. None of
+  the experiments ran for more than months, and no station has been lived in
+  for more than about a quarter of a century.
+- **Centuries are enough for the small and the fast** (derived, by the
+  crisis-centuries precedent). A hub that has been occupied for four to six
+  centuries has given microbes tens of thousands of generations, mites and
+  springtails thousands, a fly hundreds or more. Each of those can carry real
+  adaptation: films that hold on in moving air, fungi that fruit along the
+  airflow rather than against gravity, mites that cling rather than fall. A
+  vertebrate lineage cannot have changed much in that time, and nothing in
+  the record keeps one in a hub.
+- **Housekeeping is the selection** (derived for Antariksha, proposed for New
+  London). A foundry that grows crystals needs clean air and dry surfaces, so
+  Antariksha's hub would be the most heavily filtered space in Earth orbit,
+  and what lives there would be the cleanroom kind: few, hardy and
+  slow-growing, the organisms that survive cleaning. The Spire's convention,
+  that *nothing is preserved*, is written about heritage; reading it as also
+  meaning the hub is stripped and scrubbed is a proposal. If it stands, New
+  London's hub life is weedy: whatever recolonises fastest from the canal
+  crossing after each cleaning.
+- **Arks had the longest unbroken weightless spaces** (derived). A drum turns
+  and a spine does not. Over a transit of decades, the spine's storage, ducts
+  and condensate lines were the one continuous weightless habitat the record
+  holds, and nobody was cleaning it to a foundry's standard. A Currach-era
+  spine is where hub life would have had the longest unbroken run. Whether any
+  of it came down with the settlers is **not established**.
+
+### The web, proposed
+
+Proposed throughout when written, and unnamed; what has since reached the page
+is listed under *What a page would need*. No name is needed until a chapter
+wants one, and the hub crews' own word for any of this, when one is wanted,
+should come from the habitat's own language and humour.
+
+- **Producers**: none in the ordinary sense. A hub's light is for work, not
+  growth, and nothing is planted there. Where a duct runs under a lamp, a
+  thin algal film may green it, which crews would see as a fault.
+- **Base**: microbial films on wet surfaces (condensate lines, filter housings,
+  the canal crossing), living on the organic traces in the air and water.
+- **Grazers**: fungi along the airflow; mites and springtails in the filter
+  housings and duct bends, living on the films and on shed skin and fibre.
+- **The visible one**: a small fly, the only hub life a resident is likely to
+  notice, flying close to surfaces and landing often, because open air near
+  the axis carries it off with the turn. It is a nuisance, never a threat.
+  Its image prompt, at Dermot's direction of 14 November 2026, is
+  `images.md` § 52 (*the hub fly*, a working label; the name still waits).
+- **Recyclers**: the films and fungi themselves, and the habitat's own
+  filters, which take everything else.
+- **Nothing larger.** No vertebrate breeds in a hub, and no habitat in the
+  record keeps one there.
+
+### Traps
+
+- **The floating creature.** The generator's default for "life in a space
+  station" is a drifting jellyfish, a glowing swarm or a translucent thing in
+  the corridor. Nothing here is larger than a fly, and nothing glows.
+- **The mutant.** Centuries of drift make a lineage that clings, not a
+  monster. No hub organism is larger, stranger or more dangerous than its
+  ring cousin, and nothing is written as a body horror.
+- **The infestation as a case.** Mould in a vent is maintenance, not a
+  mystery, and a hub's life never becomes the engine of a season. Mysteries
+  stay shadow-shaped.
+- **A hub plague.** Whether a human pathogen behaves differently in
+  weightlessness is **not established**, and should stay so unless a chapter
+  needs it. Hub hygiene is the habitat's own routine maintenance (the Medical
+  Corps is a Ranger corps, with no jurisdiction on a habitat), and the tone
+  rule holds.
+- **Weightless humans.** A human lineage born and raised in a hub is not
+  proposed here and would be a people's designed body, which is never decided
+  without Dermot. The record says only that Antariksha turns slowly enough that
+  residents born there *"need no vestibular adaptation"*; nothing here moves
+  that.
+- **The repeatable answer.** None applies: hub life is ordinary biology, not a
+  boundary phenomenon, so cleaning it is housekeeping and may work every time.
+
+### What a page would need
+
+**Landed 14 November 2026**, at Dermot's *"Write the What Lives Near the
+Axis paragraph"*, as three short paragraphs on
+`src/lore/habitats-and-the-worlds-beneath-them.md`. They keep to the outline
+below, give no name to the fly, leave the Spire's cleaning and human pathogens
+unstated, and mark the ark question as something the record does not know.
+From *What it derives*, the page states that weight falls away toward the
+axis (a tenth of floor weight sixty metres out in Antariksha), that air moves
+only where fans move it, that water clings, that hub life lives on what the
+rings shed, that centuries have changed the small lineages, that cleaning
+decides what survives and the cleanest hubs hold the fewest kinds, and that an
+ark's spine was weightless for decades at a time. From the web, it states the
+films, the fungi, the mites and the fly with its habit of keeping to surfaces,
+that nothing there is larger than the fly, and that no vertebrate breeds in a
+hub. All of that now binds. Everything else in this section stays
+as it is marked. The outline as first written:
+
+If a chapter set in a hub, a spoke or an ark spine needs a smell, a damp duct
+or a fly, one paragraph on `habitats-and-the-worlds-beneath-them.md` under a
+heading such as *What Lives Near the Axis*: the weightless zone has life, it
+is the rings' own life moved inward and changed by centuries of drift, it
+lives on what the rings shed, and nothing in it is larger than a fly.
+Antariksha's and New London's own pages would take a sentence each only if a
+chapter is set in their hubs. The ark question stays **not established**.
+
+---
+
+## Aethelrock
+
+Added 3 December 2026 on Fable, to answer the question *Competition is not
+barred* left open: whether a settled world carries a case of competition
+across biospheres, which world, and what was planted. It is world-building
+design under `CLAUDE.md`, *Which model does which work*. Nothing is written to
+`src/`, and no page says any of it. Aethelrock has no chapter. It has a
+section because its page is the only one in the record that puts a native
+producer on the land and an Earth sward in the open beside it. The markings
+are this file's: **derived**, **proposed**, **not established**. The row
+Aethelrock held in *The rest, in one table* is retired by this section.
+
+### What the record says
+
+- *"a cold, high-relief world of granite ridgelines and short growing
+  seasons"*; its glens *"were cut by ice"*, and the ice *"is entirely gone"*
+  (`src/lore/planets/aethelrock.md`).
+- *"What the world supplies is air, water and ground, and what grows and
+  grazes on it came off the ark. Aethelrock's atmosphere is a native
+  biosphere's. That biosphere is in its seas and on its rock: a mosslike cover
+  on the granite and a thin life in the fjords that the Survey Corps logs and
+  the Union's protocols do not harvest. The land fed nobody before
+  landfall."* (same, *Settlement Character*)
+- The arable is *"Terran crop stock hardened to a short season"*, *"under
+  glass where the season is shortest"*. *"The flocks on every clan's grazing
+  descend from Currach Fleet stock"*. *"Nothing native to Aethelrock is
+  eaten."* The world *"is breathable"* and *"it is not compatible"* (same).
+- *"drone-serviced grazing fences"*, and *"contested grazing marches still
+  walked on foot once a season to keep the boundary memory alive"* (same).
+- The clans have stayed as they are *"for eleven generations"* (same). The
+  Currach Fleet left *"between approximately 2561 and 2589 UCSD"*
+  (`src/lore/celtic-union-of-planets.md`), on *"a transit measured in
+  decades"* (`src/lore/the-generation-ark-era.md`).
+- The Survey Corps first raised Aethelrock in 2824 UCSD
+  (`src/timeline/year-minus-2-aethelrock-rotation-dispute.md`).
+- Soil is made at *"an inch a century"* (`src/lore/the-thin-inheritance.md`).
+- *"Irreversibility. A biosphere, once overwritten, does not un-overwrite."*
+  (`src/lore/frontier-transformation-protocols.md`)
+- The ruling behind the farming paragraph (`intake-2026-10-03.md`, 3 October
+  2026): the stock was *"set into the ground with its soil life over the
+  founding generations"*; *"nothing native was cleared"*; and the cover and
+  the fjord life are *"the minimum a breathable atmosphere needs and no more;
+  the Survey Corps' logging of them is stated, their nature is not"*.
+
+What the record leaves unstated: Bruane's type and the strength of its light,
+the length of the year, the date of landfall, any plant of the sward by name,
+and what the cover is.
+
+### What it derives
+
+- **Energy base: Bruane's light, taken twice** (derived). The native
+  producers, in the sea and on the rock, made the air and keep it. The Earth
+  sward takes the same light on the ground the clans made. The star's type and
+  the light's strength are **not established**, and nothing below needs them:
+  the design uses only shares of open light, which hold under any sun.
+- **Two webs that share no table** (derived from *not compatible* and
+  *nothing native is eaten*). The Earth web is sward, flock and the soil life
+  that came off the ark, which is its recycler. The native land web is the
+  cover. What recycles the cover, and whether anything small lives in it, is
+  **not established**; *the land fed nobody* rules out a native grazer of any
+  size. Neither web can use the other's living or dead. A shared recycling
+  floor is Tír na nÓg's alone.
+- **They meet only at an edge** (derived). The page puts the cover on the
+  rock. The clans' ground was set into the glens, and ice that cuts a glen
+  leaves drift on its floor and lower slopes (real geology), which is ground a
+  sward can be set into where bare granite is not. So the two producers touch
+  only where made ground stops and granite begins: the foot of a glen side,
+  and the upper edge of the grazing.
+- **What they can contest there** (derived, from *Competition is not barred*):
+  light, the rock's surface, and the water on it. They cannot contest food,
+  and neither is food for the other.
+- **The cover has never stood in another organism's shade** (derived). It is
+  the land's only native producer on the record, and it is low. Nothing on
+  Aethelrock's land ever grew above it, so nothing in its history selected it
+  to live under a canopy. What it bears from snow, cloud and the rock's own
+  shadow is its own affair and **not established**.
+- **Outside the fence an Earth plant has no enemy** (derived; the first of the
+  three points under *Competition is not barred*). Inside the fence the flock
+  eats it. Above the fence there is no native grazer, and none could use it.
+- **The ground the clans made is the fed ground** (derived, real geology).
+  Granite weathers to acid ground that is poor in phosphorus and lime. For
+  Earth plants those are the limiting nutrients here, and the fertility of a
+  holding is what the clans have put into it: the dung of the flocks and the
+  soil life off the ark.
+  Whatever limits the cover is **not established**, since its nature is
+  unstated.
+- **Time on the ground: about 200 to 245 years, and a generation of about
+  20** (derived; the landfall date is not established). The earliest
+  departure and a transit of two decades give landfall in 2581 UCSD and 245
+  years on the ground by 2826. The latest departure and a transit of four
+  decades give 2629 UCSD and 197 years. Eleven generations in that span is 18
+  to 22 years each. A longer transit shortens both figures.
+- **Seasonality** (derived from the page): a short growing season and a long
+  cold one. Whether tilt or orbit makes it is **not established**.
+- **What kills a large animal** (derived). The only large animals are the
+  flocks. Winter, a fall on high-relief ground, and husbandry kill them.
+  Nothing hunts them.
+
+### Proposed: the heather line
+
+One case, and no new organism. Everything in it is proposed unless marked.
+
+- **What was planted: heather** (proposed; the page names no plant in the
+  sward). The stock that came off the ark was a crofting hill's, with flocks
+  wintered on open ground. Grass stops growing when the season ends. On
+  Earth a hill flock is carried through the winter on heather, an evergreen
+  dwarf shrub that thrives on acid, hungry granite ground where little else
+  will (real husbandry). So the founding generations sowed it on the hill
+  ground, on purpose and for a good reason, as the Victorian demesnes planted
+  rhododendron. The hill ground is the ice-laid drift of the lower slopes,
+  above the glen floors and below the rock. None of it was sown on the
+  granite, which carried the cover. It is the plant in the sward that
+  needs least. Heather has done the same on Earth: sown across Tongariro in
+  New Zealand from 1912 to make a grouse moor, it has since spread over tens
+  of thousands of hectares of native ground.
+  Considered and not chosen: gorse (planted as hedging by settlers in New
+  Zealand and a weed there since, but frost-tender, and the page has fences
+  where a hedge would be); grass (it needs fed ground, and follows only where
+  dung goes); any tree (the world's filed frame has none).
+- **How it leaves** (derived, real ecology; the figures are Earth's). Heather
+  seed is dust-fine and wind-borne. Most of it falls within a metre of the
+  bush, and a measured tail reaches 80 m. Above the fence nothing grazes it.
+  It roots where there is something to root in: a joint in the granite, a
+  ledge, the foot of a slope where fines collect. It does not feed on the
+  cover and takes nothing from it. Its water is rain, its minerals are dust
+  and granite fines, and the partner fungus on its roots came with it off the
+  ark.
+- **The mechanism: light first, then the rock itself** (derived from Earth
+  measurements and the record's soil rate, except where marked).
+  - *Light.* A heather bush closes its canopy as it grows. Earth measurements
+    of the light reaching the ground under one bush, as a share of open light:
+
+    | Phase of the bush | Age, Earth years | Light at the ground |
+    | --- | --- | --- |
+    | Pioneer | 0 to 6 | Most of it |
+    | Building | 6 to 15 | About 2% |
+    | Mature | 15 to 25 | About 20% |
+    | Degenerate | 25 to 40 | About 57% |
+
+    So the cover under an escaped bush stands at about a fiftieth of open
+    light for about nine years, having never been shaded by a living thing
+    before. That it dies there is proposed: the record does not say what the
+    cover can bear, and the case needs it to bear less than this.
+  - *The rock.* The bush drops litter that only its own soil life can rot. At
+    the record's rate of an inch a century, which is 0.25 mm a year, a bush
+    that lives 30 to 40 years leaves 8 to 10 mm of raw ground on the rock. When
+    the old bush opens out and the light comes back, the surface it falls on
+    is no longer bare granite. It is Earth ground, and what roots there next
+    is heather or grass.
+  - *Not chemistry.* Nothing is eaten and nothing is infected, and neither
+    web uses the other's dead. What becomes of the cover's remains under the
+    litter is **not established**.
+- **Scale: a bush at a time, and a hem of about thirty metres** (the rate is
+  proposed; the arithmetic is derived). Seed that mostly falls within a metre,
+  and a first seeding at about five seasons (proposed for a short season;
+  the second to fourth year on Earth), move the closed edge about 0.2 m a
+  season. The hill ground was sown by the end of the third generation
+  (proposed, from *over the founding generations*). That leaves eight
+  generations to 2826, which is 143 to 178 years. An edge that nobody pulled
+  therefore stands 29 to 36 m above the fence today, with single bushes
+  further up along the joints. Against a glen side hundreds of metres high
+  that is a dark hem at the foot of the rock. The granite above it still
+  carries its cover, as the page has it.
+  One season is taken as one standard year. The length of Aethelrock's year is
+  **not established**, and the hem scales with the number of seasons.
+- **When it was noticed: in the fourth generation, by the clans** (proposed).
+  The page has the marches walked on foot once a season. Its marches are the
+  contested lines between grazings, and its fences are serviced by drones. So
+  it is proposed, and not on the page, that a walk also follows the upper edge
+  of a grazing, where the fence meets the rock. Where it does, the herders
+  who walk pass the same rock every season. By the
+  end of the fourth generation the edge had been moving for one generation, 18
+  to 22 years, and stood about four metres above the fence. The first escaped
+  bushes had closed their canopies by then, and under them the cover was
+  gone. On the brackets above, the fourth generation falls between about 2648
+  and 2701 UCSD. No date is fixed. The Survey Corps did not find it, since it
+  first raised the world in 2824. Whether its logging of the cover records the
+  hem is **not established**.
+- **The remedy: pulled by hand on the march walk** (proposed). The walk is on
+  the page. What is proposed is that it takes in the upper edge of the
+  grazing, as above, and that the people who walk it pull the heather
+  seedlings above the fence as they go. A seedling needs about five seasons
+  to set seed and the line is walked at least once a season, so each seedling
+  is passed five times or more before it can seed. The pulling never ends.
+  The sown hill inside the fence seeds every year, and buried heather seed
+  keeps for thirty years and more, which is a generation and a half. It is
+  gardening, and a kept custom, and nobody's counter-move to anything.
+  - *Not burned.* On Earth heather is managed by fire. Fire does not choose,
+    and above the fence it would take the cover with the heather.
+  - *Not grazed off.* The flock would hold the heather above the fence as it
+    does below. It would also put hooves on the cover. The fence stays where
+    it is.
+- **What it costs, and what it does not** (derived). Where a line is walked,
+  the hem is held at the fence, and the cost is a chore carried every season
+  by whoever walks. Where a stretch has gone unwalked, the hem is metres to
+  tens of metres wide, and getting the rock back is slow: after the bushes
+  are pulled the cover has to retake the granite from the edges. How fast it
+  grows is **not established**. Earth's rock covers spread from a few
+  millimetres to a few centimetres a year; at 1 to 3 cm a year a scar a metre
+  across closes in 17 to 50 years, and at millimetres a year it takes
+  centuries. So the loss is reversible on the scale of generations and not of
+  seasons, which is the protocols' own measure, and at this size it touches
+  nothing a reader has been told: the air is a whole world's sea and rock, and
+  the hem is a strip at some fences.
+- **Not established, and left so:** which clans walk their lines well and
+  which do not; whether any stretch has gone unwalked; whether the Ridgemoot
+  has ever spoken of it; what the clans call the cover; what else the heather
+  is used for; and the Union Irish for any of it, which is language design
+  when a page needs it.
+
+### Figures to check
+
+For Opus, by the 16 October 2026 rule that Opus checks the computed parts of a
+design. The Earth figures are quoted from the heathland literature from
+memory, and want checking before a page leans on them.
+
+| Figure | Working | Source or status |
+| --- | --- | --- |
+| Time on the ground, 197 to 245 years | 2826 − (2561 + 20) = 245; 2826 − (2589 + 40) = 197 | Departure dates on the Union page; transit of 20 to 40 years assumed from *decades* |
+| A generation, 18 to 22 years | 197 ÷ 11 = 17.9; 245 ÷ 11 = 22.3 | *Eleven generations* on the page |
+| Spread time, 143 to 178 years | 8 generations × 17.9 or 22.3 | Sowing finished by the end of generation 3: proposed |
+| Edge speed, 0.2 m a season | 1 m ÷ 5 seasons | Near seed within 1 m: Earth. First seeding at 5 seasons: proposed |
+| Hem if never pulled, 29 to 36 m | 0.2 × 143 = 28.6; 0.2 × 178 = 35.6 | Derived from the two rows above; one season taken as one standard year |
+| Hem when noticed, about 4 m | 0.2 × 17.9 = 3.6; 0.2 × 22.3 = 4.5 | One generation of spread |
+| Fourth generation, about 2648 to 2701 UCSD | 2581 + 3 × 22.3 = 2648; 2629 + 4 × 17.9 = 2701 | The early landfall goes with the long generation, the late with the short |
+| Light under a building-phase bush, about 2% | Measured | Earth: Scottish heath, the heather cycle (Barclay-Estrup, 1971); mature 20%, degenerate 57% |
+| Phase ages 6, 15, 25, and a life of 30 to 40 years | Measured | Earth: the same literature (Gimingham) |
+| Seed tail, 80 m | Measured | Earth: Dorset heath (Bullock and Clarke, 2000) |
+| Heather sown at Tongariro from 1912, since spread over tens of thousands of hectares | Recorded | Earth: New Zealand's Tongariro National Park; from memory |
+| Buried seed, 30 years and more | 30 ÷ 22.3 = 1.3; 30 ÷ 17.9 = 1.7 generations | Earth heaths |
+| Raw ground under one bush, 8 to 10 mm | 25.4 mm ÷ 100 = 0.254 mm a year; × 30 = 7.6; × 40 = 10.2 | *An inch a century*, `the-thin-inheritance.md` |
+| A metre-wide scar closes in 17 to 50 years | 0.5 m ÷ 0.03 = 17; 0.5 m ÷ 0.01 = 50 | Earth rock covers at 1 to 3 cm a year; the cover's own rate is not established |
+| Passes before a seedling seeds, 5 or more | 5 seasons × at least one walk a season | *Once a season* on the page; that the walk follows the upper fence is proposed |
+
+### Traps
+
+- **The Highland postcard.** Purple moor to the horizon is Scotland, and the
+  page's glens have sides of bare granite under the cover. Heather is the
+  sown hill inside the fence and a hem above it, and nothing more. The cover
+  is never drawn or described as moss: the page's *mosslike* is a likeness,
+  and a likeness is a hint, never a template.
+- **The invasion story.** No plague of weeds, no dying world, no race against
+  time. The case is a chore and a kept custom. Nothing in it argues that
+  settling was a mistake.
+- **A villain plant.** The heather was sown in good faith and still carries
+  the flocks through every winter. Nobody did wrong, and the plant is not an
+  enemy.
+- **A second compatible world.** If a draft has the heather feeding on the
+  cover, the ark's soil life rotting it, or a sheep eating it, the draft has
+  made Aethelrock compatible. That is Tír na nÓg's alone.
+- **Explaining the cover.** Its nature was left unstated by ruling. The case
+  needs only that it holds rock and takes light, and proposes one thing more:
+  that it cannot live at a fiftieth of open light. Nothing else about it is
+  said or needed.
+- **A quarrel hung on it.** The marches are contested on the page for their
+  own reasons. This section makes the hem nobody's claim to ground and
+  proposes no Ridgemoot business. If a chapter wants either, that is the
+  chapter's to ask for.
+- **Weeding as a model.** Pulling heather is gardening. It is never borrowed
+  as a pattern for what anyone does at a boundary or about the Unfounded,
+  where nothing acquires a repeatable answer.
+
+### What a page would need
+
+Nothing for now. If a chapter ever walks a march, one extension to
+`planets/aethelrock.md`, *Settlement Character*: that the people who walk the
+line also pull the heather that has seeded above the fence, because the rock
+above it is the world's own. That sentence would make the plant canon, so the
+choice of heather is confirmed then and not before.
+
+---
+
+## Caldra
+
+Added 3 December 2026 on Fable, at Dermot's direction of the same day,
+verbatim: *"Ask Fable to design an icy moon biosphere."* It is world-building
+design under `CLAUDE.md`, *Which model does which work*, and it applies the
+method of *What Earth's deep sea shows about dark worlds, and what it does
+not*, above. Caldra is the record's one icy moon and its page is published, so
+everything the page states is fixed and this section only builds under it. The
+people's body is settled in `species-design.md`, *The people of Caldra*, and
+nothing here changes it. Nothing is written to `src/`. The markings are this
+file's: **derived**, **proposed**, **not established**. Every computed figure
+is listed under *Figures for checking*, for Opus.
+
+### What the record says
+
+All from `src/lore/planets/caldra.md` unless another path is given.
+
+- The moon is *"a little smaller than Earth's Moon, rock at the core"*, under
+  *"a shell of water ice between twenty and thirty kilometres thick"* and *"an
+  ocean about a hundred kilometres deep that covers the moon entirely"*.
+  *"Surface gravity is about a seventh of standard."* *"Nothing under the ice
+  has ever been lit by the star, and nothing that lives there has eyes."*
+- *"The gas giant's pull flexes the rocky core every few days"*, and the heat
+  *"comes out of the floor of the ocean along a small number of long fault
+  zones, as hot water forced up through the rock: at the mouth of a vent it is
+  hot enough to scald, and a metre away it is the near-freezing water of the
+  open ocean. Everything alive on Caldra lives in that metre."*
+- *"A vent field lasts for centuries; any one vent in it wanders by a few
+  metres a year"*. *"A body that cannot move with its warmth dies when the
+  warmth leaves it."*
+- The floor is at *"about seventeen hundred atmospheres"*. The vent water
+  carries *"dissolved hydrogen and sulphide to burn against the oxidants that
+  the moon's chemistry supplies, and the iron, silica and calcium that come
+  out of the water as it cools, as chimneys and crusts and pale mineral films
+  over everything near a vent"*.
+- *"Small quakes come every few days on the tide's schedule, and larger ones
+  less often."*
+- The circulation *"carries water along the floor in the same direction along
+  each fault zone"*, and *"what is released into the water at one vent is
+  carried past every vent below it and never back to any above"*. *"Sound
+  carries far in that water, and the quakes carry further. Chemistry carries
+  only one way."*
+- Three things kill: a vent going cold, a vent shifting or opening, a chimney
+  falling. *"The survey has found nothing on the floor that hunts anything
+  large enough to see. Life there is crowded, still and patient, and its
+  quarrels are over warmth and over position in the current."*
+- *"Life on Caldra has no colour of its own to show: what a camera records is
+  the colour of the minerals it has drawn out of the water, black and rust and
+  white."* The biosphere is *"sealed under ice"* and *"has never met anything
+  from outside it"*.
+- *"The age of the ocean, and how long anything has lived in it, are not
+  established."*
+- The people's body (`story-bible/species-design.md`, *The people of Caldra*,
+  settled 3 December 2026): a ring of grown limbs astride a vent mouth, two to
+  three metres tall and as wide, built up on its downstream side and *"open
+  and light"* upstream. *"The body takes them through the limb surfaces as the
+  water rises past; it has no mouth and eats nothing that moves."* Its
+  reproduction, young, lifespan and numbers, and whether bodies share a vent,
+  are not established there.
+
+What the page leaves unstated: the moon's radius and the giant's distance from
+its star, the temperature at a vent mouth, the flow of a vent, the number and
+length of the faults, the speed of the current, the ocean's salts, and what
+the oxidants are.
+
+### What it derives
+
+**The energy source**
+
+- **Energy base: chemistry, with the fuel named and the oxidant not**
+  (derived from the page). The fuel is the hydrogen and sulphide in the vent
+  water. Heat is the habitat and not the meal (*Purpose and rules*, above).
+  The page gives the oxidant only as what *"the moon's chemistry supplies"*,
+  so its origin is this section's first job.
+- **The oxidant is in the cold water, not the hot** (derived, real
+  chemistry). Water that has passed through hot rock carrying hydrogen and
+  sulphide has had every strong oxidant stripped from it on the way. So the
+  oxidant arrives from the other side, in the ocean. The two meet only where
+  vent water mixes with ocean water. That mixing zone is the page's metre, and
+  it is why the metre is where the life is: outside it there is fuel with
+  nothing to burn it against, or oxidant with nothing to burn.
+- **The page's *rust* is evidence** (derived, real chemistry). Iron leaves hot
+  reducing water as black sulphide. Rust is iron in its oxidised state. With no
+  light, iron rusts on an ocean floor only if the water carries an oxidant
+  stronger than water itself. So the ocean holds one, and it is strong enough
+  to burn sulphide, as the page says is done.
+- **The mixing that cools the water is the mixing that brings the oxidant**
+  (derived). To bring scalding water to within about two degrees of the ocean
+  it must be diluted about forty times. Every litre of ocean water drawn in to
+  do that carries its share of oxidant. A vent's income of oxidant is
+  therefore set by its flow and by what the ocean holds, and by nothing an
+  organism can do.
+- **The metre is a measure along the floor; the warm water goes up**
+  (derived, plume physics). A plume from a small vent is narrow. At a seventh
+  of standard gravity it rises slowly and entrains slowly. For a mouth
+  passing a litre a second, the rising column is about a third of a metre in
+  radius at three metres up, and is diluted about four times at one metre,
+  about twenty-five times at three, and forty times at four. So a metre to the
+  side the water is the open ocean's at every height, as the page says, and
+  the warm column stands a few metres tall above the mouth. The people's two
+  to three metres of height are inside it.
+
+**The oxidant's origin: three routes weighed**
+
+- **Through the shell, from a radiolysed surface** (derived; not chosen). If
+  the giant has radiation belts, they make oxidants in the surface ice, as
+  Jupiter's do on Europa. They would then have to cross twenty to thirty
+  kilometres of ice. The page gives no belts and no turnover of the shell, and
+  it calls the biosphere sealed. This route would also tie the size of
+  Caldra's life to events at the surface, which the page nowhere suggests.
+  Whether any oxidant comes down this way is **not established**.
+- **An inherited stock of sulphate** (derived; not chosen as the base). An
+  ocean can hold sulphate left from its early history. Sulphate is a weak
+  oxidant: hydrogen burned against it yields about a sixth of what the same
+  hydrogen yields against oxygen. It cannot burn sulphide at all, since
+  sulphate is what sulphide burns to. And it cannot make rust. So sulphate
+  alone contradicts the page twice. Whether the ocean also holds an inherited
+  stock is **not established**, and it bears on the ocean's age, which the
+  page leaves open.
+- **Radiolysis inside the moon** (derived as available; proposed as the
+  source, below). Radioactive decay splits water into hydrogen and oxidants
+  wherever water and radioactive atoms are together. That happens in the pore
+  water of the rock, where uranium, thorium and potassium decay. It also
+  happens in the ocean itself, where dissolved potassium carries its
+  radioactive isotope into every litre. This needs no star, no belts and no
+  path through the ice, and it is *"the moon's chemistry"* in the plainest
+  sense.
+
+**What follows from any route**
+
+- **The pyramid starts poor** (derived, the deep-sea subsection applied).
+  There is no borrowed oxygen and no marine snow. Whatever makes the oxidant
+  makes it slowly, so the web is short and its base is thin.
+- **A large body is paid for only at the first level** (derived, the pyramid).
+  Each level up keeps about a tenth. The people's body takes fuel through its
+  limb surfaces and eats nothing, so by its settled design it stands at the
+  first level and pays no such tax. That is the only place on Caldra where a
+  body of that size can be afforded.
+- **Bodies on Caldra are mostly stone** (derived from the page and the body).
+  Minerals come out of cooling vent water without any organism paying for
+  them. A body that lays that mineral into itself gets size and stiffness
+  nearly free, and needs only a thin living layer over it. This is how
+  anything there can be large on so little, and how it can regrow by metres in
+  a year to follow a vent.
+- **The cold slowness of Earth's deep sea does not carry over whole**
+  (derived). The deep-sea subsection gives slow growth and long lives as the
+  rule in cold water. On Caldra nothing lives in the cold water. Life is in
+  warm water, on ground that moves by metres a year. So the small life there
+  turns over quickly, and only what can follow a vent lives long.
+- **Recyclers are needed twice over** (derived). The dead must be returned,
+  and so must the oxidant's spent forms. The floor itself removes both: the
+  page's cracks *"seal with the minerals the hot water drops"*, and what dies
+  on a vent that moves on is crusted over. On Caldra the dead are sealed into
+  stone as often as they are rotted.
+- **Seasonality: three clocks, none of them a year** (derived from the page).
+  The tide, every few days. The quakes, on the tide's schedule and at longer
+  intervals. The wandering of a vent over years and the life of a field over
+  centuries. No tilt, no weather and no star reach the floor.
+- **What kills a large body** (derived): as the page says, and nothing living.
+
+### Proposed
+
+Everything in this part is proposed unless marked.
+
+**The oxidant: made by decay, held in three forms**
+
+- **The source is radiolysis, mostly in the ocean's own water** (proposed;
+  chosen by Dermot on 3 December 2026, open item 3, option A).
+  If Caldra's ocean carries potassium at about the level of Earth's sea,
+  which is assumed and **not established**, its decay delivers about four
+  gigawatts into the water. That splits water at a rate of about six thousand
+  million moles of hydrogen a year and half as much oxygen, about three
+  thousand million moles. Radiolysis in the pore water of the rock adds to
+  this. Its size depends on how deep water reaches into the rock, which is
+  **not established**, and on any reasonable figure it is the smaller share.
+- **Three forms** (proposed; the chemistry of each is real).
+  - *Dissolved oxygen*, a trace in the cold ocean. It is the strongest and
+    the scarcest. The supply above, set against what the vents draw, holds it
+    at about one to ten micromoles in a kilogram of water. Earth's deep sea
+    holds about a hundred and fifty to two hundred and fifty.
+  - *Sulphate*. Oxygen that reaches sulphide with no organism in between
+    burns it anyway, and the product is sulphate. Sulphate is inert in cold
+    water and only life can use it. An oxygen spent this way keeps about a
+    sixth of its worth.
+  - *Rust*. Oxygen that reaches dissolved iron leaves it on the floor as
+    rust. Rust is an oxidant that stays where it falls. It is the page's
+    second colour.
+- **The fuel outruns the oxidant** (proposed; the arithmetic is derived). The
+  shell's thickness implies about seven hundred gigawatts of heat leaving the
+  moon. If between a tenth and all of it leaves the floor as vent water, the
+  vents carry between six and sixty times more hydrogen than the oxygen can
+  burn. Most of the hydrogen leaves every vent unburned. Where it goes after
+  that is **not established**. On Caldra, life is limited by its oxidant, and
+  the fuel is in surplus.
+- **The consequence: about forty megawatts for the whole moon** (derived from
+  the proposal). All the oxygen made in a year, burned against hydrogen,
+  yields about forty-three megawatts. That is a ceiling for the steady state.
+  The sulphate and the rust are the same oxygen in other forms, so they add
+  nothing to it. What the bare rock of the floor takes without any organism
+  comes off it. Earth's producers run on about a hundred and twenty thousand
+  gigawatts. Caldra's whole biosphere runs on the power of one small town.
+- **And yet the metre is crowded** (derived from the proposal and the page).
+  The heat implies between about two hundred thousand and two million vent
+  mouths. Each has an income of about twenty to two hundred watts of chemical
+  power, falling on about three square metres of floor. Per square metre that
+  is as rich as a forest on Earth, or richer. All the living ground on the
+  moon, added together, comes to between one and seven square kilometres, on
+  a floor of twenty-seven million. The page's *crowded* and its *everything
+  alive lives in that metre* are the same fact seen from near and from far.
+
+**Producers**
+
+- **Seam-film** (proposed). The producers of the base: a thin living film on
+  every mineral surface where vent water meets ocean water. It is banded by
+  what it burns. On the cold outer faces, where the ocean's oxygen arrives,
+  it burns sulphide and hydrogen against oxygen and stands in rust. Inward,
+  where the oxygen is already spent, it burns hydrogen against sulphate and
+  against the rust itself, and stands in black iron sulphide. Silica and
+  calcium minerals lie white over both. So the page's three colours are a map
+  of the chemistry: rust where the oxidant reaches, black where the fuel
+  rules, white where the water has only cooled. It takes its carbon from what
+  is dissolved in the ocean. Fresh mineral is filmed within days.
+- **Plume-standers** (proposed). Large, still producers rooted round a mouth,
+  which grow mineral-stiffened bodies up into the warm column. The floor
+  offers only a ring a metre wide. The column offers several metres of height
+  in which fuel and oxidant are still mixing. A body that stands up into it
+  takes a share that a film on the floor cannot reach. They are the page's
+  life that is *"rooted where the warmth comes out"*, and their quarrel is
+  the page's quarrel: over warmth, and over the upstream face. They grow
+  toward a moving vent and die back behind it, or they die.
+  The people's body lives in this way. Whether any plume-stander is kin to
+  the people is **not established**.
+
+**Consumers**
+
+- **Film-croppers** (proposed). Small, slow bodies that crop seam-film from
+  the crusts and from the standers' surfaces. They are the second level and
+  take about a tenth. They move, since the film regrows behind them, and they
+  are the only things on the floor that go anywhere within a lifetime. They
+  eat a film, which is not a thing large enough to see, so the page's
+  sentence holds.
+- **Lee-sifters** (proposed). Still bodies fixed on the downstream side of a
+  mouth and along the floor below a field. They take what the current brings
+  them from above: shed film, fragments, the dead. They are most numerous
+  where the oxidant is least, which is downstream.
+- **No third level large enough to see** (derived from the budget; the page
+  states the fact). A hunter of visible prey would stand at the third level
+  or above. One mouth's third level makes between fifteen and a hundred and
+  fifty grams of carbon in a year. The next field is kilometres away across
+  cold, bare floor. No body large enough to see can live on that, and the
+  survey has found none. Whether anything too small to see hunts within the
+  film is **not established**.
+
+**Recyclers**
+
+- **Rust-turners** (proposed). They live where no oxygen reaches: inside the
+  crusts, under fallen chimney, and in the cooling ground a vent has left
+  behind. They burn the dead, and the hydrogen that leaks past everyone else,
+  against rust and sulphate. Turning rust back to dissolved iron frees what
+  the rust was holding, and that matters more than the energy (the limiting
+  nutrient, next).
+- **The floor is the other recycler, and it does not give back** (derived).
+  What is sealed into a closed crack or buried under a chimney is out of the
+  web until the rock is broken open again. The quakes do that.
+
+**The limiting nutrient: phosphorus, held by the rust**
+
+- Proposed, on real chemistry. Rust takes phosphate out of water and holds it
+  on its surface, and calcium minerals lock it up as well. The page puts both
+  round every vent. So the metal the oxidant leaves behind captures the one
+  element every producer needs and the water does not hold much of. A
+  producer on Caldra can have fuel in surplus and oxidant enough and still
+  stop growing for want of phosphorus.
+- The rust-turners release it. A stretch of floor is fertile where old rust
+  is being turned, which is the cooling ground behind a wandering vent and
+  the rubble of a fallen chimney.
+- It also explains the empty ocean (proposed; the page states the emptiness).
+  The open water holds oxygen and stray hydrogen, but the phosphorus and the
+  metals a cell is built with are on the floor near the vents, bound in
+  mineral. Nothing can be built out there.
+- The ocean's stock of fixed nitrogen is **not established**. Nothing above
+  needs it to be scarce.
+
+**The seasons**
+
+- **The tide is the day** (proposed; tidal pulsing of vent flow is real).
+  The flexing that heats the rock also squeezes it, so a vent's flow rises
+  and falls once each orbit. At the surge the scald reaches further out and
+  the column stands taller. At the ebb the cold closes in. A thing rooted for
+  the middle of the range is scalded a little and chilled a little, every few
+  days, for all of its life. The small quakes come on the same schedule.
+- **The quake is the storm** (proposed). A larger quake fells chimneys, opens
+  and shuts mouths, and breaks open sealed crust. What it buries is lost.
+  What it uncovers is fresh mineral and old rust, and seam-film takes it
+  within days, the croppers follow, and standers take years. A field is a
+  patchwork of ground at different stages since its last breaking.
+- **The wander is the year** (proposed, from the page's few metres a year).
+  A mouth that moves a few metres a year crosses its own metre in less than
+  one. So every community is lopsided along the line of its vent's travel. On
+  the leading side there is fresh mineral, pale new growth, and film with few
+  croppers yet. On the trailing side is cooling ground: dead standers going
+  to stone, lee-sifters, and rust-turners working through what was left. The
+  people's settled body shows the same two sides for the same reason.
+- **The field's death is the long winter** (derived from the page). After
+  some centuries a field goes cold and everything on it starves.
+
+**The one-way current: an oxidant shadow and a nutrient trail**
+
+- **The oxidant comes from upstream and is used on the way** (derived from
+  the proposal and the page). The current brings ocean water along the fault.
+  Each mouth strips the oxygen from the water it draws in. The water that
+  goes on has less. So below every mouth there is a shadow in the oxidant,
+  and it refills only as water from above and from the sides mixes back in.
+  How long a shadow runs depends on the speed of the current, which is **not
+  established**.
+- **Position in the current is the upstream face** (derived). The upstream
+  side of a mouth, and the upstream end of a field, meet water that nothing
+  has yet used. This is what the page's *"quarrels … over position in the
+  current"* are over. It is also why the settled body is open on its upstream
+  side, where the oxidant comes in, and built heavy on the other.
+- **What is lost goes downstream** (derived). Freed phosphorus, shed film,
+  fragments, the dead and every waste travel one way. So a fault zone has two
+  ends that differ.
+  - *Upstream:* the most oxidant, the least phosphorus, and nothing arriving
+    from anywhere. Producers that burn against oxygen dominate. Rust is
+    thick. There are few lee-sifters, since nothing is carried to them.
+  - *Downstream:* less oxygen, more sulphate and more of everything shed
+    above. Producers shift toward the weak oxidants. Lee-sifters and
+    rust-turners are many. The floor is blacker.
+- **Young go one way too** (proposed). Whatever a living thing sheds to found
+  another is carried to the mouths below and never to those above. So kinds
+  accumulate downstream, and the head of a fault holds the fewest. It can be
+  reached only the long way round: by something carried off the foot of the
+  fault into the open ocean, round the whole slow circulation, and down again
+  at the head. That must be rare, and it must be survived dormant, in cold
+  water, with nothing to live on. A field that dies at the head of a fault is
+  restocked slowly or not at all.
+  This reads the page's *"everything alive on Caldra lives in that metre"* as
+  where life lives and grows, and allows a dormant body in transit outside it.
+  That reading is his, ruled 3 December 2026 (open item 2, option A).
+
+**What feeds Caldra's people**
+
+- **The same income, taken at the first level** (derived from the settled
+  body). The body stands astride one mouth. Hydrogen and sulphide rise through
+  it from below. The ocean's oxidant comes in at its open upstream side. The
+  two meet on and among its limbs, and the body takes them *"through the limb
+  surfaces"*. It eats nothing, so nothing here contradicts *"eats nothing that
+  moves"*, and it hunts nothing.
+- **Whether its own tissue burns the fuel, or it keeps seam-film that does,
+  is not established** (a body question, left so at his ruling of 3 December
+  2026, open item 4, option A). Either way
+  its food is the vent's fuel and the ocean's oxidant.
+- **One mouth is about one body's living** (derived from the budget). A mouth
+  yields about twenty to two hundred watts for everything in its metre. A
+  resting human runs on about a hundred, a fifth of it for the brain. So a
+  thinking body of the settled size takes most of what a mouth has, or it
+  lives much more slowly than a human does, or both. Which it is, and whether
+  two bodies can share a mouth, stay **not established**, as the body note
+  leaves them. What the budget does say is that a mouth is not a living for a
+  crowd.
+- **A ceiling on their numbers** (derived from the budget). If the people
+  took the whole moon's forty-three megawatts, which they cannot, it would
+  run about four hundred thousand bodies at a human's rate. Their number is
+  **not established**, and it is far below that.
+- **Their limiting nutrient is the world's** (derived). A body that walks by
+  growing must find phosphorus for every metre of new limb. It gets it from
+  the turned rust of the ground it is leaving. This gives the dying-back side
+  of the settled body a use: what is let go there is what feeds the growth on
+  the other side, once the rust-turners have been through it.
+- **Their neighbours** (derived). Upstream of a person is whoever takes the
+  oxidant first. Downstream is whoever lives in that person's shadow and on
+  what that person sheds. The settled body already has scent travel only
+  downward. So does everything else a body gives or takes.
+- **Not established, and left so:** whether the people tend seam-film,
+  croppers or rust-turners; whether they place themselves along a fault by
+  any agreement; what they do when a field dies; and everything in the body
+  note's point 12.
+
+### Figures for checking
+
+For Opus, by the 16 October 2026 rule that Opus checks the computed parts of a
+design. *Assumed* marks a value the page does not give. The Earth and Europa
+figures are quoted from memory and want checking before a page leans on them.
+
+**Checked on Opus, 3 December 2026.** Every row's arithmetic was reworked and
+agrees to the precision given (mass and density, floor pressure, ocean
+volume, shell conduction, vent count and hydrogen, the plume, the potassium-40
+dose and its radiolytic yield, the 43 MW ceiling, oxygen per kilogram,
+per-mouth power and carbon, and the Earth comparisons). The Earth and Europa
+literature values still stand as quoted from memory, of the right order, and
+want a source before any page relies on them.
+
+| Figure | Working | Source or status |
+| --- | --- | --- |
+| Radius, 1,600 km | Assumed | The page: *a little smaller than Earth's Moon* (1,737 km) |
+| Surface gravity, 1.40 m/s² | 9.807 ÷ 7 | The page |
+| Mass, 5.4 × 10²² kg; mean density, 3,130 kg/m³ | g R² ÷ G = 1.40 × (1.6 × 10⁶)² ÷ 6.674 × 10⁻¹¹; ÷ (4/3 π R³) | Derived from the two rows above; a check that the radius is sane |
+| Floor pressure, about 1,750 atm | 1.40 × (25,000 × 920 + 100,000 × 1,040) = 1.78 × 10⁸ Pa | Agrees with the page's *about seventeen hundred* |
+| Ocean volume, 2.9 × 10¹⁸ m³; mass, 3.0 × 10²¹ kg | 4/3 π (1,575³ − 1,475³) km³ = 2.92 × 10⁹ km³; × 1,030 kg/m³ | Shell taken as 25 km; about 2.2 times Earth's ocean by volume |
+| Floor area, 2.7 × 10¹³ m² (27 million km²) | 4π × (1,475 km)² | Derived |
+| Surface area, 3.2 × 10¹³ m² | 4π × (1,600 km)² | Derived |
+| Heat through the shell, about 7 × 10¹¹ W | q = 567 × ln(270 ÷ 100) ÷ 25,000 m = 0.0225 W/m²; × surface area = 7.2 × 10¹¹ W | Ice conductivity 567/T W/m/K; surface at 100 K *assumed*; a conducting shell. From 50 K and 20 km to 130 K and 30 km it runs 4.4 × 10¹¹ to 1.5 × 10¹² W. A convecting shell would carry more |
+| Radiogenic share of that heat, about 1.7 × 10¹¹ W | 5.0 × 10²² kg of rock × 3.45 × 10⁻¹² W/kg | Chondritic heat production today, from memory. The rest is tidal |
+| Mouth temperature, 80 °C; flow, 1 kg/s | Assumed | The page: *hot enough to scald*. Flow by analogy with a single Earth vent orifice |
+| Heat carried by one mouth, 3.2 × 10⁵ W | 1 kg/s × 4,000 J/kg/K × 80 K | Derived from the row above |
+| Vent mouths, 2.3 × 10⁵ to 2.3 × 10⁶ | 7.2 × 10¹¹ ÷ 3.2 × 10⁵ = 2.3 × 10⁶ if all the heat leaves as vent water; a tenth of that if a tenth does | The fraction is *assumed*; the page says the heat *comes out … as hot water* |
+| Hydrogen in vent water, 5 mmol/kg | Assumed | Earth: the Lost City field reports about 1 to 15 |
+| Hydrogen from all vents, 3.6 × 10¹⁰ to 3.6 × 10¹¹ mol a year | 2.3 × 10⁵ or 2.3 × 10⁶ kg/s × 0.005 mol/kg × 3.156 × 10⁷ s | Derived from the rows above |
+| Dilution to cool to within 2 K, 40 times | 80 K ÷ 2 K | Derived |
+| Plume volume flux at height z | Q = (6α/5)(9α/10)^(1/3) π^(2/3) F^(1/3) z^(5/3), α = 0.1; F = g × 0.032 × 10⁻³ m³/s = 4.5 × 10⁻⁵ m⁴/s³ | Morton, Taylor and Turner's plume, still water. Thermal expansion 4 × 10⁻⁴ per K over 80 K *assumed* for water at this pressure |
+| Dilution 4, 13, 25 and 41 times at 1, 2, 3 and 4 m | Q = 4.1, 13, 26 and 41 L/s against a source of 1 L/s | From the row above |
+| Plume radius, 0.36 m at 3 m up | b = (6α/5) z = 0.12 z | The same model |
+| Potassium in the ocean, 0.40 g/kg | Assumed | Earth's seawater. **Not established** for Caldra, and the whole budget scales with it |
+| Decay power in the water, 1.3 × 10⁻¹² W/kg; 3.9 × 10⁹ W in all | 0.40 g/kg × 31 Bq/g = 12.4 Bq/kg; × (0.893 × 0.56 + 0.107 × 1.46) MeV = 0.66 MeV; × 1.602 × 10⁻¹³ J/MeV; × 3.0 × 10²¹ kg | Potassium-40 at 0.0117% of potassium; mean beta energy and the gamma, all absorbed in so large a body of water |
+| Hydrogen made by radiolysis, 5.8 × 10⁹ mol a year; oxygen, 2.9 × 10⁹ | G(H₂) = 0.45 molecules per 100 eV, so 2.14 × 10⁷ J per mole; 3.9 × 10⁹ W ÷ 2.14 × 10⁷ = 183 mol/s; oxygen at half | G-value for low-LET radiation in water. Chyba and Hand (2001) give a figure of the same order, about 10¹⁰ mol a year, for Europa's ocean; from memory |
+| Ceiling on the biosphere's power, 43 MW | 2.9 × 10⁹ mol × 474 kJ/mol ÷ 3.156 × 10⁷ s | 2H₂ + O₂ → 2H₂O, −237 kJ per mole of hydrogen |
+| Fuel in surplus, 6 to 62 times | 3.6 × 10¹⁰ or 3.6 × 10¹¹ ÷ (2 × 2.9 × 10⁹) | Vent hydrogen against what the oxygen can burn |
+| Oxygen in the ocean, 1 to 10 µmol/kg | 2.9 × 10⁹ mol a year = 91 mol/s; ÷ the ocean water the mouths draw in, 2.3 × 10⁶ × 0.041 m³/s = 9.3 × 10⁴ m³/s, gives 1.0 × 10⁻³ mol/m³; ten times that with a tenth of the mouths | A steady state in which the vents take all that is made. Earth's deep sea: about 150 to 250, from memory |
+| Income of one mouth, 19 to 190 W | 43 MW ÷ 2.3 × 10⁶ or 2.3 × 10⁵; or 0.041 m³/s × 10⁻³ or 10⁻² mol/m³ × 474 kJ/mol | The two workings agree by construction |
+| Living ground per mouth, 3.1 m²; in all, 0.7 to 7 km² | π × (1 m)²; × 2.3 × 10⁵ or 2.3 × 10⁶ | The page's metre |
+| Power on the living ground, 6 to 60 W/m²; kept as growth, 0.6 to 6 W/m² | 19 or 190 W ÷ 3.1 m²; × 0.1 | A productive forest on Earth keeps about 1.2 W/m² as growth (1 kg of carbon a square metre a year × 39 kJ/g) |
+| Sulphate's worth, about a sixth | 4H₂ + SO₄²⁻ + H⁺ → HS⁻ + 4H₂O, −152 kJ; per O₂ that made the sulphate, 76 kJ; 76 ÷ 474 = 0.16 | Standard free energies at pH 7. HS⁻ + 2O₂ → SO₄²⁻ + H⁺ is −796 kJ, or 398 per O₂, and 398 + 76 = 474 |
+| New living matter, about 3,400 tonnes of carbon a year | 43 MW × 0.1 × 3.156 × 10⁷ s ÷ 4 × 10⁴ J per gram of carbon | A tenth of the energy kept as growth, *assumed*. Earth: about 10¹¹ tonnes, so Caldra is about one thirty-millionth |
+| First level at one mouth, 1.5 to 15 kg of carbon a year; 0.5 to 5 kg/m² | 3.4 × 10⁹ g ÷ 2.3 × 10⁶ or 2.3 × 10⁵; ÷ 3.1 m² | Derived |
+| Third level at one mouth, 15 to 150 g of carbon a year | A tenth, twice | The pyramid's tenth |
+| Earth's producers, about 1.2 × 10¹⁴ W | 10¹⁷ g of carbon a year × 39 kJ/g ÷ 3.156 × 10⁷ s | From memory |
+| Bodies at a human's rate, about 430,000 | 43 MW ÷ 100 W | A ceiling that cannot be reached; a resting human at about 100 W, the brain about 20 |
+| Radiolysis in the rock, of the order of 10⁸ mol of hydrogen a year | Top 5 km of rock: 2.7 × 10¹³ m² × 5,000 m × 3,000 kg/m³ × 3.45 × 10⁻¹² W/kg = 1.4 × 10⁹ W; 2% absorbed in pore water; G(H₂) about 1 per 100 eV | Every input *assumed*. Given only to show it is the smaller share |
+
+### Traps
+
+- **The borrowed vent.** An Earth vent field is dense because it burns the
+  Sun's oxygen. Caldra's is dense only inside the metre, and the metre is all
+  there is. Never write a reef, a garden or a forest of it, and never a
+  shoal. Negate *tube worms, vent crabs, shrimp, mussels, clams, anglerfish
+  and giant isopods* by name in any picture, with the body note's standard
+  negative.
+- **The glow.** Nothing on Caldra makes light, and nothing has eyes. The
+  deep-sea subsection's sense for a vent's faint glow is not used here. The
+  only light is the survey's.
+- **The hunter in the dark.** The budget does not pay for one and the page
+  says there is none. No shape at the edge of the lamp, and no dread built on
+  one. The tone is unsettling at most: what is strange is how little there is
+  and how still it stands.
+- **Life under the floor or adrift in the water.** The page says everything
+  alive lives in the metre. Nothing here puts a living community in the rock
+  below a vent or in the open ocean, and no draft should. Only a dormant body
+  in transit is allowed, by his reading of 3 December 2026 (open item 2).
+- **A plume-stander as a plant, and the people as a kind of one.** *Producer*
+  and *rooted* are translations. A plume-stander is not a tree, a coral or a
+  tube worm, and nothing here says the people are kin to one. The people are
+  a people.
+- **The starving world.** The budget is small, and that is the ordinary state
+  of the place and not a crisis. Nothing in it is running out on any span a
+  story covers. No decline and no race against time.
+- **Tending as a remedy.** If a chapter ever has the people tend the ground
+  they leave, that is husbandry, like the march walk on Aethelrock. It is
+  never a pattern for what anyone does at a boundary.
+- **The figures in prose.** Watts, moles and micromoles are for this file and
+  the check. A page would say that the ocean's own chemistry makes the
+  oxidant slowly, that the vents give more fuel than it can burn, and that
+  the upstream face is the one worth having.
+- **Explaining the ocean's past.** The page leaves the ocean's age and the
+  age of its life not established. The steady state above needs neither. A
+  draft that uses an inherited stock of sulphate, or says how long the oxygen
+  took to gather, has dated the ocean.
+- **The survey's own touch.** The page has the ocean reached under sterile
+  protocols. The oxidant budget gives a second reason for care that a chapter
+  may use: a crewed craft's waste heat or a leak of its air would be a large
+  event on ground that lives on twenty watts.
+
+### What a page would need
+
+Nothing for now. The page already says what a reader needs, and none of the
+names above has a chapter. If a chapter is set on the floor, the smallest
+extension to `planets/caldra.md` is one short paragraph in *The Pressure and
+the Floor*: that the oxidant is made in the ocean's own water by the slow
+decay of what is dissolved in it, that there is far less of it than of fuel,
+and that the rust on the floor is where it has been. A second, in *The Water
+That Runs One Way*: that each vent takes the oxidant from the water passing
+it, so the upstream face is the richer one. Both are extensions, they would
+make the radiolysis route canon. He chose that route on 3 December 2026 (open
+item 3), and it reaches `src/` only when a chapter needs it. The names *seam-film*, *plume-stander*, *film-cropper*,
+*lee-sifter* and *rust-turner* would enter as survey field names, with the
+survey named as the observer.
+
+---
+
 ## The rest, in one table
 
 What each page gives an ecology, and what it owes if a chapter ever calls for
@@ -1336,7 +2537,7 @@ this file's reading, and every item in it is not established.
 | Sardain (`ilveth.md`) | A non-water solvent; life *"in geothermal provinces where the biosphere itself has always crowded"* | The base is very likely geothermal chemistry, as on Fliade but colder |
 | Aspenar (`planets/aspenar.md`) | *"No native biosphere"* | Nothing |
 | Winterbourne (`planets/winterbourne.md`) | Native biosphere *"marine"*; the downs bare rock before the founders; turf *"a product of the sheep"* | Nothing: a whole imported web on bare rock, already described |
-| Aethelrock (`planets/aethelrock.md`) | Native life *"in its seas and on its rock, a mosslike cover on the granite"*; *"the land fed nobody before landfall"* | Nothing pressing |
+| Aethelrock (`planets/aethelrock.md`) | Native life *"in its seas and on its rock, a mosslike cover on the granite"*; *"the land fed nobody before landfall"* | Its own section above since 3 December 2026: the two webs and the edge where they meet are derived there, and the competition case (the heather line) is proposed |
 | Ynys Wydrin (`planets/ynys-wydrin.md`) | *"A biosphere too chemically alien for direct human agriculture"* | The native web, if a chapter leaves the domes |
 | Kernowek Reach (`planets/kernowek-reach.md`) | Thin, oxygen-poor native air; the **ridge-strider**, *"a native reptile"* | What the strider eats; the *reptile* wording (open item 1 below) |
 | The Kingdom of the Five Islands (`planets/kingdom-of-the-five-islands.md`) | Centuries-old engineered soil and micro-flora across the four islands | Which life is native and which engineered, a mystery the page keeps |
@@ -1354,7 +2555,11 @@ what stood) or clarification (saying better what was already true), never by
 rewriting. This is the Cerebraun and Mnemari pattern: the Cerebraun body
 waited in `species-design.md` until a page needed it, and Ilenne's page took
 from the Mnemari section only the world facts the body needed. Each section's
-*What a page would need* names the smallest extension that would serve.
+*What a page would need* names the smallest extension that would serve. The
+rule has one case so far, made at Dermot's direction and not at a chapter's
+need: *Habitat axes* reached a page on 14 November 2026, as an extension
+(*What Lives Near the Axis* on
+`src/lore/habitats-and-the-worlds-beneath-them.md`).
 
 **For image prompts.** A fauna or flora prompt for a world starts from that
 world's section here: its energy base, its medium, the name proposed, and
@@ -1387,6 +2592,53 @@ overrule.
      paragraph goes on to frame it as theirs.
    - Nothing is changed in `src/` by this file; the item is recorded in
      `open-questions.md`.
+
+2. **How to read Caldra's *"everything alive … lives in that metre"***
+   (a reading of a published page, raised 3 December 2026 by the Caldra
+   section). The page's sentence, read to the letter, leaves nothing alive
+   anywhere else, not even in transit. The one-way current then means a vent
+   can only ever be reached from the vents above it, and the head of a fault,
+   once dead, stays dead.
+   - **(A) Recommended: the sentence says where life lives and grows.** A
+     dormant body carried between vents, or round the ocean to the head of a
+     fault, is in transit and not living there. The page stands as written
+     and the section's *Young go one way too* holds.
+   - **(B) To the letter.** Nothing leaves the metre alive. Life spreads only
+     by growing along the floor from mouth to mouth, a field cut off from its
+     neighbours is never restocked, and every fault's life is its own.
+     Stranger and bleaker, and it makes each fault a separate lineage.
+   - **(C) Leave it unestablished**, and strike *Young go one way too* from
+     the section.
+   - Nothing is changed in `src/` under any of the three.
+   - **Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A.
+
+3. **The origin of Caldra's oxidant** (no conflict; put here because it sets
+   how much life the moon can hold, and so a ceiling on its people).
+   - **(A) Recommended: made inside the moon by radioactive decay**, mostly in
+     the ocean's own water. Sealed, slow and small: about forty megawatts for
+     the whole biosphere, all the living ground a few square kilometres, and
+     a mouth roughly one body's living.
+   - **(B) Brought down through the ice** from a surface the giant's
+     radiation works on. It could be ten or a hundred times larger. It needs
+     belts and a shell that turns over, neither of which is on the page, and
+     it makes the sealed ocean depend on its surface.
+   - **(C) Left unestablished**, as the page has it. The section's budget
+     then stands only as an illustration, and the upstream face still matters
+     under any route.
+   - **Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A. Nothing reaches `src/` until a chapter
+     needs it.
+
+4. **Whether Caldra's people burn the vent's fuel in their own tissue, or
+   keep producers that do it for them** (a body question, and so never
+   without him). The settled body says only that it *"takes them through the
+   limb surfaces"*.
+   - **(A) Recommended: leave it not established**, with reproduction and the
+     rest of the body note's point 12. Nothing in the ecology needs it.
+   - **(B) Their own tissue.** The people are producers outright.
+   - **(C) Kept producers.** Earth's vent animals do this, which is a reason
+     for caution: it is the nearest borrowed animal.
+   - **Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A. It stays not
+     established.
 
 No genuine dilemma was found in the ecology itself. Fliade's energy base, the
 gap the direction named, is answered by derivation: the chapters already put

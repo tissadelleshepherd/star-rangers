@@ -11,10 +11,13 @@ permalink: /threads/tissadelle-arc/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/season-01.jpg" alt="Two identical small round sealed instruments with blank faces mounted high on a plain grey dock wall, one above a large rounded pressure door and one above a smaller hatch" />
+<img class="page-hero-image" src="/star-rangers/images/hero/tissadelle-arc.jpg" style="object-position: center 35%" alt="Tissadelle Shepherd at about thirty, red hair pinned up loosely with strands falling free, in the dark slate-grey Ranger field uniform with a stand collar, the square metal rank tab with three concentric rings on her chest, seen from the waist up in three-quarter profile at the left of the frame, looking out through a great window with rounded corners, set deep in a pale wall, at a grey sea with whitecaps under heavy grey cloud" />
 <h1 class="page-title">Tissadelle Shepherd's Arc</h1>
 <p class="page-intro">
-  The chronological spine of the published series — Cadet to Principal to Line Captain to the Last Stand, and what the Last Stand leaves behind — carried across Seasons 1, 3, 5, 6, and 7. Seasons 2 and 4 are carried by other threads, the Undercover Pets and Orbital Five-O, whose storylines are not hers, though she holds a viewpoint in each.
+  The chronological spine of the published series — Cadet to Principal to Line Captain to the Last Stand, and what the Last Stand leaves behind — carried across Seasons 1, 3, 5, 6, 7 and 15. Seasons 2 and 4 are carried by other threads, the Undercover Pets and Orbital Five-O, whose storylines are not hers, though she holds a viewpoint in each.
+</p>
+<p class="page-intro">
+  Its shape, stated whole: an epic saga of exploration, discovery, betrayal, loss, pain, false accusations, despair, deep roots, hope, silent gradual recovery, transformation, sacrifice and healing, with eternal rewards. The order gives the weight of each, and not its place among the seasons.
 </p>
 
 {% set threadId = "tissadelle-arc" %}
@@ -39,7 +42,7 @@ permalink: /threads/tissadelle-arc/
           <li class="chapter-list__item">
             <a href="/star-rangers{{ chapter.url }}">
               <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
-              <span class="chapter-list__title">{{ chapter.data.title }}</span>
+              <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
               {%- if chapter.data.location -%}
               <span class="chapter-list__loc">{{ chapter.data.location }}</span>
               {%- endif -%}
@@ -50,5 +53,5 @@ permalink: /threads/tissadelle-arc/
 {% if hasThreadChapters %}
   </ul></div>
 {% else %}
-  <p class="page-intro">No chapters published yet for this thread.</p>
+  <p class="page-intro">This edition carries no chapters of this thread.</p>
 {% endif %}

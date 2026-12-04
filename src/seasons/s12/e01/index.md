@@ -22,7 +22,7 @@ permalink: /seasons/s12/e01/
   for it, and says the word once. Stone-First-Who-Waited asks who was there, and keeps the rest open, because nobody was
   there for the part that would settle it, and nobody can be. Then, in the middle of an ordinary working time, a stone
   moves at the edge of the silt while Stone-First is on the line, moved well, and the ground says someone is coming, and
-  nobody comes. The manners have been done, properly, by nobody. The line has three stones on it now, and the third is
+  nobody comes. The manners have been done, properly, by nobody. The line has three stones on it now besides the up-people's row of knock stones, and the third is
   nobody's, and below, Carried-It-Sleeping keeps the small ones from going up to look and works out what the up-people
   felt for a whole season, from the inside. Then Stone-First is in the warm, telling, where everyone can hear, and a
   small one goes up to look anyway, and sees Stone-First on the line between the three stones, standing the way
@@ -55,7 +55,7 @@ permalink: /seasons/s12/e01/
     <li class="chapter-list__item">
       <a href="/star-rangers{{ chapter.url }}">
         <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
-        <span class="chapter-list__title">{{ chapter.data.title }}</span>
+        <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
         {%- if chapter.data.location -%}
         <span class="chapter-list__loc">{{ chapter.data.location }}</span>
         {%- endif -%}
@@ -68,5 +68,7 @@ permalink: /seasons/s12/e01/
 {% endfor %}
 </ul>
 {% if not hasEpisodeChapters %}
-  <p class="page-intro">No chapters published yet for this episode.</p>
+  <p class="page-intro">This edition carries no chapters of this episode.</p>
 {% endif %}
+
+{% include "episode-nav.njk" %}

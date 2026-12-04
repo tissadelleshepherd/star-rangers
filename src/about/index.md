@@ -38,18 +38,13 @@ eleventyComputed:
   It's a story where decency is real and costly. Its officers won't claim more than the
   evidence supports, won't sign a comforting lie, and won't accept a rescue that pretends a
   wound is healed. Evil exists, but it can't outlast the purpose it borrowed. Across many
-  viewpoints and timelines, from a station clock that's been forty seconds wrong for years
+  viewpoints and centuries, from a station clock that's been forty seconds wrong for years
   to a cat detective agency and a people who keep their history by speaking it, the series
   asks what it means to keep faith with the truth and with each other.
 </p>
 <p class="page-intro">
-  Rigorous like hard SF, hopeful like the old epics.
-</p>
-<p class="page-intro">
   Dermot R. Cochran is a senior software engineer working in applied AI, based in Dublin,
-  Ireland. His work spans engineering, photography, and fiction, with a growing focus on
-  engineering intelligence, human-AI systems, and the role of intelligent tools in
-  creativity and decision-making.
+  Ireland. His work spans engineering, photography and fiction.
 </p>
 
 <h2 id="how-this-site-is-built">How this site is built</h2>
@@ -62,11 +57,13 @@ eleventyComputed:
 
 <h2 id="how-this-site-is-written">How this site is written</h2>
 <p>
-  All characters and story ideas are original to the author. The narrative prose is either his
+  All characters and story ideas are original to the author, who works as the story's
+  architect: he holds the story bible, its structure and every ruling on what is canon, and
+  decides what stands. The narrative prose is either his
   own or written by Claude Fable under his direction and following his ideas, including some
   prose carried over from Copilot or Sudowrite drafts that were also written from his prompts.
   The words on this site have been drafted and edited with the help of more than one tool over
-  time, and the split is worth naming honestly. The early version of the site leaned on
+  time. The early version of the site leaned on
   <a href="https://github.com/features/copilot">GitHub Copilot</a> and Microsoft 365 Copilot for
   scaffolding and template work; some of the Codex's in-universe documentary passages were refined in
   <a href="https://www.sudowrite.com/">Sudowrite</a>. That last part became a problem once a
@@ -89,7 +86,7 @@ eleventyComputed:
   recorded with what made it. Where a picture and an entry disagree, the entry is right. The
   author's photography has a home of its own at
   <a href="https://dermotcochran.com/">dermotcochran.com</a>, and nothing made for this site
-  goes there. One picture is neither: the nebula behind the
+  goes there. One picture is neither generated nor the author's own: the nebula behind the
   <a href="/star-rangers/lore/noogenic-seeding-system/">Noögenic Seeding System</a> entry is the
   James Webb Space Telescope's image of the "Cosmic Cliffs" in the Carina Nebula, credit NASA,
   ESA, CSA and STScI, with a small motif added.
@@ -111,28 +108,29 @@ eleventyComputed:
   And the <a href="https://github.com/dermot-r-cochran/architecture-definition-model">Architecture
   Definition Model (ADM)</a> is a framework for keeping the architecture of generative-AI systems
   explicit, human-owned, and auditable; the working agreement that governs how this site is
-  written and reviewed is a live instance of it, and appears in that repository as a case study.
+  written and reviewed is a live instance of it, documented in that repository.
 </p>
 <p>
   All three go back to the author's PhD,
   <a href="https://researcher.itu.dk/ws/portalfiles/portal/109063637/130422_FINAL_for_PRINT_BOOK_FORMAT_dermotcochran_phd_dissertation_post_defense.pdf"><em>Formal
   Specification and Analysis of Danish and Irish Ballot Counting Algorithms</em></a> (IT University
-  of Copenhagen, 2013), which followed a bachelor's degree in Mathematical Science (Trinity College
-  Dublin, 1992), a master's in Industrial Engineering (University College Dublin, 2003) and an MSc
-  in Advanced Software Engineering (University College Dublin, 2007). The thesis applied automated reasoning, the symbolic branch of artificial
+  of Copenhagen, 2013). The thesis applied automated reasoning, the symbolic branch of artificial
   intelligence, to software design. The Danish and Irish counting rules were specified in Alloy,
   whose analyser hands a design to a SAT solver and asks it for a counterexample, and the Java
   implementation was written against JML contracts, checked both statically, by automated provers
   before the code ran, and at runtime, as assertions while it ran. The JML-annotated sources are
   public as <a href="https://github.com/FreeAndFair/Votail">Votail</a>, from work within ITU's
   <a href="https://demtech.dk">DemTech</a> research project, and the Alloy models are printed in
-  the thesis's appendices. Voting, above, is a fresh engine built on the same discipline. The lesson it taught
+  the thesis's appendices. Voting, above, is a fresh engine built on the same discipline. The lesson the thesis taught
   is that software looks correct until a machine finds the case where it is not, and that is the
-  problem generative AI has since made everyone's: a model can propose code, and specifications,
-  invariants and automated checks decide what ships. The author works as a software engineer,
-  latterly specialising in applied AI, which is where that problem now lives. The journal entry
+  problem generative AI has since made everyone's: a model can propose code; specifications,
+  invariants and automated checks decide what ships. That problem is where the author now works.
+  The journal entry
   <a href="/star-rangers/journal/the-external-codex/">The External Codex</a> says what this
-  record took from the thesis, and why the record itself never cites it. The author's publications
+  record took from the thesis, and why the record itself never cites it. Before the PhD came a
+  bachelor's degree in Mathematical Science (Trinity College Dublin, 1992), a master's in
+  Industrial Engineering (University College Dublin, 2003) and an MSc in Advanced Software
+  Engineering (University College Dublin, 2007). The author's publications
   are listed on <a href="https://scholar.google.com/citations?user=LgLsr40AAAAJ">Google Scholar</a>.
 </p>
 
@@ -142,9 +140,8 @@ eleventyComputed:
   <a href="https://archiveofourown.org/">Archive of Our Own</a> or
   <a href="https://www.wattpad.com/">Wattpad</a> rather than here — tag them
   something like "Fian Ilchruinne (Dermot R. Cochran)" so other readers can find
-  them, and feel free to link your work in the
-  <a href="https://github.com/Star-Rangers/sciencefiction-site-comments/discussions">comments</a>'
-  Fan Creations category.
+  them, and feel free to link your work in the Fan Creations category of the
+  <a href="https://github.com/Star-Rangers/sciencefiction-site-comments/discussions">comments board</a>.
 </p>
 <p>
   <strong>Translations count as fan works too.</strong> English is the canonical text, so a
@@ -170,6 +167,12 @@ eleventyComputed:
   <strong>Noted.</strong> Fan works the site knows of and points at are listed here on the
   licence's standing formula — <em>referenced, not endorsed</em>: a link is a pointer, not
   approval, and being listed here confers no official status. None is noted at present.
+</p>
+<p id="rights">
+  <strong>Rights and adaptations.</strong> The story is not offered for sale here, and the site
+  takes no advertising or donations. Publishing, translation for sale, audio, game, television,
+  streaming and film rights are available by arrangement with the author. Write to
+  <a href="mailto:rights@fianilchruinne.com">rights@fianilchruinne.com</a>.
 </p>
 
 <h2 id="how-this-site-is-deployed">How this site is deployed</h2>

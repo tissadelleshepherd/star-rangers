@@ -44,6 +44,11 @@ description: "Fian Ilchruinne is hard science fiction with a hopeful heart. Real
       the six section cards below are the menu. -#}
   <div class="home-hero__ctas">
     <a class="home-hero__cta" href="/star-rangers/start/">Begin Reading</a>
+    {#- A button beside Begin Reading, filled by src/js/continue-reading.js with
+        the last chapter this reader opened on this domain (Dermot, 2026-11-26:
+        the plain line under the buttons was easy to miss). Hidden without JS
+        or storage, and until a chapter has been opened. -#}
+    <a class="home-hero__cta" data-continue-reading data-continue-button hidden></a>
     {%- if latestLore %}
     <a class="home-hero__cta home-hero__cta--secondary" href="/star-rangers{{ latestLore.url }}">Newest: {{ latestLore.title }}</a>
     {%- endif %}
@@ -67,7 +72,7 @@ description: "Fian Ilchruinne is hard science fiction with a hopeful heart. Real
     <a class="home-card" href="/star-rangers/characters/">
       <span class="home-card__icon" aria-hidden="true">🧑‍🚀</span>
       <h2 class="home-card__title">Characters</h2>
-      <p class="home-card__desc">Meet the officers, constructs, and beings—human and otherwise—whose loyalties keep the frontier intact—or break it.</p>
+      <p class="home-card__desc">Meet the officers, constructs, and beings, human and otherwise, whose loyalties keep the frontier intact or break it.</p>
     </a>
     {%- if collections.timelineEvents.length -%}
     <a class="home-card" href="/star-rangers/timeline/">
@@ -94,7 +99,7 @@ description: "Fian Ilchruinne is hard science fiction with a hopeful heart. Real
     <a class="home-card" href="/star-rangers/codex/">
       <span class="home-card__icon" aria-hidden="true">🗂</span>
       <h2 class="home-card__title">Codex</h2>
-      <p class="home-card__desc">Open the raw paperwork—logs, directives, and archive notes—where memory and authority collide line by line.</p>
+      <p class="home-card__desc">Open the raw paperwork of logs, directives, and archive notes, where memory and authority collide line by line.</p>
     </a>
     {%- endif -%}
   </div>
@@ -115,8 +120,13 @@ description: "Fian Ilchruinne is hard science fiction with a hopeful heart. Real
     repository's <code>CONTENT-LICENSE.md</code> for the details and conditions.
   </p>
   <p>
+    Publishing, translation for sale, audio, game, television, streaming and film rights are
+    available by arrangement with the author: see
+    <a href="/star-rangers/about/#rights">Rights and adaptations</a>.
+  </p>
+  <p>
     The Eleventy site engine and deployment tooling behind this site are licensed separately,
-    under the permissive <strong>MIT</strong> licence — see the
+    under the permissive <strong>MIT</strong> licence. See the
     <a href="https://github.com/dermot-r-cochran/star-rangers">GitHub repository</a> for details.
   </p>
   <p>

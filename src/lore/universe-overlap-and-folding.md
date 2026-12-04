@@ -4,9 +4,10 @@ title: "Universe Overlap and Folding"
 category: "Physics"
 tags: [universe-overlap, folding, concordant, boundary, higher-dimensional, secondary-universe]
 description: "Formal mechanics for universe overlap and folding, including constraints and measurable outcomes. Secondary and subsequent universes are derived from primary ones."
-plain: "Universe overlap and higher-dimensional folding are lawful operations on geometry, not exceptions to physics. Worldwrights create only primary universes; secondary universes arise when primaries overlap or fold together, and they stay permanently subordinate to their sources' rules. Overlap is a temporary window in which two neighbouring universes share a measurable region, so nearby instruments can return two valid readings; it is local, never the size of a civilisation. Folding is engineered transit inside one Concordant, a brief rewrite of distance that keeps causality, safest where gravity is weakest, at Lagrange points. A fold is not a flexure, overlap is not propulsion, and folding may not edit the past."
+plain: "Universe overlap and higher-dimensional folding are lawful operations on geometry, not exceptions to physics. Worldwrights create only primary universes; secondary universes arise when primaries overlap or fold together, and they stay permanently subordinate to their sources' rules. Overlap is a temporary window in which two neighbouring universes share a measurable region, so nearby instruments can return two valid readings; it is local, never the size of a civilisation. Folding is engineered transit inside one Concordant, a brief rewrite of distance that keeps causality, safest where gravity is flattest, at the stable Lagrange points. A fold is not a flexure, overlap is not propulsion, and folding may not edit the past."
+known: specialist
 image: "universe-overlap-and-folding.jpg"
-image_alt: "A glowing sphere isolated on black: a turbulent red and magenta interior seen through a translucent shell, with bright cyan lines tracing irregular closed loops across its surface like a cage laid over it."
+image_alt: "Designed emblem card on a dark blue-black ground: the category Physics in spaced capitals at the top, two small rings joined by one curved line in a soft glow at the centre, and below a short rule the title Universe Overlap and Folding in pale serif capitals, with the line “Lawful geometry operations, not metaphysical exceptions”"
 ---
 
 Two instruments can watch the same corridor and return different, valid maps of it. When that happens, the question is not whether reality broke. The question is whether overlap or folding changed the geometry you were standing in.
@@ -30,7 +31,7 @@ A **secondary universe** (and all subsequent derived universes) arises from the 
 
 ### Noögenic descent is a different axis
 
-**Primary / secondary / derived classifies a universe by how it was *made*. Noögenic descent describes who it came *from*, and the two are independent.** A universe raised by [noögenic seeding](/star-rangers/lore/noogenic-seeding-system/) is neither primary (it receives no Worldwright) nor derived (it does not arise from the interaction of primaries) — it is not a third entry on this list at all, because it is not answering this list's question.
+**Primary / secondary / derived classifies a universe by how it was *made*. Noögenic descent describes who it came *from*, and the two are independent.** A universe raised by [noögenic seeding](/star-rangers/lore/noogenic-seeding-system/) is neither primary (it receives no Worldwright) nor derived (it does not arise from the interaction of primaries). It is not a third entry on this list at all, because it is not answering this list's question.
 
 Both ends of the relation are free. **A parent universe may itself be primary, secondary, or derived** — seeding requires a mind capable of it, not a pedigree. And a matured noögenic universe's own standing is not set by its parent's.
 
@@ -63,7 +64,7 @@ Temporary coexistence window in which two adjacent universes share a measurable 
 
 An overlap window is bounded by the region in which the [Interval](/star-rangers/glossary/interval/) sits inside coupling range — which is to say, by the footprint of the flexure that brought the two membranes close in the first place. Nothing about the mechanism reaches further than the geometry does.
 
-That is why the effects are sampled the way they are. Dual-valid readings come from instruments a short distance apart, not from observatories on opposite sides of a sky, and constants remain *position-dependent* within the window because the flexure's own profile varies across it — deepest where the narrowing is tightest, tailing off to nothing at the edges, with no sharp line anywhere for a surveyor to mark.
+That is why the effects are sampled the way they are. Dual-valid readings come from instruments a short distance apart, not from observatories on opposite sides of a sky, and constants remain *position-dependent* within the window because the flexure's own profile varies across it: deepest where the narrowing is tightest, tailing off to nothing at the edges, with no sharp line anywhere for a surveyor to mark.
 
 The survey record quotes no figure and the Archive has declined to supply one, on the grounds that the footprint is a property of each individual flexure rather than a constant of the mechanism. What can be stated is the order of magnitude it is *not*: an overlap domain is a feature of a locality, not of a universe. A station can sit inside one. A civilisation does not.
 

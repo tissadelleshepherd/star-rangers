@@ -10,12 +10,12 @@ aliases:
   - "Sen"
   - "The Archivist"
 tags: [survey-archive, plural-mind, archivist, threshold-station, records, ai, ai-safety-kernel]
-description: "Senior Archivist of the Survey Archive, and the person quietly correcting the institutional record for eleven years. Sen is a plural mind — Cael, Wyn, and Sen, sharing one body, one desk, and the surname Lovax."
+description: "Senior Archivist of the Survey Archive, and the person quietly correcting the institutional record since 2815 UCSD. Sen is a plural mind — Cael, Wyn, and Sen, sharing one body, one desk, and the surname Lovax."
 image: "sen.jpg"
 image_alt: "Sen Lovax, Senior Archivist, grey-haired, in the deep olive field shell of the Survey Corps with a small tab at the collar, seated still at a clear desk in a warm, quiet room of the Survey Archive, one hand flat on a closed volume, a mug beside it and a rust-coloured scarf over the chair."
 ---
 
-Every institution that keeps records eventually needs someone willing to reopen the ones everyone else has agreed to leave closed. At the Survey Archive, that has been Sen's desk for eleven years.
+Every institution that keeps records eventually needs someone willing to reopen the ones everyone else has agreed to leave closed. At the Survey Archive, that has been Sen's desk since 2815 UCSD.
 
 Sen holds the Archive's least comfortable job: not writing the record, but reconciling it — cross-referencing what a station filed against what a station's own instruments actually logged, and noting the gap when the two don't match. Most of that work is invisible by design. An "archivist's note, added during the 2826 UCSD archive pass" has appeared, unsigned, at the bottom of more incident reports than anyone in the Survey Corps has ever traced to one desk. It traces to this one.
 
@@ -63,10 +63,16 @@ Sen has never lost an argument about whether a closed incident report should sta
 
 On signing, they do not agree, and have not for years. Wyn wants the desk to put a name under the notes it files, so that what it finds has to be answered; Sen declines, and the line for the archivist's name has stayed blank on every note the desk has filed; Cael holds that a name moves no standing, signed or not. None of the three has settled it, and none expects to. It changes nothing about how the desk is run, and it is not a fault in the arrangement: people who share a life and a desk still differ about what that desk owes the record, and these three differ about this. [Not Under a Name (S07E01C04)](/star-rangers/seasons/s07/e01/s07e01c04/) is one evening of it.
 
+## The Dock Seven Binder
+
+The desk kept the binder on Dock Seven from the day it was opened. When the watch on that file could have gone to other officers, Sen offered to stand it, and High Captain Wender declined ([None to Correct (S15E05C01)](/star-rangers/seasons/s15/e05/s15e05c01/)). At four on the morning the file was closed, in a later autumn that the record does not number, Sen was in the signals room for as long as it took to set the account returned in the final phrasing against the binder copy and to say that the two agreed.
+
+The desk's note on the closed file rests the closing sentence on three records: the final phrasing on the arrays' log; the founding profile on the arrays' log, which agrees with the plate in the boundary manual at every point the plate gives; and the boundary desk's certified column at 0600, the only one of the three that does not rest on the arrays. Between the file and the instruments the desk found no discrepancy, a sentence it had not written on that file before. It marked that the Council's draft citation is still in the binder, unsigned, and that the closing neither signs nor withdraws it. The note went in with no name, and Wyn did not ask for one. In the index, under the file's status, where the desk had written *open* at every pass, Sen wrote *complete* ([None Further (S15E06C01)](/star-rangers/seasons/s15/e06/s15e06c01/)).
+
 ## In the Record
 
 Sen's unsigned annotations appear across several Survey Corps and Concord Governance Archive documents, including the [Dock Seven incident report](/star-rangers/codex/incident-report-001/), its [Day 49 maintenance follow-up](/star-rangers/codex/maintenance-log-day-49-dock-seven/), and the [Exploration Budget doctrine](/star-rangers/codex/exploration-budget-doctrine/) and [Redline Protocol](/star-rangers/codex/redline-protocol/) records. The recovered exchange in [Hall of Quiet Instruments](/star-rangers/codex/hall-of-quiet-instruments-dialogue/) — credited to "Archivist Sen" from a provisional voiceprint match — is, on the balance of internal evidence, the same desk.
 
-Sen's cross-referencing habit extends past incident reports: the Season 5 fleet-wide anomaly bulletin that puts a [dryadic-type Etheric anchor marker](/star-rangers/lore/dryadic-trees/) from three separately-filed sites next to each other, unremarked beyond the adjacency itself, is Sen's work too — see [A Fraction of a Second (S05E02C02)](/star-rangers/seasons/s05/e02/s05e02c02/).
+Sen's cross-referencing habit extends past incident reports: the Season 5 fleet-wide anomaly bulletin that puts a [dryadic-type Etheric anchor marker](/star-rangers/lore/dryadic-trees/) from three separately-filed sites next to each other, unremarked beyond the adjacency itself, is Sen's work too — see [A Fraction of a Second (S05E06C02)](/star-rangers/seasons/s05/e06/s05e06c02/).
 
 Sen's signed work is smaller than Sen's unsigned work, and filed where signed work belongs: the Survey Archive's working-paper series carries [Three Disciplines of the Record](/star-rangers/codex/three-disciplines-of-the-record/), [Marked Absences](/star-rangers/codex/marked-absences/) and [Standing Claims](/star-rangers/codex/standing-claims/) — the second the desk's living list of the record's known gaps, kept so no reader mistakes a marked absence for an oversight, and the third its companion, which grades what the record holds on what each holding has actually survived, and ends by turning the gradings on one of Sen's own notes.

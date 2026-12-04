@@ -43,7 +43,7 @@ Threshold Station keeps logging the same impossible discrepancy — two chronome
 
 *Star Rangers* follows navigators, wardens, witnesses, analysts, and guardians as they try to keep public order intact while old archives, folded space, and living memory refuse to align. The story moves across stations, causeways, archives, and boundary zones in the long afterlight of empire. As viewpoints converge, the question sharpens: who gets to name the truth when history itself has started to slip?
 
-Season 1 opens with a new survey team — Sir Galahad Thorne (human, Survey Corps lead), Syra (Krenyi boundary analyst), and Rook-7 (investigative robot) — arriving at Threshold Station to formally take up the eleven-year-old drift report. In parallel, Elvira, a contested-classification boundary practitioner, has spent three years alone at the Marsh Causeway outpost fighting an Obliger feeding pattern she's identified but can't yet fully name, watched over by Aldera, a cyber-enhanced detective-agency cat who has been quietly logging the same anomaly for longer than anyone realizes. The season builds toward the convergence of both strands at the causeway, where naming the threat correctly is the only thing that can break its feeding loop.
+Season 1 opens with a new survey team — Sir Galahad Thorne (human, Survey Corps lead), Syra (Krenyi boundary analyst), and Rook-7 (investigative robot) — arriving at Threshold Station to formally take up the eleven-year-old drift report. In parallel, Elvira, a contested-classification boundary practitioner, has spent three years alone at the Marsh Causeway outpost fighting an Obliger feeding pattern she's identified but can't yet fully name, watched over by Aldera, a Smart Pet cat of the Undercover Pets Detective Agency who has been quietly logging the same anomaly for longer than anyone realizes. The season builds toward the convergence of both strands at the causeway, where naming the threat correctly is the only thing that can break its feeding loop.
 
 ---
 
@@ -189,7 +189,9 @@ Plurality — a single body hosting more than one person (headmates, or tulpas w
 
 **Elvira** — species filed as *Person, kind not established* (contested — locals call her "the Enchantress," which she finds inaccurate and annoying), Boundary Practitioner / Outpost Keeper at Marsh Causeway for 3 years. Works Etheric-responsive materials (chalk, thread, water, old records) through craft, not magic — mapped, tested, procedural. Structurally incapable of deep fear (a trait she once saw as a flaw, no longer does). Correctly identified the *method* of the Obligers feeding at the causeway but not yet its *nature* — a gap actively being exploited. Notices precise boundary-event vocabulary immediately (this is how she starts to trust Galahad).
 
-**Aldera** — Cyber-enhanced cat, Field Observer for the detective agency network, stationed at Marsh Causeway before Elvira arrived (Elvira doesn't know this yet). Communicates only through filed logs, never volunteers unrequested information (agency doctrine: unsolicited information gets dismissed; requested information gets used). Identified the Obliger feeding signature before Galahad arrived — has the answer that breaks the loop, is simply waiting for someone to ask the right question. Aware of Rook-7 via the network; no direct contact yet.
+**Aldera** — Cat, Smart Pet (collar subsystem only, no cybernetic modification; ruled 15 Nov 2026), Field Observer for the Undercover Pets Detective Agency (Barsik's agency), stationed at Marsh Causeway before Elvira arrived (Elvira doesn't know this yet). Communicates only through filed logs, never volunteers unrequested information (agency doctrine: unsolicited information gets dismissed; requested information gets used). Identified the Obliger feeding signature before Galahad arrived — has the answer that breaks the loop, is simply waiting for someone to ask the right question. Aware of Rook-7 via the network; no direct contact yet.
+
+**A Smart Pet's collar is not a succession** (ruled 28 Nov 2026, his *"As recommended"*): the records in a collar can pass to another animal, the pet does not. The subsystem holds the language layer, records and scaffolding; recognition, temperament and memory as an animal stay the animal's. A second animal under a re-certified collar is a new Smart Pet carrying an old file. Same subsystem for every species, so re-certification, not species, is the barrier. Whether reissue is lawful at all, or only the records pass, or the whole is retired with the animal, stays unestablished and his. See `src/glossary/smart-pet.md`, *Where the Subsystem Lives*.
 
 **Sen** — Human, Senior Archivist at the Survey Archive. A plural mind: three people, Cael (the verifier), Wyn (who holds what the dry record leaves out), and Sen (who fronts most often), sharing one body and one desk. Reconciles institutional records against what actually happened for a living, and has been quietly correcting the record on the Threshold Station chronometer discrepancy — among other closed files — for over a decade, unsigned. Plurality is played as ordinary and lawful, not a disorder or a twist.
 
@@ -223,9 +225,11 @@ Plurality — a single body hosting more than one person (headmates, or tulpas w
 
 1. Separate POV casts with no scene overlap until the convergence point. Season 1 relaxes this as published: its casts share scenes from S01E02C01, and what its convergence withholds is the full disclosure and the direct question (see the Season 1 bullet above).
 2. Each strand must be legible and satisfying read in isolation — a reader who only followed Strand A should not feel they were reading half a story.
-3. Strands share a thematic throughline (most often: precise naming is what defeats ambiguity-feeding entities) without sharing plot mechanics or a common villain-of-the-week.
+3. Strands share a thematic throughline (most often: precise naming is what defeats ambiguity-feeding entities) without sharing plot mechanics or a common villain-of-the-week. Since 9 November 2026 that throughline is the season's focus line, and each strand has its own line as its angle on it; both live in `focus.md` and nowhere else.
 4. The convergence point is decided before either strand is drafted, even if the season isn't fully written yet — see the "Established future-canon waypoints" and Season 6-7 treatment for examples of convergence points fixed well ahead of the prose.
 5. Convergence merges information or action, not necessarily the cast going forward — characters can separate again after the strands meet.
+
+**Above the threads — the cycle.** A **cycle** is the unit above the threads (Dermot, 27 November 2026, *"Cycle agreed"*): a group of interrelated threads and arcs on the same story engine and the same cosmic framework, so that a new cycle brings new characters, places or timelines. The term is borrowed from the Ulster and Fenian Cycles. It names structure only, and it does not mean that time repeats, because the Cascade is one-way. His ruling of 27 November 2026, verbatim *"Everything in this story shares the same cosmic framework but need not be in same universe-membrane"*: every cycle, thread and arc shares the one cosmic framework, but a cycle need not be set in the same universe, and so the same cosmic membrane, as another. The eight threads published so far make up the first cycle. A cycle has no id and no registry entry and no engine consequence. *Saga* stays the name of Tissadelle's spine (*the shape of the saga*) and is never used for a thread or a cycle. A **metacycle** is the unit above that (Dermot, 27 November 2026, verbatim *"A metacycle as a group or category of story cycles"*). It names structure only, like *cycle*. His clarification the same day, verbatim *"Metacycle as a category or meta-category"*: a metacycle is a **category**, cycles of one kind, not a group of cycles that belong together. A meta-category, a category of such categories, is allowed by the same words. **The axis** (his *"Yes, record it"*, 27 November 2026): cycles are grouped into metacycles by **universe-membrane**, the universe a cycle is set in. Meta-categories above that go by lineage: **archecluster**, then **formcluster**. So each cycle has exactly one place at each level. Timelines, locations and characters are what tell one cycle from the next, so they never group cycles. Kinds of reading (children's, procedural, contemplative) stay with editions and tiers. A Concordant Zone is too fine to sort by, since one zone spans at least a whole visible universe. While only the first cycle exists, there is one metacycle and nothing hangs on the axis. Which archecluster any universe founded in the story belongs to is not on the record and is not assumed. **First worked case** (his ruling, 27 November 2026): artificial persons having human children. He was asked whether humanoid robots could have human children in the far future, and answered, verbatim, *"It would either be a new metacycle or does not belong in the story at all."* So no synthetic being is a parent of a human child in the first metacycle's membrane, in any sense of parent. His scope ruling the same day, verbatim *"Yes, any parenthood"*, settles that this covers genetic, gestational and social parenthood. That reaches a robot that carries, or raises as mother or father, a child who is genetically someone else's (his example: a dying colonist who entrusts her eggs to a robotic mother). The spouse case was answered the same day, verbatim: *"In the 29th century an AI companion would be considered as a concubine rather than a full wife"*. So a synthetic companion has a recognised standing below marriage and never that of a spouse. It is authorial canon in the story bible until a chapter shows it. Whether that standing is law or custom, and its in-world name on a public page, stay open; no page names it yet. Still open for him: whether an AI can hold a human's estate as trustee (his example of a billionaire's robotic trustees). The nearest canon for the second is *The Twelve Sultans of AI*: systems bound to their masters' mandates. A story that needs it is set in another universe-membrane, as a new metacycle at his word, or it is not written. It is not a fact to add to the record, and it is not a fork-only extension of it. While the first cycle is the only one, no metacycle exists yet, and nothing hangs on the term.
 
 ### The shape of the saga (Dermot's line, 21 September 2026; approved the same day)
 
@@ -255,7 +259,14 @@ twice, at Dock Seven and at the terminus). Where each beat sits on the page:
 
 **Publication:** story bible now, and the line may front the work — the
 README synopsis, the thread intro — only once the terminus chapters are
-published, since its last four beats pre-tell them.
+published, since its last four beats pre-tell them. **Published 27 November
+2026**, with the season's last episode (S15E07C01), on both, by his ruling of
+the same day (choice 4 of `thread-completion-2026-11-27.md`): the thread's
+intro (`src/threads/tissadelle-arc/index.md`) carries it in the record's voice
+and names nobody, and the README synopsis gives it as his line. The last four
+beats sit at S15E01C01 to S15E03C01 (silent gradual recovery), S15E04C01 and
+S15E06C02 (transformation), S15E05C01 (sacrifice at the terminus, and healing)
+and S15E05C01 with S15E06C01 and C02 (the founding).
 
 ### Season ordering: total as an index, partial in time, no branches (settled 2026-08-05)
 
@@ -371,7 +382,7 @@ Five pairs where the wrong choice is silent — the build passes and the damage 
 | **`date`** | Real-world publication date, `YYYY-MM-DD`. Drives the Atom feed and `recentChapters` sorting. | Not story time. |
 | **`timestamp`** | In-universe time, free text ("2831 UCSD, Deep Winter — and a morning that has agreed, at last, to stay unfinished"). | Not sortable, and not meant to be. |
 | **`canon_facts`** | World rules a chapter affirms. Chapters only — **codex entries never carry them**, because a codex entry establishes nothing. | Not a summary. A line belongs here when later writing must not contradict it. |
-| **`povs`** | Which characters narrate, as `{id, label}`. Must stay in sync with the `::: pov` blocks actually present. The `label` is rendered verbatim as the POV block's header, the "View from" button and the scene-POV page's title and H1, and takes one shape (settled 2026-10-07, Dermot's choice among three): **`<rank as held in this chapter> <name> (<frame>[, <one qualifier>])`** — frame first (the species, with the augmentation the record marks: *Smart Pet*, *Cyber-Enhanced*, *plural*, *unaugmented*), then at most one qualifier the chapter needs (a posting, a time, a relation: *Fliade survey lead*, *years before the Causeway*, *as remembered*), commas only, nothing after the name outside the bracket. *Line Captain Tissadelle Shepherd (Human)*, *Aldera (Cyber-Enhanced Cat, Detective Agency)*, *Carried-It-Sleeping (Pandoid, the deep networks)*. Every human is *(Human)*, because a human is one case among the cases and never the baseline (2026-09-28). The rank before the name changes as the character's does; a name that has grown (*Stone-First* to *Stone-First-Who-Waited*) is the record's. `validate-content.js` warns on a label outside the shape. | Drifts silently when a POV block is added or cut without updating it — and, until the sweep of 2026-10-07, the bracket had drifted into four kinds of thing in four orders across 85 distinct labels: *Human — the eldest survivor* beside *Human, aged eight*, *Órla Shepherd, as remembered (Human)* beside *Aldera (Cat, years before the Causeway)*, and Elvira with no bracket at all in five chapters. |
+| **`povs`** | Which characters narrate, as `{id, label}`. Must stay in sync with the `::: pov` blocks actually present. The `label` is rendered verbatim as the POV block's header, the "View from" button and the scene-POV page's title and H1, and takes one shape (settled 2026-10-07, Dermot's choice among three): **`<rank as held in this chapter> <name> (<frame>[, <one qualifier>])`** — frame first (the species, with the augmentation the record marks: *Smart Pet*, *Cyber-Enhanced*, *plural*, *unaugmented*), then at most one qualifier the chapter needs (a posting, a time, a relation: *Fliade survey lead*, *years before the Causeway*, *as remembered*), commas only, nothing after the name outside the bracket. *Line Captain Tissadelle Shepherd (Human)*, *Aldera (Cat, Smart Pet)*, *Carried-It-Sleeping (Pandoid, the deep networks)*. Every human is *(Human)*, because a human is one case among the cases and never the baseline (2026-09-28). The rank before the name changes as the character's does; a name that has grown (*Stone-First* to *Stone-First-Who-Waited*) is the record's. `validate-content.js` warns on a label outside the shape. | Drifts silently when a POV block is added or cut without updating it — and, until the sweep of 2026-10-07, the bracket had drifted into four kinds of thing in four orders across 85 distinct labels: *Human — the eldest survivor* beside *Human, aged eight*, *Órla Shepherd, as remembered (Human)* beside *Aldera (Cat, years before the Causeway)*, and Elvira with no bracket at all in five chapters. |
 
 ### Terminology: canon status (settled 2026-07-25)
 
@@ -470,8 +481,8 @@ in the order they do work:
 1. **What kind of mind it is** — sapience level and substrate. But this is
    *not* the whole story, and the corpus proves it: **Aldera and Tobble both
    present as cats and share almost nothing** — and they are not even the
-   same kind of being. Aldera is an animal: a Smart Pet, cyber-enhanced,
-   carrying a certified subsystem. Tobble is a **person** — a nonhuman
+   same kind of being. Aldera is an animal: a Smart Pet carrying a
+   certified subsystem in her collar. Tobble is a **person** — a nonhuman
    headmate sharing Shepherd's body, whose identity is a ginger cat and who
    has no subsystem at all. (See the trap recorded in the canon-intent note
    below. Do not write "the two cats" in a craft note; that is the exact
@@ -498,6 +509,39 @@ show the difference between not knowing a thing, not being able to say it,
 and not having the kind of mind that would have noticed it. A spoiler-free
 statement of this is public in `/story-engine/`'s "Scenes and points of
 view"; the named examples above stay here.
+
+### Craft: working ranges for the units above the POV block (guidance, 2026-11-24)
+
+Dermot asked for the ideal number of scenes per chapter, chapters per
+episode, episodes per season and seasons per thread or arc, and took the
+ranges below *as guidance* (his words, 24 November 2026; record in
+`intake-2026-11-24.md`). They are ranges, not quotas. They sit under three
+rules that outrank them: an episode reads as a self-contained short story
+and needs no fixed shape (`CLAUDE.md`, 5 November); no structure becomes a
+repeatable answer a reader learns to expect (*Vary the way in*, 30
+October); and the POV block, whose lengths are set in the next section, is
+the only unit with a fixed target.
+
+| Unit | Working range | Why |
+|---|---|---|
+| **POV blocks per chapter** | 2–4, about 1,500–3,500 words at the general tier | A chapter is one sitting. Two blocks give the scene a second viewpoint; past four, the scene-POV pages carry the material better than one long chapter. |
+| **Chapters per episode** | 3–6 | Enough for a short story with a turn and a recognition; one chapter rarely manages both. Past seven, an episode starts to read as a season. |
+| **Episodes per season** | At least 7, counting Episode 0 | **Not guidance but his ruling** of 23 November 2026, verbatim *"At least 7 episodes per season"*, with a finale at Episode 7 for each resolved season (#2078, `open-questions.md`). This row first said 3–6, drafted from a clone that did not yet have #2078; corrected the same day. |
+| **Seasons per thread** | Open | A thread has no planned end, as the story has none (*It is a story, not a novel*). |
+| **Seasons per arc** | Not a measure | An arc is a character's trajectory, not a reading unit (*Terminology: thread vs. strand*); it crosses seasons and threads freely. |
+
+Published units against the ranges, counted from `main` on 24 November 2026
+(205 chapters, 111 episodes): every season has seven or more episodes (Season
+2 twelve, Season 6 eight); 90 episodes have one or two chapters, 19 have three
+to six, and 2 have seven or more (both in Season 1, which runs 34 chapters).
+So most episodes sit under the chapters-per-episode range. Dermot kept it
+(*"Keep 3–6"*) and added *"Draft extra chapters as needed"* (both 24 November
+2026): an episode below the range may gain new chapters where it needs them
+to stand as a short story, each drafted and reviewed like any new chapter.
+**Nothing published is rewritten to meet these ranges**; chapters are added,
+never altered to fit, and an episode that already stands on its own is left
+as it is. The weekly unit review may note a unit outside the range as a
+report, never as a defect.
 
 ### Craft: POV block length targets by audience tier (settled 2026-08-04)
 

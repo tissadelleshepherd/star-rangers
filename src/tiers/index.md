@@ -80,7 +80,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   escalate in permission rather than in seriousness: a playful rung is not a shallow one,
   and a questioning rung is not a grim one. Every reader has a body their own
   size in the room: an animal for the child, a raw Deputy for the young adult, the
-  middle-aged and the aliens for the general reader, and the oldest — and the cast in
+  middle-aged and the other peoples for the general reader, and the oldest — and the cast in
   their later years — for the contemplative one.
 </p>
 
@@ -97,9 +97,8 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   </p>
   <p class="thread-section__description">
     Beside it on this rung: <a href="/star-rangers/threads/below-the-roof/">Below
-    the Roof</a>, Seasons 11, 12 and 14 — the Pandoids of Fliade from inside their own deep networks, the
-    record's first storyline carried by a non-human cast. Two complete seasons and a third, each told in
-    two strands.
+    the Roof</a>, Seasons 11, 12, 14 and 16 — the Pandoids of Fliade from inside their own deep networks, the
+    record's first storyline carried by a non-human cast. Three seasons, each told in two strands, and a fourth begun.
   </p>
   <p class="thread-section__description">
     <strong>Where:</strong> two doors, each its own face, both in large type with a reading
@@ -152,9 +151,9 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   <p class="thread-section__description">
     Adds the main sequence: the <a href="/star-rangers/threads/founding-era/">Founding
     Era</a>, Season 0, and <a href="/star-rangers/threads/tissadelle-arc/">Tissadelle
-    Shepherd's Arc</a>, Seasons 1, 3, 5, 6 and 7 — Cadet to Line Captain to the Last Stand
+    Shepherd's Arc</a>, Seasons 1, 3, 5, 6, 7 and 15 — Cadet to Line Captain to the Last Stand
     — together with the Lore, the Codex, the Atlas and the Timeline that sit behind it.
-    The middle-aged carry this tier, and so do the aliens.
+    The middle-aged carry this tier, and so do the other peoples.
   </p>
   <p class="thread-section__description">
     <strong>Where:</strong> <strong>fianilchruinne.com</strong>, the canonical address,
@@ -171,7 +170,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
     back from the ones below it.
   </p>
   <p class="thread-section__description">
-    Adds <a href="https://church-space.site/threads/church-space/">Church Space</a>, Season 8 —
+    Adds <a href="{% if edition.tier == "contemplative" %}/star-rangers/threads/church-space/{% else %}https://church-space.site/threads/church-space/{% endif %}">Church Space</a>, Season 8 —
     devotional reading kept beside the shared record — and the pages of the orders that
     keep it. This is the only tier that holds the whole record. It may also carry
     additional viewpoint scenes in any chapter of any storyline: a character sitting with
@@ -209,7 +208,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
     the one complete view, and that is intended.
   </li>
   <li>
-    <strong>A tier is not a page style.</strong> The <em>Reading</em> control in the header
+    <strong>A tier is not a page style.</strong> The <em>Text size</em> control in the header
     changes type size, measure and density, and you can set it on any address. The tier
     decides what is on the shelf; the control decides how the shelf is lit.
   </li>

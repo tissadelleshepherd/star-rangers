@@ -14,10 +14,13 @@ permalink: /seasons/s12/
 
 <h1 class="page-title">Season 12</h1>
 <p class="page-intro">
-  Below the roof, a year on. Season 12 is the second season of the Below the Roof thread: the Told of <a href="/star-rangers/lore/planets/fliade/">Fliade</a> in the warm deep, in the survey's third year on the ground, meeting shapes that have no warmth and move no stone. Not murders, just shadows. Written for the child reader.
+  Below the roof, a year on. Season 12 is the second season of the Below the Roof thread: the Told of <a href="/star-rangers/lore/planets/fliade/">Fliade</a> in the warm deep, in the survey's third year on the ground, meeting shapes that have no warmth and move no stone. Written for the child reader.
 </p>
 <p class="page-intro">
   A season that stands alone, though a reader of <a href="/star-rangers/seasons/s11/">Season 11</a> will know the line, the two stones on it, and the rule that a telling is settled by who was there.
+</p>
+<p class="page-intro">
+  Episodes 3 to 6 alternate the sides after the light went round: the bright one is told down a piece at a time; the supply run goes up without the boundary officer; Stone-First answers standing up for a stone never answered; and the first imager is put back where it stood. The season ends late in the year with nothing coming, on both sides of the line.
 </p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (12 | threadForSeason).id }}/">{{ (12 | threadForSeason).name }}</a></p>
 
@@ -41,7 +44,7 @@ permalink: /seasons/s12/
           <li class="chapter-list__item">
             <a href="/star-rangers{{ chapter.url }}">
               <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
-              <span class="chapter-list__title">{{ chapter.data.title }}</span>
+              <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
               {%- if chapter.data.location -%}
               <span class="chapter-list__loc">{{ chapter.data.location }}</span>
               {%- endif -%}
@@ -52,5 +55,7 @@ permalink: /seasons/s12/
 {% if hasSeasonChapters %}
   </ul></div>
 {% else %}
-  <p class="page-intro">No chapters published yet for this season.</p>
+  <p class="page-intro">This edition carries no chapters of this season.</p>
 {% endif %}
+
+{% include "season-nav.njk" %}

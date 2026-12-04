@@ -465,24 +465,6 @@ a:focus {
   font-size: 0.8rem;
   opacity: 0.85;
 }
-.site-theme-audio {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--spacing-sm);
-  margin-bottom: var(--spacing-md);
-}
-.site-theme-audio__label {
-  font-size: 0.8rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--color-text-muted);
-}
-.site-theme-audio__player {
-  max-width: 320px;
-  width: 100%;
-}
-
 /* --- Breadcrumbs --- */
 .breadcrumb {
   list-style: none;
@@ -661,6 +643,28 @@ a:focus {
   color: var(--color-accent);
   text-transform: uppercase;
   letter-spacing: 0.08em;
+}
+/* The name links to the character's page (2026-11-29); it keeps the
+   heading's accent and capitals, underlined so it reads as a link. */
+.pov-header__link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.pov-header__link:hover,
+.pov-header__link:focus-visible {
+  text-decoration-thickness: 2px;
+}
+/* The label's bracket, on its own line under the name in ordinary case, so a
+   long frame or posting never wraps the capitals heading (2026-11-13). */
+.pov-header__frame {
+  display: block;
+  margin-top: 0.2em;
+  font-size: 0.9em;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: normal;
 }
 
 /* Text for assistive readers only: the scene label the chapter body never
@@ -966,6 +970,11 @@ a:focus {
   display: flex;
   flex-wrap: wrap;
   gap: var(--spacing-sm);
+  /* role="list" keeps the list's semantics; the markers were drawing stray
+     dots beside the pill buttons (Dermot, 2026-11-26). */
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 .chapter-scene__povs li a {
   display: inline-block;
@@ -1033,6 +1042,12 @@ a:focus {
   border: 2px solid var(--color-border);
   display: block;
 }
+.scene-pov-heading__name-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
 .scene-pov-heading__portrait-link {
   flex-shrink: 0;
   line-height: 0;
@@ -1070,6 +1085,59 @@ a:focus {
 .chapter-pagination__cue {
   text-transform: uppercase;
   letter-spacing: 0.06em;
+}
+
+/* The same chapter links straight after the prose: a little tighter above,
+   since the text has just ended. No rule below: the scene list that follows
+   draws its own, and two read as a gap. */
+.chapter-pagination--after-text {
+  margin-top: var(--spacing-lg);
+}
+
+/* "Continue reading" on the home and Start pages (src/js/continue-reading.js). */
+.continue-reading {
+  margin: var(--spacing-md) 0 0;
+  font-family: var(--font-ui);
+}
+.continue-reading a {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+.continue-reading__code {
+  color: var(--color-text-muted);
+  font-size: 0.85em;
+}
+
+/* Where the reader is, in a chapter's header (lib/reading-time.js). */
+.chapter-position {
+  margin-left: var(--spacing-sm);
+  color: var(--color-text-muted);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+}
+.chapter-position a {
+  color: inherit;
+}
+.chapter-list__time {
+  color: var(--color-text-muted);
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  margin-left: var(--spacing-sm);
+  white-space: nowrap;
+}
+
+/* An episode index page's way in (src/_includes/episode-nav.njk). */
+.episode-start {
+  margin: var(--spacing-lg) 0 0;
+  font-family: var(--font-ui);
+}
+.episode-start__link {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.episode-start__link:hover {
+  text-decoration: underline;
 }
 
 /* --- Home Page --- */
@@ -1246,6 +1314,11 @@ a:focus {
   font-weight: 700;
   font-size: 1rem;
   transition: background var(--transition);
+}
+/* The Continue button is rendered hidden and unhidden by script; its own
+   display rule would otherwise override the hidden attribute. */
+.home-hero__cta[hidden] {
+  display: none;
 }
 .home-hero__cta:hover,
 .home-hero__cta:focus {
@@ -1741,6 +1814,15 @@ a:focus {
   .site-search__input { width: 100%; }
   .site-search__results { width: 100%; max-width: 100%; }
   .reading-mode__panel { right: auto; left: 0; }
+  /* On a phone the header wraps to five rows (about 190px of a 660px screen),
+     so it scrolls away with the page instead of staying pinned over the text
+     (Dermot, 2026-11-26, the phone-width reading pass). */
+  .site-header { position: static; }
+  /* Previous and Next stack, each the full width: side by side, the Next
+     link's place-and-time line wrapped to a word a line. */
+  .chapter-pagination { flex-direction: column; }
+  .chapter-pagination a { max-width: 100%; }
+  .chapter-pagination__next { margin-left: 0; text-align: left; }
 }
 
 /* The character header stacks earlier than the rest of the site. The portrait
@@ -1777,6 +1859,24 @@ a:focus {
   border-radius: var(--radius-lg);
   border: 1px solid var(--color-border);
   margin-top: var(--spacing-lg);
+}
+/* Journal entries carry one of Dermot's own photographs (2026-11-15). A
+   portrait-format frame is held to most of a screen's height so the essay
+   still starts on the first screen; the caption names the place and year. */
+.journal-entry .entry-image {
+  max-height: 70vh;
+  width: auto;
+}
+.journal-entry__figure,
+.chapter-image__figure {
+  margin: 0;
+}
+.journal-entry__caption,
+.chapter-image__caption {
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-top: var(--spacing-xs);
 }
 
 /* Inline images embedded directly in prose body content (markdown ![]())
@@ -2029,7 +2129,9 @@ a:focus {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  object-fit: cover;
+  /* Whole, letterboxed: a tall portrait cropped to 16:9 loses its head. */
+  object-fit: contain;
+  background: var(--color-surface);
   border-radius: var(--radius-lg);
   border: 1px solid var(--color-border);
 }
@@ -2097,6 +2199,22 @@ a:focus {
   color: var(--color-text-muted);
 }
 
+.character-viewpoints {
+  margin-top: var(--spacing-xl);
+  max-width: var(--max-prose);
+}
+.character-viewpoints__intro {
+  color: var(--color-text-muted);
+}
+.character-viewpoints__season {
+  margin-top: var(--spacing-md);
+}
+.character-viewpoints__season > summary {
+  cursor: pointer;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+}
 .character-known-codex {
   margin-top: var(--spacing-xl);
   padding: var(--spacing-md);
@@ -2276,6 +2394,23 @@ a:focus {
   font-size: 1.05rem;
   line-height: 1.6;
 }
+.plain-summary__known {
+  margin: var(--spacing-sm) 0 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+.plain-summary__text + .plain-summary__known {
+  padding-top: var(--spacing-sm);
+  border-top: 1px solid var(--color-border);
+}
+.plain-summary__era {
+  font-style: italic;
+}
+.plain-summary__known-label {
+  font-family: var(--font-ui);
+  font-weight: 600;
+}
 
 /* --- Lore --- */
 .lore-category-section {
@@ -2339,6 +2474,37 @@ main th {
 }
 .lore-entry__body li { margin-bottom: var(--spacing-xs); }
 .lore-entry__body strong { color: var(--color-text); }
+/* Standalone pages written as plain HTML straight into <main> (About,
+   Official Editions, Forking, the Church Space FAQ). The reset at the top
+   strips their headings, paragraphs and lists of all spacing, and they have
+   no body class of their own, so they get the lore body's rhythm and the
+   intro's measure here, and a tighter line-height so a long question set as
+   a heading does not fill half a phone screen. Classed elements keep their
+   own rules. (2026-11-21) */
+.main-content > h2:not([class]) {
+  font-size: 1.3rem;
+  line-height: 1.35;
+  max-width: var(--measure-ui);
+  margin: var(--spacing-xl) 0 var(--spacing-md);
+}
+.main-content > h3:not([class]) {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  max-width: var(--measure-ui);
+  margin: var(--spacing-lg) 0 var(--spacing-sm);
+}
+.main-content > p:not([class]) {
+  max-width: var(--measure-ui);
+  margin-bottom: var(--spacing-md);
+}
+.main-content > ul:not([class]),
+.main-content > ol:not([class]) {
+  max-width: var(--measure-ui);
+  padding-left: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+}
+.main-content > ul:not([class]) > li,
+.main-content > ol:not([class]) > li { margin-bottom: var(--spacing-xs); }
 
 /* Technical diagrams on lore pages: hand-written inline SVG in the body
    (story-bible/images.md, "Diagrams on technical lore pages", 29 Sept 2026).
@@ -2394,6 +2560,31 @@ main th {
 }
 
 /* --- Comments (giscus) --- */
+/* Correction notes on a page whose assertions changed after it locked
+   (base.njk). Quiet, under the text, never above it: a record of a change,
+   not a banner. Palette-only tokens, so generate-themes carries it verbatim. */
+.correction-notes {
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-left: 3px solid var(--color-border);
+  background: var(--color-surface-2);
+}
+.correction-notes__heading {
+  font-size: 1rem;
+  margin: 0 0 var(--spacing-sm);
+}
+.correction-notes__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.correction-notes__item + .correction-notes__item {
+  margin-top: var(--spacing-sm);
+}
+.correction-notes__date {
+  font-weight: 600;
+  margin-right: 0.4em;
+}
 .site-comments {
   margin-top: var(--spacing-xl);
   padding-top: var(--spacing-lg);

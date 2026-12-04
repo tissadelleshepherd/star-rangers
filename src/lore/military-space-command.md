@@ -3,11 +3,13 @@ layout: lore-entry.njk
 title: "Military Space Command"
 revealed_by: s00e02c01
 category: "Factions"
-tags: [msc, military-space-command, faction, solar-system, technocracy, governance, history]
-description: "The Military Space Command: the benevolent technocratic authority that governed the Solar System before the founding of the Star Rangers — and why it could not last."
-plain: "The Military Space Command governed the Solar System for a little over a century before the Star Rangers were founded. It was a benevolent technocracy of appointed officers run from Mars, the Imperium's more moderate successor, which made elections advisory and met every problem with procedure. Its slowness over Eden Space Habitat's fold route — years of committees while unauthorised expeditions launched — created the conditions for the Rangers. It was not dissolved but narrowed into the Solar System Defence Command."
+tags: [msc, military-space-command, faction, solar-system, governance, history]
+description: "The Military Space Command: the benevolent government of appointed officers that governed the Solar System before the founding of the Star Rangers — and why it could not last."
+plain: "The Military Space Command governed the Solar System for a little over a century before the Star Rangers were founded. It was a benevolent government of appointed officers, chosen for technical qualification and run from Mars, the Imperium's more moderate successor, which made elections advisory and met every problem with procedure. Its slowness over Eden Space Habitat's fold route — years of committees while unauthorised expeditions launched — created the conditions for the Rangers. It was not dissolved but narrowed into the Solar System Defence Command."
+known: common
+era: historical
 image: "military-space-command.jpg"
-image_alt: "Designed title card on a dark blue-black star field: the category FACTIONS in spaced capitals at the top, three stacked chevrons pointing upward in a soft glow, and below a short rule the title MILITARY SPACE COMMAND in pale serif capitals, subtitled 'Before the Star Rangers' and 'A benevolent technocracy that could not last'."
+image_alt: "Designed title card on a dark blue-black star field: the category FACTIONS in spaced capitals at the top, three stacked chevrons pointing upward in a soft glow, and below a short rule the title MILITARY SPACE COMMAND in pale serif capitals, subtitled 'Before the Star Rangers' and 'A benevolent rule by experts that could not last'."
 ---
 
 On [Mars](/star-rangers/lore/planets/mars/), a command file could move flawlessly through review while a real emergency aged by the week. That was the Military Space Command at its most competent and most fatal.
@@ -22,13 +24,13 @@ The MSC grounded its legitimacy in a historical argument that had been accumulat
 
 That argument was not false. The [USC](/star-rangers/lore/united-space-consortium/) had collapsed. The wars had happened. The [Imperium](/star-rangers/lore/the-imperium/) had delivered sixty years of real peace.
 
-What the argument omitted was memory. The USC had failed in a specific democratic architecture that granted legacy interests structural veto power. The Imperium's answer had been six decades of punitive rule over outer settlements. The MSC learned that consultative mechanisms improved authoritarianism. It did not learn that consultation is not the same thing as accountability.
+What the argument omitted was memory. The USC had failed in a specific architecture: elected assemblies in which legacy interests held a structural veto. The Imperium's answer had been six decades of punitive rule over outer settlements. The MSC learned that consultative mechanisms improved authoritarianism. It did not learn that consultation is not the same thing as accountability.
 
 One reform did outlast the rhetoric around it. Imperium-era military [cyborg](/star-rangers/glossary/cyborg/) augmentation programs were wound down under the MSC and replaced with a certification regime — the MSC's own contribution to a standard that every government since has tightened rather than loosened, until cyborg modification became one of the most heavily regulated categories of technology in the Concord.
 
 ## Character
 
-The MSC was benevolent in intent and technocratic by design. Its senior officers sincerely believed governance was an engineering problem, that correct expertise could solve any crisis, and that the failures of elected assemblies proved democracy weak where command could be strong.
+The MSC was benevolent in intent and expert-led by design. Its senior officers sincerely believed governance was an engineering problem, that correct expertise could solve any crisis, and that the failures of elected assemblies proved democracy weak where command could be strong.
 
 > "We tried democracy. The result was forty years of the Coherence Wars and three billion dead. I would rather be called a tyrant than repeat the experiment."
 >
@@ -36,7 +38,7 @@ The MSC was benevolent in intent and technocratic by design. Its senior officers
 
 Inside MSC culture, this quote was taught as defensible institutional memory. See [The Volunteered Word (S00E02C02)](/star-rangers/seasons/s00/e02/s00e02c02/) for the address itself, and the decision that turned one honest sentence into the quote everyone now remembers.
 
-Its critics named the flaw at the time. The Coherence Wars were not caused by democracy in the abstract. They were caused by democratic systems captured, underfunded, and deliberately destabilized by interests that could not survive real accountability.
+Its critics named the flaw at the time. The Coherence Wars, they said, were not caused by elected government in the abstract, but by elected systems captured, underfunded, and deliberately destabilized by interests that could not survive real accountability.
 
 ## Structure
 
@@ -50,7 +52,7 @@ The MSC governed through a hierarchy of technically qualified officers, appointe
 
 The MSC admitted centralization and praised it. What it could not name was overcentralization, because naming it would have required structural self-critique.
 
-## The Democratic Question
+## The Question of Elections
 
 The MSC did not abolish elections. It made them advisory.
 

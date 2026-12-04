@@ -4,7 +4,7 @@ This licence covers the **story, world-building, and narrative content** of *Fia
 
 In scope: `src/seasons/`, `src/threads/`, `src/characters/`, `src/timeline/`, `src/lore/`, `src/glossary/`, `src/codex/`, `src/journal/`, `src/story-engine/`, `src/images/` (except `src/images/icons/`), `src/audio/`, `src/video/`, `story-bible/`, and `prompts/`. Everything else in this repository — the Eleventy config, layouts/CSS/JS, `lib/`, `scripts/`, and the About page's own prose — is MIT-licensed code/documentation, not narrative content.
 
-All characters and story ideas are original to the author. The narrative prose is either his own or written by Claude Fable under his direction and following his ideas, including some prose carried over from Copilot or Sudowrite drafts that were also written from his prompts.
+All characters and story ideas are original to the author. Where he uses an idea a reader has offered, he writes it himself and acknowledges it; a reader who wants to keep their own copyright writes fan fiction instead (see [`CONTRIBUTING.md`](./CONTRIBUTING.md#ideas-for-the-story)). The narrative prose is either his own or written by Claude Fable under his direction and following his ideas, including some prose carried over from Copilot or Sudowrite drafts that were also written from his prompts.
 
 The Journal (`src/journal/`) and the Story Engine page (`src/story-engine/`) are in scope although they are not narrative: they are the author's own writing about the story, its reasoning and its craft, not documentation of the engine. The pictures, music and clips in `src/images/`, `src/audio/` and `src/video/` are in scope as part of the work, to the extent the author holds rights in them; the favicons in `src/images/icons/` belong to the site's interface and stay MIT with it. Third-party images, audio and video are not covered by this licence: each follows its own existing licence and copyright. There is one such file at present, an image: `src/images/lore/noogenic-seeding-system.jpg`, the James Webb Space Telescope's image of the "Cosmic Cliffs" in the Carina Nebula, credit NASA, ESA, CSA and STScI, with a small motif added; only the added motif is the author's.
 
@@ -24,6 +24,20 @@ Conditions:
 
 Anything outside this fan-works exception — commercial use, or redistributing the original canon text verbatim as your own — is still governed by the unmodified licence below.
 
+### Alternate-universe fan works
+
+A fan work may tell what happens if something in the record went differently: a different choice, an outcome reversed, a character who lived or left. This is an **alternate-universe** (AU) fan work. It is welcome under the exception above, on the same conditions and three more:
+
+- **New prose only.** The AU is written in your own words. Editing an existing chapter, entry or page to change what it says, and republishing it, is still the altering the exception excludes, however small the change.
+- **Beside the record, never in its place.** In a fork, the record's own pages stay as they are, or are removed. An AU never stands at a canon page's address or under its title, so no reader can mistake the changed version for the original.
+- **Labelled as an alternate universe**, as well as unofficial, where a reader first meets it, and saying which point in the record it departs from.
+
+An ordinary fan work stays consistent with the record. An AU is the one kind that need not: canon does not bind its events. It still never binds canon, and nothing in it is evidence about what is true in the record.
+
+### Where a separate work begins
+
+A work stops being a Fian Ilchruinne fan work when it uses none of this work's **expression**: none of its text, and none of its named characters, peoples, places, institutions or setting. Ideas, structures and themes are not ownable, by this licence or any other. A story with its own names and its own world is a separate work, and needs no permission, even if it shares ideas with this one (plural minds, a tiered cosmos, a corps that is not police). Credit is welcome but not required. A work that still uses this work's names or characters is a fan work, however far it departs. If it presents itself as Fian Ilchruinne, or as a version of it, it is claiming the relation, and the conditions above apply.
+
 ### Referencing fan works
 
 Fan-made images and music may be linked from this site where appropriate, on a standing basis: **referenced, not endorsed.** A link is a pointer to something worth seeing, not approval of it and not a claim that it is official. The conditions above are unaffected — a linked fan work is still a fan work, still unofficial, and still carries its own labelling. Being referenced here confers no status.
@@ -36,6 +50,8 @@ Separately from fan works, Dermot R. Cochran may **individually approve** a deri
 - **Standing in the story.** A chartered work is endorsed but **not canon**. One rule governs it: *canon binds it; it does not bind canon.* It must be consistent with the published story as it stood when approved, and if the published story later contradicts it, the published story wins and the chartered work is superseded rather than withdrawn. The main story never depends on one. **Chartered is also the ceiling:** any television, streaming or cinematic adaptation, whatever its scale or the author's involvement in it, is treated as a chartered work and never as canon — the screen never becomes the record, and the record never adjusts to the screen.
 
 Chartered works are **registered here, not hosted here** — the work stays with its own author and rights holder, and this repository lists it. Nothing in this repository's CC BY-NC-ND scope is another creator's property, and that is deliberate.
+
+**Rights are available by arrangement.** Publishing, translation for sale, audio, game, television, streaming and film rights are not granted by this licence and are available by arrangement with the author: write to rights@fianilchruinne.com. The story is not offered for sale on the site, and the site takes no advertising or donations.
 
 **No chartered works exist at the time of writing.** This section states the policy in advance so the first one does not have to invent it.
 
